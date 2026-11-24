@@ -1,0 +1,978 @@
+# Fiche de type PPP — ppp:planarShape — format : PPP_FicheType.md (spec v2.8)
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, note_conditions, note_tolerance.
+# Série 125 (2026-11-23) : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
+# Série 128 (2026-11-24) : 17 épisodes « à réaliser » (lot de propositions du 2026-11-24) ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
+# Série 125 bis (2026-11-23) : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
+id: ppp:planarShape
+label_fr: forme plane
+label_en: planar shape
+labels_alternatifs: []
+patron: P1
+sorte: qualité
+sous_sorte: —
+strate: formel
+base_dependance:
+  types: []
+  facteurs_non_perceptuels: []
+note_base: 'Formel, sans base (décidé le 2026-11-23, choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme, comme elle désigne la zone dont on nomme la teinte ; on n’attribue
+  pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de formes (`ppp:elementaryShapeCount`), qui se fonde sur elle. Si l’épreuve montrait
+  que nommer la forme suppose de découper d’abord l’objet, le type deviendrait semi-formel.'
+facettes:
+- forme
+définition: 'Celle des formes simples d’une liste fermée à laquelle ressemble une pièce plane (une forme peinte, imprimée, découpée ou en aplat sur une surface), à la tolérance déclarée : disque, ellipse,
+  carré, rectangle, triangle, autre quadrilatère, polygone à cinq côtés ou plus, trait droit, trait courbe ; ou aucune de ces formes.'
+question_attentionnelle: Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou
+  aucune de ces formes ?
+contre_exemple: 'Une assiette ronde vue de biais se dessine en ellipse sur une photo : sa forme reste un disque, car on juge la pièce, non son image sous un angle. Un petit carré et un grand carré ont la
+  même forme : la taille est une autre qualité. Un disque aux bords flous reste un disque : la netteté du bord est une autre qualité. Un disque percé de quatre trous reste un disque : les trous comptent
+  dans le nombre de formes, pas dans la forme de la pièce.'
+mesure:
+  etat: aucune_methode_robuste
+  synthese: 'Il n’existe pas d’échelle de mesure pour nommer la forme d’une pièce (recherche du 2026-11-22, reprise le 2026-11-23) : la valeur d’un type à liste se vérifie par l’accord entre observateurs,
+    dans l’épreuve d’accord. Pour la frontière entre deux valeurs voisines (carré et rectangle, disque et ellipse), Regan et Hamstra (1992) [[regan_hamstra1992]] donnent un ordre de grandeur de la finesse
+    de l’œil sur des figures isolées (résumé lu) ; la tolérance de la fiche est une valeur déclarée dans le protocole, nettement plus large.'
+  regions_indispensables: 'Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer
+    une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen.'
+  methodes: []
+  non_retenues:
+  - nom: seuils de discrimination du rapport d’aspect (Regan et Hamstra 1992)
+    references:
+    - regan_hamstra1992
+    raison: 'erreurs de 0,4 à 0,7 % pour juger qu’un carré est parfait, de moins de 0,1 à 1,4 % pour un cercle, et seuil de discrimination du rapport d’aspect descendant à 1,6 % autour d’un rapport de 1,
+      pour des figures isolées dans les conditions de l’expérience : un ordre de grandeur de la finesse de l’œil, non une mesure de la forme d’une pièce ni une tolérance'
+    statut_lecture: résumé lu (PubMed) ; texte non lu
+modalites:
+- vision
+mode_de_presentation: image
+conditions_critiques:
+- angle
+- distance
+note_conditions: 'l’angle est critique : la valeur se juge sur la forme de la pièce elle-même, non sur son image sous un angle (un disque vu de biais se projette en ellipse, un carré en losange ou en trapèze)
+  ; une vue de face ou plusieurs vues permettent de juger la pièce ; quand l’angle de vue n’est pas connu, l’assertion reste non tranchée. La distance est critique : de loin, un polygone à nombreux côtés
+  se confond avec un disque, et un trait épais avec une bande ; la tolérance est déclarée dans le protocole. L’orientation de la pièce ne compte pas : un carré posé sur une pointe reste un carré. Les traits
+  résistent à l’angle : une droite reste droite et une courbe reste courbe en projection, sauf vue par la tranche. On nomme la forme de la partie visible de la pièce ; si la forme de la pièce ne se voit
+  pas (recouverte, coupée par le cadre), la valeur est non applicable pour cette pièce : la forme complétée n’est jamais nommée. Quand des pièces s’emboîtent (une forme peinte sur une toile carrée, un carré
+  dans un carré), l’assertion nomme la pièce jugée ; le titre d’une œuvre qui nomme une forme n’est pas montré.'
+note_tolerance: 'partition (décidée le 2026-11-23, choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un carré n’est pas aussi un rectangle ; une pièce est « carré » quand l’écart
+  de son rapport d’aspect à 1 est inférieur à la tolérance déclarée, « rectangle » sinon ; de même « disque » et « ellipse » ; un trait est « trait » quand sa largeur est négligeable devant sa longueur
+  à la tolérance déclarée. La tolérance est une valeur unique, commune à tous les observateurs, déclarée dans le protocole avant l’épreuve d’accord ; elle est nettement plus large que le seuil de discrimination
+  de l’œil, et ne se confond pas avec lui (sinon presque aucun objet réel ne serait « carré ») ; aucune valeur n’est proposée ici. Une pièce faite à la main, un peu irrégulière, se juge elle aussi sur sa
+  forme, non sur son image de biais : un plateau à peu près rond, ovale sur une photo prise de biais, reste un disque si son écart au cercle est sous la tolérance. Les coins arrondis relèvent de la même
+  tolérance pour toutes les formes à côtés droits (carré, rectangle, triangle, autre quadrilatère, polygone) : une pièce aux coins arrondis garde sa valeur si l’arrondi reste sous la tolérance déclarée,
+  et va dans « aucune forme simple de la liste » au-delà (choix de relecture (2026-11-24)).'
+ancrage:
+  dimension: espace
+  dimension_en: space
+  note_ancrage: la forme d’une pièce plane se lit dans sa configuration étendue sur la surface, même quand on la saisit d’un coup d’œil
+  note_ancrage_en: the shape of a planar piece is read in its configuration spread over the surface, even when it is taken in at a glance
+  empreinte: 'f4514891'
+porteur: une pièce plane désignée par l’assertion (une forme peinte, imprimée, découpée ou en aplat sur une surface) ; une seule pièce par assertion
+arité: 1
+condition_NA: 'porteur en volume, dont la forme relève de la forme de volume (`ppp:solidShape`) ; la dimension se déclare à chaque assertion ; sur une photo, le porteur est la pièce photographiée, pas l’image.
+  Pièce dont la forme ne se voit pas (recouverte, coupée par le cadre) : non applicable pour cette pièce ; la forme complétée n’est jamais nommée (choix de relecture (2026-11-24)).'
+espace_valeurs:
+  echelle: nominale
+  voisinages:
+  - - disc
+    - ellipse
+  - - square
+    - rectangle
+  - - otherQuadrilateral
+    - polygonFiveOrMoreSides
+  - - polygonFiveOrMoreSides
+    - disc
+  - - straightStroke
+    - curvedStroke
+  numerique: non
+  regions:
+  - cle: disc
+    label_fr: disque
+    label_en: disc
+    repere: une surface pleine bornée par un cercle, aussi large dans tous les sens (une pastille, une assiette vue de face) ; « ellipse » au-delà de la tolérance déclarée ; un cercle seulement tracé est un trait courbe
+    exemplaires: []
+  - cle: ellipse
+    label_fr: ellipse
+    label_en: ellipse
+    repere: une forme ronde et lisse, plus longue que large (un ovale de médaillon) ; un ovale à pointes ou un ovoïde n’est pas une ellipse
+    exemplaires: []
+  - cle: square
+    label_fr: carré
+    label_en: square
+    repere: quatre côtés droits égaux et quatre angles droits (une case de damier) ; « rectangle » au-delà de la tolérance déclarée
+    exemplaires: []
+  - cle: rectangle
+    label_fr: rectangle (non carré)
+    label_en: rectangle (not square)
+    repere: quatre angles droits et des côtés inégaux (une carte postale)
+    exemplaires: []
+  - cle: triangle
+    label_fr: triangle
+    label_en: triangle
+    repere: trois côtés droits, quels que soient leurs longueurs et leurs angles (un panneau de signalisation triangulaire)
+    exemplaires: []
+  - cle: otherQuadrilateral
+    label_fr: autre quadrilatère
+    label_en: other quadrilateral
+    repere: quatre côtés droits, sans être un carré ni un rectangle (un losange qui n’est pas un carré, un parallélogramme, un trapèze)
+    exemplaires: []
+  - cle: polygonFiveOrMoreSides
+    label_fr: polygone à cinq côtés ou plus
+    label_en: polygon with five or more sides
+    repere: cinq côtés droits ou plus (un carreau hexagonal, un panneau octogonal)
+    exemplaires: []
+  - cle: straightStroke
+    label_fr: trait droit
+    label_en: straight stroke
+    repere: un trait droit, dont la largeur est négligeable devant la longueur (une ligne tirée à la règle)
+    exemplaires: []
+  - cle: curvedStroke
+    label_fr: trait courbe
+    label_en: curved stroke
+    repere: un trait courbe ou sinueux, dont la largeur est négligeable devant la longueur (une arabesque tracée au pinceau, un cercle seulement tracé)
+    exemplaires: []
+  - cle: noListedShape
+    label_fr: aucune forme simple de la liste
+    label_en: no simple shape on the list
+    repere: une forme qu’aucune autre valeur ne dit (une goutte, une tache, une silhouette de feuille, une étoile, un ovale à pointes)
+    exemplaires: []
+note_categories: 'Liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies,
+  non une typologie unique. Euclide [[euclide_elements]] définit le cercle, classe les figures à côtés droits par leur nombre de côtés (trois, quatre, plus de quatre) et sépare carré, « oblong » (rectangle),
+  losange et autres quadrilatères. L’ellipse vient des coniques ; un manuel en accès libre, OpenStax [[openstax_calculus3]], la donne comme trace des surfaces quadriques. Les sept formes planes de Biederman
+  [[biederman1987]] (carré, cercle, rectangle, triangle, ellipse, trapèze, goutte) sont toutes couvertes, sauf la goutte, rangée dans « aucune ». Familles infinies regroupées : tous les polygones à cinq
+  côtés ou plus forment une seule valeur ; la coupe à cinq est un choix, aucune source lue ne fixant de seuil perceptif sur le nombre de côtés. Les sous-types de triangles (équilatéral, isocèle, rectangle…)
+  ne sont pas distingués. Les traits ne sont pas des figures au sens d’Euclide : ils sont gardés comme porteurs à une dimension. Partition, comme chez Euclide et dans l’usage que décrit De Villiers [[devilliers1994]]
+  : chaque pièce reçoit une seule valeur (un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le carré
+  reste un rectangle particulier en géométrie : la fiche le dit, la liste ne le code pas. Voisinages déclarés : disque et ellipse, carré et rectangle, autre quadrilatère et polygone à cinq côtés ou plus,
+  polygone à nombreux côtés et disque, trait droit et trait courbe. Règles de description (choix de relecture (2026-11-24)) : un disque est une surface pleine bornée par un cercle ; un cercle seulement
+  tracé (un ensō, un cercle dessiné) est un trait courbe. L’orientation ne change pas la valeur : un carré posé sur une pointe reste un carré ; le mot « losange » pour ce carré est une lecture courante,
+  non une valeur, et seul un losange qui n’est pas un carré est un autre quadrilatère. Les coins arrondis relèvent de la même tolérance pour toutes les formes à côtés droits, carré et rectangle compris.
+  Un ovale à pointes ou un ovoïde plan (plus large d’un bout) n’est pas une ellipse : il va dans « aucune forme simple de la liste », à éprouver. Un trait fait de segments droits et de courbes se découpe
+  en pièces, chacune nommée, comme pour le nombre de formes. Les reliefs et les marques de surface (craquelures, gravures, lettres peintes) ne changent pas la valeur. Une pièce mince d’épaisseur visible
+  (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change pas. La valeur de forme se dit du porteur
+  que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent
+  pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que si on ne peut plus la découper. Ainsi
+  la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du découpage.'
+identite: Nom de la forme simple d’une pièce plane, pas le nombre de pièces (nombre de formes), pas la forme d’un volume (forme de volume), pas la découpure d’une silhouette (découpure), pas le degré de
+  courbure d’un tronçon (courbure), pas la netteté du bord, pas la taille (taille perçue).
+relations:
+- type: confusableWith
+  cible: ppp:elementaryShapeCount
+  note: 'nommer la forme d’une pièce n’est pas compter les pièces : un disque percé de quatre trous est un disque, et le nombre de formes en compte cinq (le disque et les quatre trous)'
+- type: confusableWith
+  cible: ppp:solidShape
+  note: 'une boule photographiée de face se dessine en disque, mais sa forme est une sphère : une pièce plane a une forme plane, un volume une forme de volume, et la dimension se déclare à chaque assertion'
+- type: confusableWith
+  cible: ppp:outlineIndentation
+  note: 'la découpure dit combien une silhouette rentre et sort ; la forme plane nomme la forme d’une pièce : un carré et un disque sont tous deux peu découpés, et ce sont deux formes différentes'
+- type: confusableWith
+  cible: ppp:curvature
+  note: 'un disque et une ellipse sont tous deux courbes : la courbure dit un degré, la forme plane un nom ; un trait courbe peut être légèrement ou très courbe'
+- type: confusableWith
+  cible: ppp:perceivedSize
+  note: un timbre carré et une dalle carrée ont la même forme ; la taille ne change pas la forme
+ontoClean:
+  rigidite: +R
+  identite_propre: +I
+  unite: —
+  dependance: +D
+references_statut: partielles
+references:
+- id: euclide_elements
+  citation: Euclide (vers 300 av. J.-C.). Éléments, livres I, XI et XIII ; édition anglaise annotée de D. E. Joyce (Clark University), d’après la traduction de T. L. Heath.
+  doi_ou_url: https://mathcs.clarku.edu/~djoyce/elements/elements.html
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: 'texte lu sur l’édition de D. E. Joyce : livre I, définitions 15 à 22 (cercle ; figures à trois, quatre et plus de quatre côtés ; triangles ; carré, « oblong », losange, « rhomboid », autres
+    quadrilatères) ; définitions I.2 et I.4 (ligne, ligne droite) à reconfirmer ; édition de Heath non relue page à page'
+  reprend: 'le cercle (I.15), la classification des figures à côtés droits par leur nombre de côtés (I.19) et la séparation du carré, du rectangle (« oblong ») et des autres quadrilatères, définis de façon
+    à s’exclure (I.22)'
+  ne_reprend_pas: les sous-types de triangles (I.20 et I.21), les noms du losange et du « rhomboid » comme valeurs séparées, les démonstrations
+- id: devilliers1994
+  citation: 'De Villiers, M. (1994). The role and function of a hierarchical classification of quadrilaterals. For the Learning of Mathematics, 14(1), 11–18.'
+  doi_ou_url: https://flm-journal.org/Articles/58360C6934555B2AC78983AE5FE21.pdf
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: texte lu (PDF du journal)
+  reprend: 'la distinction entre une classification hiérarchique (le carré est un rectangle particulier) et une classification partitionnelle (les classes sont disjointes) ; la fiche suit la partition'
+  ne_reprend_pas: les arguments didactiques en faveur de la classification hiérarchique et la théorie de Van Hiele
+- id: openstax_calculus3
+  citation: OpenStax. Calculus Volume 3, section 2.6, « Quadric Surfaces ». Manuel universitaire en accès libre.
+  doi_ou_url: https://openstax.org/books/calculus-volume-3/pages/2-6-quadric-surfaces
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: texte lu ; manuel, non une source historique
+  reprend: 'l’ellipse comme trace d’une surface quadrique sur un plan (« the trace is a conic section »)'
+  ne_reprend_pas: la parabole et l’hyperbole (courbes non bornées, rangées dans « aucune »), les équations
+- id: biederman1987
+  citation: 'Biederman, I. (1987). Recognition-by-components: A theory of human image understanding. Psychological Review, 94(2), 115–147.'
+  doi_ou_url: https://doi.org/10.1037/0033-295X.94.2.115
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: 'métadonnées Crossref et résumé (OpenAlex) ; texte lu le 2026-11-22 sur une copie non officielle, sans figures ; version de l’éditeur non lue'
+  reprend: 'les sept formes planes que l’auteur ajoute à ses volumes : carré, cercle, rectangle, triangle, ellipse, trapèze et goutte'
+  ne_reprend_pas: 'la théorie de la reconnaissance ; la goutte comme valeur (rangée dans « aucune ») ; le trapèze comme valeur séparée (il est dans « autre quadrilatère »)'
+- id: regan_hamstra1992
+  citation: 'Regan, D. & Hamstra, S. J. (1992). Shape discrimination and the judgement of perfect symmetry: Dissociation of shape from size. Vision Research, 32(10), 1845–1864.'
+  doi_ou_url: https://doi.org/10.1016/0042-6989(92)90046-L
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: métadonnées Crossref et résumé lu (PubMed, PMID 1287983) ; texte non lu
+  reprend: 'un ordre de grandeur de la finesse de l’œil près du carré et du cercle parfaits, pour des figures isolées : de quoi dire que la tolérance déclarée est nettement plus large'
+  ne_reprend_pas: les seuils comme tolérance de la fiche ; le mécanisme neural proposé
+- id: mandler_shebo1982
+  citation: 'Mandler, G. & Shebo, B. J. (1982). Subitizing: An analysis of its component processes. Journal of Experimental Psychology: General, 111(1), 1–22.'
+  doi_ou_url: https://doi.org/10.1037/0096-3445.111.1.1
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: métadonnées Crossref ; résumé liminaire lu dans le PDF en accès libre (eScholarship) ; reste du texte non relu
+  reprend: 'rien pour la coupe : la saisie immédiate d’un petit nombre porte sur des collections d’éléments, non sur les côtés d’un polygone ; aucune source lue ne fixe de seuil sur le nombre de côtés'
+  ne_reprend_pas: les seuils de la saisie immédiate (trois, six ou sept éléments)
+etat_de_l_art: 'Il n’existe pas une typologie unique des formes simples, mais plusieurs typologies établies, de natures différentes ; la liste de cette fiche en est une sélection, plus la valeur « aucune
+  forme simple de la liste ». Euclide [[euclide_elements]] définit le cercle et classe les figures à côtés droits par leur nombre de côtés, puis les triangles et les quadrilatères par des définitions qui
+  s’excluent (texte lu, édition de D. E. Joyce). De Villiers [[devilliers1994]] montre qu’une classification des quadrilatères peut être hiérarchique (le carré y est un rectangle particulier) ou partitionnelle
+  (chaque figure n’y reçoit qu’une classe) (texte lu). L’ellipse vient des coniques, dont le traité ancien d’Apollonius n’a pas été lu ; le manuel OpenStax [[openstax_calculus3]] la donne comme trace des
+  surfaces quadriques (texte lu). Biederman [[biederman1987]] ajoute à ses volumes sept formes planes (texte lu sur une copie non officielle). Regan et Hamstra [[regan_hamstra1992]] mesurent la finesse
+  de l’œil près du carré et du cercle parfaits (résumé lu). Aucune source lue ne fixe de seuil perceptif sur le nombre de côtés : la saisie immédiate d’un petit nombre, qu’étudient Mandler et Shebo [[mandler_shebo1982]],
+  porte sur des collections d’éléments (résumé liminaire lu). Il n’existe pas d’échelle de mesure de la forme d’une pièce ; la mesure est l’accord entre observateurs. Détail : docs/bibliographie-par-type.md#groupe-forme.'
+etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
+axiomes:
+- conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
+  validation: Toute assertion de type ppp:planarShape a exactement un ppp:about.
+- conceptuel: Une région de cet espace n’est pas un sous-type du type.
+  validation: Aucune ppp:Region n’est sujet ou objet de ppp:specializes.
+nanay: Oui — passer de « je vois une tache » à « je dis à quelle forme simple elle ressemble, sans sa taille ni sa couleur » change la description.
+transfert: objet conçu oui (motif, découpe, façade d’appareil) | tableau oui (formes sur la surface) | cuisine oui (assiette, carreau) | high-tech oui (écran, bouton) | architecture oui (plan, fenêtre)
+enonces_testables:
+- id: E1
+  nature: existence
+  enonce: 'sur 6 à 10 pièces publiques, accord exact entre observateurs sur la valeur (liste sans ordre), ou à une valeur voisine déclarée près si l’épreuve le fixe avant, au-dessus du seuil fixé avant
+    l’épreuve, à conditions critiques égales et à tolérance déclarée égale'
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E2
+  nature: structure
+  enonce: 'on peut changer la forme sans changer la taille ni la courbure : un carré et un disque de même taille ; un petit et un grand carré gardent la même forme ; un disque et une ellipse sont tous deux
+    courbes'
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E4
+  nature: existence
+  enonce: l’accord ne baisse pas significativement entre observateurs en désaccord de goût sur les objets
+  statut_epistemique: non éprouvé
+  epreuve: null
+cq_couvertes: CQ1, CQ2
+statut: candidat
+statut_note: 'en préparation (2026-11-24) : fiche rédigée, sans exemplaire, avec 17 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
+statut_epistemique: non éprouvé
+introduit_en: '2.8'
+modifie_en: []
+remplace_par: []
+source_de_la_fiche: 'docs/formes-simples-proposition.md (liste du § 5, refondue sur des typologies établies, validée le 2026-11-22) et ses notices (docs/formes-simples-typologies-sources.md, docs/formes-simples-sources.md)
+  ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)), sur délégation de l’éditeur du projet du 2026-10-16 : deux types à liste plutôt qu’un, strate formelle, partition avec tolérance
+  déclarée dans le protocole, liste telle quelle, pas de degré d’écart ; fiche rédigée le 2026-11-23 par l’équipe, champs à valider par la relecture explicative'
+episodes_a_realiser:
+- id: ppp-a:ep-planarShape-01
+  realisation: a_realiser
+  region_attendue: disc
+  rang_exemplaire: principal
+  objet: 'un mât de signalisation sur une route communale à Aix-les-Bains (description de la page Commons) : de haut en bas, un panneau rond « 30 », un panonceau rectangulaire « RAPPEL », un panneau triangulaire
+    de danger « ! », un panonceau rectangulaire « SORTIE DE VEHICULES » ; vus à peu près de face ; photographie de Mathis Bqt, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'a signpost on a local road in Aix-les-Bains (description on the Commons page): from top to bottom, a round “30” sign, a rectangular “RAPPEL” plate, a triangular “!” warning sign, a rectangular
+    “SORTIE DE VEHICULES” plate; seen roughly from the front; photograph by Mathis Bqt, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg), CC
+    BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la plaque ronde du haut, entière, bord rouge compris
+  preparation_en: display the cited image full screen; no cropping; the bearer is the round plate at the top, whole, red border included
+  consigne: Regardez seulement la plaque ronde du haut (le panneau « 30 »), sans le chiffre ni le mât. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas
+    son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the round plate at the top (the “30” sign), without the number or the post. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not
+    its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral,
+    a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue à peu près de face, à quelques mètres ; lumière du jour, ciel couvert,
+      non dite par la page ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen roughly from the front, from a few metres; daylight, overcast sky, not given by the page;
+      declared dimension: in the plane'
+  doute: non
+  note: 'les chiffres sont des pièces de plus pour le nombre de formes, non la forme de la plaque ; mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons,
+    CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'the numbers are further pieces for the number of shapes, not the shape of the plate; licence credit: “Panneaux de signalisation - B14, A14 et M9z”, Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le panneau rond « 30 » d’Aix-les-Bains : un disque (prédiction, à éprouver).'
+  texte_en: 'The round “30” sign in Aix-les-Bains: a disc (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-02
+  realisation: a_realiser
+  region_attendue: disc
+  rang_exemplaire: second
+  objet: 'vue de salle : trois tableaux carrés de Malevitch accrochés côte à côte (« GRM » dans le titre du fichier, sigle usuel du Musée russe d’État, Saint-Pétersbourg ; lieu non lu ailleurs), un carré
+    noir, un disque noir, une croix noire, chacun sur fond blanc, dans un cadre blanc ; photo prise de face ; la page ne donne ni dates ni numéros d’inventaire ; notice du musée non lue ; photographie de
+    shakko, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le
+    2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'gallery view: three square paintings by Malevich hung side by side (“GRM” in the file title, the usual abbreviation of the State Russian Museum, Saint Petersburg; location not read elsewhere),
+    a black square, a black disc, a black cross, each on a white ground, in a white frame; photograph taken from the front; the page gives neither dates nor inventory numbers; museum record not read; photograph
+    by shakko, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), CC BY-SA 4.0 licence; licence read through the Commons API
+    on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est l’aplat noir du tableau du milieu ; ne pas montrer les titres
+  preparation_en: display the cited image full screen; no cropping; the bearer is the black flat area of the middle painting; do not show the titles
+  consigne: Regardez seulement la forme noire pleine du tableau du milieu, sans le fond blanc ni le cadre. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même,
+    pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the solid black shape of the middle painting, without the white ground or the frame. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself,
+    not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral,
+    a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; salle de musée, tableaux vus de face à quelques mètres ; lumière de salle ; dimension
+      déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; museum gallery, paintings seen from the front from a few metres; gallery lighting; declared dimension:
+      in the plane'
+  doute: non
+  note: 'le tableau carré qui porte la forme est un autre porteur : la consigne nomme la pièce jugée ; mention de la licence : « Malevich''s black suprematist paintings (GRM) by shakko 01 », shakko, Wikimedia
+    Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'the square painting that carries the shape is another bearer: the instruction names the piece judged; licence credit: “Malevich''s black suprematist paintings (GRM) by shakko 01”, shakko, Wikimedia
+    Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le disque noir de Malevitch, au Musée russe : un disque (prédiction, à éprouver).'
+  texte_en: 'Malevich’s black disc, at the Russian Museum: a disc (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-03
+  realisation: a_realiser
+  region_attendue: ellipse
+  rang_exemplaire: principal
+  objet: 'miniature ovale, anglaise, artiste inconnu, vers 1810 (page Commons), musée de la Rhode Island School of Design, n° 82.289.83 (titre du fichier) : une femme portant un panier de fleurs, peinte
+    sur une plaque ovale, dans un cadre de bois à ouverture ovale ; vue de face ; notice du musée non lue ; image : anonyme (musée de la Rhode Island School of Design), sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Unknown_artist,_English_-_Oval_Portrait_Miniature_of_Woman_with_Basket_of_Flowers_-_82.289.83_-_Rhode_Island_School_of_Design_Museum.jpg),
+    domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'oval miniature, English, unknown artist, about 1810 (Commons page), Rhode Island School of Design Museum, no. 82.289.83 (file title): a woman carrying a basket of flowers, painted on an oval
+    plate, in a wooden frame with an oval opening; seen from the front; museum record not read; image: anonymous (Rhode Island School of Design Museum), on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Unknown_artist,_English_-_Oval_Portrait_Miniature_of_Woman_with_Basket_of_Flowers_-_82.289.83_-_Rhode_Island_School_of_Design_Museum.jpg),
+    public domain according to the API; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la plaque peinte, pas l’ouverture du cadre ni le cadre
+  preparation_en: display the cited image full screen; no cropping; the bearer is the painted plate, not the opening of the frame or the frame
+  consigne: Regardez seulement la plaque peinte ovale (le portrait), sans le cadre de bois. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image
+    sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère,
+    un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the oval painted plate (the portrait), without the wooden frame. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image
+    at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; miniature vue de face et de près, à l’échelle de l’image ; dimension déclarée
+      : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; miniature seen from the front and close up, at the scale of the image; declared dimension: in the
+      plane'
+  doute: non
+  note: 'deux ovales emboîtés (la plaque et l’ouverture du cadre) : la consigne nomme la plaque ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : anonyme (musée
+    de la Rhode Island School of Design), Wikimedia Commons'
+  note_en: 'two nested ovals (the plate and the opening of the frame): the instruction names the plate; licence credit: none (public domain according to the API); courtesy credit: anonymous (Rhode Island
+    School of Design Museum), Wikimedia Commons'
+  texte_fr: 'Une miniature ovale anglaise vers 1810 (musée de la Rhode Island School of Design, 82.289.83) : une ellipse (prédiction, à éprouver).'
+  texte_en: 'An English oval miniature, about 1810 (Rhode Island School of Design Museum, 82.289.83): an ellipse (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-04
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: variante
+  objet: 'tableau de Malevitch, « Suprématisme mystique (croix noire sur ovale rouge) », entre 1920 et 1922 (page Commons), Stedelijk Museum, Amsterdam : une grande forme rouge allongée, verticale, dont
+    les bouts haut et bas sont plus pointus, à l’œil, que ceux d’une ellipse ; une croix noire et un petit trait noir oblique passent par-dessus ; notice du musée non lue ; image : Kazimir Malevitch, reproduction
+    du Stedelijk Museum, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mystic_Suprematism_(black_cross_on_red_oval).jpg), domaine public selon l’API ; licence relevée par l’API de Commons
+    le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'painting by Malevich, “Mystic Suprematism (black cross on red oval)”, between 1920 and 1922 (Commons page), Stedelijk Museum, Amsterdam: a large elongated red shape, upright, whose top and
+    bottom ends look more pointed than those of an ellipse; a black cross and a small oblique black stroke pass over it; museum record not read; image: Kazimir Malevich, reproduction by the Stedelijk Museum,
+    on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mystic_Suprematism_(black_cross_on_red_oval).jpg), public domain according to the API; licence read through the Commons API on 2026-11-24
+    (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la forme rouge seule ; ne pas montrer le titre
+  preparation_en: display the cited image full screen; no cropping; the bearer is the red shape alone; do not show the title
+  consigne: 'Regardez seulement la grande forme rouge, telle qu’on la voit : ne complétez pas ce que la croix noire couvre. Si l’on ne voit pas assez la forme de la pièce pour la nommer, dites-le. On juge
+    la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette
+    forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ?
+    Donnez une seule réponse.'
+  consigne_en: 'Look only at the large red shape, as it is seen: do not complete what the black cross covers. If the shape of the piece cannot be seen well enough to name it, say so. The shape is judged
+    in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar
+    shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat du tableau, vue de face ; on nomme la partie visible, jamais
+      la forme complétée ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction of the painting, seen from the front; one names the visible part, never the completed
+      shape; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'un ovale à pointes n’est pas une ellipse : la règle de la fiche le range dans « aucune forme simple de la liste », à éprouver ; la croix couvre une partie de la forme : si la forme de la
+    pièce ne se voit pas assez, la valeur est non applicable pour cette pièce'
+  motif_doute_en: 'an oval with pointed ends is not an ellipse: the rule of the entry places it under “no simple shape on the list”, to be tested; the cross covers part of the shape: if the shape of the
+    piece cannot be seen well enough, the value does not apply to this piece'
+  note: 'prédiction de la proposition d’exemples du 2026-11-24 : ellipse ou aucune ; rangée dans « aucune » d’après la règle de l’ovale à pointes (choix de relecture (2026-11-24)) ; mention de la licence : aucune (domaine public selon l’API)
+    ; crédit donné par courtoisie : Kazimir Malevitch ; reproduction du Stedelijk Museum, Wikimedia Commons'
+  note_en: 'prediction in the proposal of examples of 2026-11-24: ellipse or none; placed under “none” by the rule for pointed ovals (review choice (2026-11-24)); licence credit: none (public domain according to the API); courtesy
+    credit: Kazimir Malevich; reproduction by the Stedelijk Museum, Wikimedia Commons'
+  texte_fr: 'L’ovale rouge du « Suprématisme mystique » de Malevitch : aucune forme simple de la liste, un ovale à pointes (prédiction incertaine, à éprouver).'
+  texte_en: 'The red oval of Malevich’s “Mystic Suprematism”: no simple shape on the list, a pointed oval (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-05
+  realisation: a_realiser
+  region_attendue: square
+  rang_exemplaire: principal
+  objet: '« Carré noir suprématiste », Malevitch, 1915, huile sur toile de lin, 79,5 × 79,5 cm, galerie Tretiakov, Moscou (titre du fichier) : un aplat noir à quatre côtés droits, presque centré sur un
+    fond blanc ; craquelures fines sur le noir ; reproduction à plat, sans cadre ; notice du musée non lue ; image : Kazimir Malevitch, reproduction de la galerie Tretiakov, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg),
+    domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: '“Black Suprematic Square”, Malevich, 1915, oil on linen canvas, 79.5 × 79.5 cm, Tretyakov Gallery, Moscow (file title): a black flat area with four straight sides, almost centred on a white
+    ground; fine cracks on the black; flat reproduction, without frame; museum record not read; image: Kazimir Malevich, reproduction by the Tretyakov Gallery, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg),
+    public domain according to the API; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; ne pas montrer le titre du tableau
+  preparation_en: display the cited image full screen; no cropping; do not show the title of the painting
+  consigne: Regardez seulement l’aplat noir, sans le fond blanc ni la toile. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de
+    la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone
+    à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the black flat area, without the white ground or the canvas. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at
+    the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat, vue de face ; craquelures du noir : relief de surface, sans
+      effet sur la valeur ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction, seen from the front; cracks in the black: surface relief, with no effect on the
+      value; declared dimension: in the plane'
+  doute: non
+  note: 'boîte englobante relevée sur l’image : 1233 × 1245 px (rapport 1,01) ; la toile, carrée elle aussi, est un autre porteur ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné
+    par courtoisie : Kazimir Malevitch ; reproduction de la galerie Tretiakov, Wikimedia Commons'
+  note_en: 'bounding box measured on the image: 1233 × 1245 px (ratio 1.01); the canvas, also square, is another bearer; licence credit: none (public domain according to the API); courtesy credit: Kazimir
+    Malevich; reproduction by the Tretyakov Gallery, Wikimedia Commons'
+  texte_fr: 'Le « Carré noir » de Malevitch, 1915, galerie Tretiakov : un carré (prédiction, à éprouver).'
+  texte_en: 'Malevich’s “Black Square”, 1915, Tretyakov Gallery: a square (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-06
+  realisation: a_realiser
+  region_attendue: square
+  rang_exemplaire: second
+  objet: 'deux panneaux sur la D903, Haute-Savoie (description de la page Commons) : en haut, le panneau de route prioritaire, une plaque carrée posée sur une pointe, blanche, avec un carré jaune plus petit
+    posé lui aussi sur une pointe ; en dessous, une plaque ronde barrée ; vus à peu près de face, un peu d’en bas ; photographie de Marc Mongenet, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:D903_panneaux_AB6_B31_zoom.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'two signs on the D903 road, Haute-Savoie (description on the Commons page): at the top, the priority road sign, a square plate standing on one corner, white, with a smaller yellow square also
+    standing on one corner; below, a round plate with a bar; seen roughly from the front, slightly from below; photograph by Marc Mongenet, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:D903_panneaux_AB6_B31_zoom.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la plaque blanche entière
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole white plate
+  consigne: Regardez seulement la plaque blanche du haut, sans le carré jaune intérieur. La façon dont la plaque est tournée ne compte pas. On juge la forme en plan, comme une forme sur une surface. Jugez
+    la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré,
+    un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the white plate at the top, without the yellow square inside. The way the plate is turned does not count. The shape is judged in the plane, as a shape on a surface. Judge the
+    shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle,
+    a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue à peu près de face, un peu d’en bas, à quelques mètres ; l’orientation
+      ne change pas la valeur ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen roughly from the front, slightly from below, from a few metres; orientation does not change
+      the value; declared dimension: in the plane'
+  doute: oui
+  motif_doute: la règle de la fiche range la plaque parmi les carrés (l’orientation ne change pas la valeur) ; mais le mot courant « losange » peut faire répondre « autre quadrilatère » ; la vue un peu
+    d’en bas déforme peu
+  motif_doute_en: the rule of the entry places the plate among squares (orientation does not change the value); but the everyday word “diamond” may lead to the answer “another quadrilateral”; the view slightly
+    from below distorts little
+  note: 'carré dans un carré : la consigne nomme la plaque blanche ; mention de la licence : « D903 panneaux AB6 B31 zoom », Marc Mongenet, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'a square inside a square: the instruction names the white plate; licence credit: “D903 panneaux AB6 B31 zoom”, Marc Mongenet, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le panneau de route prioritaire de la D903 : un carré posé sur une pointe (prédiction incertaine, à éprouver).'
+  texte_en: 'The priority road sign on the D903: a square standing on one corner (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-07
+  realisation: a_realiser
+  region_attendue: rectangle
+  rang_exemplaire: principal
+  objet: 'un mât de signalisation sur une route communale à Aix-les-Bains (description de la page Commons) : de haut en bas, un panneau rond « 30 », un panonceau rectangulaire « RAPPEL », un panneau triangulaire
+    de danger « ! », un panonceau rectangulaire « SORTIE DE VEHICULES » ; vus à peu près de face ; photographie de Mathis Bqt, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'a signpost on a local road in Aix-les-Bains (description on the Commons page): from top to bottom, a round “30” sign, a rectangular “RAPPEL” plate, a triangular “!” warning sign, a rectangular
+    “SORTIE DE VEHICULES” plate; seen roughly from the front; photograph by Mathis Bqt, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg), CC
+    BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le panonceau du bas, bord noir compris
+  preparation_en: display the cited image full screen; no cropping; the bearer is the bottom plate, black border included
+  consigne: Regardez seulement le panonceau du bas, « SORTIE DE VEHICULES », sans les lettres. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image
+    sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère,
+    un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the bottom plate, “SORTIE DE VEHICULES”, without the letters. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at
+    the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; panonceau vu de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
+      ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
+      dimension: in the plane'
+  doute: non
+  note: 'environ trois fois plus large que haut, à l’œil ; mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'about three times wider than it is high, by eye; licence credit: “Panneaux de signalisation - B14, A14 et M9z”, Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le panonceau « Sortie de véhicules » d’Aix-les-Bains : un rectangle (prédiction, à éprouver).'
+  texte_en: 'The “Sortie de véhicules” plate in Aix-les-Bains: a rectangle (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-08
+  realisation: a_realiser
+  region_attendue: triangle
+  rang_exemplaire: principal
+  objet: 'un mât de signalisation sur une route communale à Aix-les-Bains (description de la page Commons) : de haut en bas, un panneau rond « 30 », un panonceau rectangulaire « RAPPEL », un panneau triangulaire
+    de danger « ! », un panonceau rectangulaire « SORTIE DE VEHICULES » ; vus à peu près de face ; photographie de Mathis Bqt, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'a signpost on a local road in Aix-les-Bains (description on the Commons page): from top to bottom, a round “30” sign, a rectangular “RAPPEL” plate, a triangular “!” warning sign, a rectangular
+    “SORTIE DE VEHICULES” plate; seen roughly from the front; photograph by Mathis Bqt, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg), CC
+    BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la plaque triangulaire, bord rouge compris
+  preparation_en: display the cited image full screen; no cropping; the bearer is the triangular plate, red border included
+  consigne: Regardez seulement la plaque triangulaire (le panneau « ! »), sans le point d’exclamation. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas
+    son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the triangular plate (the “!” sign), without the exclamation mark. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image
+    at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
+      ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
+      dimension: in the plane'
+  doute: non
+  note: 'mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Panneaux de signalisation - B14, A14 et M9z”, Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le panneau de danger « ! » d’Aix-les-Bains : un triangle (prédiction, à éprouver).'
+  texte_en: 'The “!” warning sign in Aix-les-Bains: a triangle (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-09
+  realisation: a_realiser
+  region_attendue: otherQuadrilateral
+  rang_exemplaire: principal
+  objet: 'mur de pierres appareillées du Qorikancha, à Cusco, avec des ouvertures en enfilade (description de la page Commons : « Trapezoid-shaped windows ») ; vue de face ; l’ouverture du premier plan
+    est un peu plus étroite en haut qu’en bas ; l’ouverture du fond, petite, a le même dessin ; photographie de WMrapids, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Qurikancha_windows.jpg),
+    licence CC0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'wall of fitted stones at the Qorikancha, Cusco, with openings in a row (description on the Commons page: “Trapezoid-shaped windows”); seen from the front; the opening in the foreground is slightly
+    narrower at the top than at the bottom; the small opening at the back has the same outline; photograph by WMrapids, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Qurikancha_windows.jpg),
+    CC0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le contour de l’ouverture la plus proche
+  preparation_en: display the cited image full screen; no cropping; the bearer is the outline of the nearest opening
+  consigne: Regardez seulement le contour de l’ouverture du premier plan, dans le mur (sans les ouvertures du fond). On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce
+    elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle,
+    un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the outline of the opening in the foreground, in the wall (without the openings at the back). The shape is judged in the plane, as a shape on a surface. Judge the shape of the
+    piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle,
+    another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; mur vu de face, à quelques mètres ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; wall seen from the front, from a few metres; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'l’ouverture n’est qu’un peu plus étroite en haut qu’en bas : « rectangle » si l’écart est sous la tolérance, « autre quadrilatère » sinon ; et le porteur est un vide, non une pièce'
+  motif_doute_en: 'the opening is only slightly narrower at the top than at the bottom: “rectangle” if the difference is under the tolerance, “another quadrilateral” otherwise; and the bearer is a void,
+    not a piece'
+  note: 'mention de la licence : aucune (CC0) ; crédit donné par courtoisie : WMrapids, Wikimedia Commons'
+  note_en: 'licence credit: none (CC0); courtesy credit: WMrapids, Wikimedia Commons'
+  texte_fr: 'Une fenêtre du Qorikancha, à Cusco : un trapèze, donc un autre quadrilatère (prédiction incertaine, à éprouver).'
+  texte_en: 'A window of the Qorikancha, Cusco: a trapezoid, hence another quadrilateral (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-10
+  realisation: a_realiser
+  region_attendue: otherQuadrilateral
+  rang_exemplaire: variante
+  objet: '« Carré rouge (Réalisme pictural d’une paysanne en deux dimensions) », Malevitch, 1915 (page Commons) : un aplat rouge à quatre côtés droits sur fond blanc ; le côté du haut monte vers la droite,
+    le côté droit est plus long que le gauche ; reproduction à plat, sans cadre, de petite taille et de provenance faible (site de reproductions) ; notice du musée non lue ; image : Kazimir Malevitch, sur
+    Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg), domaine public selon l’API ; licence relevée par l’API de Commons le
+    2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: '“Red Square (Painterly Realism of a Peasant Woman in Two Dimensions)”, Malevich, 1915 (Commons page): a red flat area with four straight sides on a white ground; the top side rises to the right,
+    the right side is longer than the left; flat reproduction, without frame, small and of weak provenance (a reproductions site); museum record not read; image: Kazimir Malevich, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Red_Square._Visual_Realism_of_a_Peasant_Woman_in_Two_Dimensions.jpg),
+    public domain according to the API; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; ne pas montrer le titre du tableau (il dit « carré »)
+  preparation_en: display the cited image full screen; no cropping; do not show the title of the painting (it says “square”)
+  consigne: Regardez seulement l’aplat rouge, sans le fond blanc. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo,
+    ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés
+    ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the red flat area, without the white ground. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the
+    photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more
+    sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat, vue de face, de petite taille (673 × 700 px) ; dimension
+      déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction, seen from the front, small (673 × 700 px); declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'quadrilatère presque carré : bord du haut incliné d’environ 2,6°, côtés gauche et droit de 532 et 548 px sur l’image ; « carré » ou « autre quadrilatère » selon la tolérance ; reproduction
+    de provenance faible'
+  motif_doute_en: 'an almost square quadrilateral: top edge tilted by about 2.6°, left and right sides of 532 and 548 px on the image; “square” or “another quadrilateral” depending on the tolerance; reproduction
+    of weak provenance'
+  note: 'mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Kazimir Malevitch, Wikimedia Commons'
+  note_en: 'licence credit: none (public domain according to the API); courtesy credit: Kazimir Malevich, Wikimedia Commons'
+  texte_fr: 'Le « Carré rouge » de Malevitch : un quadrilatère presque carré, un autre quadrilatère (prédiction incertaine, à éprouver).'
+  texte_en: 'Malevich’s “Red Square”: an almost square quadrilateral, another quadrilateral (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-11
+  realisation: a_realiser
+  region_attendue: polygonFiveOrMoreSides
+  rang_exemplaire: principal
+  objet: 'panneau d’arrêt à Luang Prabang, Laos (description de la page Commons) : plaque à huit côtés droits, liseré blanc, fond rouge, mot en écriture lao, quatre rivets ; vue de face, cadrée serrée ;
+    photographie de CEphoto, Uwe Aranas, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Luang-Prabang_Laos_Stop-Sign-01.jpg), licence CC BY-SA 3.0 ; licence relevée par l’API de Commons
+    le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'stop sign in Luang Prabang, Laos (description on the Commons page): a plate with eight straight sides, white edging, red ground, a word in Lao script, four rivets; seen from the front, tightly
+    framed; photograph by CEphoto, Uwe Aranas, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Luang-Prabang_Laos_Stop-Sign-01.jpg), CC BY-SA 3.0 licence; licence read through the Commons
+    API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la plaque entière, bord blanc compris, sans le mot ni les rivets. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son
+    image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère,
+    un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole plate, white edge included, without the word or the rivets. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its
+    image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral,
+    a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face, cadrée serrée ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front, tightly framed; declared dimension: in the plane'
+  doute: non
+  note: 'cadrage serré : l’épisode n’éprouve pas le voisinage du polygone et du disque vus de loin ; mention de la licence : « Luang-Prabang Laos Stop-Sign-01 », CEphoto, Uwe Aranas, Wikimedia Commons,
+    CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
+  note_en: 'tight framing: the episode does not test the neighbourhood of the polygon and the disc seen from afar; licence credit: “Luang-Prabang Laos Stop-Sign-01”, CEphoto, Uwe Aranas, Wikimedia Commons,
+    CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
+  texte_fr: 'Un panneau d’arrêt de Luang Prabang : un polygone à huit côtés (prédiction, à éprouver).'
+  texte_en: 'A stop sign in Luang Prabang: an eight-sided polygon (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-12
+  realisation: a_realiser
+  region_attendue: polygonFiveOrMoreSides
+  rang_exemplaire: second
+  objet: sol de carreaux blancs à six côtés, joints sombres, dans des toilettes (description de la page Commons) ; vue d’au-dessus, à peu près de face ; lieu non identifié au-delà de la page ; photographie
+    d’Epolk, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hexagonal_floor_tiles.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas
+    un avis juridique)
+  objet_en: floor of white six-sided tiles, dark joints, in a toilet (description on the Commons page); seen from above, roughly from the front; place not identified beyond the page; photograph by Epolk,
+    on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hexagonal_floor_tiles.jpg), CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal
+    advice)
+  preparation: afficher l’image citée, en plein écran ; marquer d’un point le carreau du centre ; ne rien recadrer
+  preparation_en: display the cited image full screen; mark the centre tile with a dot; no cropping
+  consigne: Regardez seulement un seul carreau, celui du centre de l’image, marqué d’un point. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image
+    sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère,
+    un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at a single tile, the one in the centre of the image, marked with a dot. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its
+    image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral,
+    a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu d’au-dessus, de près ; coins un peu arrondis : tolérance déclarée ; dimension
+      déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; floor seen from above, close up; slightly rounded corners: declared tolerance; declared dimension:
+      in the plane'
+  doute: non
+  note: 'mention de la licence : « Hexagonal floor tiles », Epolk, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Hexagonal floor tiles”, Epolk, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Un carreau de sol à six côtés : un polygone à cinq côtés ou plus (prédiction, à éprouver).'
+  texte_en: 'A six-sided floor tile: a polygon with five or more sides (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-13
+  realisation: a_realiser
+  region_attendue: straightStroke
+  rang_exemplaire: principal
+  objet: demi-terrain de basket repeint, Washington Market Park, Manhattan (description de la page Commons) ; au premier plan, sur le sol vert, une ligne blanche courbe (à gauche) et une ligne blanche droite
+    qui traverse l’image ; vue oblique, debout ; photographie de Tdorante10, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Washington_Market_Park_td_(2024-06-15)_013a_-_Basketball_Courts.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
+  objet_en: repainted half basketball court, Washington Market Park, Manhattan (description on the Commons page); in the foreground, on the green ground, a curved white line (on the left) and a straight
+    white line crossing the image; oblique view, standing; photograph by Tdorante10, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Washington_Market_Park_td_(2024-06-15)_013a_-_Basketball_Courts.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; montrer du doigt la ligne droite, pas la ligne courbe
+  preparation_en: display the cited image full screen; no cropping; point to the straight line, not the curved line
+  consigne: Regardez seulement la ligne blanche droite qui traverse le premier plan, de gauche à droite. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même,
+    pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the straight white line crossing the foreground, from left to right. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image
+    at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu debout, en biais ; une ligne droite reste droite en projection ; dimension
+      déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ground seen standing, at an angle; a straight line stays straight in projection; declared dimension:
+      in the plane'
+  doute: non
+  note: 'mention de la licence : « Washington Market Park td (2024-06-15) 013a - Basketball Courts », Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Washington Market Park td (2024-06-15) 013a - Basketball Courts”, Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une ligne de terrain de basket, Washington Market Park : un trait droit (prédiction, à éprouver).'
+  texte_en: 'A basketball court line, Washington Market Park: a straight stroke (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-14
+  realisation: a_realiser
+  region_attendue: curvedStroke
+  rang_exemplaire: principal
+  objet: demi-terrain de basket repeint, Washington Market Park, Manhattan (description de la page Commons) ; au premier plan, sur le sol vert, une ligne blanche courbe (à gauche) et une ligne blanche droite
+    qui traverse l’image ; vue oblique, debout ; photographie de Tdorante10, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Washington_Market_Park_td_(2024-06-15)_013a_-_Basketball_Courts.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
+  objet_en: repainted half basketball court, Washington Market Park, Manhattan (description on the Commons page); in the foreground, on the green ground, a curved white line (on the left) and a straight
+    white line crossing the image; oblique view, standing; photograph by Tdorante10, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Washington_Market_Park_td_(2024-06-15)_013a_-_Basketball_Courts.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; montrer du doigt la ligne courbe, pas la ligne droite
+  preparation_en: display the cited image full screen; no cropping; point to the curved line, not the straight line
+  consigne: Regardez seulement la ligne blanche courbe, à gauche du premier plan. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle
+    de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone
+    à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the curved white line, on the left of the foreground. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle
+    of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five
+    or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu debout, en biais ; une ligne courbe reste courbe en projection ; dimension
+      déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ground seen standing, at an angle; a curved line stays curved in projection; declared dimension: in
+      the plane'
+  doute: non
+  note: 'mention de la licence : « Washington Market Park td (2024-06-15) 013a - Basketball Courts », Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Washington Market Park td (2024-06-15) 013a - Basketball Courts”, Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'L’arc d’un terrain de basket, Washington Market Park : un trait courbe (prédiction, à éprouver).'
+  texte_en: 'The arc of a basketball court, Washington Market Park: a curved stroke (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-15
+  realisation: a_realiser
+  region_attendue: curvedStroke
+  rang_exemplaire: variante
+  objet: 'ensō (« cercle zen ») attribué à Tōrei Enji, mort en 1792 (page Commons) : un trait d’encre épais, à peu près circulaire, presque refermé ; à gauche, une inscription et des cachets ; collection
+    non dite par la page, notice de collection non lue ; image : Tōrei Enji (1721-1792), sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Torei-Enso.jpg), domaine public selon l’API ; licence
+    relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'ensō (“Zen circle”) attributed to Tōrei Enji, who died in 1792 (Commons page): a thick ink stroke, roughly circular, almost closed; on the left, an inscription and seals; collection not given
+    by the page, collection record not read; image: Tōrei Enji (1721-1792), on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Torei-Enso.jpg), public domain according to the API; licence read
+    through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer (image petite, 499 px de large)
+  preparation_en: display the cited image full screen; no cropping (small image, 499 px wide)
+  consigne: Regardez seulement le grand trait d’encre circulaire, sans l’inscription ni les cachets. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas
+    son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the large circular ink stroke, without the inscription or the seals. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image
+    at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon
+    with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; rouleau vu de face ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; scroll seen from the front; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'un cercle seulement tracé est un trait courbe, non un disque (règle de la fiche) ; mais le trait est épais (environ un cinquième du diamètre, à l’œil) : il peut se lire comme un anneau plat,
+    donc « aucune forme simple de la liste », si sa largeur n’est plus négligeable devant sa longueur'
+  motif_doute_en: 'a circle that is only drawn is a curved stroke, not a disc (rule of the entry); but the stroke is thick (about a fifth of the diameter, by eye): it may be read as a flat ring, hence “no
+    simple shape on the list”, if its width is no longer negligible compared with its length'
+  note: 'mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Tōrei Enji (1721-1792), Wikimedia Commons'
+  note_en: 'licence credit: none (public domain according to the API); courtesy credit: Tōrei Enji (1721-1792), Wikimedia Commons'
+  texte_fr: 'Un ensō de Tōrei Enji : un trait courbe presque refermé (prédiction incertaine, à éprouver).'
+  texte_en: 'An ensō by Tōrei Enji: an almost closed curved stroke (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-16
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: principal
+  objet: 'vue de salle : trois tableaux carrés de Malevitch accrochés côte à côte (« GRM » dans le titre du fichier, sigle usuel du Musée russe d’État, Saint-Pétersbourg ; lieu non lu ailleurs), un carré
+    noir, un disque noir, une croix noire, chacun sur fond blanc, dans un cadre blanc ; photo prise de face ; la page ne donne ni dates ni numéros d’inventaire ; notice du musée non lue ; photographie de
+    shakko, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le
+    2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'gallery view: three square paintings by Malevich hung side by side (“GRM” in the file title, the usual abbreviation of the State Russian Museum, Saint Petersburg; location not read elsewhere),
+    a black square, a black disc, a black cross, each on a white ground, in a white frame; photograph taken from the front; the page gives neither dates nor inventory numbers; museum record not read; photograph
+    by shakko, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), CC BY-SA 4.0 licence; licence read through the Commons API
+    on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est l’aplat noir du tableau de droite ; ne pas montrer les titres
+  preparation_en: display the cited image full screen; no cropping; the bearer is the black flat area of the right-hand painting; do not show the titles
+  consigne: Regardez seulement la forme noire du tableau de droite, en entier, sans le fond blanc ni le cadre. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même,
+    pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre
+    quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the black shape of the right-hand painting, as a whole, without the white ground or the frame. The shape is judged in the plane, as a shape on a surface. Judge the shape of the
+    piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle,
+    another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; salle de musée, tableaux vus de face à quelques mètres ; dimension déclarée :
+      en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; museum gallery, paintings seen from the front from a few metres; declared dimension: in the plane'
+  doute: non
+  note: 'la valeur se dit du porteur déclaré, ici l’objet entier ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré ; pour le nombre
+    de formes, on compte les pièces terminales du découpage : la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; mention de la licence : « Malevich''s black suprematist paintings
+    (GRM) by shakko 01 », shakko, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'the value is said of the declared bearer, here the whole object; “none” for the whole object and shapes from the list for its parts do not contradict each other, the level being declared; for
+    the number of shapes, one counts the terminal pieces of the division: the cross, “none” as a whole object, is divided into arms for the count; licence credit: “Malevich''s black suprematist paintings
+    (GRM) by shakko 01”, shakko, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'La croix noire de Malevitch, au Musée russe : aucune forme simple de la liste (prédiction, à éprouver).'
+  texte_en: 'Malevich’s black cross, at the Russian Museum: no simple shape on the list (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-17
+  realisation: a_realiser
+  region_attendue: straightStroke
+  rang_exemplaire: variante
+  objet: 'vue aérienne du géoglyphe du colibri, lignes de Nazca, Pérou (description de la page Commons) : une ligne claire continue, à segments droits et virages, dessine l’oiseau ; à gauche, un long trait
+    droit (le bec) ; d’autres traits droits traversent le désert ; photographie de Diego Delso, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'aerial view of the hummingbird geoglyph, Nazca lines, Peru (description on the Commons page): a continuous light line, with straight segments and turns, draws the bird; on the left, a long
+    straight stroke (the beak); other straight strokes cross the desert; photograph by Diego Delso, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; montrer du doigt le bec, du bout jusqu’à la tête ; les autres lignes du désert sont hors porteur
+  preparation_en: display the cited image full screen; no cropping; point to the beak, from its tip to the head; the other lines in the desert are outside the bearer
+  consigne: Regardez seulement le long trait qui fait le bec de l’oiseau, de son bout jusqu’à la tête, sans le reste de la ligne. On juge la forme en plan, comme une forme sur une surface. Jugez la forme
+    de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle,
+    un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the long stroke that forms the bird’s beak, from its tip to the head, without the rest of the line. The shape is judged in the plane, as a shape on a surface. Judge the shape
+    of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle,
+    another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: directional
+    distance: far
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vue aérienne, presque à la verticale (de face pour le sol), de loin ; soleil
+      ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; aerial view, almost vertical (from the front for the ground), from afar; sunlight; declared dimension:
+      in the plane'
+  doute: oui
+  motif_doute: 'la ligne de l’oiseau, faite de segments droits et de virages, n’a pas une seule valeur : elle se découpe en pièces, chacune nommée ; le porteur est donc une pièce, le bec ; le doute porte
+    sur l’endroit où le bec rejoint la tête, sans arête nette'
+  motif_doute_en: 'the line of the bird, made of straight segments and turns, has no single value: it is divided into pieces, each one named; the bearer is therefore one piece, the beak; the doubt bears
+    on where the beak meets the head, with no clear edge'
+  note: 'la proposition d’exemples du 2026-11-24 retenait la ligne entière (trait courbe ou aucune) ; porteur ramené au bec d’après la règle du trait mixte (choix de relecture (2026-11-24)) ; mention de la licence : « Líneas de Nazca,
+    Nazca, Perú, 2015-07-29, DD 52 », Diego Delso, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'the proposal of examples of 2026-11-24 took the whole line (curved stroke or none); bearer reduced to the beak by the rule for mixed strokes (review choice (2026-11-24)); licence credit: “Líneas de Nazca, Nazca, Perú,
+    2015-07-29, DD 52”, Diego Delso, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Le bec du colibri de Nazca : un trait droit (prédiction incertaine, à éprouver).'
+  texte_en: 'The beak of the Nazca hummingbird: a straight stroke (uncertain prediction, to be tested).'
+manques:
+- 'exemplaires (aucun) ; 17 épisodes proposés « à réaliser » le 2026-11-24 (episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ;
+  pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; deux valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe'
+- '« autre quadrilatère » : aucun épisode net ; les deux épisodes proposés (une fenêtre à peine trapézoïdale, un quadrilatère presque carré) dépendent de la tolérance ; un trapèze franc ou un parallélogramme
+  net reste à trouver'
+- 'tolérance numérique (carré et rectangle, disque et ellipse, trait et aplat, coins arrondis) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée ; les épisodes de la fenêtre
+  et du quadrilatère presque carré en dépendent'
+- 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (une tache, une silhouette de feuille), la goutte (présente seulement chez Biederman), les courbes fermées qui ne sont
+  pas des ellipses (l’ovale à pointes, l’ovoïde plan), les formes non convexes quelconques (une étoile, une croix), la parabole et l’hyperbole (non bornées) : tout cela va dans « aucune forme simple de
+  la liste » ; le point est écarté (affaire de taille relative) ; les traits ne sont pas des figures au sens d’Euclide et restent hors des typologies de polygones et de coniques'
+- 'coupe entre « autre quadrilatère » et « polygone à cinq côtés ou plus » : un choix, sans seuil perceptif sourcé ; le disque percé contre l’anneau plat reste à éprouver'
+- 'à éprouver (une seule personne a fait les prédictions) : le carré posé sur une pointe, rangé parmi les carrés, alors que le mot « losange » peut faire répondre autrement ; l’ovale à pointes rangé dans
+  « aucune » ; l’ensō épais, trait courbe ou anneau plat ; la pièce mince d’épaisseur visible quand la dimension n’est pas déclarée ; le disque fait à la main'
+- 'découpe d’un trait continu en pièces : où couper quand un segment droit rejoint une courbe sans arête nette (le bec et la tête du colibri) ; non tranché, comme la découpe des pièces courbées du nombre
+  de formes'
+- 'polygone à nombreux côtés vu de loin contre disque (voisinage déclaré) : non éprouvé, l’épisode du panneau octogonal étant cadré serré ; rien ne casse avec la courbure (disque et ellipse sont tous deux
+  courbes)'
+- 'images : domaine public des œuvres de Malevitch lu sur l’API de Commons, non vérifié pays par pays ; deux images petites (le quadrilatère rouge, 673 px ; l’ensō, 499 px) ; notices des musées non lues'
+- 'sources non lues : Apollonius (coniques) ; programme officiel du cycle 3 de 2025 (figures planes) ; définitions I.2 et I.4 d’Euclide (ligne, ligne droite) à reconfirmer'
+- 'toucher : les formes en relief (une pièce découpée qu’on palpe) ne sont pas traitées ; modalité vision seule'
+- 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (courbure, découpure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés
+  ; la relation avec le nombre de formes et celle avec la forme de volume sont écrites des deux côtés, avec la même note'
+bloque_par: []
+a_relire:
+- label_fr
+- label_en
+- strate
+- note_base
+- définition
+- question_attentionnelle
+- contre_exemple
+- mesure
+- modalites
+- mode_de_presentation
+- conditions_critiques
+- note_conditions
+- note_tolerance
+- ancrage
+- porteur
+- condition_NA
+- espace_valeurs
+- note_categories
+- identite
+- relations
+- references
+- etat_de_l_art
+- nanay
+- transfert
+- enonces_testables
+- statut_note
+- note_tolerance
+- episodes_a_realiser
+- manques
+relecture_explicative:
+  date: null
+  champs: []
+  a_reconfirmer: []
+remarque:
+- 'série 128 (2026-11-24) : lot 17 du 2026-11-24 : 17 épisodes à réaliser (ep-planarShape-01 à 17) ; décisions en choix de relecture (2026-11-24) : PS-A1 (disque plein, cercle tracé = trait courbe ; label
+  « disque (cercle) » ramené à « disque »), PS-A2 (orientation sans effet, « losange » lecture courante), PS-A3 (manques), PS-A4 (coins arrondis : règle générale), PS-A5 (ovale à pointes, ovoïde plan :
+  aucune ; épisode 04 rangé dans aucune), PS-A6 (partie visible, sinon NA ; consigne de l’épisode 04 sans complétion), PS-A7 (trait mixte découpé ; épisode 17 ramené au bec, trait droit), PS-A8 (traits
+  et angle : note_conditions), PS-A9 (porteurs emboîtés nommés : note_conditions), PS-A10 (titres non montrés : note_conditions), PS-A11 (niveau du porteur, phrase commune aux trois fiches), PS-A12 (manques)
+  ; a_relire complété (note_tolerance, episodes_a_realiser, manques)'

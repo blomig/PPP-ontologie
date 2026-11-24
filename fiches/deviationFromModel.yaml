@@ -1,0 +1,421 @@
+# Fiche de type PPP — ppp:deviationFromModel — format : PPP_FicheType.md (spec v2.8)
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_conditions, note_porteur, note_echelle, bloque_par, remarque.
+# Série 127 (2026-11-24) : fiche candidate rédigée d’après tickets/0007-suggestion-type.md (position arrêtée et décision de l’éditeur du projet du 2026-11-21) ; en préparation, non publique, sans exemplaire ni épisode ; tous les champs dans a_relire.
+# Série 127 bis (2026-11-24) : après relecture : label, moulage (extension à confirmer) et renvoi à la lecture de A9 du contraste général (choix de relecture (2026-11-24)).
+id: ppp:deviationFromModel
+label_fr: écart perçu au modèle
+label_en: perceived deviation from a model
+label_court: écart au modèle
+labels_alternatifs: []
+patron: P2
+sorte: relateur
+sous_sorte: —
+strate: semi-formel
+base_dependance:
+  types: []
+  facteurs_non_perceptuels:
+  - facteur: 'savoir qu’il y a un modèle, et lequel : le modèle présent ou la référence déclarée qui le remplace (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée à partir
+      du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24))'
+    lien_perceptible: la qualité comparée, déclarée dans chaque assertion, qui se voit sur les deux termes
+  - facteur: un canon de proportions, s’il est déclaré comme référence
+    lien_perceptible: les proportions vues des parties homologues de la reproduction
+  note: 'la dimension comparée : déclarée dans chaque assertion (une qualité de patron P1 : contour, forme de volume, taille, teinte, clarté, texture…), comme pour le contraste perceptif'
+note_base: 'Semi-formel. La base est la qualité comparée, nommée dans chaque assertion : l’écart se lit sur elle, partie par partie. S’y ajoute un facteur qui ne se voit pas : savoir qu’il y a un modèle,
+  et lequel. Ce savoir est rattaché à ce qu’on voit, car la qualité comparée se voit sur les deux termes. Un canon de proportions déclaré comme référence reste un savoir, non un modèle qu’on voit. Strate
+  semi-formelle sans type de base au type : la condition A9 se lit comme pour le contraste général (spécification, §9.7 B).'
+facettes:
+- organisation
+définition: 'Écart perçu entre une reproduction et son modèle (le modèle présent, ou une référence déclarée qui le remplace : photographie, numérisation 3D, gabarit), partie par partie, sur une qualité
+  nommée à l’avance, d’aucun écart visible à un écart marqué, sans dire si l’écart est un défaut ou un choix.'
+question_attentionnelle: En passant de la reproduction au modèle, partie par partie (la nervure avec la nervure, le nez avec le nez), et en ne regardant que la qualité nommée (le contour, la taille, la
+  teinte…), voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant), un écart évident (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ?
+contre_exemple: 'Une feuille sculptée regardée seule n’a pas d’écart au modèle : il faut la feuille, ou sa photographie, à côté. Deux feuilles du même arbre comparées entre elles ne sont pas une reproduction
+  et son modèle : leur différence est un contraste. Et « très ressemblant, donc réussi » mêle l’écart et le jugement : une caricature peut montrer un écart marqué voulu.'
+grandeur_physique_homonyme: 'écart géométrique mesuré entre un objet et sa référence (distance entre deux surfaces après recalage, carte d’écart colorée, écart d’une pièce à sa forme nominale ; voir la
+  rubrique « mesure ») : aucune région ne s’en déduit.'
+mesure:
+  etat: methodes
+  synthese: 'Des méthodes mesurent l’écart entre un objet numérisé et une référence : recalage des deux nuages de points [[besl_mckay1992]], distance de Hausdorff [[huttenlocher1993]], carte d’écart entre
+    deux surfaces [[cignoni1998]], distance entre deux nuages de points le long des normales [[lague2013]] ; pour deux photographies prises du même point, un indice de similarité d’images [[wang2004]] ;
+    pour la teinte et la clarté, une formule d’écart de couleur [[luo2001]]. Des métriques perceptives comparent un maillage modifié à sa référence [[corsini2013]]. Toutes restent associées : aucune ne
+    dit ce qu’on voit.'
+  regions_indispensables: 'Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer
+    une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen.'
+  methodes:
+  - id: besl_mckay1992
+    nom: recalage par plus proches points itérés
+    grandeur: distance quadratique moyenne entre les points d’un objet numérisé et le modèle géométrique, après recalage
+    unite_ou_echelle: longueur (mm)
+    references:
+    - besl_mckay1992
+    proximite: indirecte
+    ecart: mesure la géométrie d’ensemble, pas l’écart vu partie par partie ; ne dit rien de la teinte ni de la clarté ; ne saisit ni le point de vue ni la distance de l’observateur
+    conditions: deux formes numérisées ou une forme numérisée et un modèle géométrique ; recalage préalable
+    statut_lecture: résumé lu (Besl et McKay 1992, Crossref et OpenAlex)
+  - id: huttenlocher1993
+    nom: distance de Hausdorff
+    grandeur: plus grande distance d’un point d’une forme au point le plus proche de l’autre forme, les deux formes superposées
+    unite_ou_echelle: longueur (mm ou pixels)
+    references:
+    - huttenlocher1993
+    proximite: indirecte
+    ecart: un seul nombre, dicté par le point le plus éloigné ; ne désigne pas les parties homologues ; ne saisit pas ce que l’observateur voit
+    conditions: deux formes (contours ou surfaces) superposées
+    statut_lecture: résumé lu (Huttenlocher et al. 1993, OpenAlex)
+  - id: cignoni1998
+    nom: carte d’écart entre deux surfaces
+    grandeur: distance de chaque point d’une surface à l’autre surface, avec écart maximal et écart moyen ; surface colorée selon l’écart
+    unite_ou_echelle: longueur (mm)
+    references:
+    - cignoni1998
+    proximite: indirecte
+    ecart: la carte montre où les surfaces s’écartent, pas si l’écart se voit à la distance déclarée ; géométrie seule
+    conditions: deux maillages de la même forme
+    statut_lecture: résumé lu (Cignoni et al. 1998, Crossref et OpenAlex)
+  - id: lague2013
+    nom: comparaison directe de deux nuages de points
+    grandeur: distance entre deux nuages de points le long des normales locales, avec un intervalle de confiance
+    unite_ou_echelle: longueur (m ou mm)
+    references:
+    - lague2013
+    proximite: indirecte
+    ecart: conçue pour des changements de terrain mesurés ; géométrie seule ; ne saisit pas l’observateur
+    conditions: deux nuages de points de la même scène ou du même objet
+    statut_lecture: résumé lu (Lague et al. 2013, arXiv)
+  - id: wang2004
+    nom: indice de similarité structurelle
+    grandeur: similarité entre une image et une image de référence, calculée sur la structure locale
+    unite_ou_echelle: 'nombre sans dimension (1 : images identiques)'
+    references:
+    - wang2004
+    proximite: indirecte
+    ecart: compare deux images, pas l’œuvre et son modèle ; construit pour la qualité d’images dégradées par la compression
+    conditions: deux photographies prises du même point de vue, sous le même éclairage
+    statut_lecture: résumé lu (Wang et al. 2004, OpenAlex)
+  - id: luo2001
+    nom: écart de couleur CIEDE2000
+    grandeur: écart de couleur calculé entre deux plages, à partir des coordonnées de couleur
+    unite_ou_echelle: unité d’écart de couleur (ΔE00)
+    references:
+    - luo2001
+    proximite: indirecte
+    ecart: vaut seulement quand la qualité comparée est la teinte ou la clarté ; deux plages mesurées, pas des parties vues ensemble
+    conditions: couleurs mesurées sur des plages homologues, sous un éclairage normalisé
+    statut_lecture: résumé lu (Luo et al. 2001, OpenAlex)
+  - id: corsini2013
+    nom: métriques perceptives de maillages
+    grandeur: écart perçu prédit entre un maillage modifié et sa référence, comparé à des jugements d’observateurs
+    unite_ou_echelle: selon la métrique (indices sans dimension)
+    references:
+    - corsini2013
+    proximite: proche
+    ecart: vise l’écart perçu, mais pour des maillages modifiés par un traitement (simplification, compression, filigrane), vus à l’écran ; ni une œuvre ni son modèle en présence
+    conditions: un maillage et sa référence, rendus à l’écran
+    statut_lecture: résumé lu (Corsini et al. 2013, OpenAlex) ; texte intégral non lu
+  non_retenues:
+  - nom: tolérances de forme
+    references:
+    - iso1101_2017
+    raison: langage de spécification des tolérances de forme d’une pièce et règles pour l’interpréter ; fixe une limite admise, ne mesure pas un écart perçu entre deux termes
+    statut_lecture: résumé lu sur la page de la norme (iso.org)
+modalites:
+- vision
+mode_de_presentation: image
+conditions_critiques:
+- distance
+- angle
+- lumiere
+note_conditions: 'Les deux termes sont vus dans les mêmes conditions : même point de vue, même distance, même éclairage. On les voit ensemble ou l’un après l’autre, et l’assertion dit lequel. Avec une photographie
+  pour référence, l’œuvre est regardée du point de vue de la photographie.'
+ancrage:
+  dimension: espace
+  dimension_en: space
+  note_ancrage: la différence se lit entre deux termes vus côte à côte ou l’un après l’autre, partie par partie ; l’aller-retour du regard prend du temps, mais ce temps n’est que celui de l’observation
+  note_ancrage_en: the difference is read between two terms seen side by side or one after the other, part by part; the back-and-forth of the gaze takes time, but that time is only the time of observation
+  empreinte: cbf54b1f
+porteur: 'deux termes : la reproduction (rôle `reproduction`) et le modèle (rôle `modèle`), modèle présent ou référence déclarée ; les parties homologues comparées sont désignées dans l’assertion'
+note_porteur: 'Les deux rôles ne s’échangent pas : on regarde en quoi la reproduction s’écarte du modèle. Le modèle est soit présent, soit remplacé par une référence déclarée (photographie, numérisation
+  3D, gabarit) ; le moulage est une extension proposée à partir du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24)) ; l’assertion dit laquelle, et la comparaison porte alors
+  sur cette référence, non sur l’objet d’origine. Les parties homologues (la nervure de la copie et celle de la feuille) sont nommées avant de regarder.'
+arité: 2
+dimension_comparee: null
+dimension_comparee_regle: toute assertion de ce type déclare ppp:comparedDimension (un type P1) et les parties homologues comparées
+condition_NA: ni modèle présent ni référence déclarée ; ou parties homologues qu’on ne peut désigner. Une image mentale ou un souvenir n’est jamais un terme ; un canon de proportions déclaré n’est pas un
+  modèle mais un facteur non perceptif.
+espace_valeurs:
+  echelle: ordinale
+  sens_croissant: de `noVisibleDeviation` (rang 1) vers `markedDeviation` (rang 4), l’écart perçu entre les parties homologues de la reproduction et du modèle augmente
+  numerique: non
+  regions:
+  - cle: noVisibleDeviation
+    label_fr: aucun écart visible
+    label_en: no visible deviation
+    rang: 1
+    repere: partie par partie, à la distance déclarée, on ne voit pas en quoi les deux termes diffèrent sur la qualité comparée
+    exemplaires: []
+  - cle: slightDeviation
+    label_fr: écart léger
+    label_en: slight deviation
+    rang: 2
+    repere: l’écart se trouve en cherchant, sur quelques parties homologues, sans changer l’allure d’ensemble
+    exemplaires: []
+  - cle: evidentDeviation
+    label_fr: écart évident
+    label_en: evident deviation
+    rang: 3
+    repere: l’écart se voit d’emblée quand on regarde les deux termes, chaque partie restant reconnaissable
+    exemplaires: []
+  - cle: markedDeviation
+    label_fr: écart marqué
+    label_en: marked deviation
+    rang: 4
+    repere: les parties homologues diffèrent au point que l’allure d’ensemble change, tout en se correspondant encore
+    exemplaires: []
+note_echelle: 'Les régions disent combien l’écart se voit, jamais s’il est un défaut ou un choix : une copie fidèle et une caricature voulue se décrivent avec les mêmes mots.'
+identite: 'Un rapport entre deux termes aux rôles distincts, pas une qualité de l’œuvre seule. Ce n’est pas un contraste : on compare des parties homologues (la nervure avec la nervure), et l’on n’échange
+  pas les rôles. Ce n’est pas la symétrie, qui fait correspondre les parties d’une seule configuration. Ce n’est pas un jugement de réussite.'
+relations:
+- type: confusableWith
+  cible: ppp:perceptualContrast
+  note: 'sur une même qualité, quand chaque terme est uniforme, l’écart au modèle et le contraste vont ensemble ; ils se distinguent dès qu’il y a des parties : l’écart au modèle compare des parties homologues
+    et donne à chaque terme un rôle, la reproduction ou le modèle, alors qu’un contraste vaut dans les deux sens'
+- type: confusableWith
+  cible: ppp:symmetry
+  note: les deux font correspondre des parties homologues ; la symétrie le fait à l’intérieur d’une seule configuration, de part et d’autre d’un axe ou autour d’un centre, l’écart au modèle entre deux termes
+    distincts, la reproduction et son modèle
+ontoClean:
+  rigidite: +R
+  identite_propre: +I
+  unite: —
+  dependance: +D
+references_statut: partielles
+references:
+- id: platon_republique
+  citation: Platon. République, livre X, 598b ; trad. angl. P. Shorey (1969), Perseus Digital Library.
+  doi_ou_url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0168:book=10:section=598b
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-24'
+  verifie_sur: 'texte lu sur Perseus (trad. Shorey) le 2026-11-24 : la peinture vise l’imitation de l’apparence, non de la réalité ; le peintre ne saisit qu’une petite partie de l’objet ; statut repris
+    de la suggestion de type n° 7'
+  reprend: la peinture comme imitation rapportée à un modèle, d’où deux termes
+  ne_reprend_pas: la condamnation de l’imitation et la théorie des Formes
+- id: aristote_poetique
+  citation: Aristote. Poétique, 1448b ; trad. angl. W. H. Fyfe (1932), Perseus Digital Library.
+  doi_ou_url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0056:section=1448b
+  role: fonde
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-24'
+  verifie_sur: 'texte lu sur Perseus (trad. Fyfe) le 2026-11-24 : si l’on n’a jamais vu l’original, le plaisir ne vient pas de l’imitation mais de l’exécution ou de la couleur ; statut repris de la suggestion
+    de type n° 7'
+  reprend: 'sans modèle connu, pas de comparaison : la condition de non-application'
+  ne_reprend_pas: le plaisir pris à l’imitation et la théorie de la tragédie
+- id: nanay2016
+  citation: 'Nanay, B. (2016). Aesthetics as Philosophy of Perception. Oxford : Oxford University Press, chapitre 3.'
+  doi_ou_url: https://doi.org/10.1093/acprof:oso/9780199658442.001.0001
+  role: fonde
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-21'
+  verifie_sur: statut repris tel quel de la suggestion de type n° 7 (chapitre 3 lu le 2026-11-21) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24 (accès refusé),
+    non relue
+  reprend: 'la distinction entre la surface de l’image, ce qu’elle donne à voir et l’objet représenté : l’objet absent n’est pas perçu'
+  ne_reprend_pas: la théorie de l’attention esthétique dans son ensemble
+- id: goodman1976
+  citation: 'Goodman, N. (1976). Languages of Art, 2e éd. Indianapolis : Hackett ; rééd. Bloomsbury.'
+  doi_ou_url: https://doi.org/10.5040/9781350928541
+  role: discute
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref (2026-11-24) ; thèse rapportée par des sources secondaires (statut repris de la suggestion de type n° 7) : la ressemblance est symétrique, la représentation ne l’est
+    pas ; ouvrage non lu'
+  reprend: l’asymétrie entre ce qui représente et ce qui est représenté
+  ne_reprend_pas: la théorie de la dénotation et le refus de la ressemblance comme fondement
+- id: tversky1977
+  citation: Tversky, A. (1977). Features of similarity. Psychological Review, 84(4), 327–352.
+  doi_ou_url: https://doi.org/10.1037/0033-295X.84.4.327
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : modèle de contraste des traits ; ressemblances asymétriques ; jugements de ressemblance et de différence ; texte non lu'
+  reprend: 'les jugements de ressemblance ne sont pas symétriques : d’où deux rôles distincts'
+  ne_reprend_pas: le modèle de contraste des traits et ses paramètres
+- id: besl_mckay1992
+  citation: Besl, P. J. & McKay, N. D. (1992). A method for registration of 3-D shapes. IEEE Transactions on Pattern Analysis and Machine Intelligence, 14(2), 239–256.
+  doi_ou_url: https://doi.org/10.1109/34.121791
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : méthode de recalage par plus proches points itérés ; recaler des données mesurées sur un modèle géométrique idéal avant d’inspecter
+    la forme ; texte non lu'
+  reprend: mesure associée indirecte (rubrique « mesure »)
+  ne_reprend_pas: l’algorithme ; aucune région ne s’en déduit
+- id: huttenlocher1993
+  citation: Huttenlocher, D. P., Klanderman, G. A. & Rucklidge, W. J. (1993). Comparing images using the Hausdorff distance. IEEE Transactions on Pattern Analysis and Machine Intelligence, 15(9), 850–863.
+  doi_ou_url: https://doi.org/10.1109/34.232073
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : la distance de Hausdorff mesure le degré de ressemblance de deux objets superposés, sans établir de correspondance entre leurs
+    points ; texte non lu'
+  reprend: mesure associée indirecte (rubrique « mesure »)
+  ne_reprend_pas: les algorithmes de calcul ; aucune région ne s’en déduit
+- id: cignoni1998
+  citation: 'Cignoni, P., Rocchini, C. & Scopigno, R. (1998). Metro: Measuring Error on Simplified Surfaces. Computer Graphics Forum, 17(2), 167–174.'
+  doi_ou_url: https://doi.org/10.1111/1467-8659.00236
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : outil qui compare deux surfaces, donne l’écart maximal et l’écart moyen, et colore la surface selon l’écart ; texte non lu'
+  reprend: la carte d’écart entre deux surfaces, mesure associée indirecte
+  ne_reprend_pas: l’outil et la simplification de maillages ; aucune région ne s’en déduit
+- id: lague2013
+  citation: Lague, D., Brodu, N. & Leroux, J. (2013). Accurate 3D comparison of complex topography with terrestrial laser scanner. ISPRS Journal of Photogrammetry and Remote Sensing, 82, 10–26.
+  doi_ou_url: https://doi.org/10.1016/j.isprsjprs.2013.04.009
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (arXiv 1302.1183, 2026-11-24) : comparaison directe de deux nuages de points le long des normales, avec intervalle de confiance ; les méthodes courantes
+    prennent la distance au point le plus proche ou demandent de mailler un des nuages ; texte non lu'
+  reprend: mesure associée indirecte (rubrique « mesure »)
+  ne_reprend_pas: l’application aux terrains et le calcul des incertitudes
+- id: wang2004
+  citation: 'Wang, Z., Bovik, A. C., Sheikh, H. R. & Simoncelli, E. P. (2004). Image quality assessment: from error visibility to structural similarity. IEEE Transactions on Image Processing, 13(4), 600–612.'
+  doi_ou_url: https://doi.org/10.1109/TIP.2003.819861
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : indice de similarité structurelle entre une image dégradée et une image de référence, comparé à des jugements d’observateurs sur
+    des images compressées ; texte non lu'
+  reprend: mesure associée indirecte pour deux photographies prises du même point
+  ne_reprend_pas: la qualité d’image et la compression ; aucune région ne s’en déduit
+- id: luo2001
+  citation: 'Luo, M. R., Cui, G. & Rigg, B. (2001). The development of the CIE 2000 colour-difference formula: CIEDE2000. Color Research & Application, 26(5), 340–350.'
+  doi_ou_url: https://doi.org/10.1002/col.1049
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : formule d’écart de couleur fondée sur CIELAB, éprouvée sur des données de discrimination de couleurs d’objets ; adoptée par la
+    CIE ; texte non lu'
+  reprend: mesure associée indirecte quand la qualité comparée est la teinte ou la clarté
+  ne_reprend_pas: les pondérations de la formule
+- id: corsini2013
+  citation: Corsini, M., Larabi, M. C., Lavoué, G., Petřík, O., Váša, L. & Wang, K. (2013). Perceptual Metrics for Static and Dynamic Triangle Meshes. Computer Graphics Forum, 32(1), 101–125.
+  doi_ou_url: https://doi.org/10.1111/cgf.12001
+  role: discute
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : revue des métriques qui prédisent si le changement d’apparence d’un maillage modifié se voit, par rapport à sa référence, et des
+    données d’observateurs servant à les évaluer ; dépôt en accès libre inaccessible le 2026-11-24, texte non lu'
+  reprend: l’écart perçu à une référence comme objet de mesure distinct de l’écart géométrique
+  ne_reprend_pas: les métriques elles-mêmes et leurs bases de données
+- id: iso1101_2017
+  citation: 'ISO 1101:2017. Spécification géométrique des produits (GPS) — Tolérancement géométrique — Tolérancement de forme, orientation, position et battement. Genève : ISO.'
+  doi_ou_url: https://www.iso.org/standard/66777.html
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-24'
+  verifie_sur: 'page de la norme sur iso.org lue le 2026-11-24 : la norme définit le langage symbolique de spécification géométrique des pièces et les règles pour l’interpréter ; confirmée en 2022 ; norme
+    non lue'
+  reprend: l’écart de forme d’une pièce à sa forme nominale, grandeur homonyme
+  ne_reprend_pas: les symboles et les règles de tolérancement
+etat_de_l_art: 'Platon (République X, 598b) [[platon_republique]] fait de la peinture une imitation de l’apparence, rapportée à un modèle. Aristote (Poétique, 1448b) [[aristote_poetique]] note que, si l’on
+  n’a jamais vu l’original, le plaisir pris à l’image ne vient pas de l’imitation mais de l’exécution ou de la couleur : sans modèle connu, pas de comparaison. Nanay (2016) [[nanay2016]] distingue la surface
+  de l’image, ce qu’elle donne à voir et l’objet représenté, qui n’est pas perçu : d’où la règle du modèle présent ou d’une référence déclarée. Goodman (1976) [[goodman1976]], d’après des sources secondaires,
+  oppose la ressemblance, symétrique, à la représentation, qui ne l’est pas ; Tversky (1977) [[tversky1977]] montre que les jugements de ressemblance ne sont pas symétriques : d’où deux rôles distincts.
+  Les mesures d’écart entre deux formes ou deux images sont géométriques ou colorimétriques (rubrique « mesure ») ; des métriques perceptives existent pour des maillages modifiés et leur référence (Corsini
+  et al. 2013) [[corsini2013]]. Aucune source trouvée ne propose une échelle perçue de l’écart d’une œuvre à son modèle (recherches du 2026-11-21 et du 2026-11-24 : Crossref, OpenAlex, arXiv). Détail :
+  docs/bibliographie-par-type.md#groupe-contrastes.'
+etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-contrastes
+axiomes:
+- conceptuel: Tout écart au modèle particulier médie exactement deux termes aux rôles distincts.
+  validation: Toute assertion de type ppp:deviationFromModel a exactement deux ppp:about, l’un avec ppp:role « reproduction », l’autre avec ppp:role « modèle ».
+- conceptuel: Les 4 régions sont deux à deux disjointes et totalement ordonnées par rang.
+  validation: Les 4 ppp:Region de l’échelle ont des ppp:rank distincts, de 1 à 4 ; une assertion a au plus un ppp:inRegion.
+- conceptuel: Tout écart au modèle particulier porte sur une qualité déterminée.
+  validation: Toute assertion de type ppp:deviationFromModel déclare au moins une ppp:comparedDimension, qui est un ppp:QualityType.
+nanay: Oui — passer de « je vois une feuille sculptée » à « je vois, partie par partie, en quoi elle s’écarte de la feuille posée à côté » change la description ; sans le modèle sous les yeux, ou sa référence,
+  il n’y a rien à décrire.
+transfert: objet conçu oui (copie, moulage, pièce faite d’après un modèle) | tableau oui (portrait devant son modèle ou sa photographie) | cuisine à éprouver (dressage d’après une photographie de référence)
+  | high-tech oui (pièce comparée à sa maquette) — à éprouver
+enonces_testables:
+- id: E1
+  nature: existence
+  enonce: des observateurs qui regardent les mêmes paires, avec la référence, la qualité comparée et les parties homologues déclarées, et dans les mêmes conditions, s’accordent à une région près
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E2
+  nature: structure
+  enonce: 'à différence égale de clarté moyenne entre les deux termes, l’écart au modèle varie quand on déplace ou déforme les parties homologues : il ne se réduit pas au contraste'
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E3
+  nature: structure
+  enonce: avec une photographie pour référence, l’écart jugé change quand l’œuvre n’est plus regardée du point de vue de la photographie
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E4
+  nature: existence
+  enonce: l’accord ne baisse pas significativement entre observateurs en désaccord de goût sur les objets
+  statut_epistemique: non éprouvé
+  epreuve: null
+cq_couvertes: CQ1, CQ2, CQ8a, CQ8b
+statut: candidat
+statut_note: 'en préparation (2026-11-24) : fiche rédigée d’après une suggestion de type recevable, sans exemplaire ni épisode ; tous les champs rédigés sont à relire'
+statut_epistemique: non éprouvé
+introduit_en: '2.8'
+modifie_en: []
+remplace_par: []
+source_de_la_fiche: 'tickets/0007-suggestion-type.md (tri, position arrêtée le 2026-11-21, décision de l’éditeur du projet du 2026-11-21 pour la position ouverte : modèle présent ou référence déclarée)
+  ; journal de la spécification, séries 121 et 122 ; fiche rédigée le 2026-11-24 (série 127) par l’équipe, champs à valider par la relecture explicative'
+manques:
+- 'exemplaires et épisodes : aucun ; aucune paire d’objets publics sous licence vérifiée (une œuvre et son modèle, ou sa référence, photographiés du même point) n’a été trouvée le 2026-11-24 ; pistes :
+  une feuille et sa copie sculptée ou usinée, un portrait et la photographie qui a servi de référence, un moulage et son original'
+- 'une ou plusieurs qualités comparées par assertion : la fiche en demande au moins une ; l’épreuve d’accord se mène une qualité à la fois ; un écart d’ensemble sur plusieurs qualités reste à décider'
+- 'canon de proportions déclaré comme référence : facteur non perceptif ; comment le montrer comme terme visible (gabarit, dessin) reste à préciser'
+- 'toucher : non traité (une copie peut se comparer à son modèle à la main) ; modalité vision seule pour l’instant'
+- 'repères des régions « léger » et « évident » : à éprouver ; la distance est déclarée, les repères ne changent pas'
+- 'label : « écart perçu au modèle », label court « écart au modèle » (choix de relecture (2026-11-24))'
+- une relation générale de correspondance entre parties homologues (évoquée dans la position du 2026-11-21) n’est pas proposée
+- 'relations avec le contraste perceptif et la symétrie : déclarées de ce côté seulement, ces deux fiches étant publiques'
+bloque_par: []
+a_relire:
+- label_fr
+- label_en
+- label_court
+- strate
+- base_dependance
+- note_base
+- définition
+- question_attentionnelle
+- contre_exemple
+- grandeur_physique_homonyme
+- mesure
+- modalites
+- mode_de_presentation
+- conditions_critiques
+- note_conditions
+- ancrage
+- porteur
+- note_porteur
+- dimension_comparee_regle
+- condition_NA
+- espace_valeurs
+- note_echelle
+- identite
+- relations
+- references
+- etat_de_l_art
+- axiomes
+- nanay
+- transfert
+- enonces_testables
+- statut_note
+remarque:
+- 'série 127 (2026-11-24) : fiche candidate rédigée d’après la suggestion de type n° 7 (position arrêtée et décision du 2026-11-21) ; en préparation, non publique ; tous les champs à relire ; gabarit anglais
+  complet préparé'
+- 'série 127 bis (2026-11-24) : après relecture (choix de relecture (2026-11-24)) : label (« écart perçu au modèle », court « écart au modèle ») retenu ; moulage retiré de la définition, présenté dans note_porteur
+  et le facteur comme extension à confirmer ; note_base : renvoi à la phrase de la spécification qui étend la lecture de A9 du contraste général'
+relecture_explicative:
+  date: null
+  champs: []
+  a_reconfirmer: []

@@ -141,7 +141,7 @@ Rubrique `mesure` des fiches publiques de couleur (`hue`, `lightness`, `saturati
 
 Pour la netteté du bord, la courbure, la symétrie et la taille, les sources trouvées sont des études de psychophysique ou de psychologie expérimentale. Aucune ne fixe des régions perçues ; elles appuient le découpage en types ou une décision ouverte.
 
-**Types** : `ppp:contour`, `ppp:curvature`, `ppp:symmetry`, `ppp:perceivedSize`, `ppp:outlineIndentation`, `ppp:elementaryShapeCount` (2.8, candidat).
+**Types** : `ppp:contour`, `ppp:curvature`, `ppp:symmetry`, `ppp:perceivedSize`, `ppp:outlineIndentation`, `ppp:elementaryShapeCount` (2.8, candidat), `ppp:planarShape` et `ppp:solidShape` (candidats, en préparation, non publics).
 
 - `ppp:contour` : La netteté d’un bord est étudiée en psychophysique, la mesure de ce que l’on perçoit : Mather et Smith (2002) mesurent à quel point on distingue deux degrés de flou, et montrent que cette distinction est grossière. En vision par ordinateur, Elder et Zucker (1998) estiment le flou d’un bord sur une image. Aucune source trouvée ne fixe des régions perçues de netteté ; l’échelle reste ouverte (T7).
 - `ppp:outlineIndentation` (2.5) : Attneave (1957) a fait juger la complexité de formes non figuratives par de nombreux sujets et a rapporté ces jugements à des caractères physiques mesurables des formes (début du texte lu ; résultats non lus) ; PPP n’en reprend pas le mot « complexité », qui porte un jugement de valeur (spec §9.10), mais un caractère visible de la silhouette. Aucune source trouvée ne nomme des degrés perçus de la découpure.
@@ -149,6 +149,8 @@ Pour la netteté du bord, la courbure, la symétrie et la taille, les sources tr
 - `ppp:symmetry` : La perception de la symétrie a une littérature abondante : Treder (2010) en fait la revue, centrée sur la symétrie bilatérale (en miroir, de part et d’autre d’un axe). Koning et Wagemans (2009) montrent que symétrie et répétition se détectent différemment selon qu’elles portent sur un objet ou sur deux, ce qui touche directement T9 (la répétition par glissement, ou translation). Wagemans et al. (2012) situent la symétrie parmi les facteurs de groupement.
 - `ppp:perceivedSize` : Konkle et Oliva (2011) montrent que les objets réels ont une taille vue « canonique » (celle à laquelle on tend à les dessiner ou à les imaginer), proportionnelle au logarithme de leur taille supposée dans le monde : elle croît avec cette taille, mais de moins en moins vite. Cela appuie une taille perçue rapportée à un repère (ici le corps de l’observateur, T8), plutôt qu’à la place que l’objet occupe dans le champ de vision (l’angle visuel).
 - `ppp:elementaryShapeCount` : Biederman (1987) décrit la reconnaissance des objets comme un découpage de l’image en un assemblage de volumes simples, tirés d’un petit répertoire (blocs, cylindres, coins, cônes) ; voir aussi Hoffman et Richards (1984), « Parts of recognition » (titre seulement, contenu non lu). Pour le compte lui-même, les travaux sur la perception du nombre distinguent dénombrer, saisir d’un coup un petit nombre et estimer une quantité sans compter : Kaufman et al. (1949) définissent la « numérosité » comme ce qu’on discrimine d’une collection sans la compter ; Mandler et Shebo (1982) étudient la saisie immédiate d’un petit nombre (titre seulement) ; Dehaene (1992) en fait la revue. Ces travaux portent sur des collections d’éléments séparés, pas sur les volumes qui composent un objet. Aucune source trouvée (recherche du 2026-10-11 sur Crossref, OpenAlex et PubMed) ne fixe des régions perçues du nombre de formes simples nécessaires.
+- `ppp:planarShape` (en préparation) : liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste », choisie dans des typologies établies : Euclide (cercle ; figures classées par leur nombre de côtés ; carré, rectangle, autres quadrilatères), un manuel en accès libre pour l’ellipse (OpenStax), les formes planes que cite Biederman (1987), toutes couvertes sauf la goutte. De Villiers (1994) décrit le choix entre classement hiérarchique et partition : la fiche retient la partition, la frontière entre voisins étant une tolérance déclarée. Regan et Hamstra (1992) donnent un ordre de grandeur des seuils de discrimination près du carré et du cercle parfaits (résumé lu) ; la tolérance de la fiche est nettement plus large et n’est pas encore chiffrée. Aucune source ne mesure l’accord entre observateurs sur ces noms.
+- `ppp:solidShape` (en préparation) : liste fermée de neuf volumes, plus « aucune » : Euclide (sphère, cône, cylindre, cube, prisme, pyramide), la ressource éduscol de 2018 (cube et pavé droit distincts), OpenStax pour l’ellipsoïde, les cylindres généralisés d’Agin et Binford (1973) pour le cylindre à axe courbe, les volumes de Biederman (1987) pour le rapprochement avec la reconnaissance des objets. Johnson (1966) recense des polyèdres convexes à faces régulières (extrait lu) : ils vont dans « aucune », ce qui montre ce que la liste laisse de côté. Même partition, même tolérance déclarée, même absence de mesure de l’accord.
 
 **Références** :
 
@@ -174,18 +176,39 @@ Pour la netteté du bord, la courbure, la symétrie et la taille, les sources tr
   - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-10-10) : les objets réels ont une taille vue constante à laquelle on les dessine, les imagine et préfère les voir ; elle est proportionnelle au logarithme de leur taille supposée dans le monde, et se caractérise mieux par le rapport entre l’objet et le cadre qui l’entoure que par un angle visuel fixe ;
   - usage : `ppp:perceivedSize` (alimente).
 - Biederman, I. (1987). Recognition-by-components: A theory of human image understanding. Psychological Review, 94(2), 115–147. https://doi.org/10.1037/0033-295X.94.2.115
-  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-10-11) : la reconnaissance découpe l'image en un petit nombre de volumes simples (blocs, cylindres, coins, cônes) ; texte non lu ;
-  - usage : `ppp:elementaryShapeCount` (alimente).
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-10-11) : la reconnaissance découpe l'image en un petit nombre de volumes simples (blocs, cylindres, coins, cônes) ; texte lu le 2026-11-22 sur une copie non officielle (sans figures) : géons définis par quatre attributs, « N ≤ 36 », sept formes planes en plus (voir `formes-simples-sources.md`) ;
+  - usage : `ppp:elementaryShapeCount` (alimente) ; `ppp:planarShape` et `ppp:solidShape` (alimente ; formes planes et volumes simples rapprochés des deux listes).
 - Kaufman, E. L., Lord, M. W., Reese, T. W. & Volkmann, J. (1949). The discrimination of visual number. The American Journal of Psychology, 62(4), 498–525. https://doi.org/10.2307/1418556
   - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref (page initiale 498) et début du texte (OpenAlex, 2026-10-11) : la « numérosité » est ce qu'on discrimine d'une collection sans compter ; résultats non lus ;
   - usage : `ppp:elementaryShapeCount` (discute).
 - Mandler, G. & Shebo, B. J. (1982). Subitizing: An analysis of its component processes. Journal of Experimental Psychology: General, 111(1), 1–22. https://doi.org/10.1037/0096-3445.111.1.1
-  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et notice PubMed (PMID 6460833), sans résumé, 2026-10-11 ; contenu non lu (titre seulement) ;
-  - usage : `ppp:elementaryShapeCount` (contraste).
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et notice PubMed (PMID 6460833), sans résumé, 2026-10-11 ; résumé liminaire lu le 2026-11-22 (eScholarship) : le subitizing porte sur des collections d'éléments, non sur des côtés de polygone ; reste du texte non relu ;
+  - usage : `ppp:elementaryShapeCount` (contraste) ; `ppp:planarShape` (contraste ; saisir un petit nombre n’est pas nommer une forme).
 - Dehaene, S. (1992). Varieties of numerical abilities. Cognition, 44(1–2), 1–42. https://doi.org/10.1016/0010-0277(92)90049-N
   - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (PubMed, PMID 1511583, 2026-10-11) : revue du dénombrement, de la saisie immédiate d'un petit nombre et de l'estimation d'une quantité ; texte non lu ;
   - usage : `ppp:elementaryShapeCount` (contraste).
-- Hoffman, D. D. & Richards, W. A. (1984) : référence complète dans « Organisation » ; usage : `ppp:elementaryShapeCount` (contraste ; titre seulement, contenu non lu).
+- Hoffman, D. D. & Richards, W. A. (1984) : référence complète dans « Organisation » ; usage : `ppp:elementaryShapeCount` (contraste ; cité depuis le 2026-11-23 dans la note sur la base, pour le découpage en pièces aux creux de la courbure ; texte lu le 2026-11-22 sur la page de l'auteur : la règle de découpage en parties repose sur la courbure, non sur un menu de formes, voir `formes-simples-sources.md`).
+- Euclide, *Éléments*, livres I, XI et XIII (éd. D. E. Joyce, d'après Heath ; https://mathcs.clarku.edu/~djoyce/elements/elements.html).
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu le 2026-11-22 (définitions I.15 à 22, XI.1, XI.12 à 28, proposition XIII.18 : cinq solides réguliers) ; définitions I.2 et I.4 à reconfirmer ; édition Heath non relue ;
+  - usage : `ppp:planarShape` et `ppp:solidShape` (alimente ; typologie des figures et des solides, voir `formes-simples-typologies-sources.md`) ; par eux, la liste des formes de `ppp:elementaryShapeCount`.
+- de Villiers, M. (1994). The role and function of a hierarchical classification of quadrilaterals. For the Learning of Mathematics, 14(1), 11–18.
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu le 2026-11-22 (PDF du journal) : classification hiérarchique ou partitionnelle ;
+  - usage : `ppp:planarShape` (alimente ; inclusion ou partition des valeurs, partition retenue).
+- Ministère de l'Éducation nationale, éduscol (2018). Espace et géométrie au cycle 3 : les solides. https://eduscol.education.fr/document/36632/download
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu le 2026-11-22 (liste des solides : cube, pavé droit, prisme droit, pyramide, boule, cylindre et cône de révolution) ; programme 2025 : section géométrie non lue ;
+  - usage : `ppp:solidShape` (alimente ; cube et pavé distincts).
+- OpenStax, *Calculus Volume 3*, § 2.6, surfaces quadriques. https://openstax.org/books/calculus-volume-3/pages/2-6-quadric-surfaces
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu le 2026-11-22 ; manuel, non une source historique ;
+  - usage : `ppp:planarShape` (alimente ; ellipse) et `ppp:solidShape` (alimente ; ellipsoïde).
+- Agin, G. J. & Binford, T. O. (1973). Computer description of curved objects. Proceedings of the 3rd IJCAI, 629–640. https://ijcai.org/proceedings/1973/0078.pdf
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu le 2026-11-22 : cylindres généralisés (axe et fonction de section), pas une liste fermée ;
+  - usage : `ppp:solidShape` (alimente ; cylindre à axe courbe).
+- Regan, D. & Hamstra, S. J. (1992). Shape discrimination and the judgement of perfect symmetry: dissociation of shape from size. Vision Research, 32(10), 1845–1864. https://doi.org/10.1016/0042-6989(92)90046-L
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (PubMed, 2026-11-22) : seuils de discrimination près du carré et du cercle parfaits ; texte non lu ;
+  - usage : `ppp:planarShape` et `ppp:solidShape` (alimente ; tolérance du régime, ordre de grandeur seulement ; mesure non retenue). Métadonnées vérifiées sur Crossref.
+- Johnson, N. W. (1966). Convex polyhedra with regular faces. Canadian Journal of Mathematics, 18, 169–200. https://doi.org/10.4153/cjm-1966-021-8
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref (volume et pages vérifiés) et extrait d'ouverture lu (Crossref, Cambridge, 2026-11-22) : cinq solides de Platon, treize d'Archimède ; le compte 92 n'y est pas lu (seconde main) ;
+  - usage : `ppp:solidShape` (contraste ; polyèdres rangés dans « aucune forme simple de la liste »).
 
 <a id="mesures-forme"></a>
 ### Mesures associées du groupe forme (rubrique `mesure`)
@@ -475,13 +498,14 @@ L'étagement en plans touche à la perception de la profondeur, étudiée depuis
 
 Les relateurs de contraste (P2) comparent deux parties sur une dimension. Les sources trouvées traitent de la dimension comparée ou de l'atelier, rarement d'un contraste perçu à degrés.
 
-**Types** : `ppp:textureContrast`, `ppp:hueContrast`, `ppp:lightnessContrast`, `ppp:scaleContrast`, `ppp:perceptualContrast`.
+**Types** : `ppp:textureContrast`, `ppp:hueContrast`, `ppp:lightnessContrast`, `ppp:scaleContrast`, `ppp:perceptualContrast` ; `ppp:deviationFromModel` (candidat, en préparation, non public : relateur à deux termes, mais pas un contraste).
 
 - `ppp:textureContrast` : Les mesures de texture de Tamura, Mori et Yamawaki (1978) permettent de comparer deux surfaces, mais elles ne définissent pas un contraste perçu entre elles. Aucune source trouvée ne propose une échelle perçue du contraste de texture entre deux parties d'un objet ; les labels des régions restent en position de travail (T3).
 - `ppp:hueContrast` : Itten (*Kunst der Farbe*, 1961) compte un contraste de teinte parmi sept contrastes de couleur (d’après une source secondaire, ouvrage non lu) ; Albers (*Interaction of Color*, 1963) est un ouvrage repéré sur la couleur (notice seule, contenu non lu). Le système de Munsell (1905) situe les teintes sur un cercle (« a circuit of hues », passage lu), ce qui donne un sens à « teintes éloignées ». Aucune source trouvée ne propose une échelle perçue du contraste de teinte entre deux zones ; les labels des régions sont ceux de tous les contrastes (T3).
 - `ppp:lightnessContrast` : Le contraste de clarté entre deux zones touche à la perception du clair et du sombre, sujet du livre de Gilchrist (2006), dont le résumé rappelle que la lumière renvoyée par une surface ne dit pas sa nuance de gris (livre non lu). Tamura, Mori et Yamawaki (1978) ont une mesure de contraste calculée sur une image, rapprochée de ce type. Albers (*Interaction of Color*, 1963) est un ouvrage repéré sur l'interaction des couleurs (titre ; contenu non lu).
 - `ppp:scaleContrast` : Les illusions de Delboeuf et d’Ebbinghaus, deux illusions de taille connues où un même cercle paraît plus grand ou plus petit selon les figures qui l’entourent, montrent que la taille vue d’un élément dépend des éléments vus avec lui : la taille apparente d’un cercle change avec la taille et la distance des cercles qui l’entourent (Girgus, Coren et Agdern 1972). On parle de contraste de taille quand deux objets paraissent plus différents qu’ils ne sont, d’assimilation quand ils paraissent plus semblables (Mruczek et al. 2017, résumé lu) ; ces jugements peuvent varier selon la culture : une étude trouve l’illusion d’Ebbinghaus plus faible chez des Himba que chez des Anglais (de Fockert et al. 2007). Aucune source trouvée ne propose une échelle perçue de l’écart de taille entre deux éléments vus ensemble (recherches du 2026-10-10 et du 2026-10-11 : Crossref, Semantic Scholar, OpenAlex) ; les labels des régions sont propres à ce contraste (T34).
 - `ppp:perceptualContrast` : Pour la lumière, le contraste calculé (contraste de luminance : écart de luminance entre deux zones, rapporté à la luminance moyenne ou à celle du fond) ne s’accorde avec le contraste perçu que pour des images simples ; dans une image complexe, le contraste perçu varie d’un endroit à l’autre (Peli 1990, résumé lu), et des observateurs qui comparent deux photographies jugent laquelle est la plus contrastée (Haun et Peli 2013). Aucune source trouvée ne propose un contraste perçu général, valable pour toute dimension comparée (recherches du 2026-10-10 et du 2026-10-11 : Crossref, Semantic Scholar, OpenAlex). Les sources des contrastes spécialisés sont dans leurs fiches.
+- `ppp:deviationFromModel` (en préparation) : l’écart perçu entre une reproduction et son modèle (présent, ou remplacé par une référence déclarée) ne se voit que si le modèle est là : Aristote (*Poétique*, 1448b) note que, sans avoir vu l’original, on ne goûte pas l’imitation ; Platon (*République* X, 598b) rapporte la peinture à l’apparence d’un modèle ; Nanay (2016) distingue l’objet représenté, non perçu, de ce que l’image donne à voir. Goodman (1976, d’après des sources secondaires) et Tversky (1977) soutiennent que la représentation et les jugements de ressemblance ne sont pas symétriques, d’où deux rôles distincts. Les mesures d’écart entre deux formes (recalage, distance de Hausdorff, carte d’écart entre surfaces, comparaison de nuages de points) ou deux images (similarité structurelle, écart de couleur CIEDE2000) sont des mesures associées indirectes ; les métriques perceptives de maillages (Corsini et al. 2013) visent l’écart perçu, mais pour des maillages modifiés vus à l’écran ; la norme ISO 1101 (tolérances de forme) fixe une limite admise, non retenue. Aucune échelle perçue de l’écart d’une œuvre à son modèle trouvée (recherches du 2026-11-21 et du 2026-11-24).
 
 **Références** :
 
@@ -515,6 +539,45 @@ Les relateurs de contraste (P2) comparent deux parties sur une dimension. Les so
 - Haun, A. M. & Peli, E. (2013). Perceived contrast in complex images. Journal of Vision, 13(13), 3. https://doi.org/10.1167/13.13.3
   - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-10-11) : des observateurs jugent laquelle de deux photographies a le plus de contraste ; le contraste d’ensemble perçu dépend surtout de certaines fréquences spatiales ; les images aux zones sombres plus sombres sont jugées plus contrastées ; texte non lu ;
   - usage : `ppp:perceptualContrast` (discute).
+- Aristote. Poétique, 1448b ; trad. angl. W. H. Fyfe (1932), Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0056:section=1448b
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu sur Perseus le 2026-11-24 : si l’on n’a jamais vu l’original, le plaisir ne vient pas de l’imitation mais de l’exécution ou de la couleur ;
+  - usage : `ppp:deviationFromModel` (fonde).
+- Platon. République, livre X, 598b ; trad. angl. P. Shorey (1969), Perseus Digital Library. https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0168:book=10:section=598b
+  - statut : *vérifiée sur la source* ; vérifié sur : texte lu sur Perseus le 2026-11-24 : la peinture imite l’apparence, non la réalité ;
+  - usage : `ppp:deviationFromModel` (alimente).
+- Nanay, B. (2016). Aesthetics as Philosophy of Perception. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199658442.001.0001
+  - statut : *vérifiée sur la source* ; vérifié sur : chapitre 3 lu le 2026-11-21 (statut repris de la suggestion de type n° 7) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24, non relue ;
+  - usage : `ppp:deviationFromModel` (fonde).
+- Goodman, N. (1976). Languages of Art, 2e éd. Indianapolis : Hackett ; rééd. Bloomsbury. https://doi.org/10.5040/9781350928541
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref ; thèse rapportée par des sources secondaires (la ressemblance est symétrique, la représentation ne l’est pas) ; ouvrage non lu ;
+  - usage : `ppp:deviationFromModel` (discute).
+- Tversky, A. (1977). Features of similarity. Psychological Review, 84(4), 327–352. https://doi.org/10.1037/0033-295X.84.4.327
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : ressemblances asymétriques ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (alimente).
+- Besl, P. J. & McKay, N. D. (1992). A method for registration of 3-D shapes. IEEE Transactions on Pattern Analysis and Machine Intelligence, 14(2), 239–256. https://doi.org/10.1109/34.121791
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte).
+- Huttenlocher, D. P., Klanderman, G. A. & Rucklidge, W. J. (1993). Comparing images using the Hausdorff distance. IEEE Transactions on Pattern Analysis and Machine Intelligence, 15(9), 850–863. https://doi.org/10.1109/34.232073
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte).
+- Cignoni, P., Rocchini, C. & Scopigno, R. (1998). Metro: Measuring Error on Simplified Surfaces. Computer Graphics Forum, 17(2), 167–174. https://doi.org/10.1111/1467-8659.00236
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) : écart maximal et moyen entre deux surfaces, surface colorée selon l’écart ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte).
+- Lague, D., Brodu, N. & Leroux, J. (2013). Accurate 3D comparison of complex topography with terrestrial laser scanner. ISPRS Journal of Photogrammetry and Remote Sensing, 82, 10–26. https://doi.org/10.1016/j.isprsjprs.2013.04.009
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (arXiv 1302.1183, 2026-11-24) ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte).
+- Wang, Z., Bovik, A. C., Sheikh, H. R. & Simoncelli, E. P. (2004). Image quality assessment: from error visibility to structural similarity. IEEE Transactions on Image Processing, 13(4), 600–612. https://doi.org/10.1109/TIP.2003.819861
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte).
+- Luo, M. R., Cui, G. & Rigg, B. (2001). The development of the CIE 2000 colour-difference formula: CIEDE2000. Color Research & Application, 26(5), 340–350. https://doi.org/10.1002/col.1049
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) ; texte non lu ;
+  - usage : `ppp:deviationFromModel` (contraste ; mesure associée indirecte, teinte et clarté).
+- Corsini, M., Larabi, M. C., Lavoué, G., Petřík, O., Váša, L. & Wang, K. (2013). Perceptual Metrics for Static and Dynamic Triangle Meshes. Computer Graphics Forum, 32(1), 101–125. https://doi.org/10.1111/cgf.12001
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref et résumé lu (OpenAlex, 2026-11-24) ; dépôt en accès libre inaccessible le 2026-11-24, texte non lu ;
+  - usage : `ppp:deviationFromModel` (discute ; mesure associée proche).
+- ISO 1101:2017. Spécification géométrique des produits (GPS) — Tolérancement géométrique — Tolérancement de forme, orientation, position et battement. Genève : ISO. https://www.iso.org/standard/66777.html
+  - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : page de la norme sur iso.org lue le 2026-11-24 (langage de spécification géométrique des pièces et règles d’interprétation ; confirmée en 2022) ; norme non lue ;
+  - usage : `ppp:deviationFromModel` (contraste ; méthode non retenue).
 
 <a id="mesures-derniers-groupes"></a>
 ### Mesures associées des groupes joint, étagement et contrastes (rubrique `mesure`)

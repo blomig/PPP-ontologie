@@ -1,0 +1,906 @@
+# Fiche de type PPP — ppp:solidShape — format : PPP_FicheType.md (spec v2.8)
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, note_conditions, note_tolerance.
+# Série 125 (2026-11-23) : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
+# Série 128 (2026-11-24) : 11 épisodes à la vue (lot de propositions du 2026-11-24) et 4 au toucher ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
+# Série 125 bis (2026-11-23) : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; question attentionnelle : exemple de prisme ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
+id: ppp:solidShape
+label_fr: forme de volume
+label_en: solid shape
+labels_alternatifs: []
+patron: P1
+sorte: qualité
+sous_sorte: —
+strate: formel
+base_dependance:
+  types: []
+  facteurs_non_perceptuels: []
+note_base: 'Formel, sans base (décidé le 2026-11-23, choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme (un pied de table, une poignée, l’objet entier s’il est d’un
+  seul tenant), comme elle désigne la zone dont on nomme la teinte ; on n’attribue pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de
+  formes (`ppp:elementaryShapeCount`), qui se fonde sur elle. Si l’épreuve montrait que nommer la forme suppose de découper d’abord l’objet, le type deviendrait semi-formel.'
+facettes:
+- forme
+définition: 'Celle des formes simples d’une liste fermée à laquelle ressemble une pièce vue ou touchée en volume, à la tolérance déclarée : sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide,
+  cylindre à axe courbe ; ou aucune de ces formes.'
+question_attentionnelle: Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe,
+  ou aucune de ces formes ?
+contre_exemple: 'Un cylindre vu par un bout se dessine en disque sur une photo : sa forme reste un cylindre, car on juge la pièce, non son image sous un angle. Un dé et un bloc de béton cubique ont la même
+  forme : la taille est une autre qualité. Une brique percée d’un trou reste un pavé : le trou compte dans le nombre de formes, pas dans la forme de la pièce. Une sphère est très courbe et un cube tout
+  en faces planes, mais un cylindre et un cône ont tous deux une section courbe : la courbure ne suffit pas à dire la forme.'
+mesure:
+  etat: aucune_methode_robuste
+  synthese: 'Il n’existe pas d’échelle de mesure pour nommer la forme d’un volume (recherche du 2026-11-22, reprise le 2026-11-23) : la valeur d’un type à liste se vérifie par l’accord entre observateurs,
+    dans l’épreuve d’accord. Pour la frontière entre deux valeurs voisines (cube et pavé, sphère et ellipsoïde), les seuils que Regan et Hamstra (1992) [[regan_hamstra1992]] mesurent sur des figures planes
+    isolées (résumé lu) donnent seulement un ordre de grandeur, par analogie, à éprouver ; la tolérance de la fiche est une valeur déclarée dans le protocole, nettement plus large.'
+  regions_indispensables: 'Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer
+    une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen.'
+  methodes: []
+  non_retenues:
+  - nom: seuils de discrimination du rapport d’aspect (Regan et Hamstra 1992)
+    references:
+    - regan_hamstra1992
+    raison: 'mesurés sur des carrés, des rectangles, des cercles et des ellipses isolés, non sur des volumes : erreurs de 0,4 à 0,7 % pour juger qu’un carré est parfait, de moins de 0,1 à 1,4 % pour un
+      cercle ; un ordre de grandeur de la finesse de l’œil, non une mesure de la forme d’un volume ni une tolérance'
+    statut_lecture: résumé lu (PubMed) ; texte non lu
+modalites:
+- vision
+- toucher
+mode_de_presentation: séquence
+conditions_critiques:
+- angle
+- distance
+note_conditions: 'à la vue, l’angle est critique : la valeur se juge sur la forme de la pièce elle-même, non sur son image sous un angle (un cylindre vu par un bout se projette en disque, une pyramide vue
+  d’en haut en carré) ; plusieurs vues ou l’objet en main permettent de juger le volume ; quand l’angle de vue n’est pas connu, l’assertion reste non tranchée. La distance est critique à la vue : de loin,
+  un prisme à nombreux côtés se confond avec un cylindre. Au toucher, l’angle et la distance sont sans objet ; la valeur au toucher est à éprouver à part. Un volume se juge sur l’objet présent, ou sur au
+  moins deux vues déclarées ; sur une seule photographie, l’épisode est douteux, car la sphère et l’ellipsoïde, le prisme et la pyramide ne s’y séparent pas sûrement (choix de relecture (2026-11-24)). Au
+  toucher, un objet courant décrit, sans photographie publique, peut porter un épisode.'
+note_tolerance: 'partition (décidée le 2026-11-23, choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un cube n’est pas aussi un pavé, comme un carré n’est pas aussi un rectangle ;
+  une pièce est « cube » quand l’écart entre ses arêtes est inférieur à la tolérance déclarée, « pavé » sinon ; de même « sphère » et « ellipsoïde » ; « cylindre » et « cylindre à axe courbe » se séparent
+  par l’écart de l’axe à la droite, frontière à éprouver. La tolérance est une valeur unique, commune à tous les observateurs, déclarée dans le protocole avant l’épreuve d’accord ; elle est nettement plus
+  large que le seuil de discrimination de l’œil, et ne se confond pas avec lui ; aucune valeur n’est proposée ici. Une pièce faite à la main se juge sur sa forme, non sur son image de biais. Un pied qui
+  s’évase un peu vers le bas reste un cylindre si l’évasement est sous la tolérance, devient un cône sinon ; un morceau de sucre est cube ou pavé selon l’écart entre ses arêtes.'
+ancrage:
+  dimension: espace
+  dimension_en: space
+  note_ancrage: 'la forme d’un volume se lit dans sa configuration dans l’espace ; en faire le tour prend du temps, mais ce temps n’est que celui de l’observation'
+  note_ancrage_en: 'the shape of a solid is read in its configuration in space; walking around it takes time, but this is only the time of the observation'
+  empreinte: '4482b9cc'
+porteur: une pièce en volume désignée par l’assertion (une partie d’un objet, ou l’objet entier s’il est d’un seul tenant) ; une seule pièce par assertion
+arité: 1
+condition_NA: 'porteur sans volume perceptible (une forme sur une surface, un trait), dont la forme relève de la forme plane (`ppp:planarShape`) ; la dimension se déclare à chaque assertion ; sur une photo,
+  le porteur est l’objet photographié, pas l’image.'
+espace_valeurs:
+  echelle: nominale
+  voisinages:
+  - - sphere
+    - ellipsoid
+  - - cube
+    - cuboid
+  - - cuboid
+    - prism
+  - - cylinder
+    - curvedAxisCylinder
+  numerique: non
+  regions:
+  - cle: sphere
+    label_fr: sphère (boule)
+    label_en: sphere (ball)
+    repere: un volume rond, aussi large dans tous les sens (une bille, un ballon de football) ; « ellipsoïde » au-delà de la tolérance déclarée
+    exemplaires: []
+  - cle: ellipsoid
+    label_fr: ellipsoïde
+    label_en: ellipsoid
+    repere: un volume rond et lisse, allongé ou aplati, sans pointe ni arête (une olive, un galet ovale bien lisse)
+    exemplaires: []
+  - cle: cylinder
+    label_fr: cylindre
+    label_en: cylinder
+    repere: une section ronde, de même taille d’un bout à l’autre, le long d’un axe droit (une boîte de conserve, un crayon rond non taillé)
+    exemplaires: []
+  - cle: cone
+    label_fr: cône
+    label_en: cone
+    repere: une section ronde qui diminue jusqu’à une pointe, le long d’un axe droit (un cornet de glace, un pain de sucre) ; coupé en haut, c’est un tronc de cône, rangé dans « aucune forme simple de la liste »
+    exemplaires: []
+  - cle: cube
+    label_fr: cube
+    label_en: cube
+    repere: six faces carrées (un dé, un morceau de sucre) ; « pavé » au-delà de la tolérance déclarée
+    exemplaires: []
+  - cle: cuboid
+    label_fr: pavé
+    label_en: rectangular block
+    repere: six faces rectangulaires, pas toutes carrées (une brique, une boîte à chaussures)
+    exemplaires: []
+  - cle: prism
+    label_fr: prisme (autre que cube et pavé)
+    label_en: prism (other than cube and rectangular block)
+    repere: deux bases pareilles et parallèles, à côtés droits, reliées par des faces planes (un coin, un crayon hexagonal non taillé) ; avec quatre faces latérales rectangulaires, c’est un pavé
+    exemplaires: []
+  - cle: pyramid
+    label_fr: pyramide
+    label_en: pyramid
+    repere: une base à côtés droits et des faces triangulaires qui se rejoignent en une pointe (une pyramide de verre, un tétraèdre)
+    exemplaires: []
+  - cle: curvedAxisCylinder
+    label_fr: cylindre à axe courbe
+    label_en: curved-axis cylinder
+    repere: une section ronde, de même taille, le long d’un axe courbe (un tuyau coudé, une anse, une arche) ; l’anneau en est le cas où l’axe se referme (un beignet, une bague)
+    exemplaires: []
+  - cle: noListedShape
+    label_fr: aucune forme simple de la liste
+    label_en: no simple shape on the list
+    repere: un volume qu’aucune autre valeur ne dit (un galet irrégulier, un drapé, une sculpture d’un seul tenant, un octaèdre, un abat-jour en tronc de cône, un tronc de cône (un cône coupé en haut))
+    exemplaires: []
+note_categories: 'Liste fermée de neuf volumes, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie
+  unique. Euclide [[euclide_elements]] définit la sphère, le cône et le cylindre comme solides de révolution, ainsi que le cube, le prisme et la pyramide ; la ressource éduscol du ministère de l’Éducation
+  nationale [[eduscol2018]] liste cube et pavé droit comme deux solides distincts, avec la boule, le prisme droit, la pyramide, le cylindre et le cône de révolution ; un manuel en accès libre, OpenStax
+  [[openstax_calculus3]], donne l’ellipsoïde parmi les surfaces quadriques, la sphère en étant le cas à trois axes égaux ; les cylindres généralisés d’Agin et Binford [[agin_binford1973]] donnent le cylindre
+  à axe courbe, absent des trois autres. Proches volumes de Biederman [[biederman1987]] : sphère et ellipsoïde, section courbe dont la taille croît puis décroît ; cylindre, section courbe constante ; cône,
+  section courbe croissante ; cube, pavé et prisme, section droite constante (le prisme triangulaire est son « coin ») ; pyramide, section droite croissante ; cylindre à axe courbe, axe courbe. Familles
+  infinies regroupées : prismes et pyramides, quel que soit le nombre de côtés de la base ; le tétraèdre est une pyramide à base triangulaire. Les catalogues de polyèdres (octaèdre, dodécaèdre, icosaèdre,
+  solides d’Archimède, polyèdres convexes à faces régulières recensés par Johnson [[johnson1966]]) vont dans « aucune ». Partition : chaque pièce reçoit une seule valeur (un cube n’est pas aussi un pavé,
+  comme un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le cube reste un pavé particulier en géométrie
+  : la fiche le dit, la liste ne le code pas. Un percement ou un creux compte comme une forme de plus dans le nombre de formes (règle de description, non de topologie) et ne change pas la valeur de la pièce
+  percée ; l’anneau est un cylindre à axe courbe refermé, une seule forme. Règles de description (choix de relecture (2026-11-24)) : la pointe sépare le cône du tronc de cône, ce que la courbure ne dit
+  pas. Les reliefs et les marques de surface (gravures, points creusés, inscriptions) ne changent pas la valeur : la forme se juge sur la pièce ; le nombre de formes, lui, compte les creux qui se voient
+  un à un. Une pièce mince d’épaisseur visible (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change
+  pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes
+  de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de
+  la liste » que si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte
+  dépend du découpage.'
+identite: Nom de la forme simple d’une pièce en volume, pas le nombre de pièces (nombre de formes), pas la forme d’une pièce plane ou d’une silhouette (forme plane), pas les niveaux de parties (emboîtement),
+  pas le degré de courbure d’un tronçon (courbure), pas la taille (taille perçue).
+relations:
+- type: confusableWith
+  cible: ppp:elementaryShapeCount
+  note: 'nommer la forme d’une pièce n’est pas compter les pièces : une brique percée d’un trou est un pavé, et le nombre de formes en compte deux (le pavé et le trou)'
+- type: confusableWith
+  cible: ppp:planarShape
+  note: 'une boule photographiée de face se dessine en disque, mais sa forme est une sphère : une pièce plane a une forme plane, un volume une forme de volume, et la dimension se déclare à chaque assertion'
+- type: confusableWith
+  cible: ppp:partNesting
+  note: 'l’emboîtement compte des niveaux de parties ; la forme de volume nomme une pièce, au niveau que choisit l’assertion : un pied de table cylindrique et la table entière sont deux porteurs'
+- type: confusableWith
+  cible: ppp:curvature
+  note: 'un cylindre et un cône ont tous deux une section courbe : la courbure dit un degré, la forme de volume un nom'
+- type: confusableWith
+  cible: ppp:perceivedSize
+  note: un dé et un bloc de béton cubique ont la même forme ; la taille ne change pas la forme
+ontoClean:
+  rigidite: +R
+  identite_propre: +I
+  unite: —
+  dependance: +D
+references_statut: partielles
+references:
+- id: euclide_elements
+  citation: Euclide (vers 300 av. J.-C.). Éléments, livres I, XI et XIII ; édition anglaise annotée de D. E. Joyce (Clark University), d’après la traduction de T. L. Heath.
+  doi_ou_url: https://mathcs.clarku.edu/~djoyce/elements/elements.html
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: 'texte lu sur l’édition de D. E. Joyce : livre XI, définitions 1 et 12 à 28 (pyramide, prisme, sphère, cône et cylindre comme solides de révolution, cube et autres polyèdres réguliers) ;
+    livre XIII, proposition 18 et sa remarque (cinq polyèdres réguliers, pas d’autre) ; édition de Heath non relue page à page'
+  reprend: 'la pyramide (XI.12), le prisme (XI.13), la sphère, le cône et le cylindre comme solides de révolution (XI.14, 18 et 21), le cube (XI.25)'
+  ne_reprend_pas: 'l’octaèdre, l’icosaèdre et le dodécaèdre comme valeurs (rangés dans « aucune ») ; les démonstrations'
+- id: eduscol2018
+  citation: Ministère de l’Éducation nationale (2018). Espace et géométrie au cycle 3 — Les solides. Ressources d’accompagnement des programmes de 2016, éduscol, février 2018.
+  doi_ou_url: https://eduscol.education.fr/document/36632/download
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: 'texte lu (liste des solides : cube, pavé droit, prisme droit, pyramide, boule, cylindre et cône de révolution) ; programme officiel de 2025 : section géométrie non lue'
+  reprend: 'la liste scolaire des solides, où cube et pavé droit sont deux entrées distinctes, et les noms courants (boule, pavé)'
+  ne_reprend_pas: 'les restrictions du cycle 3 (cylindres et cônes de révolution seulement, pyramides régulières) : la fiche prend le cylindre et le cône droits en général'
+- id: openstax_calculus3
+  citation: OpenStax. Calculus Volume 3, section 2.6, « Quadric Surfaces ». Manuel universitaire en accès libre.
+  doi_ou_url: https://openstax.org/books/calculus-volume-3/pages/2-6-quadric-surfaces
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: texte lu ; manuel, non une source historique
+  reprend: 'l’ellipsoïde, et la sphère comme ellipsoïde à trois axes égaux (« A sphere, then, is an ellipsoid with a=b=c ») ; le tore n’est pas une quadrique'
+  ne_reprend_pas: les hyperboloïdes et les paraboloïdes (non bornés, hors liste), les équations
+- id: agin_binford1973
+  citation: Agin, G. J. & Binford, T. O. (1973). Computer description of curved objects. Proceedings of the 3rd International Joint Conference on Artificial Intelligence, 629–640.
+  doi_ou_url: https://ijcai.org/proceedings/1973/0078.pdf
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-11-22'
+  verifie_sur: texte lu (PDF du colloque)
+  reprend: 'le cylindre généralisé, un axe et une section définie le long de cet axe (« a space curve, or axis, and a cross section function defined on this axis ») : d’où le cylindre à axe courbe'
+  ne_reprend_pas: la méthode de description par ordinateur ; ce n’est pas une liste fermée de formes
+- id: biederman1987
+  citation: 'Biederman, I. (1987). Recognition-by-components: A theory of human image understanding. Psychological Review, 94(2), 115–147.'
+  doi_ou_url: https://doi.org/10.1037/0033-295X.94.2.115
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: 'métadonnées Crossref et résumé (OpenAlex) ; texte lu le 2026-11-22 sur une copie non officielle, sans figures ; version de l’éditeur non lue'
+  reprend: 'les quatre attributs qui engendrent ses volumes simples (bord de la section droit ou courbe, symétrie de la section, taille de la section le long de l’axe, axe droit ou courbe), pour situer chaque
+    valeur'
+  ne_reprend_pas: 'la théorie de la reconnaissance ; les 36 cases comme liste de valeurs (plusieurs n’ont pas de nom courant) ; la symétrie de la section comme critère entre sphère et ellipsoïde (figures
+    non vues)'
+- id: regan_hamstra1992
+  citation: 'Regan, D. & Hamstra, S. J. (1992). Shape discrimination and the judgement of perfect symmetry: Dissociation of shape from size. Vision Research, 32(10), 1845–1864.'
+  doi_ou_url: https://doi.org/10.1016/0042-6989(92)90046-L
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: métadonnées Crossref et résumé lu (PubMed, PMID 1287983) ; texte non lu
+  reprend: 'un ordre de grandeur de la finesse de l’œil près du carré et du cercle parfaits, sur des figures planes isolées ; pour les volumes, par analogie seulement'
+  ne_reprend_pas: les seuils comme tolérance de la fiche ; le mécanisme neural proposé
+- id: johnson1966
+  citation: Johnson, N. W. (1966). Convex polyhedra with regular faces. Canadian Journal of Mathematics, 18, 169–200.
+  doi_ou_url: https://doi.org/10.4153/CJM-1966-021-8
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-22'
+  verifie_sur: 'métadonnées Crossref (volume et pages) ; extrait d’ouverture lu (Crossref, page de Cambridge) : cinq solides de Platon, treize d’Archimède ; corps de l’article non lu'
+  reprend: 'l’existence de catalogues fermés de polyèdres à faces régulières, qui ne sont pas des formes d’objets courants : ils vont dans « aucune »'
+  ne_reprend_pas: le recensement lui-même (corps non lu)
+etat_de_l_art: 'Il n’existe pas une typologie unique des volumes simples, mais plusieurs typologies établies, de natures différentes ; la liste de cette fiche en est une sélection, plus la valeur « aucune
+  forme simple de la liste ». Euclide [[euclide_elements]] définit la pyramide, le prisme, le cube et les solides de révolution (sphère, cône, cylindre), et montre qu’il n’y a que cinq polyèdres réguliers
+  (texte lu). La ressource éduscol [[eduscol2018]] donne la liste scolaire des solides, où cube et pavé droit sont distincts (texte lu). Le manuel OpenStax [[openstax_calculus3]] range la sphère parmi
+  les ellipsoïdes, dans les surfaces quadriques (texte lu). Agin et Binford [[agin_binford1973]] décrivent les objets par des cylindres généralisés, un axe et une section (texte lu). Biederman [[biederman1987]]
+  engendre ses volumes simples par quatre attributs (texte lu sur une copie non officielle). Johnson [[johnson1966]] recense des polyèdres à faces régulières, catalogue qui ne sert pas à décrire des objets
+  courants (extrait lu). Il n’existe pas d’échelle de mesure de la forme d’un volume ; la mesure est l’accord entre observateurs, et les seuils de Regan et Hamstra [[regan_hamstra1992]], mesurés sur des
+  figures planes, ne donnent qu’un ordre de grandeur de la tolérance (résumé lu). Détail : docs/bibliographie-par-type.md#groupe-forme.'
+etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
+axiomes:
+- conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
+  validation: Toute assertion de type ppp:solidShape a exactement un ppp:about.
+- conceptuel: Une région de cet espace n’est pas un sous-type du type.
+  validation: Aucune ppp:Region n’est sujet ou objet de ppp:specializes.
+nanay: Oui — passer de « je vois un objet » à « je dis à quel volume simple ressemble cette pièce, sans sa taille ni sa matière » change la description.
+transfert: objet conçu oui (meuble, vase) | tableau non (pas de volume ; les volumes figurés sont à instruire) | cuisine oui (ustensile, plat) | high-tech oui (boîtier) | architecture oui (volumes du bâtiment)
+enonces_testables:
+- id: E1
+  nature: existence
+  enonce: 'sur 6 à 10 pièces publiques, accord exact entre observateurs sur la valeur (liste sans ordre), ou à une valeur voisine déclarée près si l’épreuve le fixe avant, au-dessus du seuil fixé avant
+    l’épreuve, à conditions critiques égales et à tolérance déclarée égale'
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E2
+  nature: structure
+  enonce: 'on peut changer la forme sans changer la taille ni la courbure : un cylindre et un cône de même hauteur ont tous deux une section courbe ; un dé et un bloc cubique gardent la même forme'
+  statut_epistemique: non éprouvé
+  epreuve: null
+- id: E4
+  nature: existence
+  enonce: l’accord ne baisse pas significativement entre observateurs en désaccord de goût sur les objets
+  statut_epistemique: non éprouvé
+  epreuve: null
+cq_couvertes: CQ1, CQ2
+statut: candidat
+statut_note: 'en préparation (2026-11-24) : fiche rédigée, sans exemplaire, avec 15 épisodes proposés « à réaliser » (11 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
+statut_epistemique: non éprouvé
+introduit_en: '2.8'
+modifie_en: []
+remplace_par: []
+source_de_la_fiche: 'docs/formes-simples-proposition.md (liste du § 5, refondue sur des typologies établies, validée le 2026-11-22) et ses notices (docs/formes-simples-typologies-sources.md, docs/formes-simples-sources.md)
+  ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)), sur délégation de l’éditeur du projet du 2026-10-16 : deux types à liste plutôt qu’un, strate formelle, partition avec tolérance
+  déclarée dans le protocole, liste telle quelle, pas de degré d’écart, percement ou creux compté comme une forme (règle de description) ; fiche rédigée le 2026-11-23 par l’équipe, champs à valider par
+  la relecture explicative'
+episodes_a_realiser:
+- id: ppp-a:ep-solidShape-01
+  realisation: a_realiser
+  region_attendue: sphere
+  rang_exemplaire: principal
+  objet: 'sphère de pierre précolombienne du Diquís, musée du site archéologique Finca 6, Costa Rica (titre du fichier) : une boule de pierre claire, à grain, dans une fosse, vue d’en haut ; notice du musée
+    non lue ; photographie de Diego Padilla Durán y Mariordo (Mario Roberto Durán Ortiz), sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Esfera_de_Piedra_Museo_Sitio_Finca_6_CR_12_2020.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'pre-Columbian Diquís stone sphere, Finca 6 archaeological site museum, Costa Rica (file title): a light, grainy stone ball in a pit, seen from above; museum record not read; photograph by Diego
+    Padilla Durán y Mariordo (Mario Roberto Durán Ortiz), on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Esfera_de_Piedra_Museo_Sitio_Finca_6_CR_12_2020.jpg), CC BY-SA 4.0 licence; licence
+    read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la boule de pierre, sans la fosse. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni
+    ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre
+    à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the stone ball, without the pit. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or
+    what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a
+    curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; boule vue d’en haut et un peu de côté, à quelques mètres ; une seule vue ; dimension
+      déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ball seen from above and slightly from the side, from a few metres; a single view; declared dimension:
+      in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; vue d’en haut seulement : la sphère et
+    l’ellipsoïde ne se séparent pas sûrement'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; seen from above only: the sphere and the
+    ellipsoid cannot be told apart reliably'
+  note: 'mention de la licence : « Esfera de Piedra Museo Sitio Finca 6 CR 12 2020 », Diego Padilla Durán y Mariordo (Mario Roberto Durán Ortiz), Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Esfera de Piedra Museo Sitio Finca 6 CR 12 2020”, Diego Padilla Durán y Mariordo (Mario Roberto Durán Ortiz), Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une sphère de pierre du Diquís, Finca 6 : une sphère (prédiction, à éprouver).'
+  texte_en: 'A Diquís stone sphere, Finca 6: a sphere (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-02
+  realisation: a_realiser
+  region_attendue: ellipsoid
+  rang_exemplaire: principal
+  objet: œuf d’autruche, n° MHNT.ZOO.2010.11.1.1 (titre du fichier), collection de Jacques Perrin de Brichambaut (description de la page Commons) ; vue de studio sur fond noir, avec une échelle de 1 cm
+    ; un volume lisse et allongé, à peine plus large vers le bas que vers le haut ; notice du musée non lue ; photographie de Roger Culos, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struthio_camelus_MHNT.ZOO.2010.11.1.1.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
+  objet_en: ostrich egg, no. MHNT.ZOO.2010.11.1.1 (file title), collection of Jacques Perrin de Brichambaut (description on the Commons page); studio view on a black ground, with a 1 cm scale; a smooth,
+    elongated volume, barely wider at the bottom than at the top; museum record not read; photograph by Roger Culos, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struthio_camelus_MHNT.ZOO.2010.11.1.1.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement l’œuf entier. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou
+    gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou
+    aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole egg. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or
+    engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder,
+    or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: directional
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; photo de studio, de près, fond noir, éclairage dirigé ; une seule vue ; dimension
+      déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; studio photograph, close up, black ground, directional lighting; a single view; declared dimension:
+      in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; l’œuf est à peine plus large d’un bout
+    : un ovoïde n’est pas exactement un ellipsoïde ; « ellipsoïde » si l’écart est sous la tolérance'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the egg is barely wider at one end: an
+    ovoid is not exactly an ellipsoid; “ellipsoid” if the difference is under the tolerance'
+  note: 'mention de la licence : « Struthio camelus MHNT.ZOO.2010.11.1.1 », Roger Culos, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Struthio camelus MHNT.ZOO.2010.11.1.1”, Roger Culos, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Un œuf d’autruche (MHNT.ZOO.2010.11.1.1) : un ellipsoïde (prédiction incertaine, à éprouver).'
+  texte_en: 'An ostrich egg (MHNT.ZOO.2010.11.1.1): an ellipsoid (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-03
+  realisation: a_realiser
+  region_attendue: cylinder
+  rang_exemplaire: principal
+  objet: sceau-cylindre en pierre sombre, musée du Louvre, AM 1669 (titre et catégorie de la page Commons), monté debout sur une tige, à côté de son empreinte moderne en argile ; la surface est gravée d’animaux
+    et de personnages ; la page ne donne ni date ni matière ; notice du musée non lue ; photographie de Jastrow, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cylinder_seal_Louvre_AM1669.jpg),
+    domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
+  objet_en: cylinder seal in dark stone, Louvre Museum, AM 1669 (title and category of the Commons page), mounted upright on a rod, next to its modern clay impression; the surface is engraved with animals
+    and figures; the page gives neither date nor material; museum record not read; photograph by Jastrow, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cylinder_seal_Louvre_AM1669.jpg),
+    public domain according to the API; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement le sceau de pierre sombre, à gauche, sans la tige ni l’empreinte en argile. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de
+    la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire,
+    par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the dark stone seal, on the left, without the rod or the clay impression. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the
+    photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section,
+    for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, sceau vu de côté et de près ; une seule vue ; gravures : relief de surface,
+      sans effet sur la valeur ; dimension déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, seal seen from the side and close up; a single view; engravings: surface relief, with
+      no effect on the value; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; les bords francs et la section ronde se
+    voient, mais un bout seulement'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the sharp edges and the round cross-section
+    are visible, but only one end'
+  note: 'mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Jastrow, Wikimedia Commons'
+  note_en: 'licence credit: none (public domain according to the API); courtesy credit: Jastrow, Wikimedia Commons'
+  texte_fr: 'Un sceau-cylindre du Louvre (AM 1669) : un cylindre (prédiction, à éprouver).'
+  texte_en: 'A cylinder seal at the Louvre (AM 1669): a cylinder (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-04
+  realisation: a_realiser
+  region_attendue: cone
+  rang_exemplaire: principal
+  objet: 'pain de sucre d’une raffinerie de Rositz, vers 1890, Musée du sucre de Berlin (description de la page Commons), en vitrine : un haut volume rond qui s’amincit vers le haut, emballé de papier vert
+    déchiré, avec une étiquette imprimée ; le bout du haut, à nu, est arrondi ; notice du musée non lue ; photographie de FA2010, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Zuckerhut_Raffinerie_Rositz_c1890_Zucker-Museum.jpg),
+    domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'sugarloaf from a refinery in Rositz, about 1890, Sugar Museum in Berlin (description on the Commons page), in a display case: a tall round volume that narrows towards the top, wrapped in torn
+    green paper, with a printed label; the bare top end is rounded; museum record not read; photograph by FA2010, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Zuckerhut_Raffinerie_Rositz_c1890_Zucker-Museum.jpg),
+    public domain according to the API; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement le pain de sucre entier, papier compris, sans le socle de la vitrine. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo,
+    ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par
+    exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole sugarloaf, paper included, without the plinth of the display case. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of
+    the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular
+    cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, objet vu de côté, un peu d’en haut ; reflets de la vitre ; une seule
+      vue ; dimension déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, object seen from the side, slightly from above; reflections on the glass; a single view;
+      declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le bout du haut est arrondi, pas pointu,
+    et le papier déchiré fait une marche ; « cône » si cet écart est sous la tolérance'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the top end is rounded, not pointed, and
+    the torn paper makes a step; “cone” if this difference is under the tolerance'
+  note: 'mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : FA2010, Wikimedia Commons'
+  note_en: 'licence credit: none (public domain according to the API); courtesy credit: FA2010, Wikimedia Commons'
+  texte_fr: 'Un pain de sucre vers 1890, Musée du sucre de Berlin : un cône (prédiction, à éprouver).'
+  texte_en: 'A sugarloaf, about 1890, Sugar Museum in Berlin: a cone (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-05
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: variante
+  objet: 'cône de signalisation jaune posé au bord d’une chaussée, au Royaume-Uni (description de la page Commons) : un corps rond qui s’amincit vers le haut, coupé en haut (pas de pointe), posé sur un
+    socle noir à plusieurs pans ; un autocollant rond « No waiting » ; photographie de grassrootsgroundswell, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Traffic_cone_(11371145396).jpg),
+    licence CC BY 2.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'yellow traffic cone standing at the edge of a road, in the United Kingdom (description on the Commons page): a round body narrowing towards the top, cut off at the top (no point), standing
+    on a black base with several facets; a round “No waiting” sticker; photograph by grassrootsgroundswell, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Traffic_cone_(11371145396).jpg),
+    CC BY 2.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement le corps jaune seul, sans le socle noir. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur,
+    ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre
+    à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the yellow body alone, without the black base. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size,
+    its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance),
+    a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; objet vu de côté, de près ; une seule vue ; dimension déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; object seen from the side, close up; a single view; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le corps est coupé en haut : un tronc de
+    cône, rangé dans « aucune forme simple de la liste » ; l’usage dit « cône », et l’on peut répondre « cône »'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the body is cut off at the top: a truncated
+    cone, placed under “no simple shape on the list”; everyday usage says “cone”, and one may answer “cone”'
+  note: 'la proposition d’exemples du 2026-11-24 le rangeait comme variante du cône ; c’est un épisode de « aucune », le cône demandant une pointe (choix de relecture (2026-11-24)) ; mention de la licence : « Traffic cone (11371145396)
+    », grassrootsgroundswell, Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)'
+  note_en: 'the proposal of examples of 2026-11-24 listed it as a variant of the cone; it is an episode of “none”, since the cone requires a point (review choice (2026-11-24)); licence credit: “Traffic cone (11371145396)”, grassrootsgroundswell,
+    Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)'
+  texte_fr: 'Un cône de signalisation coupé en haut : aucune forme simple de la liste, un tronc de cône (prédiction incertaine, à éprouver).'
+  texte_en: 'A traffic cone cut off at the top: no simple shape on the list, a truncated cone (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-06
+  realisation: a_realiser
+  region_attendue: cube
+  rang_exemplaire: principal
+  objet: 'dé à jouer en alliage cuivreux, découverte enregistrée sous le numéro 102599 (titre du fichier) ; la description de la page Commons dit : points creusés sur chaque face, faces opposées faisant
+    7, datation difficile (romain à médiéval), 4,72 g, 9,8 mm de long, 8,3 mm de large, 8,8 mm d’épaisseur ; vue de trois quarts, d’un peu au-dessus, arêtes émoussées ; fiche de découverte non lue au-delà
+    de la page ; image : West Yorkshire Archaeology Service, Anna Marshall, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Copper_alloy_die_(FindID_102599).jpg), licence CC BY-SA 4.0 ; licence
+    relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'copper-alloy die, a find recorded under number 102599 (file title); the description on the Commons page says: pips sunk into each face, opposite faces adding up to 7, hard to date (Roman to
+    medieval), 4.72 g, 9.8 mm long, 8.3 mm wide, 8.8 mm thick; seen three-quarters on, slightly from above, worn edges; find record not read beyond the page; image: West Yorkshire Archaeology Service, Anna
+    Marshall, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Copper_alloy_die_(FindID_102599).jpg), CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of
+    the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer (image petite, 516 px de large)
+  preparation_en: display the cited image full screen; no cropping (small image, 516 px wide)
+  consigne: Regardez seulement le dé entier. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou
+    gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou
+    aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole die. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or
+    engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder,
+    or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; dé d’environ 1 cm vu de près, de trois quarts ; une seule vue ; points creusés
+      : relief de surface, sans effet sur la valeur ; dimension déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; die of about 1 cm seen close up, three-quarters on; a single view; sunk pips: surface relief, with
+      no effect on the value; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la page donne 9,8 × 8,3 × 8,8 mm, soit
+    environ 18 % d’écart entre la plus longue et la plus courte arête : « cube » ou « pavé » selon la tolérance, qui n’a pas encore de valeur'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the page gives 9.8 × 8.3 × 8.8 mm, about
+    18 % difference between the longest and the shortest edge: “cube” or “rectangular block” depending on the tolerance, which has no value yet'
+  note: 'mention de la licence : « Copper alloy die (FindID 102599) », West Yorkshire Archaeology Service, Anna Marshall, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Copper alloy die (FindID 102599)”, West Yorkshire Archaeology Service, Anna Marshall, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Un dé ancien en alliage cuivreux : un cube (prédiction incertaine, à éprouver).'
+  texte_en: 'An old copper-alloy die: a cube (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-07
+  realisation: a_realiser
+  region_attendue: cuboid
+  rang_exemplaire: principal
+  objet: 'brique d’argile au nom de Nabuchodonosor II, 604-562 av. J.-C., de Babylone, Pergamonmuseum, Berlin (description de la page Commons) : un bloc à six faces rectangulaires, nettement plus long que
+    large, vu d’au-dessus et de trois quarts ; arêtes usées, fissures ; inscription cunéiforme estampée dans un cadre en creux ; numéro peint sur la tranche ; notice du musée non lue ; photographie d’Osama
+    Shukir Muhammed Amin FRCP(Glasg), sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clay_brick_inscribed_with_the_name_of_Nebuchadnezzar_II,_604-562_BCE,_from_Babylon,_Iraq._Pergamon_Museum.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'clay brick inscribed with the name of Nebuchadnezzar II, 604-562 BCE, from Babylon, Pergamonmuseum, Berlin (description on the Commons page): a block with six rectangular faces, clearly longer
+    than it is wide, seen from above and three-quarters on; worn edges, cracks; cuneiform inscription stamped in a sunken frame; number painted on the edge; museum record not read; photograph by Osama Shukir
+    Muhammed Amin FRCP(Glasg), on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clay_brick_inscribed_with_the_name_of_Nebuchadnezzar_II,_604-562_BCE,_from_Babylon,_Iraq._Pergamon_Museum.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la brique entière. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint
+    ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe,
+    ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole brick. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted
+    or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder,
+    or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, brique vue d’au-dessus et de trois quarts ; une seule vue ; inscription
+      en creux : relief de surface, sans effet sur la valeur ; dimension déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, brick seen from above and three-quarters on; a single view; sunken inscription: surface
+      relief, with no effect on the value; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; trois faces se voient, la face de dessous
+    non'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; three faces are visible, the underside
+    is not'
+  note: 'mention de la licence : « Clay brick inscribed with the name of Nebuchadnezzar II, 604-562 BCE, from Babylon, Iraq. Pergamon Museum », Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons,
+    CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Clay brick inscribed with the name of Nebuchadnezzar II, 604-562 BCE, from Babylon, Iraq. Pergamon Museum”, Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA
+    4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une brique de Nabuchodonosor II, Pergamonmuseum : un pavé (prédiction, à éprouver).'
+  texte_en: 'A brick of Nebuchadnezzar II, Pergamonmuseum: a rectangular block (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-08
+  realisation: a_realiser
+  region_attendue: prism
+  rang_exemplaire: principal
+  objet: 'prisme de verre à section triangulaire, posé debout sur une de ses bases triangulaires, sur une paillasse sombre (description de la page Commons) ; vu de trois quarts : une base triangulaire en
+    haut, deux faces latérales visibles ; photo très retouchée (couleurs poussées, reflets) ; photographie de Jeremyida002, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Triangular_Glass_Prism.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'glass prism with a triangular cross-section, standing on one of its triangular bases, on a dark bench (description on the Commons page); seen three-quarters on: a triangular base at the top,
+    two side faces visible; heavily retouched photograph (boosted colours, reflections); photograph by Jeremyida002, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Triangular_Glass_Prism.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; les objets flous du fond sont hors porteur
+  preparation_en: display the cited image full screen; no cropping; the blurred objects in the background are outside the bearer
+  consigne: Regardez seulement le prisme de verre, au centre. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce
+    qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre
+    à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the glass prism, in the centre. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or
+    what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a
+    curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; objet vu de près, de trois quarts ; une seule vue ; photo très retouchée ; dimension
+      déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; object seen close up, three-quarters on; a single view; heavily retouched photograph; declared dimension:
+      in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; on voit une base triangulaire, pas les
+    deux : la face triangulaire peut se lire comme une pyramide'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; one triangular base is visible, not both:
+    the triangular face may be read as a pyramid'
+  note: 'mention de la licence : « Triangular Glass Prism », Jeremyida002, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Triangular Glass Prism”, Jeremyida002, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Un prisme de verre à section triangulaire : un prisme (prédiction, à éprouver).'
+  texte_en: 'A glass prism with a triangular cross-section: a prism (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-09
+  realisation: a_realiser
+  region_attendue: pyramid
+  rang_exemplaire: principal
+  objet: 'pyramide de Cestius, Rome (titre du fichier) : un monument à faces triangulaires de marbre clair qui se rejoignent en une pointe, vu d’une arête, de face ; à gauche, un mur de briques accolé ;
+    au pied, des palissades de chantier, hors porteur ; photographie de Livioandronico2013, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg), licence CC BY-SA 4.0 ; licence
+    relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'pyramid of Cestius, Rome (file title): a monument with light marble triangular faces meeting at a point, seen from one edge, from the front; on the left, an adjoining brick wall; at the foot,
+    building-site hoardings, outside the bearer; photograph by Livioandronico2013, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg), CC BY-SA 4.0 licence; licence read
+    through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la pyramide, sans le mur accolé ni les palissades. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille,
+    ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une
+    pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the pyramid, without the adjoining wall or the hoardings. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor
+    its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for
+    instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: directional
+    distance: far
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; monument vu de loin, d’une arête ; soleil, ciel bleu ; une seule vue ; dimension
+      déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; monument seen from afar, from one edge; sunlight, blue sky; a single view; declared dimension: in
+      volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la pointe et deux faces se voient, la base
+    pas en entier'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the point and two faces are visible, the
+    base not entirely'
+  note: 'mention de la licence : « Piramide Cestia », Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Piramide Cestia”, Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'La pyramide de Cestius, à Rome : une pyramide (prédiction, à éprouver).'
+  texte_en: 'The pyramid of Cestius, Rome: a pyramid (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-10
+  realisation: a_realiser
+  region_attendue: curvedAxisCylinder
+  rang_exemplaire: principal
+  objet: 'bouée couronne couverte de givre, attachée à un pieu, lac Siskiyou, Californie (description de la page Commons) : un anneau blanc à section ronde, posé à plat sur l’eau, avec quatre sangles et
+    une corde ; vu de biais, d’un peu au-dessus ; photographie de Radomianin, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg), licence CC BY-SA
+    4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'frost-covered ring buoy, tied to a post, Lake Siskiyou, California (description on the Commons page): a white ring with a round cross-section, lying flat on the water, with four straps and
+    a rope; seen at an angle, slightly from above; photograph by Radomianin, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg), CC BY-SA 4.0 licence;
+    licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la bouée, sans les sangles, la corde ni le pieu. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni
+    sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide,
+    un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the buoy, without the straps, the rope or the post. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its
+    size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance),
+    a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: oblique
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; bouée à plat sur l’eau, vue de biais, d’un peu au-dessus ; une seule vue ; dimension
+      déclarée : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; buoy lying flat on the water, seen at an angle, slightly from above; a single view; declared dimension:
+      in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la section ronde se voit sur le bord tourné
+    vers l’objectif'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the round cross-section is visible on
+    the edge facing the camera'
+  note: 'mention de la licence : « Frost-covered lifebuoy, Lake Siskiyou », Radomianin, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'licence credit: “Frost-covered lifebuoy, Lake Siskiyou”, Radomianin, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une bouée couronne sur le lac Siskiyou : un cylindre à axe courbe refermé, un anneau (prédiction, à éprouver).'
+  texte_en: 'A ring buoy on Lake Siskiyou: a curved-axis cylinder closed on itself, a ring (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-11
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: principal
+  objet: 'Vénus de Willendorf, Naturhistorisches Museum de Vienne (description de la page Commons) : figurine de pierre d’un seul tenant, vue de face sur fond sombre ; tête couverte de rangs en relief,
+    corps aux volumes arrondis ; notice du musée non lue ; photographie de Jakub Hałun, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf,_20210730_1214_1255.jpg), licence
+    CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
+  objet_en: 'Venus of Willendorf, Natural History Museum, Vienna (description on the Commons page): a stone figurine all of a piece, seen from the front on a dark ground; head covered with rows in relief,
+    body with rounded volumes; museum record not read; photograph by Jakub Hałun, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf,_20210730_1214_1255.jpg), CC BY-SA 4.0
+    licence; licence read through the Commons API on 2026-11-24 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer
+  preparation_en: display the cited image full screen; no cropping
+  consigne: Regardez seulement la figurine entière, comme une seule pièce. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur,
+    ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre
+    à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole figurine, as a single piece. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour
+    or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid,
+    a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; figurine vue de face, de près, fond sombre ; une seule vue ; dimension déclarée
+      : en volume'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; figurine seen from the front, close up, dark ground; a single view; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le dos ne se voit pas'
+  motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the back is not visible'
+  note: 'la valeur se dit du porteur déclaré, ici l’objet entier ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré ; pour le nombre
+    de formes, on compte les pièces terminales du découpage : la Vénus reste « aucune » comme objet entier, et son compte dépend du découpage ; mention de la licence : « Venus of Willendorf, 20210730 1214
+    1255 », Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'the value is said of the declared bearer, here the whole object; “none” for the whole object and shapes from the list for its parts do not contradict each other, the level being declared; for
+    the number of shapes, one counts the terminal pieces of the division: the Venus remains “none” as a whole object, and its count depends on the division; licence credit: “Venus of Willendorf, 20210730
+    1214 1255”, Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'La Vénus de Willendorf, Vienne : aucune forme simple de la liste (prédiction incertaine, à éprouver).'
+  texte_en: 'The Venus of Willendorf, Vienna: no simple shape on the list (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-12
+  realisation: a_realiser
+  region_attendue: sphere
+  rang_exemplaire: second
+  objet: une bille de verre ordinaire, d’environ 16 mm, lisse, sans éclat
+  objet_en: an ordinary glass marble, about 16 mm, smooth, unchipped
+  preparation: choisir une bille sans éclat ni bulle en surface ; la laisser dans la pièce au moins une heure
+  preparation_en: choose a marble with no chip or surface bubble; leave it in the room for at least one hour
+  consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. On juge la forme en volume. Jugez la forme de la pièce elle-même, ni sa taille, ni
+    sa matière, ni ce qui est gravé ou creusé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide,
+    un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. The shape is judged in volume. Judge the shape of the piece itself, not
+    its size, its material or what is engraved or sunk into it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for
+    instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: inHand
+    geste: varied
+    temperature_objet: ambient
+    distance: contact
+    duree: exam
+    yeux: fermés
+    yeux_en: closed
+    note: 'objet posé dans les mains par une autre personne ; exploration libre des deux mains, sans casser ni tordre ; objet dans la pièce depuis au moins une heure ; 30 s au plus ; épreuve séparée de
+      la vue ; dimension déclarée : en volume'
+    note_en: 'object placed in the hands by another person; free exploration with both hands, without breaking or bending; object in the room for at least one hour; 30 s at most; test separate from sight;
+      declared dimension: in volume'
+  doute: non
+  note: objet courant décrit, sans photographie publique ; une bille ordinaire est ronde à l’œil comme sous les doigts
+  note_en: an everyday object, described, with no public photograph; an ordinary marble is round to the eye as under the fingers
+  texte_fr: 'Une bille de verre, explorée yeux fermés : une sphère (prédiction, à éprouver).'
+  texte_en: 'A glass marble, explored with eyes closed: a sphere (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-13
+  realisation: a_realiser
+  region_attendue: cube
+  rang_exemplaire: second
+  objet: un dé à jouer ordinaire à six faces, d’environ 16 mm, en plastique, à coins un peu arrondis et points creusés
+  objet_en: an ordinary six-sided playing die, about 16 mm, plastic, with slightly rounded corners and sunk pips
+  preparation: choisir un dé neuf, sans bavure ; le laisser dans la pièce au moins une heure
+  preparation_en: choose a new die, without burrs; leave it in the room for at least one hour
+  consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. On juge la forme en volume. Jugez la forme de la pièce elle-même, ni sa taille, ni
+    sa matière, ni ce qui est gravé ou creusé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide,
+    un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. The shape is judged in volume. Judge the shape of the piece itself, not
+    its size, its material or what is engraved or sunk into it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for
+    instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: inHand
+    geste: varied
+    temperature_objet: ambient
+    distance: contact
+    duree: exam
+    yeux: fermés
+    yeux_en: closed
+    note: 'objet posé dans les mains par une autre personne ; exploration libre des deux mains, sans casser ni tordre ; objet dans la pièce depuis au moins une heure ; 30 s au plus ; épreuve séparée de
+      la vue ; dimension déclarée : en volume'
+    note_en: 'object placed in the hands by another person; free exploration with both hands, without breaking or bending; object in the room for at least one hour; 30 s at most; test separate from sight;
+      declared dimension: in volume'
+  doute: non
+  note: 'objet courant décrit, sans photographie publique ; points creusés et coins arrondis : relief de surface et tolérance déclarée, sans effet sur la valeur'
+  note_en: 'an everyday object, described, with no public photograph; sunk pips and rounded corners: surface relief and declared tolerance, with no effect on the value'
+  texte_fr: 'Un dé à jouer, exploré yeux fermés : un cube (prédiction, à éprouver).'
+  texte_en: 'A playing die, explored with eyes closed: a cube (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-14
+  realisation: a_realiser
+  region_attendue: cylinder
+  rang_exemplaire: second
+  objet: un crayon de bois à section ronde, non taillé, d’environ 17 cm, sans gomme ni embout
+  objet_en: a round wooden pencil, unsharpened, about 17 cm, with no eraser or ferrule
+  preparation: choisir un crayon rond (pas hexagonal), jamais taillé ; le laisser dans la pièce au moins une heure
+  preparation_en: choose a round pencil (not hexagonal), never sharpened; leave it in the room for at least one hour
+  consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. On juge la forme en volume. Jugez la forme de la pièce elle-même, ni sa taille, ni
+    sa matière, ni ce qui est gravé ou creusé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide,
+    un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. The shape is judged in volume. Judge the shape of the piece itself, not
+    its size, its material or what is engraved or sunk into it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for
+    instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: inHand
+    geste: varied
+    temperature_objet: ambient
+    distance: contact
+    duree: exam
+    yeux: fermés
+    yeux_en: closed
+    note: 'objet posé dans les mains par une autre personne ; exploration libre des deux mains, sans casser ni tordre ; objet dans la pièce depuis au moins une heure ; 30 s au plus ; épreuve séparée de
+      la vue ; dimension déclarée : en volume'
+    note_en: 'object placed in the hands by another person; free exploration with both hands, without breaking or bending; object in the room for at least one hour; 30 s at most; test separate from sight;
+      declared dimension: in volume'
+  doute: non
+  note: objet courant décrit, sans photographie publique ; un crayon hexagonal serait un prisme
+  note_en: an everyday object, described, with no public photograph; a hexagonal pencil would be a prism
+  texte_fr: 'Un crayon rond non taillé, exploré yeux fermés : un cylindre (prédiction, à éprouver).'
+  texte_en: 'A round unsharpened pencil, explored with eyes closed: a cylinder (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-15
+  realisation: a_realiser
+  region_attendue: cone
+  rang_exemplaire: second
+  objet: un cornet de glace vide, en gaufrette, entier, à bout pointu
+  objet_en: an empty wafer ice-cream cone, whole, with a pointed end
+  preparation: choisir un cornet entier, pointe intacte ; le tenir au sec ; le poser dans les mains, pointe en bas
+  preparation_en: choose a whole cone, with an intact point; keep it dry; place it in the hands, point down
+  consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. On juge la forme en volume. Jugez la forme de la pièce elle-même, ni sa taille, ni
+    sa matière, ni ce qui est gravé ou creusé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide,
+    un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. The shape is judged in volume. Judge the shape of the piece itself, not
+    its size, its material or what is engraved or sunk into it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for
+    instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: inHand
+    geste: varied
+    temperature_objet: ambient
+    distance: contact
+    duree: exam
+    yeux: fermés
+    yeux_en: closed
+    note: 'objet posé dans les mains par une autre personne ; exploration libre des deux mains, sans casser ni tordre ; objet dans la pièce depuis au moins une heure ; 30 s au plus ; épreuve séparée de
+      la vue ; dimension déclarée : en volume'
+    note_en: 'object placed in the hands by another person; free exploration with both hands, without breaking or bending; object in the room for at least one hour; 30 s at most; test separate from sight;
+      declared dimension: in volume'
+  doute: non
+  note: 'objet courant décrit, sans photographie publique ; le relief de la gaufrette est un relief de surface ; le cornet est creux, ouvert en haut : on juge le volume de la pièce, non son creux'
+  note_en: 'an everyday object, described, with no public photograph; the wafer pattern is surface relief; the cone is hollow and open at the top: one judges the volume of the piece, not its hollow'
+  texte_fr: 'Un cornet de glace vide, exploré yeux fermés : un cône (prédiction, à éprouver).'
+  texte_en: 'An empty ice-cream cone, explored with eyes closed: a cone (prediction, to be tested).'
+manques:
+- 'exemplaires (aucun) ; 15 épisodes proposés « à réaliser » le 2026-11-24 (episodes_a_realiser) : 11 à la vue, sur des photos de Wikimedia Commons, licences relevées par l’API, tous douteux faute d’une
+  seconde vue ; 4 au toucher, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue
+  ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, aucune paire sans doute tant que chaque photo n’offre qu’une vue'
+- 'toucher : aucun objet public n’est disponible au toucher ; les épisodes au toucher portent sur des objets courants décrits, sans photographie publique (choix de relecture (2026-11-24)) ; le toucher s’éprouve
+  à part, et ses réponses ne s’ajoutent pas à celles de la vue'
+- 'vues : pour chaque valeur, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver'
+- le dé ancien (environ 18 % d’écart entre arêtes) reste douteux, cube ou pavé, tant que la tolérance n’a pas de valeur
+- 'ovoïde (un œuf, à peine plus large d’un bout) : ellipsoïde ou « aucune », non tranché ; la règle de l’ovoïde plan (« aucune ») n’est pas étendue au volume'
+- 'tolérance numérique (cube et pavé, sphère et ellipsoïde ; flexion de l’axe entre cylindre et cylindre à axe courbe) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée'
+- 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (un galet irrégulier, un drapé, un nuage), les surfaces gauches générales (surfaces sculptées), le tore comme valeur à
+  part (l’anneau est rangé dans le cylindre à axe courbe), les polyèdres savants (octaèdre, dodécaèdre, icosaèdre, solides d’Archimède, de Catalan, de Johnson), le tronc de cône et le tronc de pyramide,
+  les solides à bords droits dont la section croît puis décroît : tout cela va dans « aucune forme simple de la liste » ; les volumes figurés dans un tableau sont à instruire'
+- 'à éprouver : prisme contre pavé, cylindre droit contre cylindre à axe courbe, anneau (une forme) contre disque épais percé (deux formes), selon l’épaisseur ; l’anneau à section ronde est net (la bouée),
+  aucun objet à section carrée ou plate n’a été trouvé ; l’allongement (proportions) et le contact entre parties restent à instruire, hors des fiches'
+- 'à éprouver, cas relevés sur des photos le 2026-11-23 (une seule personne) : le pied un peu évasé (cylindre ou cône) ; la pièce mince d’épaisseur visible (cylindre court en volume ou disque en plan) ;
+  le cube ou pavé d’un morceau de sucre ; la pièce modelée à la main ; tant que la tolérance n’a pas de valeur, ces cas restent ouverts. Non tranché : où couper une pièce courbée continue (un ou plusieurs
+  cylindres à axe courbe), où s’arrête une forme quand le raccord entre deux pièces est continu, sans arête nette (affaire du contact entre parties, renvoyée à plus tard)'
+- 'sources non lues : Zalgaller (1969), Catalan (1865), Freudenthal (1947), Binford (1971), corps de Johnson (1966) ; programme officiel du cycle 3 de 2025 (solides) ; figures de Biederman (1987) non vues,
+  donc la case commune à la sphère et à l’ellipsoïde reste à vérifier ; comptes de polyèdres autres que ceux d’Euclide et de l’extrait de Johnson : de seconde main'
+- 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (emboîtement, courbure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés
+  ; la relation avec le nombre de formes et celle avec la forme plane sont écrites des deux côtés, avec la même note'
+bloque_par: []
+a_relire:
+- label_fr
+- label_en
+- strate
+- note_base
+- définition
+- question_attentionnelle
+- contre_exemple
+- mesure
+- modalites
+- mode_de_presentation
+- conditions_critiques
+- note_conditions
+- note_tolerance
+- ancrage
+- porteur
+- condition_NA
+- espace_valeurs
+- note_categories
+- identite
+- relations
+- references
+- etat_de_l_art
+- nanay
+- transfert
+- enonces_testables
+- statut_note
+- episodes_a_realiser
+- manques
+relecture_explicative:
+  date: null
+  champs: []
+  a_reconfirmer: []
+remarque:
+- 'série 128 (2026-11-24) : lot 17 du 2026-11-24 : 11 épisodes à réaliser à la vue (ep-solidShape-01 à 11) et 4 au toucher rédigés par l’équipe (12 à 15) ; décisions en choix de relecture (2026-11-24) :
+  SS-A1 (manques), SS-A2 (repère du cône sans cône de chantier ; épisode 05 rangé dans aucune, avec doute), SS-A3 (manques), SS-A4 et SS-A5 (deux vues déclarées ou objet présent ; une seule photo : doute
+  ; note_conditions), SS-A6 (reliefs exclus : note_categories), SS-A7 (manques), SS-A8 (niveau du porteur, phrase commune aux trois fiches), SS-A9 (dimension déclarée dans chaque consigne), SS-A10 (objets
+  courants décrits admis au toucher ; manques), SS-A11 (la pointe sépare cône et tronc de cône : note_categories)'

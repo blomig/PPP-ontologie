@@ -22,7 +22,8 @@ familles:
     a_relire: []
     relecture_explicative: {date: "2026-10-10", champs: [introduction], reconfirme: [{champ: introduction, date: "2026-10-10", remarque: "complétée par la relecture explicative (série 6) : découpure de la silhouette (outlineIndentation)"}, {champ: introduction, date: "2026-10-11", avant: "Ce qu'on remarque dans le dessin des choses, indépendamment de leur couleur et de leur surface : la netteté des bords, la taille, la symétrie, la différence de taille entre deux éléments, et la façon dont deux parties se rejoignent (écart ou différence de niveau au joint). On y regarde aussi si les bords et les surfaces sont droits ou courbes, si la silhouette entière d'un objet rentre et sort peu ou beaucoup (sa découpure), si les parties se divisent à leur tour en parties plus petites, et si ce qu'on voit s'étage en plans, les uns devant les autres.", apres: "Ce qu'on remarque dans le dessin des choses, indépendamment de leur couleur et de leur surface : la netteté des bords, la taille, la symétrie, la différence de taille entre deux éléments, et la façon dont deux parties se rejoignent (écart ou différence de niveau au joint). On y regarde aussi si les bords et les surfaces sont droits ou courbes, si la silhouette entière d'un objet rentre et sort peu ou beaucoup (sa découpure), si les parties se divisent à leur tour en parties plus petites, et si ce qu'on voit s'étage en plans, les uns devant les autres. On peut enfin compter combien de formes simples (cube, cylindre, sphère…) il faudrait pour reconstruire un objet en volume.", remarque: "validée par la relecture explicative (série 15) : phrase ajoutée en série 12 (ppp:elementaryShapeCount), double « et » supprimé en série 14"}]}
     types: [ppp:contour, ppp:perceivedSize, ppp:symmetry, ppp:scaleContrast, ppp:jointSpacing, ppp:jointLevelOffset,
-            ppp:curvature, ppp:partNesting, ppp:perceivedDepth, ppp:outlineIndentation, ppp:elementaryShapeCount]   # 2.5 : outlineIndentation (crash test 02, C6) ; introduction complétée par la relecture explicative (série 6) ; 2.8 : elementaryShapeCount (crash test 03, T37)
+            ppp:curvature, ppp:partNesting, ppp:perceivedDepth, ppp:outlineIndentation, ppp:elementaryShapeCount,
+            ppp:planarShape, ppp:solidShape]   # série 125 bis (2026-11-23) : planarShape et solidShape (en préparation, à relire ; base du nombre de formes) ; introduction inchangée ; 2.5 : outlineIndentation (crash test 02, C6) ; introduction complétée par la relecture explicative (série 6) ; 2.8 : elementaryShapeCount (crash test 03, T37)
   - cle: couleur
     label_fr: Couleur
     label_en: colour
@@ -62,7 +63,7 @@ familles:
       Plusieurs qualités de cette famille figurent aussi dans une autre.
     types: [ppp:perceptualDensity, ppp:distribution, ppp:negativeSpace, ppp:symmetry,
             ppp:perceptualContrast, ppp:lightnessContrast, ppp:jointSpacing, ppp:jointLevelOffset,
-            ppp:partNesting, ppp:perceivedDepth]
+            ppp:partNesting, ppp:perceivedDepth, ppp:deviationFromModel]
   - cle: toucher
     label_fr: Toucher
     label_en: touch
@@ -86,7 +87,7 @@ familles:
     relecture_explicative: {date: "2026-11-11", champs: [introduction]}
     types: [ppp:texture, ppp:textureContrast, ppp:textureDirectionality, ppp:localIrregularity,
             ppp:curvature, ppp:jointLevelOffset, ppp:elementaryShapeCount, ppp:hardnessToTouch,
-            ppp:perceivedWeight]   # série 54 (2026-10-16) : hardnessToTouch, première fiche propre au toucher (en préparation, à relire ; ticket 4) ; série 87 (2026-10-27) : perceivedWeight (en préparation, à relire ; ticket 5, poids pour sa taille intégré) ; hardnessToTouch publiée en série 105 (2026-11-11)
+            ppp:perceivedWeight, ppp:solidShape]   # série 125 bis (2026-11-23) : solidShape (modalites : vision, toucher ; règle d'appartenance ci-dessus ; en préparation, à relire) ; série 54 (2026-10-16) : hardnessToTouch, première fiche propre au toucher (en préparation, à relire ; ticket 4) ; série 87 (2026-10-27) : perceivedWeight (en préparation, à relire ; ticket 5, poids pour sa taille intégré) ; hardnessToTouch publiée en série 105 (2026-11-11)
   - cle: son
     label_fr: Son
     label_en: sound
