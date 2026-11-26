@@ -1,6 +1,8 @@
 # Fiche de type PPP — ppp:deviationFromModel — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_conditions, note_porteur, note_echelle, bloque_par, remarque.
 # Série 127 (2026-11-24) : fiche candidate rédigée d’après tickets/0007-suggestion-type.md (position arrêtée et décision de l’éditeur du projet du 2026-11-21) ; en préparation, non publique, sans exemplaire ni épisode ; tous les champs dans a_relire.
+# Série 130 bis (2026-11-26) : épisodes 01, 02, 05 et 06 seulement ; qualité comparée : un type P1, sans forme du tracé ; « netteté du bord » pour ppp:contour ; partie désignée au niveau déclaré (choix de relecture (2026-11-26)).
+# Série 130 (2026-11-26) : 9 épisodes « à réaliser » sur cinq paires (lot de propositions du 2026-11-26) ; règles tranchées en choix de relecture (2026-11-26) ; qualité comparée amendée (type P1 ou forme du tracé lue à travers les types de forme).
 # Série 127 bis (2026-11-24) : après relecture : label, moulage (extension à confirmer) et renvoi à la lecture de A9 du contraste général (choix de relecture (2026-11-24)).
 id: ppp:deviationFromModel
 label_fr: écart perçu au modèle
@@ -19,7 +21,7 @@ base_dependance:
     lien_perceptible: la qualité comparée, déclarée dans chaque assertion, qui se voit sur les deux termes
   - facteur: un canon de proportions, s’il est déclaré comme référence
     lien_perceptible: les proportions vues des parties homologues de la reproduction
-  note: 'la dimension comparée : déclarée dans chaque assertion (une qualité de patron P1 : contour, forme de volume, taille, teinte, clarté, texture…), comme pour le contraste perceptif'
+  note: 'la dimension comparée : déclarée dans chaque assertion (une qualité de patron P1 : netteté du bord, forme de volume, taille, teinte, clarté, texture…), comme pour le contraste perceptif'
 note_base: 'Semi-formel. La base est la qualité comparée, nommée dans chaque assertion : l’écart se lit sur elle, partie par partie. S’y ajoute un facteur qui ne se voit pas : savoir qu’il y a un modèle,
   et lequel. Ce savoir est rattaché à ce qu’on voit, car la qualité comparée se voit sur les deux termes. Un canon de proportions déclaré comme référence reste un savoir, non un modèle qu’on voit. Strate
   semi-formelle sans type de base au type : la condition A9 se lit comme pour le contraste général (spécification, §9.7 B).'
@@ -27,8 +29,7 @@ facettes:
 - organisation
 définition: 'Écart perçu entre une reproduction et son modèle (le modèle présent, ou une référence déclarée qui le remplace : photographie, numérisation 3D, gabarit), partie par partie, sur une qualité
   nommée à l’avance, d’aucun écart visible à un écart marqué, sans dire si l’écart est un défaut ou un choix.'
-question_attentionnelle: En passant de la reproduction au modèle, partie par partie (la nervure avec la nervure, le nez avec le nez), et en ne regardant que la qualité nommée (le contour, la taille, la
-  teinte…), voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant), un écart évident (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ?
+question_attentionnelle: 'En passant de la reproduction au modèle, partie par partie (la nervure avec la nervure, le nez avec le nez), et en ne regardant que la qualité nommée (la netteté du bord, la taille, la teinte…), voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant), un écart évident (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ?'
 contre_exemple: 'Une feuille sculptée regardée seule n’a pas d’écart au modèle : il faut la feuille, ou sa photographie, à côté. Deux feuilles du même arbre comparées entre elles ne sont pas une reproduction
   et son modèle : leur différence est un contraste. Et « très ressemblant, donc réussi » mêle l’écart et le jugement : une caricature peut montrer un écart marqué voulu.'
 grandeur_physique_homonyme: 'écart géométrique mesuré entre un objet et sa référence (distance entre deux surfaces après recalage, carte d’écart colorée, écart d’une pièce à sa forme nominale ; voir la
@@ -125,21 +126,18 @@ conditions_critiques:
 - distance
 - angle
 - lumiere
-note_conditions: 'Les deux termes sont vus dans les mêmes conditions : même point de vue, même distance, même éclairage. On les voit ensemble ou l’un après l’autre, et l’assertion dit lequel. Avec une photographie
-  pour référence, l’œuvre est regardée du point de vue de la photographie.'
+note_conditions: 'Les deux termes sont vus dans les mêmes conditions : même point de vue, même distance, même éclairage. On les voit ensemble ou l’un après l’autre, et l’assertion dit lequel. Avec une photographie pour référence, l’œuvre est regardée du point de vue de la photographie. Choix de relecture (2026-11-26) : par défaut, l’échelle est neutralisée (les deux termes sont montrés à la même taille) et l’orientation ne l’est pas : une inversion en miroir est un écart, sauf si l’assertion déclare comparer la reproduction au modèle retourné, et elle le dit alors. Avec deux photographies prises séparément, les mêmes conditions ne sont pas réunies : toute comparaison de teinte ou de clarté est douteuse, car elle mesure en partie les photographies.'
 ancrage:
   dimension: espace
   dimension_en: space
   note_ancrage: la différence se lit entre deux termes vus côte à côte ou l’un après l’autre, partie par partie ; l’aller-retour du regard prend du temps, mais ce temps n’est que celui de l’observation
   note_ancrage_en: the difference is read between two terms seen side by side or one after the other, part by part; the back-and-forth of the gaze takes time, but that time is only the time of observation
   empreinte: cbf54b1f
-porteur: 'deux termes : la reproduction (rôle `reproduction`) et le modèle (rôle `modèle`), modèle présent ou référence déclarée ; les parties homologues comparées sont désignées dans l’assertion'
-note_porteur: 'Les deux rôles ne s’échangent pas : on regarde en quoi la reproduction s’écarte du modèle. Le modèle est soit présent, soit remplacé par une référence déclarée (photographie, numérisation
-  3D, gabarit) ; le moulage est une extension proposée à partir du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24)) ; l’assertion dit laquelle, et la comparaison porte alors
-  sur cette référence, non sur l’objet d’origine. Les parties homologues (la nervure de la copie et celle de la feuille) sont nommées avant de regarder.'
+porteur: 'deux termes : la reproduction (rôle `reproduction`, qui couvre aussi la reprise et la citation, choix de relecture (2026-11-26)) et le modèle (rôle `modèle`), modèle présent ou référence déclarée ; les parties homologues comparées sont désignées dans l’assertion, et les parties sans homologue y sont listées'
+note_porteur: 'Les deux rôles ne s’échangent pas : on regarde en quoi la reproduction s’écarte du modèle. Le modèle est soit présent, soit remplacé par une référence déclarée (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée à partir du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24)) ; l’assertion dit laquelle, et la comparaison porte alors sur cette référence, non sur l’objet d’origine. Les parties homologues (la nervure de la copie et celle de la feuille) sont nommées avant de regarder. Choix de relecture (2026-11-26) : un gabarit vaut référence d’un objet particulier (le gabarit de cet objet), jamais d’une forme géométrique idéale ; les écarts à une forme idéale (une sphère cabossée, un cercle presque parfait) relèvent de la courbure, de l’irrégularité locale ou de la tolérance des fiches de forme. Le modèle est une instance particulière déclarée (quelle épreuve d’une estampe, quel exemplaire), dans son état actuel, daté ; un état restitué (le temple entier, le vernis supposé d’origine) n’est pas un modèle présent : c’est une référence déclarée, et l’épisode qui s’y rapporte est douteux ; un modèle seulement supposé rend l’épisode douteux. Une partie sans homologue (un cadre peint, un animal remplacé par un autre) reste hors de la comparaison : l’assertion la liste, et elle ne compte pas comme écart sur la qualité comparée. Le type s’applique quelle que soit la relation historique (copie, reprise, citation), pourvu qu’un modèle soit déclaré ; une œuvre qui a plusieurs modèles reçoit une assertion par modèle ; cette relation n’est pas une valeur du type, et le rôle `reproduction` couvre aussi la reprise et la citation. Comme pour les formes, la comparaison porte sur la partie désignée, au niveau que déclare l’assertion (la main entière ou chaque doigt ; voir l’emboîtement des parties, `ppp:partNesting`) (choix de relecture (2026-11-26)).'
 arité: 2
 dimension_comparee: null
-dimension_comparee_regle: toute assertion de ce type déclare ppp:comparedDimension (un type P1) et les parties homologues comparées
+dimension_comparee_regle: 'toute assertion de ce type déclare ppp:comparedDimension (un type P1), les parties homologues comparées et le niveau où elles sont désignées ; les parties sans homologue sont listées hors comparaison (choix de relecture (2026-11-26))'
 condition_NA: ni modèle présent ni référence déclarée ; ou parties homologues qu’on ne peut désigner. Une image mentale ou un souvenir n’est jamais un terme ; un canon de proportions déclaré n’est pas un
   modèle mais un facteur non perceptif.
 espace_valeurs:
@@ -171,7 +169,7 @@ espace_valeurs:
     rang: 4
     repere: les parties homologues diffèrent au point que l’allure d’ensemble change, tout en se correspondant encore
     exemplaires: []
-note_echelle: 'Les régions disent combien l’écart se voit, jamais s’il est un défaut ou un choix : une copie fidèle et une caricature voulue se décrivent avec les mêmes mots.'
+note_echelle: 'Les régions disent combien l’écart se voit, jamais s’il est un défaut ou un choix : une copie fidèle et une caricature voulue se décrivent avec les mêmes mots. L’écart se lit à l’intérieur des catégories de la qualité comparée, non en pas d’une catégorie à l’autre : deux teintes rangées dans la même catégorie peuvent montrer un écart évident (choix de relecture (2026-11-26)).'
 identite: 'Un rapport entre deux termes aux rôles distincts, pas une qualité de l’œuvre seule. Ce n’est pas un contraste : on compare des parties homologues (la nervure avec la nervure), et l’on n’échange
   pas les rôles. Ce n’est pas la symétrie, qui fait correspondre les parties d’une seule configuration. Ce n’est pas un jugement de réussite.'
 relations:
@@ -183,6 +181,12 @@ relations:
   cible: ppp:symmetry
   note: les deux font correspondre des parties homologues ; la symétrie le fait à l’intérieur d’une seule configuration, de part et d’autre d’un axe ou autour d’un centre, l’écart au modèle entre deux termes
     distincts, la reproduction et son modèle
+- type: confusableWith
+  cible: ppp:curvature
+  note: 'la courbure dit combien un bord, un trait ou une surface s’écarte de la ligne droite ou du plan, sur un seul porteur ; l’écart au modèle compare deux termes ; un bord presque droit ou une sphère cabossée, sans modèle, relèvent de la courbure ou de la tolérance des fiches de forme, et un gabarit ne vaut référence que d’un objet particulier, jamais d’une forme géométrique idéale (choix de relecture (2026-11-26))'
+- type: confusableWith
+  cible: ppp:localIrregularity
+  note: 'l’irrégularité locale dit les endroits où une surface, un trait ou un bord s’écarte de sa propre régularité, sur un seul porteur ; l’écart au modèle compare deux termes ; une surface cabossée, sans modèle, relève de l’irrégularité locale, et un gabarit ne vaut référence que d’un objet particulier, jamais d’une forme géométrique idéale (choix de relecture (2026-11-26))'
 ontoClean:
   rigidite: +R
   identite_propre: +I
@@ -360,23 +364,214 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2, CQ8a, CQ8b
 statut: candidat
-statut_note: 'en préparation (2026-11-24) : fiche rédigée d’après une suggestion de type recevable, sans exemplaire ni épisode ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-26) : fiche rédigée d’après une suggestion de type recevable, sans exemplaire, avec 4 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
 remplace_par: []
 source_de_la_fiche: 'tickets/0007-suggestion-type.md (tri, position arrêtée le 2026-11-21, décision de l’éditeur du projet du 2026-11-21 pour la position ouverte : modèle présent ou référence déclarée)
   ; journal de la spécification, séries 121 et 122 ; fiche rédigée le 2026-11-24 (série 127) par l’équipe, champs à valider par la relecture explicative'
+episodes_a_realiser:
+- id: ppp-a:ep-deviationFromModel-01
+  realisation: a_realiser
+  region_attendue: evidentDeviation
+  rang_exemplaire: principal
+  dimension_comparee: ppp:contour
+  objet: 'paire : modèle (rôle `modèle`) : portrait dit la Joconde, Léonard de Vinci, musée du Louvre (catégories de la page Commons), dans son état actuel (vernis jauni, craquelures), d’après une reproduction
+    à plat recadrée et retouchée en niveaux à partir d’une image du C2RMF, date de prise de vue non dite (https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)
+    ; reproduction (rôle `reproduction`) : copie de la Joconde du musée du Prado, après restauration, attribuée à un élève de Léonard selon la page Commons (https://commons.wikimedia.org/wiki/File:Gioconda_(copia_del_Museo_del_Prado_restaurada).jpg)
+    ; images sur Wikimedia Commons, domaine public selon l’API ; licences relevées par l’API de Commons le 2026-11-26 (lecture des règles, pas un avis juridique) ; notices du Louvre et du Prado non lues
+    ; parties homologues : les deux mains croisées ; partie sans homologue, hors comparaison : les bases de colonnes de la copie'
+  objet_en: 'pair: model (role `modèle`): the portrait known as the Mona Lisa, Leonardo da Vinci, Musée du Louvre (categories on the Commons page), in its present state (yellowed varnish, cracks), from
+    a flat reproduction cropped and relevelled from a C2RMF image, date of the photograph not given (https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg); reproduction
+    (role `reproduction`): the copy of the Mona Lisa at the Museo del Prado, after restoration, attributed to a pupil of Leonardo according to the Commons page (https://commons.wikimedia.org/wiki/File:Gioconda_(copia_del_Museo_del_Prado_restaurada).jpg);
+    images on Wikimedia Commons, public domain according to the API; licences read through the Commons API on 2026-11-26 (a reading of the rules, not legal advice); Louvre and Prado records not read; homologous
+    parts: the two crossed hands; part with no counterpart, outside the comparison: the column bases of the copy'
+  preparation: afficher les deux images côte à côte, à la même hauteur et à la même taille, sur un écran d’au moins 50 cm de diagonale, le modèle à gauche ; ne rien recadrer ; montrer du doigt les mains
+    dans le modèle, puis dans la reproduction ; ne pas montrer les titres
+  preparation_en: display the two images side by side, at the same height and the same size, on a screen at least 50 cm across, the model on the left; no cropping; point to the hands in the model, then
+    in the reproduction; do not show the titles
+  consigne: 'À gauche, le modèle ; à droite, la reproduction. Allez de l’une à l’autre en ne regardant que les mains (la main du dessus avec la main du dessus, celle du dessous avec celle du dessous), et
+    seulement la netteté de leurs bords : franc, progressif ou flou. Ne tenez compte ni de la couleur, ni de la taille, ni du dessin des doigts. Voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant),
+    un écart évident (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ? Donnez une seule réponse.'
+  consigne_en: 'On the left, the model; on the right, the reproduction. Go from one to the other looking only at the hands (the upper hand with the upper hand, the lower one with the lower one), and only
+    at the sharpness of their edges: sharp, gradual or blurred. Take no account of the colour, the size or the drawing of the fingers. Do you see no deviation, a slight deviation (found by searching), an
+    evident deviation (seen at once) or a marked deviation (one that changes the overall look)? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux reproductions à plat, de face, vues ensemble, côte à côte, à la même hauteur et à la même taille ; 60 s au plus ; même écran, même distance, écran d’au moins 50 cm de diagonale ; les deux
+      termes sont photographiés séparément, par des sources différentes : les mêmes conditions ne sont pas réunies ; les deux images sont retouchées (niveaux pour le modèle, retouche non décrite pour la
+      copie)'
+    note_en: 'two flat reproductions, seen from the front, together, side by side, at the same height and the same size; 60 s at most; same screen, same distance, screen at least 50 cm across; the two terms
+      are photographed separately, by different sources: the same conditions are not met; both images are retouched (levels for the model, retouching not described for the copy)'
+  doute: non
+  note: 'qualité comparée : la netteté du bord (`ppp:contour`), non le tracé ; bords fondus dans le modèle, francs dans la copie : l’écart se voit d’emblée, les mains restent reconnaissables ; « marqué
+    » écarté, l’allure de la main ne changeant pas ; la règle de doute des photos séparées vise la teinte et la clarté (choix de relecture (2026-11-26)) ; à faire avant 02 (même paire), sans dire la réponse
+    ; mention des licences : aucune (domaine public selon l’API)'
+  note_en: 'compared quality: edge sharpness (`ppp:contour`), not the outline shape; edges blended in the model, sharp in the copy: the deviation is seen at once, the hands remain recognisable; “marked”
+    ruled out, since the look of the hand does not change; the doubt rule for separate photographs targets hue and lightness (review choice (2026-11-26)); to be done before 02 (same pair), without giving
+    the answer; licence credit: none (public domain according to the API)'
+  texte_fr: 'La Joconde et sa copie du Prado : sur la netteté du bord des mains, écart évident (prédiction, à éprouver).'
+  texte_en: 'The Mona Lisa and its Prado copy: on the edge sharpness of the hands, evident deviation (prediction, to be tested).'
+- id: ppp-a:ep-deviationFromModel-02
+  realisation: a_realiser
+  region_attendue: evidentDeviation
+  rang_exemplaire: second
+  lie_a: ppp-a:ep-deviationFromModel-01
+  dimension_comparee: ppp:hue
+  objet: 'même paire que 01 ; parties homologues : les deux manches, du coude au poignet'
+  objet_en: 'same pair as 01; homologous parts: the two sleeves, from elbow to wrist'
+  preparation: comme 01 ; montrer les manches dans le modèle, puis dans la reproduction
+  preparation_en: as for 01; point to the sleeves in the model, then in the reproduction
+  consigne: 'À gauche, le modèle ; à droite, la reproduction. Allez de l’une à l’autre en ne regardant que les manches (la manche gauche avec la manche gauche, la droite avec la droite), et seulement leur
+    teinte : rouge, orange, jaune, vert, bleu ou violet. Ne tenez compte ni du clair et du sombre, ni du vif et du terne. Voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant), un écart évident
+    (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ? Donnez une seule réponse.'
+  consigne_en: 'On the left, the model; on the right, the reproduction. Go from one to the other looking only at the sleeves (the left sleeve with the left sleeve, the right with the right), and only at
+    their hue: red, orange, yellow, green, blue or violet. Take no account of light and dark, or of vivid and dull. Do you see no deviation, a slight deviation (found by searching), an evident deviation
+    (seen at once) or a marked deviation (one that changes the overall look)? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: comme 01
+    note_en: as for 01
+  doute: oui
+  motif_doute: 'les mêmes conditions d’observation ne sont pas réunies, et l’écart mesure en partie les photos ; manches ocre-brun dans le modèle, rouge orangé dans la copie : l’écart se voit d’emblée,
+    mais il se lit à l’intérieur des catégories de teinte, le brun étant rangé dans l’orange ; les retouches de couleur des deux images ne sont pas décrites (choix de relecture (2026-11-26)) ; le modèle
+    est comparé dans son état actuel, vernis jauni compris, non dans un état supposé d’origine'
+  motif_doute_en: 'the same observation conditions are not met, and the deviation partly measures the photographs; sleeves ochre-brown in the model, orange-red in the copy: the deviation is seen at once,
+    but it is read within the hue categories, brown being placed under orange; the colour retouching of both images is not described (review choice (2026-11-26)); the model is compared in its present state,
+    yellowed varnish included, not in a supposed original state'
+  note: 'qualité comparée : `ppp:hue`'
+  note_en: 'compared quality: `ppp:hue`'
+  texte_fr: 'La Joconde et sa copie du Prado : sur la teinte des manches, écart évident (prédiction incertaine, à éprouver).'
+  texte_en: 'The Mona Lisa and its Prado copy: on the hue of the sleeves, evident deviation (uncertain prediction, to be tested).'
+- id: ppp-a:ep-deviationFromModel-05
+  realisation: a_realiser
+  region_attendue: evidentDeviation
+  rang_exemplaire: variante
+  dimension_comparee: ppp:hue
+  objet: 'paire : modèle (rôle `modèle`), référence déclarée : une épreuve, conservée au Metropolitan Museum of Art (DP123602), de l’estampe d’Utagawa Hiroshige « Averse soudaine sur le pont Shin-Ōhashi
+    et Atake », 1857, série des Cent vues célèbres d’Edo (https://commons.wikimedia.org/wiki/File:%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_(%C5%8Chashi_Atake_no_y%C5%ABdachi),_from_the_series_One_Hundred_Famous_Views_of_Edo_(Meisho_Edo_hyakkei)_MET_DP123602.jpg),
+    CC0 ; ce n’est pas forcément l’épreuve que van Gogh avait ; reproduction (rôle `reproduction`) : Vincent van Gogh, « Pont sous la pluie (d’après Hiroshige) », 1887, Van Gogh Museum, s0114V1962 (https://commons.wikimedia.org/wiki/File:Brug_in_de_regen_(naar_Hiroshige)_-_s0114V1962_-_Van_Gogh_Museum.jpg),
+    domaine public selon l’API ; licences relevées par l’API de Commons le 2026-11-26 (lecture des règles, pas un avis juridique) ; notices du Metropolitan Museum of Art et du Van Gogh Museum non lues ;
+    parties homologues : le fleuve, de la rive du fond jusqu’au bas du pont ; partie sans homologue, hors comparaison : le cadre peint, couvert de caractères, de la reproduction'
+  objet_en: 'pair: model (role `modèle`), declared reference: an impression, held at the Metropolitan Museum of Art (DP123602), of Utagawa Hiroshige’s print “Sudden Shower over Shin-Ōhashi Bridge and Atake”,
+    1857, series One Hundred Famous Views of Edo (https://commons.wikimedia.org/wiki/File:%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_(%C5%8Chashi_Atake_no_y%C5%ABdachi),_from_the_series_One_Hundred_Famous_Views_of_Edo_(Meisho_Edo_hyakkei)_MET_DP123602.jpg),
+    CC0; it is not necessarily the impression van Gogh had; reproduction (role `reproduction`): Vincent van Gogh, “Bridge in the Rain (after Hiroshige)”, 1887, Van Gogh Museum, s0114V1962 (https://commons.wikimedia.org/wiki/File:Brug_in_de_regen_(naar_Hiroshige)_-_s0114V1962_-_Van_Gogh_Museum.jpg),
+    public domain according to the API; licences read through the Commons API on 2026-11-26 (a reading of the rules, not legal advice); records of the Metropolitan Museum of Art and the Van Gogh Museum
+    not read; homologous parts: the river, from the far bank down to the bottom of the bridge; part with no counterpart, outside the comparison: the painted frame, covered with characters, of the reproduction'
+  preparation: afficher les deux images côte à côte, à la même hauteur et à la même taille, le modèle à gauche ; ne rien recadrer ; montrer du doigt le fleuve dans chacune ; dire que le cadre à caractères
+    n’est pas regardé
+  preparation_en: display the two images side by side, at the same height and the same size, the model on the left; no cropping; point to the river in each; say that the frame with characters is not looked
+    at
+  consigne: 'À gauche, le modèle ; à droite, la reproduction. Allez de l’une à l’autre en ne regardant que l’eau du fleuve, partie par partie (le haut avec le haut, le bas avec le bas), et seulement sa
+    teinte : rouge, orange, jaune, vert, bleu ou violet. Ne tenez compte ni du clair et du sombre, ni du vif et du terne. Voyez-vous aucun écart, un écart léger (qu’on trouve en cherchant), un écart évident
+    (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ? Donnez une seule réponse.'
+  consigne_en: 'On the left, the model; on the right, the reproduction. Go from one to the other looking only at the water of the river, part by part (the top with the top, the bottom with the bottom),
+    and only at its hue: red, orange, yellow, green, blue or violet. Take no account of light and dark, or of vivid and dull. Do you see no deviation, a slight deviation (found by searching), an evident
+    deviation (seen at once) or a marked deviation (one that changes the overall look)? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux reproductions à plat, de face, vues ensemble, côte à côte, à la même hauteur et à la même taille ; 60 s au plus ; même écran, même distance, écran d’au moins 50 cm de diagonale ; les deux
+      termes sont photographiés séparément, par des sources différentes : les mêmes conditions ne sont pas réunies'
+    note_en: 'two flat reproductions, seen from the front, together, side by side, at the same height and the same size; 60 s at most; same screen, same distance, screen at least 50 cm across; the two terms
+      are photographed separately, by different sources: the same conditions are not met'
+  doute: oui
+  motif_doute: les mêmes conditions d’observation ne sont pas réunies, et l’écart mesure en partie les photos ; eau bleu-vert pâle en haut et bleu profond en bas dans le modèle ; vert franc en haut, bleu-vert
+    en bas dans la reproduction ; un pas de teinte au plus en haut, moins en bas ; photos faites par deux musées, non calibrées ensemble (choix de relecture (2026-11-26)) ; papier jauni de l’épreuve ; l’épreuve
+    photographiée est une référence déclarée, non celle qu’avait van Gogh
+  motif_doute_en: the same observation conditions are not met, and the deviation partly measures the photographs; water pale blue-green at the top and deep blue at the bottom in the model; plain green at
+    the top, blue-green at the bottom in the reproduction; one hue step at most at the top, less at the bottom; photographs made by two museums, not calibrated together (review choice (2026-11-26)); yellowed
+    paper of the impression; the impression photographed is a declared reference, not the one van Gogh had
+  note: 'qualité comparée : `ppp:hue` ; l’épreuve photographiée est déclarée comme référence ; le cadre peint, sans homologue, est listé hors comparaison et ne compte pas comme écart (choix de relecture
+    (2026-11-26))'
+  note_en: 'compared quality: `ppp:hue`; the impression photographed is declared as the reference; the painted frame, with no counterpart, is listed outside the comparison and does not count as a deviation
+    (review choice (2026-11-26))'
+  texte_fr: 'Le pont sous l’averse de Hiroshige et sa reprise par van Gogh : sur la teinte de l’eau, écart évident (prédiction incertaine, à éprouver).'
+  texte_en: 'Hiroshige’s bridge in the shower and van Gogh’s reworking: on the hue of the water, evident deviation (uncertain prediction, to be tested).'
+- id: ppp-a:ep-deviationFromModel-06
+  realisation: a_realiser
+  region_attendue: markedDeviation
+  rang_exemplaire: variante
+  dimension_comparee: ppp:hue
+  objet: 'paire : modèle (rôle `modèle`), référence déclarée, sans qu’il soit établi que van Gogh l’avait sous les yeux : Jean-François Millet, « La Méridienne », 1866, pastel, Museum of Fine Arts, Boston
+    (page Commons ; https://commons.wikimedia.org/wiki/File:La_M%C3%A9ridienne_-_Jean-Fran%C3%A7ois_Millet_-_Museum_of_Fine_Arts,Boston.jpg), domaine public selon l’API ; reproduction (rôle `reproduction`)
+    : Vincent van Gogh, « La Méridienne (d’après Millet) », 1889-1890, musée d’Orsay selon la catégorie de la page (https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg),
+    domaine public selon l’API ; composition inversée gauche-droite ; licences relevées par l’API de Commons le 2026-11-26 (lecture des règles, pas un avis juridique) ; notices des musées non lues ; parties
+    homologues : le ciel, la grande meule, le champ de chaume au premier plan'
+  objet_en: 'pair: model (role `modèle`), declared reference, without it being established that van Gogh had it before him: Jean-François Millet, “Noonday Rest”, 1866, pastel, Museum of Fine Arts, Boston
+    (Commons page; https://commons.wikimedia.org/wiki/File:La_M%C3%A9ridienne_-_Jean-Fran%C3%A7ois_Millet_-_Museum_of_Fine_Arts,Boston.jpg), public domain according to the API; reproduction (role `reproduction`):
+    Vincent van Gogh, “The Siesta (after Millet)”, 1889-1890, Musée d’Orsay according to the page category (https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_siesta_(after_Millet)_-_Google_Art_Project.jpg),
+    public domain according to the API; composition reversed left to right; licences read through the Commons API on 2026-11-26 (a reading of the rules, not legal advice); museum records not read; homologous
+    parts: the sky, the large haystack, the stubble field in the foreground'
+  preparation: afficher les deux images côte à côte, à la même hauteur et à la même taille, le modèle à gauche, retourné en miroir (gauche-droite) ; ne rien recadrer ; dire que le modèle est montré retourné,
+    puis montrer le ciel, la grande meule et le chaume dans chacune
+  preparation_en: display the two images side by side, at the same height and the same size, the model on the left, flipped as in a mirror (left to right); no cropping; say that the model is shown flipped,
+    then point to the sky, the large haystack and the stubble in each
+  consigne: 'À gauche, le modèle, montré retourné en miroir ; à droite, la reproduction. Allez de l’une à l’autre en ne regardant que le ciel, la grande meule et le chaume (le ciel avec le ciel, la meule
+    avec la meule, le chaume avec le chaume), et seulement leur teinte : rouge, orange, jaune, vert, bleu ou violet. Ne tenez compte ni du clair et du sombre, ni du vif et du terne. Voyez-vous aucun écart,
+    un écart léger (qu’on trouve en cherchant), un écart évident (qui se voit d’emblée) ou un écart marqué (qui change l’allure d’ensemble) ? Donnez une seule réponse.'
+  consigne_en: 'On the left, the model, shown flipped as in a mirror; on the right, the reproduction. Go from one to the other looking only at the sky, the large haystack and the stubble (the sky with the
+    sky, the haystack with the haystack, the stubble with the stubble), and only at their hue: red, orange, yellow, green, blue or violet. Take no account of light and dark, or of vivid and dull. Do you
+    see no deviation, a slight deviation (found by searching), an evident deviation (seen at once) or a marked deviation (one that changes the overall look)? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux reproductions à plat, de face, vues ensemble, côte à côte, à la même hauteur et à la même taille ; 60 s au plus ; même écran, même distance, écran d’au moins 50 cm de diagonale ; les deux
+      termes sont photographiés séparément, par des sources différentes : les mêmes conditions ne sont pas réunies'
+    note_en: 'two flat reproductions, seen from the front, together, side by side, at the same height and the same size; 60 s at most; same screen, same distance, screen at least 50 cm across; the two terms
+      are photographed separately, by different sources: the same conditions are not met'
+  doute: oui
+  motif_doute: 'les mêmes conditions d’observation ne sont pas réunies, et l’écart mesure en partie les photos ; la région paraît sûre (le ciel beige rosé devient bleu vif, la meule et le chaume bruns deviennent
+    jaunes : l’allure d’ensemble change) ; mais le pastel de Boston est une référence déclarée : rien de ce qui a été lu ne dit que van Gogh l’avait sous les yeux, ce qui rend l’épisode douteux (choix de
+    relecture (2026-11-26))'
+  motif_doute_en: 'the same observation conditions are not met, and the deviation partly measures the photographs; the region looks sure (the pinkish beige sky turns bright blue, the brown haystack and
+    stubble turn yellow: the overall look changes); but the Boston pastel is a declared reference: nothing that has been read says that van Gogh had it before him, which makes the episode doubtful (review
+    choice (2026-11-26))'
+  note: 'qualité comparée : `ppp:hue` ; la comparaison porte sur ce pastel, déclaré comme référence, et non sur l’objet d’origine, inconnu ici ; rang variante, et non principal : le modèle n’est pas établi
+    comme modèle historique, et les mêmes conditions ne sont pas réunies ; l’assertion déclare comparer la reproduction au modèle retourné en miroir, et le dit : l’inversion n’entre pas dans l’écart (choix
+    de relecture (2026-11-26))'
+  note_en: 'compared quality: `ppp:hue`; the comparison bears on this pastel, declared as the reference, and not on the original object, unknown here; variant rank, not principal: the model is not established
+    as the historical model, and the same conditions are not met; the assertion declares that it compares the reproduction with the model flipped as in a mirror, and says so: the reversal does not enter
+    the deviation (review choice (2026-11-26))'
+  texte_fr: 'La Méridienne de Millet (le pastel de Boston, pris comme référence) et la reprise de van Gogh : sur la teinte du ciel, de la meule et du chaume, écart marqué (prédiction incertaine, à éprouver).'
+  texte_en: 'Millet’s Noonday Rest (the Boston pastel, taken as the reference) and van Gogh’s reworking: on the hue of the sky, the haystack and the stubble, marked deviation (uncertain prediction, to be
+    tested).'
 manques:
-- 'exemplaires et épisodes : aucun ; aucune paire d’objets publics sous licence vérifiée (une œuvre et son modèle, ou sa référence, photographiés du même point) n’a été trouvée le 2026-11-24 ; pistes :
-  une feuille et sa copie sculptée ou usinée, un portrait et la photographie qui a servi de référence, un moulage et son original'
+- 'exemplaires : aucun ; 4 épisodes proposés « à réaliser » le 2026-11-26 (episodes_a_realiser), sur trois paires reproduction et modèle photographiées séparément (tableau, estampe, pastel), licences relevées par l’API de Commons ; régions couvertes : écart évident (3 épisodes, dont 1 sans doute), écart marqué (1, douteux) ; « écart léger » sans épisode ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire'
+- '« aucun écart visible » : aucun candidat ; deux termes photographiés séparément montrent toujours un écart ; il faudrait une paire photographiée ensemble, du même point et sous la même lumière (un moulage à côté de son original, une copie d’atelier accrochée près de l’original) ; autres pistes : une feuille et sa copie sculptée ou usinée, un portrait et la photographie qui a servi de référence'
+- 'domaines non couverts : objet du quotidien, nature façonnée ; aucune paire publique sous licence libre, photographiée du même point, trouvée le 2026-11-26'
+- 'aucun type ne dit le tracé d’une figure (la forme de son contour), distinct de la netteté du bord ; les comparaisons de tracé restent hors fiche en attendant (choix de relecture (2026-11-26)) ; la question reste ouverte, à instruire avec un état de l’art et les échelles de mesure existantes'
+- 'niveau de découpe des parties homologues (la main entière ou doigt par doigt) : comme pour les formes, la comparaison porte sur la partie désignée, au niveau déclaré (voir l’emboîtement des parties) (choix de relecture (2026-11-26)) ; l’écart peut changer de région selon ce niveau, à éprouver'
 - 'une ou plusieurs qualités comparées par assertion : la fiche en demande au moins une ; l’épreuve d’accord se mène une qualité à la fois ; un écart d’ensemble sur plusieurs qualités reste à décider'
 - 'canon de proportions déclaré comme référence : facteur non perceptif ; comment le montrer comme terme visible (gabarit, dessin) reste à préciser'
 - 'toucher : non traité (une copie peut se comparer à son modèle à la main) ; modalité vision seule pour l’instant'
 - 'repères des régions « léger » et « évident » : à éprouver ; la distance est déclarée, les repères ne changent pas'
 - 'label : « écart perçu au modèle », label court « écart au modèle » (choix de relecture (2026-11-24))'
-- une relation générale de correspondance entre parties homologues (évoquée dans la position du 2026-11-21) n’est pas proposée
-- 'relations avec le contraste perceptif et la symétrie : déclarées de ce côté seulement, ces deux fiches étant publiques'
+- 'une relation générale de correspondance entre parties homologues (évoquée dans la position du 2026-11-21) n’est pas proposée'
+- 'relations avec le contraste perceptif, la symétrie, la courbure et l’irrégularité locale : déclarées de ce côté seulement, ces quatre fiches étant publiques ; les deux dernières ajoutées le 2026-11-26 (choix de relecture (2026-11-26))'
 bloque_par: []
 a_relire:
 - label_fr
@@ -410,11 +605,15 @@ a_relire:
 - transfert
 - enonces_testables
 - statut_note
+- episodes_a_realiser
+- manques
 remarque:
 - 'série 127 (2026-11-24) : fiche candidate rédigée d’après la suggestion de type n° 7 (position arrêtée et décision du 2026-11-21) ; en préparation, non publique ; tous les champs à relire ; gabarit anglais
   complet préparé'
 - 'série 127 bis (2026-11-24) : après relecture (choix de relecture (2026-11-24)) : label (« écart perçu au modèle », court « écart au modèle ») retenu ; moulage retiré de la définition, présenté dans note_porteur
   et le facteur comme extension à confirmer ; note_base : renvoi à la phrase de la spécification qui étend la lecture de A9 du contraste général'
+- 'série 130 (2026-11-26) : lot 18 du 2026-11-26 : 9 épisodes à réaliser (01 sans doute ; 02 à 09 douteux) ; décisions en choix de relecture (2026-11-26) : DFM-A1 (contour = netteté du bord ; axiome 3 et dimension_comparee_regle amendés : type P1 ou forme du tracé lue à travers les types de forme ; question ouverte d’un type pour le tracé : manques et QUESTIONS-A-TRANCHER) ; DFM-A2 (note_echelle) ; DFM-A3 (gabarit d’un objet particulier : note_porteur ; relations avec la courbure et l’irrégularité locale, de ce côté seulement) ; DFM-A4 et A5 (modèle : instance déclarée, état actuel daté ; état restitué = référence déclarée, douteux ; modèle supposé = douteux : note_porteur) ; DFM-A6 (échelle neutralisée, orientation non ; miroir déclaré en 06, non en 07 : note_conditions) ; DFM-A7 (partie sans homologue listée hors comparaison : porteur, note_porteur) ; DFM-A8 (copie, reprise, citation ; une assertion par modèle ; rôle reproduction : porteur, note_porteur) ; DFM-A9 (photos séparées : teinte et clarté douteuses : note_conditions ; épisodes 02, 05, 06) ; DFM-A12 sans suite ; DFM-A10 et A11 : manques'
+- 'série 130 bis (2026-11-26) : version corrigée du lot 18, validée en relecture : seuls les épisodes 01, 02, 05 et 06 restent (06 au rang variante, comparaison sur le pastel déclaré comme référence ; 05 décrit sa propre paire) ; épisodes de tracé 03, 04, 07, 08 et 09 retirés, hors fiche ; teinte (02, 05, 06) : mention des conditions non réunies en tête de motif_doute ; DFM-A1 : amendement de l’axiome 3 retiré, la qualité comparée reste un type P1, « netteté du bord » pour ppp:contour (note de base_dependance, question attentionnelle), manque du tracé ; DFM-A11 : partie désignée au niveau déclaré, renvoi à l’emboîtement des parties (note_porteur, dimension_comparee_regle, manques) ; DFM-A2 à A9 inchangés ; choix de relecture (2026-11-26)'
 relecture_explicative:
   date: null
   champs: []

@@ -2,6 +2,8 @@
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, note_conditions, note_tolerance.
 # Série 125 (2026-11-23) : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
 # Série 128 (2026-11-24) : 17 épisodes « à réaliser » (lot de propositions du 2026-11-24) ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
+# Série 130 bis (2026-11-26) : épisode 20 retiré ; notes de 18 et 19 : angles et rapports donnés comme mesures associées ; textes de prédiction précisés (choix de relecture (2026-11-26)).
+# Série 130 (2026-11-26) : épisodes 18 à 20 (« autre quadrilatère ») d’après un lot de propositions du 2026-11-26 ; règles de description en choix de relecture (2026-11-26) ; champs modifiés déjà dans a_relire.
 # Série 125 bis (2026-11-23) : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
 id: ppp:planarShape
 label_fr: forme plane
@@ -47,12 +49,7 @@ mode_de_presentation: image
 conditions_critiques:
 - angle
 - distance
-note_conditions: 'l’angle est critique : la valeur se juge sur la forme de la pièce elle-même, non sur son image sous un angle (un disque vu de biais se projette en ellipse, un carré en losange ou en trapèze)
-  ; une vue de face ou plusieurs vues permettent de juger la pièce ; quand l’angle de vue n’est pas connu, l’assertion reste non tranchée. La distance est critique : de loin, un polygone à nombreux côtés
-  se confond avec un disque, et un trait épais avec une bande ; la tolérance est déclarée dans le protocole. L’orientation de la pièce ne compte pas : un carré posé sur une pointe reste un carré. Les traits
-  résistent à l’angle : une droite reste droite et une courbe reste courbe en projection, sauf vue par la tranche. On nomme la forme de la partie visible de la pièce ; si la forme de la pièce ne se voit
-  pas (recouverte, coupée par le cadre), la valeur est non applicable pour cette pièce : la forme complétée n’est jamais nommée. Quand des pièces s’emboîtent (une forme peinte sur une toile carrée, un carré
-  dans un carré), l’assertion nomme la pièce jugée ; le titre d’une œuvre qui nomme une forme n’est pas montré.'
+note_conditions: 'l’angle est critique : la valeur se juge sur la forme de la pièce elle-même, non sur son image sous un angle (un disque vu de biais se projette en ellipse, un carré en losange ou en trapèze) ; une vue de face ou plusieurs vues permettent de juger la pièce ; quand l’angle de vue n’est pas connu, l’assertion reste non tranchée. La distance est critique : de loin, un polygone à nombreux côtés se confond avec un disque, et un trait épais avec une bande ; la tolérance est déclarée dans le protocole. L’orientation de la pièce ne compte pas : un carré posé sur une pointe reste un carré. Les traits résistent à l’angle : une droite reste droite et une courbe reste courbe en projection, sauf vue par la tranche. On nomme la forme de la partie visible de la pièce ; si la forme de la pièce ne se voit pas (recouverte, coupée par le cadre), la valeur est non applicable pour cette pièce : la forme complétée n’est jamais nommée. Quand des pièces s’emboîtent (une forme peinte sur une toile carrée, un carré dans un carré), l’assertion nomme la pièce jugée ; le titre d’une œuvre qui nomme une forme n’est pas montré. Pour un quadrilatère, la vue de face compte particulièrement : l’image d’un rectangle vu de biais est un trapèze, celle d’un carré un losange ou un trapèze ; si une vue de biais est plausible et qu’aucune pièce de forme connue, dans la même image, ne contrôle la vue (une plaquette rectangulaire, un carré), l’épisode est douteux (choix de relecture (2026-11-26)).'
 note_tolerance: 'partition (décidée le 2026-11-23, choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un carré n’est pas aussi un rectangle ; une pièce est « carré » quand l’écart
   de son rapport d’aspect à 1 est inférieur à la tolérance déclarée, « rectangle » sinon ; de même « disque » et « ellipse » ; un trait est « trait » quand sa largeur est négligeable devant sa longueur
   à la tolérance déclarée. La tolérance est une valeur unique, commune à tous les observateurs, déclarée dans le protocole avant l’épreuve d’accord ; elle est nettement plus large que le seuil de discrimination
@@ -77,6 +74,8 @@ espace_valeurs:
     - ellipse
   - - square
     - rectangle
+  - - triangle
+    - otherQuadrilateral
   - - otherQuadrilateral
     - polygonFiveOrMoreSides
   - - polygonFiveOrMoreSides
@@ -113,7 +112,7 @@ espace_valeurs:
   - cle: otherQuadrilateral
     label_fr: autre quadrilatère
     label_en: other quadrilateral
-    repere: quatre côtés droits, sans être un carré ni un rectangle (un losange qui n’est pas un carré, un parallélogramme, un trapèze)
+    repere: 'quatre côtés droits formant une figure convexe, sans être un carré ni un rectangle (un losange qui n’est pas un carré, un parallélogramme, un trapèze) ; un quadrilatère concave, à pointe rentrante, va dans « aucune forme simple de la liste »'
     exemplaires: []
   - cle: polygonFiveOrMoreSides
     label_fr: polygone à cinq côtés ou plus
@@ -135,23 +134,7 @@ espace_valeurs:
     label_en: no simple shape on the list
     repere: une forme qu’aucune autre valeur ne dit (une goutte, une tache, une silhouette de feuille, une étoile, un ovale à pointes)
     exemplaires: []
-note_categories: 'Liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies,
-  non une typologie unique. Euclide [[euclide_elements]] définit le cercle, classe les figures à côtés droits par leur nombre de côtés (trois, quatre, plus de quatre) et sépare carré, « oblong » (rectangle),
-  losange et autres quadrilatères. L’ellipse vient des coniques ; un manuel en accès libre, OpenStax [[openstax_calculus3]], la donne comme trace des surfaces quadriques. Les sept formes planes de Biederman
-  [[biederman1987]] (carré, cercle, rectangle, triangle, ellipse, trapèze, goutte) sont toutes couvertes, sauf la goutte, rangée dans « aucune ». Familles infinies regroupées : tous les polygones à cinq
-  côtés ou plus forment une seule valeur ; la coupe à cinq est un choix, aucune source lue ne fixant de seuil perceptif sur le nombre de côtés. Les sous-types de triangles (équilatéral, isocèle, rectangle…)
-  ne sont pas distingués. Les traits ne sont pas des figures au sens d’Euclide : ils sont gardés comme porteurs à une dimension. Partition, comme chez Euclide et dans l’usage que décrit De Villiers [[devilliers1994]]
-  : chaque pièce reçoit une seule valeur (un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le carré
-  reste un rectangle particulier en géométrie : la fiche le dit, la liste ne le code pas. Voisinages déclarés : disque et ellipse, carré et rectangle, autre quadrilatère et polygone à cinq côtés ou plus,
-  polygone à nombreux côtés et disque, trait droit et trait courbe. Règles de description (choix de relecture (2026-11-24)) : un disque est une surface pleine bornée par un cercle ; un cercle seulement
-  tracé (un ensō, un cercle dessiné) est un trait courbe. L’orientation ne change pas la valeur : un carré posé sur une pointe reste un carré ; le mot « losange » pour ce carré est une lecture courante,
-  non une valeur, et seul un losange qui n’est pas un carré est un autre quadrilatère. Les coins arrondis relèvent de la même tolérance pour toutes les formes à côtés droits, carré et rectangle compris.
-  Un ovale à pointes ou un ovoïde plan (plus large d’un bout) n’est pas une ellipse : il va dans « aucune forme simple de la liste », à éprouver. Un trait fait de segments droits et de courbes se découpe
-  en pièces, chacune nommée, comme pour le nombre de formes. Les reliefs et les marques de surface (craquelures, gravures, lettres peintes) ne changent pas la valeur. Une pièce mince d’épaisseur visible
-  (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change pas. La valeur de forme se dit du porteur
-  que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent
-  pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que si on ne peut plus la découper. Ainsi
-  la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du découpage.'
+note_categories: 'Liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie unique. Euclide [[euclide_elements]] définit le cercle, classe les figures à côtés droits par leur nombre de côtés (trois, quatre, plus de quatre) et sépare carré, « oblong » (rectangle), losange et autres quadrilatères. L’ellipse vient des coniques ; un manuel en accès libre, OpenStax [[openstax_calculus3]], la donne comme trace des surfaces quadriques. Les sept formes planes de Biederman [[biederman1987]] (carré, cercle, rectangle, triangle, ellipse, trapèze, goutte) sont toutes couvertes, sauf la goutte, rangée dans « aucune ». Familles infinies regroupées : tous les polygones à cinq côtés ou plus forment une seule valeur ; la coupe à cinq est un choix, aucune source lue ne fixant de seuil perceptif sur le nombre de côtés. Les sous-types de triangles (équilatéral, isocèle, rectangle…) ne sont pas distingués. Les traits ne sont pas des figures au sens d’Euclide : ils sont gardés comme porteurs à une dimension. Partition, comme chez Euclide et dans l’usage que décrit De Villiers [[devilliers1994]] : chaque pièce reçoit une seule valeur (un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le carré reste un rectangle particulier en géométrie : la fiche le dit, la liste ne le code pas. Voisinages déclarés : disque et ellipse, carré et rectangle, triangle et autre quadrilatère (un trapèze dont la petite base tend vers un point se lit comme un triangle à pointe coupée ; choix de relecture (2026-11-26)), autre quadrilatère et polygone à cinq côtés ou plus, polygone à nombreux côtés et disque, trait droit et trait courbe. Règles de description (choix de relecture (2026-11-24)) : un disque est une surface pleine bornée par un cercle ; un cercle seulement tracé (un ensō, un cercle dessiné) est un trait courbe. L’orientation ne change pas la valeur : un carré posé sur une pointe reste un carré ; le mot « losange » pour ce carré est une lecture courante, non une valeur, et seul un losange qui n’est pas un carré est un autre quadrilatère. « Autre quadrilatère » ne couvre que les quadrilatères convexes : un quadrilatère concave (une pointe de flèche à quatre côtés) va dans « aucune forme simple de la liste » (choix de relecture (2026-11-26)). Les coins arrondis relèvent de la même tolérance pour toutes les formes à côtés droits, carré et rectangle compris. Un ovale à pointes ou un ovoïde plan (plus large d’un bout) n’est pas une ellipse : il va dans « aucune forme simple de la liste », à éprouver. Un trait fait de segments droits et de courbes se découpe en pièces, chacune nommée, comme pour le nombre de formes. Les reliefs et les marques de surface (craquelures, gravures, lettres peintes) ne changent pas la valeur. Une pièce mince d’épaisseur visible (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du découpage.'
 identite: Nom de la forme simple d’une pièce plane, pas le nombre de pièces (nombre de formes), pas la forme d’un volume (forme de volume), pas la découpure d’une silhouette (découpure), pas le degré de
   courbure d’un tronçon (courbure), pas la netteté du bord, pas la taille (taille perçue).
 relations:
@@ -160,7 +143,7 @@ relations:
   note: 'nommer la forme d’une pièce n’est pas compter les pièces : un disque percé de quatre trous est un disque, et le nombre de formes en compte cinq (le disque et les quatre trous)'
 - type: confusableWith
   cible: ppp:solidShape
-  note: 'une boule photographiée de face se dessine en disque, mais sa forme est une sphère : une pièce plane a une forme plane, un volume une forme de volume, et la dimension se déclare à chaque assertion'
+  note: 'une boule photographiée de face se dessine en disque, mais sa forme est une sphère : une pièce plane a une forme plane, un volume une forme de volume, et la dimension se déclare à chaque assertion ; la valeur dépend du porteur déclaré : un tronc de cône pris comme volume est « aucune forme simple de la liste » en forme de volume, alors que sa silhouette, prise comme figure plane, peut être un trapèze, donc un « autre quadrilatère » en forme plane (choix de relecture (2026-11-26))'
 - type: confusableWith
   cible: ppp:outlineIndentation
   note: 'la découpure dit combien une silhouette rentre et sort ; la forme plane nomme la forme d’une pièce : un carré et un disque sont tous deux peu découpés, et ce sont deux formes différentes'
@@ -268,7 +251,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-24) : fiche rédigée, sans exemplaire, avec 17 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-26) : fiche rédigée, sans exemplaire, avec 19 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -583,7 +566,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-09
   realisation: a_realiser
   region_attendue: otherQuadrilateral
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: 'mur de pierres appareillées du Qorikancha, à Cusco, avec des ouvertures en enfilade (description de la page Commons : « Trapezoid-shaped windows ») ; vue de face ; l’ouverture du premier plan
     est un peu plus étroite en haut qu’en bas ; l’ouverture du fond, petite, a le même dessin ; photographie de WMrapids, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Qurikancha_windows.jpg),
     licence CC0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -612,8 +595,8 @@ episodes_a_realiser:
   motif_doute: 'l’ouverture n’est qu’un peu plus étroite en haut qu’en bas : « rectangle » si l’écart est sous la tolérance, « autre quadrilatère » sinon ; et le porteur est un vide, non une pièce'
   motif_doute_en: 'the opening is only slightly narrower at the top than at the bottom: “rectangle” if the difference is under the tolerance, “another quadrilateral” otherwise; and the bearer is a void,
     not a piece'
-  note: 'mention de la licence : aucune (CC0) ; crédit donné par courtoisie : WMrapids, Wikimedia Commons'
-  note_en: 'licence credit: none (CC0); courtesy credit: WMrapids, Wikimedia Commons'
+  note: 'épisode de tolérance, depuis que deux épisodes nets illustrent « autre quadrilatère » (choix de relecture (2026-11-26)) ; mention de la licence : aucune (CC0) ; crédit donné par courtoisie : WMrapids, Wikimedia Commons'
+  note_en: 'tolerance episode, now that two clear episodes illustrate “other quadrilateral” (review choice (2026-11-26)); licence credit: none (CC0); courtesy credit: WMrapids, Wikimedia Commons'
   texte_fr: 'Une fenêtre du Qorikancha, à Cusco : un trapèze, donc un autre quadrilatère (prédiction incertaine, à éprouver).'
   texte_en: 'A window of the Qorikancha, Cusco: a trapezoid, hence another quadrilateral (uncertain prediction, to be tested).'
 - id: ppp-a:ep-planarShape-10
@@ -651,8 +634,8 @@ episodes_a_realiser:
     de provenance faible'
   motif_doute_en: 'an almost square quadrilateral: top edge tilted by about 2.6°, left and right sides of 532 and 548 px on the image; “square” or “another quadrilateral” depending on the tolerance; reproduction
     of weak provenance'
-  note: 'mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Kazimir Malevitch, Wikimedia Commons'
-  note_en: 'licence credit: none (public domain according to the API); courtesy credit: Kazimir Malevich, Wikimedia Commons'
+  note: 'épisode de tolérance, depuis que deux épisodes nets illustrent « autre quadrilatère » (choix de relecture (2026-11-26)) ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Kazimir Malevitch, Wikimedia Commons'
+  note_en: 'tolerance episode, now that two clear episodes illustrate “other quadrilateral” (review choice (2026-11-26)); licence credit: none (public domain according to the API); courtesy credit: Kazimir Malevich, Wikimedia Commons'
   texte_fr: 'Le « Carré rouge » de Malevitch : un quadrilatère presque carré, un autre quadrilatère (prédiction incertaine, à éprouver).'
   texte_en: 'Malevich’s “Red Square”: an almost square quadrilateral, another quadrilateral (uncertain prediction, to be tested).'
 - id: ppp-a:ep-planarShape-11
@@ -913,28 +896,91 @@ episodes_a_realiser:
     2015-07-29, DD 52”, Diego Delso, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
   texte_fr: 'Le bec du colibri de Nazca : un trait droit (prédiction incertaine, à éprouver).'
   texte_en: 'The beak of the Nazca hummingbird: a straight stroke (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-18
+  realisation: a_realiser
+  region_attendue: otherQuadrilateral
+  rang_exemplaire: principal
+  objet: 'signal ferroviaire allemand Ne 1 sur la ligne Munich–Rosenheim, à Zorneding (description et catégorie de la page Commons) : une plaque en trapèze, grande base en bas, à large bord noir et centre
+    blanc de même forme, au-dessus d’une plaquette rectangulaire « 14,603 » ; vue de face, de près ; photographie de Renardo la vulpo, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Trapeztafel_Ne_1_m_Kilometrierung,_1.jpg),
+    licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-26 (lecture des règles, pas un avis juridique)'
+  objet_en: 'German railway signal Ne 1 on the Munich–Rosenheim line, at Zorneding (description and category on the Commons page): a trapezoidal plate, long base at the bottom, with a wide black border
+    and a white centre of the same shape, above a small rectangular plate “14,603”; seen from the front, close up; photograph by Renardo la vulpo, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Trapeztafel_Ne_1_m_Kilometrierung,_1.jpg),
+    CC BY-SA 4.0 licence; licence read through the Commons API on 2026-11-26 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est la plaque du haut entière, bord noir compris (pas le trapèze blanc intérieur, pas la plaquette chiffrée)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole upper plate, black border included (not the inner white trapezoid, not the numbered plate)
+  consigne: Regardez seulement la grande plaque du haut, en entier, bord noir compris, sans la plaquette chiffrée ni le mât. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de
+    la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle,
+    un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the large upper plate, whole, black border included, without the numbered plate or the post. The shape is judged in the plane, as a shape on a surface. Judge the shape of the
+    piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle,
+    another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face, de près ; la plaquette rectangulaire juste dessous, de forme
+      connue, garde des bords verticaux et contrôle la vue de face ; lumière du jour ; image retouchée selon la page, retouche non décrite ; dimension déclarée : en plan'
+    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front, close up; the small rectangular plate just below, of known shape, keeps
+      vertical edges and checks the front view; daylight; image retouched according to the page, retouching not described; declared dimension: in the plane'
+  doute: non
+  note: 'trapèze isocèle franc : angles mesurés sur l’image d’environ 72° et 108°, bases dans un rapport de 0,57 ; ces angles et ces rapports sont des mesures associées, faites sur l’image, pas une valeur de région ; la région se juge à l’œil, dans la liste de la fiche ; coins légèrement arrondis, sous la tolérance (règle des coins arrondis) ; pièces emboîtées : le trapèze blanc intérieur a la même valeur, le porteur est nommé ; avec l’épisode 19, lève le manque « autre quadrilatère » (choix de relecture (2026-11-26)) ; mention de la licence : « Trapeztafel Ne 1 m Kilometrierung, 1 », Renardo la vulpo, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'a clear isosceles trapezoid: angles measured on the image at about 72° and 108°, bases in a ratio of 0.57; these angles and ratios are associated measurements, made on the image, not a region value; the region is judged by eye, within the list of the entry; corners slightly rounded, under the tolerance (rule for rounded corners); nested pieces: the inner white trapezoid has the same value, the bearer is named; with episode 19, lifts the gap “other quadrilateral” (review choice (2026-11-26)); licence credit: “Trapeztafel Ne 1 m Kilometrierung, 1”, Renardo la vulpo, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une plaque de signal ferroviaire en trapèze, près de Munich : un trapèze, donc un autre quadrilatère (prédiction, à éprouver).'
+  texte_en: 'A trapezoidal railway signal plate near Munich: a trapezoid, hence another quadrilateral (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-19
+  realisation: a_realiser
+  region_attendue: otherQuadrilateral
+  rang_exemplaire: second
+  objet: 'tangram en aluminium, Museum Rotterdam, objet 89011-A-G (page Commons ; notice du musée non lue) : sept pièces plates posées séparées sur fond noir, photographiées d’en haut ; « cinq triangles,
+    un parallélogramme et un carré » (description de la page) ; image : Museum Rotterdam, photographe non nommé, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Aluminium_tangram,_tangramspel_van_Van_Nelle,_objectnr_89011-A-G.JPG),
+    licence CC BY-SA 3.0 ; licence relevée par l’API de Commons le 2026-11-26 (lecture des règles, pas un avis juridique)'
+  objet_en: 'aluminium tangram, Museum Rotterdam, object 89011-A-G (Commons page; museum record not read): seven flat pieces laid apart on a black ground, photographed from above; “five triangles, one parallelogram
+    and one square” (page description); image: Museum Rotterdam, photographer not named, on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Aluminium_tangram,_tangramspel_van_Van_Nelle,_objectnr_89011-A-G.JPG),
+    CC BY-SA 3.0 licence; licence read through the Commons API on 2026-11-26 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; montrer du doigt la pièce allongée à quatre côtés, à droite, au milieu ; ne pas dire le mot « tangram » ni le nom des pièces
+  preparation_en: display the cited image full screen; no cropping; point to the elongated four-sided piece, on the right, in the middle; do not say the word “tangram” or the names of the pieces
+  consigne: Regardez seulement la pièce montrée, la pièce allongée à quatre côtés à droite, au milieu de l’image, sans les autres pièces. On juge la forme en plan, comme une forme sur une surface. Jugez
+    la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré,
+    un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the piece pointed to, the elongated four-sided piece on the right, in the middle of the image, without the other pieces. The shape is judged in the plane, as a shape on a surface.
+    Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a
+    rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: diffuse
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photographie de collection, pièces vues d’en haut ; la pièce carrée de la même photo, de forme connue, mesure 90° à 0,7° près et contrôle la vue de face ; lumière de studio égale ; 30 s au plus
+      ; écran d’au moins 30 cm de diagonale ; dimension déclarée : en plan (pièce mince)'
+    note_en: 'collection photograph, pieces seen from above; the square piece in the same photograph, of known shape, measures 90° to within 0.7° and checks the front view; even studio light; 30 s at most;
+      screen at least 30 cm across; declared dimension: in the plane (thin piece)'
+  doute: non
+  note: 'parallélogramme net : angles mesurés à 45,6 / 134,5 / 45,2 / 134,6°, côtés dans un rapport de 1,41 ; ces angles et ces rapports sont des mesures associées, faites sur l’image, pas une valeur de région ; la région se juge à l’œil, dans la liste de la fiche ; ni rectangle, ni losange, ni carré tourné ; avec l’épisode 18, lève le manque « autre quadrilatère » (choix de relecture (2026-11-26)) ; la même photo donne aussi un carré et des triangles ; mention de la licence : « Aluminium tangram, objectnr 89011-A-G », Museum Rotterdam, Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
+  note_en: 'a clear parallelogram: angles measured at 45.6 / 134.5 / 45.2 / 134.6°, sides in a ratio of 1.41; these angles and ratios are associated measurements, made on the image, not a region value; the region is judged by eye, within the list of the entry; neither a rectangle, nor a rhombus, nor a turned square; with episode 18, lifts the gap “other quadrilateral” (review choice (2026-11-26)); the same photograph also gives a square and triangles; licence credit: “Aluminium tangram, objectnr 89011-A-G”, Museum Rotterdam, Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
+  texte_fr: 'La pièce en parallélogramme d’un tangram en aluminium du Museum Rotterdam : un parallélogramme, donc un autre quadrilatère (prédiction, à éprouver).'
+  texte_en: 'The parallelogram piece of an aluminium tangram at the Museum Rotterdam: a parallelogram, hence another quadrilateral (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 17 épisodes proposés « à réaliser » le 2026-11-24 (episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ;
-  pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; deux valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe'
-- '« autre quadrilatère » : aucun épisode net ; les deux épisodes proposés (une fenêtre à peine trapézoïdale, un quadrilatère presque carré) dépendent de la tolérance ; un trapèze franc ou un parallélogramme
-  net reste à trouver'
-- 'tolérance numérique (carré et rectangle, disque et ellipse, trait et aplat, coins arrondis) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée ; les épisodes de la fenêtre
-  et du quadrilatère presque carré en dépendent'
-- 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (une tache, une silhouette de feuille), la goutte (présente seulement chez Biederman), les courbes fermées qui ne sont
-  pas des ellipses (l’ovale à pointes, l’ovoïde plan), les formes non convexes quelconques (une étoile, une croix), la parabole et l’hyperbole (non bornées) : tout cela va dans « aucune forme simple de
-  la liste » ; le point est écarté (affaire de taille relative) ; les traits ne sont pas des figures au sens d’Euclide et restent hors des typologies de polygones et de coniques'
+- 'exemplaires (aucun) ; 19 épisodes proposés « à réaliser » (17 le 2026-11-24, 2 le 2026-11-26 ; episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; trois paires de valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe, autre quadrilatère et aucune (la plaque en trapèze du signal ferroviaire, la croix noire)'
+- '« autre quadrilatère » : manque levé (choix de relecture (2026-11-26)) : deux épisodes nets, sans doute, un trapèze (la plaque du signal ferroviaire) et un parallélogramme (une pièce de tangram en aluminium), la vue de face étant contrôlée dans chaque image par une pièce de forme connue ; la fenêtre à peine trapézoïdale et le quadrilatère presque carré restent comme épisodes de tolérance'
+- 'tolérance numérique (carré et rectangle, disque et ellipse, trait et aplat, coins arrondis) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée ; les épisodes de la fenêtre et du quadrilatère presque carré en dépendent'
+- 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (une tache, une silhouette de feuille), la goutte (présente seulement chez Biederman), les courbes fermées qui ne sont pas des ellipses (l’ovale à pointes, l’ovoïde plan), les formes non convexes quelconques (une étoile, une croix, un quadrilatère concave : choix de relecture (2026-11-26)), la parabole et l’hyperbole (non bornées) : tout cela va dans « aucune forme simple de la liste » ; le point est écarté (affaire de taille relative) ; les traits ne sont pas des figures au sens d’Euclide et restent hors des typologies de polygones et de coniques'
 - 'coupe entre « autre quadrilatère » et « polygone à cinq côtés ou plus » : un choix, sans seuil perceptif sourcé ; le disque percé contre l’anneau plat reste à éprouver'
-- 'à éprouver (une seule personne a fait les prédictions) : le carré posé sur une pointe, rangé parmi les carrés, alors que le mot « losange » peut faire répondre autrement ; l’ovale à pointes rangé dans
-  « aucune » ; l’ensō épais, trait courbe ou anneau plat ; la pièce mince d’épaisseur visible quand la dimension n’est pas déclarée ; le disque fait à la main'
-- 'découpe d’un trait continu en pièces : où couper quand un segment droit rejoint une courbe sans arête nette (le bec et la tête du colibri) ; non tranché, comme la découpe des pièces courbées du nombre
-  de formes'
-- 'polygone à nombreux côtés vu de loin contre disque (voisinage déclaré) : non éprouvé, l’épisode du panneau octogonal étant cadré serré ; rien ne casse avec la courbure (disque et ellipse sont tous deux
-  courbes)'
+- 'voisinage triangle et autre quadrilatère, déclaré (choix de relecture (2026-11-26)) : un trapèze dont la petite base tend vers un point se lit comme un triangle à pointe coupée ; aucun épisode, à éprouver'
+- 'vue de face d’un quadrilatère : sans pièce de forme connue dans l’image, un trapèze peut être un rectangle vu de biais ; un tel épisode est douteux (choix de relecture (2026-11-26)) ; une prise de vue avec une pièce témoin reste à prévoir pour chaque nouvel épisode'
+- 'à éprouver (une seule personne a fait les prédictions) : le carré posé sur une pointe, rangé parmi les carrés, alors que le mot « losange » peut faire répondre autrement ; l’ovale à pointes rangé dans « aucune » ; l’ensō épais, trait courbe ou anneau plat ; la pièce mince d’épaisseur visible quand la dimension n’est pas déclarée ; le disque fait à la main'
+- 'découpe d’un trait continu en pièces : où couper quand un segment droit rejoint une courbe sans arête nette (le bec et la tête du colibri) ; non tranché, comme la découpe des pièces courbées du nombre de formes'
+- 'polygone à nombreux côtés vu de loin contre disque (voisinage déclaré) : non éprouvé, l’épisode du panneau octogonal étant cadré serré ; rien ne casse avec la courbure (disque et ellipse sont tous deux courbes)'
 - 'images : domaine public des œuvres de Malevitch lu sur l’API de Commons, non vérifié pays par pays ; deux images petites (le quadrilatère rouge, 673 px ; l’ensō, 499 px) ; notices des musées non lues'
 - 'sources non lues : Apollonius (coniques) ; programme officiel du cycle 3 de 2025 (figures planes) ; définitions I.2 et I.4 d’Euclide (ligne, ligne droite) à reconfirmer'
 - 'toucher : les formes en relief (une pièce découpée qu’on palpe) ne sont pas traitées ; modalité vision seule'
-- 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (courbure, découpure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés
-  ; la relation avec le nombre de formes et celle avec la forme de volume sont écrites des deux côtés, avec la même note'
+- 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (courbure, découpure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés ; la relation avec le nombre de formes et celle avec la forme de volume sont écrites des deux côtés, avec la même note'
 bloque_par: []
 a_relire:
 - label_fr
@@ -971,6 +1017,8 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
+- 'série 130 bis (2026-11-26) : version corrigée du lot 18, validée en relecture : épisode 20 (tangram magnétique) retiré, non intégré ; notes de 18 et 19 : angles et rapports = mesures associées faites sur l’image, pas une valeur de région ; texte_fr et texte_en de 18 et 19 (« un trapèze, donc… », « un parallélogramme, donc… ») ; 19 épisodes ; PS-A13 à A16 inchangés ; choix de relecture (2026-11-26)'
+- 'série 130 (2026-11-26) : lot 18 du 2026-11-26 : épisodes 18 à 20 (18 et 19 sans doute, 20 douteux) ; décisions en choix de relecture (2026-11-26) : manque « autre quadrilatère » levé, épisodes 09 et 10 gardés comme épisodes de tolérance (PS-A17) ; PS-A13 (vue de face contrôlée par une pièce de forme connue : note_conditions) ; PS-A14 (porteur déclaré, tronc de cône : relation avec la forme de volume, même note des deux côtés) ; PS-A15 (quadrilatère concave dans « aucune » : repère, note_categories, manques) ; PS-A16 (voisinage triangle et autre quadrilatère : voisinages, note_categories, manques)'
 - 'série 128 (2026-11-24) : lot 17 du 2026-11-24 : 17 épisodes à réaliser (ep-planarShape-01 à 17) ; décisions en choix de relecture (2026-11-24) : PS-A1 (disque plein, cercle tracé = trait courbe ; label
   « disque (cercle) » ramené à « disque »), PS-A2 (orientation sans effet, « losange » lecture courante), PS-A3 (manques), PS-A4 (coins arrondis : règle générale), PS-A5 (ovale à pointes, ovoïde plan :
   aucune ; épisode 04 rangé dans aucune), PS-A6 (partie visible, sinon NA ; consigne de l’épisode 04 sans complétion), PS-A7 (trait mixte découpé ; épisode 17 ramené au bec, trait droit), PS-A8 (traits
