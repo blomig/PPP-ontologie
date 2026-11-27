@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:pitchClarity — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche rédigée sans exemplaire ; séries 94 et 94 bis (2026-11-03) : sources relues, huit épisodes proposés « à réaliser » ; série 95 (2026-11-03) : relecture explicative faite (choix de relecture), fiche publiée (palier 2, épisodes à réaliser, X17).
+# 2026-10-15 : fiche rédigée sans exemplaire ; le 2026-11-03 : sources relues, huit épisodes proposés « à réaliser » ; 2026-11-03 : relecture explicative faite (choix de relecture), fiche publiée (palier 2, épisodes à réaliser, X17).
 id: ppp:pitchClarity
 label_fr: netteté de la hauteur
 label_en: pitch clarity
@@ -181,7 +181,7 @@ relecture_explicative:
   - 'label_fr, label_en, strate, mode_de_presentation, conditions_critiques, espace_valeurs, references (reprend de fastl_stoll1979 aligné sur l''état de l''art), nanay, transfert : relus en langage courant le 2026-11-03, validés tels quels'
   - 'définition, question_attentionnelle (et les huit consignes), contre_exemple, identite, note_conditions, porteur, condition_NA, note_categories, etat_de_l_art, mesure, enonces_testables (E2), statut_note, episodes_a_realiser : relus et corrigés en langage courant le 2026-11-03'
   a_reconfirmer: []
-# Séries 94 et 94 bis (épisode 08) : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-03)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
+# 2026-11-03 (épisode 08) : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-03)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
 # Enregistrements CC0 (Creative Commons 0), pages vérifiées le 2026-11-03 ; partiels, fréquences et bandes mesurés par l’équipe sur l’aperçu MP3 de chaque page (spectre), indicatifs, non vérifiés comme bornes.
 episodes_a_realiser:
 - id: ppp-a:ep-pitchClarity-01

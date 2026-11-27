@@ -1,10 +1,10 @@
 # Fiche de type PPP — ppp:soundDecay — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
-# Série 98 (2026-11-04) : sources lues et mesures complétées, porteur élargi à l’appareil, épisodes proposés « à réaliser » ; relecture explicative à faire.
-# Série 98 bis (2026-11-04) : relecture appliquée (18 points) ; label « extinction du son » (« résonance » en alternatif), label anglais « sound decay » ; relecture explicative à faire.
-# Série 104 (2026-11-09) : relecture explicative faite (choix de relecture (2026-11-09)) ; épisode 06 : pincement en `deformation`, décidé (choix de relecture (2026-11-06)) ; fiche publiable (palier 2, épisodes à réaliser).
-# Série 104 bis (2026-11-09) : « # » retiré des titres de page des épisodes 03 à 05 (note écrite en mots), URL inchangées (choix de relecture (2026-11-09)).
+# 2026-10-15 : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
+# 2026-11-04 : sources lues et mesures complétées, porteur élargi à l’appareil, épisodes proposés « à réaliser » ; relecture explicative à faire.
+# 2026-11-04 : relecture appliquée (18 points) ; label « extinction du son » (« résonance » en alternatif), label anglais « sound decay » ; relecture explicative à faire.
+# 2026-11-09 : relecture explicative faite (choix de relecture (2026-11-09)) ; épisode 06 : pincement en `deformation`, décidé (choix de relecture (2026-11-06)) ; fiche publiable (palier 2, épisodes à réaliser).
+# 2026-11-09 : « # » retiré des titres de page des épisodes 03 à 05 (note écrite en mots), URL inchangées (choix de relecture (2026-11-09)).
 id: ppp:soundDecay
 label_fr: extinction du son
 label_en: sound decay
@@ -301,7 +301,7 @@ relecture_explicative:
   - 'statut_note, episodes_a_realiser (épisode 06 : justification du pincement alignée sur l’attaque du son) : relus et corrigés en langage courant le 2026-11-09 (choix de relecture (2026-11-09))'
   - 'episodes_a_realiser (épisodes 03 à 05 : « # » des titres de page écrit en mots, noms de fichier donnant une autre note retirés) : corrigés le 2026-11-09 (choix de relecture (2026-11-09))'
   a_reconfirmer: []
-# Série 98 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-04)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
+# 2026-11-04 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-04)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
 # Enregistrements CC0 (Creative Commons 0 : lien vers la licence lu sur chaque page), pages vérifiées le 2026-11-04 ; chutes mesurées par l’équipe sur l’aperçu MP3 de chaque page (enveloppe en décibels sous le maximum), indicatives, non vérifiées comme bornes ; aucun enregistrement des épisodes de soundAttack n’est repris.
 episodes_a_realiser:
 - id: ppp-a:ep-soundDecay-01

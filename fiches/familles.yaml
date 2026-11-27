@@ -1,10 +1,10 @@
-# Registre des familles de lecture (spec §9.7 L, X9 ; point B3 des questions de design).
+# Registre des familles de lecture (spec §9.7 L, X9 ; point des questions de design de la maquette).
 # Fichier distinct des fiches de type. Les clés sont les valeurs du champ `facettes` des fiches.
 # Une famille aide à s'orienter ; ce n'est pas une classification (aucun ppp:specializes).
 # Un type peut appartenir à plusieurs familles. Statut : PROPOSITION (introductions à valider
-# par la relecture explicative ; liste des familles à confirmer par l’éditeur du projet, QUESTIONS-A-TRANCHER T4).
+# par la relecture explicative ; liste des familles à confirmer par l’éditeur du projet, question des familles dans la liste des questions à trancher).
 # v2.3.1 : sept nouveaux candidats rangés (spec 2.3) ; les introductions de forme, couleur et
-# matière sont complétées par l’équipe : ajouts à valider par la relecture explicative (champ a_relire ; a_valider avant la série 12).
+# matière sont complétées par l’équipe : ajouts à valider par la relecture explicative (champ a_relire ; a_valider avant le 2026-10-11).
 
 familles:
   - cle: forme
@@ -23,7 +23,7 @@ familles:
     relecture_explicative: {date: "2026-10-10", champs: [introduction], reconfirme: [{champ: introduction, date: "2026-10-10", remarque: "complétée par la relecture explicative (série 6) : découpure de la silhouette (outlineIndentation)"}, {champ: introduction, date: "2026-10-11", avant: "Ce qu'on remarque dans le dessin des choses, indépendamment de leur couleur et de leur surface : la netteté des bords, la taille, la symétrie, la différence de taille entre deux éléments, et la façon dont deux parties se rejoignent (écart ou différence de niveau au joint). On y regarde aussi si les bords et les surfaces sont droits ou courbes, si la silhouette entière d'un objet rentre et sort peu ou beaucoup (sa découpure), si les parties se divisent à leur tour en parties plus petites, et si ce qu'on voit s'étage en plans, les uns devant les autres.", apres: "Ce qu'on remarque dans le dessin des choses, indépendamment de leur couleur et de leur surface : la netteté des bords, la taille, la symétrie, la différence de taille entre deux éléments, et la façon dont deux parties se rejoignent (écart ou différence de niveau au joint). On y regarde aussi si les bords et les surfaces sont droits ou courbes, si la silhouette entière d'un objet rentre et sort peu ou beaucoup (sa découpure), si les parties se divisent à leur tour en parties plus petites, et si ce qu'on voit s'étage en plans, les uns devant les autres. On peut enfin compter combien de formes simples (cube, cylindre, sphère…) il faudrait pour reconstruire un objet en volume.", remarque: "validée par la relecture explicative (série 15) : phrase ajoutée en série 12 (ppp:elementaryShapeCount), double « et » supprimé en série 14"}]}
     types: [ppp:contour, ppp:perceivedSize, ppp:symmetry, ppp:scaleContrast, ppp:jointSpacing, ppp:jointLevelOffset,
             ppp:curvature, ppp:partNesting, ppp:perceivedDepth, ppp:outlineIndentation, ppp:elementaryShapeCount,
-            ppp:planarShape, ppp:solidShape]   # série 125 bis (2026-11-23) : planarShape et solidShape (en préparation, à relire ; base du nombre de formes) ; introduction inchangée ; 2.5 : outlineIndentation (crash test 02, C6) ; introduction complétée par la relecture explicative (série 6) ; 2.8 : elementaryShapeCount (crash test 03, T37)
+            ppp:planarShape, ppp:solidShape]   # 2026-11-23 : planarShape et solidShape (en préparation, à relire ; base du nombre de formes) ; introduction inchangée ; 2.5 : outlineIndentation (crash test 02, verdicts sur ses trous) ; introduction complétée par la relecture explicative (2026-10-10) ; 2.8 : elementaryShapeCount (crash test 03, question du nombre de formes élémentaires)
   - cle: couleur
     label_fr: Couleur
     label_en: colour
@@ -37,7 +37,7 @@ familles:
     a_relire: []
     relecture_explicative: {date: "2026-10-10", champs: [introduction], reconfirme: [{champ: introduction, date: "2026-10-10", remarque: "complétée par la relecture explicative (série 6) : nombre de teintes, éventails des clartés et des saturations (hueCount, lightnessRange, saturationRange)"}]}
     types: [ppp:hue, ppp:lightness, ppp:saturation, ppp:hueContrast, ppp:lightnessContrast, ppp:hueRange,
-            ppp:lightnessRange, ppp:saturationRange, ppp:hueCount]   # 2.5 (crash tests, C6) ; introduction complétée par la relecture explicative (série 6)
+            ppp:lightnessRange, ppp:saturationRange, ppp:hueCount]   # 2.5 (crash tests, verdicts sur leurs trous) ; introduction complétée par la relecture explicative (2026-10-10)
   - cle: matiere
     label_fr: Matière
     label_en: material
@@ -74,24 +74,24 @@ familles:
       nombre de formes simples qu'on reconnaît sous la main, ce qu'il cède sous le doigt et son
       poids dans la main. Au toucher, ces qualités se jugent sur l'objet lui-même, jamais sur
       une image.
-    # Série 27 (2026-10-12) : famille décidée par l'éditeur du projet (option C de
-    # docs/famille-toucher-proposition.md). Règle d'appartenance : tous les types dont `modalites`
+    # 2026-10-12 : famille décidée par l'éditeur du projet (option C de
+    # docs/famille-toucher-proposition.md, document de travail, non publié). Règle d'appartenance : tous les types dont `modalites`
     # contient `toucher`, et eux seuls ; chaque type garde aussi sa famille d'aspect. Les types propres
     # au toucher (dureté, froid, glisse, poids perçu, retour à la forme) n'avaient pas encore de fiche ; depuis, la dureté au toucher et le
-    # poids perçu en ont une, publiée ; le froid, la glisse et le retour à la forme n'en ont pas encore (série 105 bis, 2026-11-11).
+    # poids perçu en ont une, publiée ; le froid, la glisse et le retour à la forme n'en ont pas encore (2026-11-11).
     # Le champ `facettes` des sept fiches n'est pas encore mis à jour (étape suivante, à relire).
-    # Série 28 : introduction réécrite par la relecture explicative (elle n'annonce plus de types sans fiche).
+    # 2026-10-12 : introduction réécrite par la relecture explicative (elle n'annonce plus de types sans fiche).
     # 2026-10-12 : introduction validée par la relecture explicative (« à relire » levé).
     a_relire: []
-    # Série 105 bis (2026-11-11) : introduction complétée (ce que l'objet cède sous le doigt, son poids dans la main), date portée au 2026-11-11, choix de relecture (2026-11-11).
+    # 2026-11-11 : introduction complétée (ce que l'objet cède sous le doigt, son poids dans la main), date portée au 2026-11-11, choix de relecture (2026-11-11).
     relecture_explicative: {date: "2026-11-11", champs: [introduction]}
     types: [ppp:texture, ppp:textureContrast, ppp:textureDirectionality, ppp:localIrregularity,
             ppp:curvature, ppp:jointLevelOffset, ppp:elementaryShapeCount, ppp:hardnessToTouch,
-            ppp:perceivedWeight, ppp:solidShape]   # série 125 bis (2026-11-23) : solidShape (modalites : vision, toucher ; règle d'appartenance ci-dessus ; en préparation, à relire) ; série 54 (2026-10-16) : hardnessToTouch, première fiche propre au toucher (en préparation, à relire ; ticket 4) ; série 87 (2026-10-27) : perceivedWeight (en préparation, à relire ; ticket 5, poids pour sa taille intégré) ; hardnessToTouch publiée en série 105 (2026-11-11)
+            ppp:perceivedWeight, ppp:solidShape]   # 2026-11-23 : solidShape (modalites : vision, toucher ; règle d'appartenance ci-dessus ; en préparation, à relire) ; 2026-10-16 : hardnessToTouch, première fiche propre au toucher (en préparation, à relire ; suggestion de type n° 4) ; 2026-10-27 : perceivedWeight (en préparation, à relire ; suggestion de type n° 5, poids pour sa taille intégré) ; hardnessToTouch publiée le 2026-11-11
   - cle: son
     label_fr: Son
     label_en: sound
-    statut: en préparation   # série 49 (2026-10-15) : champ nouveau, à la demande de l'éditeur du projet (voir le Son et l'Odorat sur le site) ; build.py le lit (famille montrée « en préparation » sur le site) ; compte.py ne le lit pas (il compte les types, les familles et les introductions à relire)
+    statut: en préparation   # 2026-10-15 : champ nouveau, à la demande de l'éditeur du projet (voir le Son et l'Odorat sur le site) ; build.py le lit (famille montrée « en préparation » sur le site) ; compte.py ne le lit pas (il compte les types, les familles et les introductions à relire)
     introduction: >-
       Ce qu’on remarque en écoutant un son : celui d’un objet qu’on fait sonner (en le
       frappant, en le frottant), d’un appareil qui fonctionne, ou d’une voix. Une photo ne
@@ -100,33 +100,31 @@ familles:
       et les conditions d’écoute. Cette famille est en préparation : cinq fiches y sont
       publiées, la netteté de la hauteur, la hauteur perçue, l’attaque du son, l’acuité du
       son et l’extinction du son.
-    # Série 49 : famille inscrite sans fiche, à la demande de l'éditeur du projet ; écart avec T4 (« pas de famille vide »,
-    # tranché) et avec la décision 1 de la série 43 (famille inscrite avec sa première fiche) : à confirmer par l'éditeur du projet.
-    # Règle d'appartenance (série 43, décision 1) : tous les types dont `modalites` contient `audition`, et eux seuls ;
+    # 2026-10-15 : famille inscrite sans fiche, à la demande de l'éditeur du projet ; écart avec la règle tranchée des familles (« pas de famille vide ») et avec la décision du 2026-10-14 (famille inscrite avec sa première fiche) : à confirmer par l'éditeur du projet.
+    # Règle d'appartenance (décision du 2026-10-14) : tous les types dont `modalites` contient `audition`, et eux seuls ;
     # chaque type garde aussi sa famille d'aspect. Proposition et décisions : docs/famille-son-proposition.md (document de travail, non publié).
     a_relire: []
-    relecture_explicative: {date: "2026-11-09", champs: [introduction]}   # série 49 bis : introduction écrite par la relecture explicative ; série 95 (2026-11-03) : dernière phrase mise à jour (une fiche publiée), choix de relecture (2026-11-03) ; série 96 (2026-11-03) : introduction mise à jour (deux fiches publiées, la voix), choix de relecture (2026-11-03) ; série 96 bis (2026-11-03) : date portée du 2026-10-15 au 2026-11-03 (introduction relue en série 96), choix de relecture (2026-11-03) ; série 101 (2026-11-06) : dernière phrase mise à jour (trois fiches publiées, l’attaque du son), date portée au 2026-11-06, choix de relecture (2026-11-06) ; série 103 (2026-11-09) : dernière phrase mise à jour (quatre fiches publiées, l’acuité du son), date portée au 2026-11-09, choix de relecture (2026-11-09) ; série 104 (2026-11-09) : dernière phrase mise à jour (cinq fiches publiées, l’extinction du son), choix de relecture (2026-11-09)
-    types: [ppp:soundAttack, ppp:soundSharpness, ppp:soundDecay, ppp:pitchClarity, ppp:perceivedPitch]   # série 50 : premières fiches, en préparation ; série 93 (2026-11-02) : perceivedPitch (publiée en série 96) ; soundAttack publiée en série 101 ; soundSharpness publiée en série 103 ; soundDecay publiée en série 104
+    relecture_explicative: {date: "2026-11-09", champs: [introduction]}   # 2026-10-15 : introduction écrite par la relecture explicative ; 2026-11-03 : dernière phrase mise à jour (une fiche publiée), choix de relecture (2026-11-03) ; 2026-11-03 : introduction mise à jour (deux fiches publiées, la voix), choix de relecture (2026-11-03) ; 2026-11-03 : date portée du 2026-10-15 au 2026-11-03 (introduction relue le même jour), choix de relecture (2026-11-03) ; 2026-11-06 : dernière phrase mise à jour (trois fiches publiées, l’attaque du son), date portée au 2026-11-06, choix de relecture (2026-11-06) ; 2026-11-09 : dernière phrase mise à jour (quatre fiches publiées, l’acuité du son), date portée au 2026-11-09, choix de relecture (2026-11-09) ; 2026-11-09 : dernière phrase mise à jour (cinq fiches publiées, l’extinction du son), choix de relecture (2026-11-09)
+    types: [ppp:soundAttack, ppp:soundSharpness, ppp:soundDecay, ppp:pitchClarity, ppp:perceivedPitch]   # 2026-10-15 : premières fiches, en préparation ; 2026-11-02 : perceivedPitch (publiée le 2026-11-03) ; soundAttack publiée le 2026-11-06 ; soundSharpness publiée le 2026-11-09 ; soundDecay publiée le 2026-11-09
   - cle: odorat
     label_fr: Odorat
     label_en: smell
-    statut: en préparation   # série 49 (2026-10-15) : champ nouveau, à la demande de l'éditeur du projet (voir le Son et l'Odorat sur le site) ; build.py le lit (famille montrée « en préparation » sur le site) ; compte.py ne le lit pas (il compte les types, les familles et les introductions à relire)
+    statut: en préparation   # 2026-10-15 : champ nouveau, à la demande de l'éditeur du projet (voir le Son et l'Odorat sur le site) ; build.py le lit (famille montrée « en préparation » sur le site) ; compte.py ne le lit pas (il compte les types, les familles et les introductions à relire)
     introduction: >-
       Ce qu’on remarque en sentant un objet de près. Une photo ne dit rien de l’odeur : on décrit
       à la place l’objet et les conditions dans lesquelles on l’a senti. Cette famille est en
       préparation : deux fiches y sont publiées, l’intensité et le caractère de l’odeur.
-    # Série 49 : famille inscrite sans fiche, à la demande de l'éditeur du projet ; écart avec T4 (« pas de famille vide »,
-    # tranché) et avec la décision 1 de la série 43 (famille inscrite avec sa première fiche) : à confirmer par l'éditeur du projet.
-    # Règle d'appartenance (série 43, décision 1) : tous les types dont `modalites` contient `odorat`, et eux seuls ;
+    # 2026-10-15 : famille inscrite sans fiche, à la demande de l'éditeur du projet ; écart avec la règle tranchée des familles (« pas de famille vide ») et avec la décision du 2026-10-14 (famille inscrite avec sa première fiche) : à confirmer par l'éditeur du projet.
+    # Règle d'appartenance (décision du 2026-10-14) : tous les types dont `modalites` contient `odorat`, et eux seuls ;
     # chaque type garde aussi sa famille d'aspect. Proposition et décisions : docs/famille-odorat-proposition.md (document de travail, non publié).
     a_relire: []
-    relecture_explicative: {date: "2026-11-14", champs: [introduction]}   # série 49 bis : introduction écrite par la relecture explicative ; série 110 (2026-11-12) : dernière phrase mise à jour (une fiche publiée, l’intensité de l’odeur), choix de relecture (2026-11-12) ; série 111 (2026-11-14) : dernière phrase mise à jour (deux fiches publiées, l’intensité et le caractère de l’odeur), date portée au 2026-11-14, choix de relecture (2026-11-14)
-    types: [ppp:odourIntensity, ppp:odourCharacter]   # série 50 : premières fiches, en préparation ; odourIntensity publiée en série 110 (2026-11-12), odourCharacter en série 111 (2026-11-14) ; la famille reste « en préparation » (types en réserve sans fiche)
+    relecture_explicative: {date: "2026-11-14", champs: [introduction]}   # 2026-10-15 : introduction écrite par la relecture explicative ; 2026-11-12 : dernière phrase mise à jour (une fiche publiée, l’intensité de l’odeur), choix de relecture (2026-11-12) ; 2026-11-14 : dernière phrase mise à jour (deux fiches publiées, l’intensité et le caractère de l’odeur), date portée au 2026-11-14, choix de relecture (2026-11-14)
+    types: [ppp:odourIntensity, ppp:odourCharacter]   # 2026-10-15 : premières fiches, en préparation ; odourIntensity publiée le 2026-11-12, odourCharacter le 2026-11-14 ; la famille reste « en préparation » (types en réserve sans fiche)
 
   - cle: gout
     label_fr: Goût (en bouche)
     label_en: taste (in the mouth)
-    statut: en préparation   # série 78 (2026-10-20) : famille montrée « en préparation », comme le Son et l'Odorat ; ce statut ne se lève pas du seul fait qu'une fiche est publiée (série 105, 2026-11-11 : le Son a des fiches publiées et reste en préparation, la force du son, `loudness`, n'ayant pas de fiche)
+    statut: en préparation   # 2026-10-20 : famille montrée « en préparation », comme le Son et l'Odorat ; ce statut ne se lève pas du seul fait qu'une fiche est publiée (2026-11-11 : le Son a des fiches publiées et reste en préparation, la force du son, `loudness`, n'ayant pas de fiche)
     introduction: >-
       Ce qu’on perçoit en bouche, et non ce qu’on aime. On y range les saveurs, ce qui brûle ou pique, ce
       qui assèche la bouche, la résistance de la bouchée et l’épaisseur de la gorgée. On y range aussi,
@@ -134,13 +132,13 @@ familles:
       celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du
       goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en
       préparation : une fiche y est publiée, l’amer.
-    # Série 78 : famille inscrite avec ses premières fiches (T4). Label : décision 1 de l'éditeur du projet (2026-10-19),
+    # 2026-10-20 : famille inscrite avec ses premières fiches (règle des familles). Label : décision 1 de l'éditeur du projet (2026-10-19),
     # « Goût (en bouche) », taste (in the mouth) ; la première phrase écarte le sens de préférence (même décision).
     # Règle d'appartenance (proposition, section 3) : tous les types dont `modalites` contient `bouche`, et eux seuls.
     # Proposition et décisions : docs/famille-gout-proposition.md (document de travail, non publié), sections 2, 3 et 8.
     a_relire: []
-    relecture_explicative: {date: "2026-11-15", champs: [introduction]}   # série 113 bis (2026-11-15) : introduction relue et réécrite en phrases courtes, FR et EN, choix de relecture (2026-11-15)
-    types: [ppp:bitterness, ppp:oralPungency, ppp:astringency, ppp:hardnessInMouth, ppp:oralThickness, ppp:flavourComponentCount, ppp:flavourIntensity, ppp:flavourDominance, ppp:tastePersistence]   # série 78 : premier lot et lot CIEL, en préparation ; bitterness publiée en série 113 (2026-11-15) ; introduction : dernière phrase mise à jour (série 113), puis relue en série 113 bis (choix de relecture (2026-11-15))
+    relecture_explicative: {date: "2026-11-15", champs: [introduction]}   # 2026-11-15 : introduction relue et réécrite en phrases courtes, FR et EN, choix de relecture (2026-11-15)
+    types: [ppp:bitterness, ppp:oralPungency, ppp:astringency, ppp:hardnessInMouth, ppp:oralThickness, ppp:flavourComponentCount, ppp:flavourIntensity, ppp:flavourDominance, ppp:tastePersistence]   # 2026-10-20 : premières fiches, dont les quatre tirées de la grille CIEL, en préparation ; bitterness publiée le 2026-11-15 ; introduction : dernière phrase mise à jour le 2026-11-15, puis relue le même jour (choix de relecture (2026-11-15))
 
 hors_registre:
   - cle: temps

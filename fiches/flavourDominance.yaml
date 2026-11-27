@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:flavourDominance — format : PPP_FicheType.md (spec v2.8)
-# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée en série 53, docs/proposition-rubrique-mesure.md).
-# Série 78 (2026-10-20) : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
+# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
 id: ppp:flavourDominance
 label_fr: composante dominante
 label_en: dominant component
@@ -75,7 +75,10 @@ conditions_critiques:
 - moment
 - temperature_bouchee
 - avant
-note_conditions: 'conditions d’observation en bouche (spécification) : `nez` est critique (avec le nez pincé, l’arôme sort des composantes possibles, et le sucré « par l’odeur » aussi : Lim et Johnson, 2011 [[lim_johnson2011]]) ; `moment` est critique (les notes n’ont ni la même durée ni le même pic d’intensité dans la finale : Goodstein et al., 2014 [[goodstein2014]] ; la plus forte peut donc changer, ce qui reste à tester par l’épreuve d’accord) ; `temperature_bouchee` est critique (sucré : Talavera et al., 2005 [[talavera2005]]) ; `avant` est critique (l’astringence est cumulative [[green1993astr]]).'
+note_conditions: 'conditions d’observation en bouche (spécification) : `nez` est critique (avec le nez pincé, l’arôme sort des composantes possibles, et le sucré « par l’odeur » aussi : Lim et Johnson,
+  2011 [[lim_johnson2011]]) ; `moment` est critique (les notes n’ont ni la même durée ni le même pic d’intensité dans la finale : Goodstein et al., 2014 [[goodstein2014]] ; la plus forte peut donc changer,
+  ce qui reste à tester par l’épreuve d’accord) ; `temperature_bouchee` est critique (sucré : Talavera et al., 2005 [[talavera2005]]) ; `avant` est critique (l’astringence est cumulative [[green1993astr]]).
+  Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle 13).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -510,11 +513,14 @@ a_relire:
 - enonces_testables
 - statut_note
 remarque:
-- 'série 78 bis (choix de relecture (2026-10-20), corrections de relecture) : note_base : la définition exclut la texture de la bouchée ; glose de « rétronasale » à la première occurrence ; à relire'
-- 'série 78 quinquies (choix de relecture (2026-10-20), retouches de relecture) : identite : ce qui attire l’attention nommé comme notion mise en attente (A12) ; référence Peynaud et Blouin (2022) : ISBN déplacé dans la citation, doi_ou_url vide ; à relire'
-- 'série 78 sexies (choix de relecture (2026-10-20), retouches de relecture) : identite : ce qui attire l’attention, « notion réservée hors V1, spec §9.9 » ; à relire'
-- 'série 90 (choix de relecture (2026-11-02)) : Stevens (1957) retiré des références (métadonnées seulement, aucun résumé trouvé le 2026-11-02 ; même choix que la série 88 pour le poids perçu) ; à relire'
-- 'série 90 (choix de relecture (2026-11-02), suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : repères des cinq saveurs et de l’astringence calés (ISO 3972 et Lee et Lawless 1991 ajoutées aux références) ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : note_base : la définition exclut la texture de la bouchée ; glose de « rétronasale » à la première occurrence ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : identite : ce qui attire l’attention nommé comme notion mise en attente (A12) ; référence Peynaud et Blouin (2022) : ISBN déplacé dans la citation,
+  doi_ou_url vide ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : identite : ce qui attire l’attention, notion réservée hors du premier cycle (spec §9.9) ; à relire'
+- '2026-11-02 (choix de relecture) : Stevens (1957) retiré des références (métadonnées seulement, aucun résumé trouvé le 2026-11-02 ; même choix que le 2026-11-02 pour le poids perçu) ; à relire'
+- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : repères des cinq saveurs et de l’astringence
+  calés (ISO 3972 et Lee et Lawless 1991 ajoutées aux références) ; à relire'
+- '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
 relecture_explicative:
   date: null
   champs: []

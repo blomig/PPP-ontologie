@@ -1,9 +1,9 @@
 # Fiche de type PPP — ppp:solidShape — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, note_conditions, note_tolerance.
-# Série 125 (2026-11-23) : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
-# Série 128 (2026-11-24) : 11 épisodes à la vue (lot de propositions du 2026-11-24) et 4 au toucher ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
-# Série 130 (2026-11-26) : relation avec la forme plane : la valeur dépend du porteur déclaré (tronc de cône), choix de relecture (2026-11-26) ; même note des deux côtés.
-# Série 125 bis (2026-11-23) : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; question attentionnelle : exemple de prisme ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
+# 2026-11-23 : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
+# 2026-11-24 : 11 épisodes à la vue (lot de propositions du 2026-11-24) et 4 au toucher ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
+# 2026-11-26 : relation avec la forme plane : la valeur dépend du porteur déclaré (tronc de cône), choix de relecture (2026-11-26) ; même note des deux côtés.
+# 2026-11-23 : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; question attentionnelle : exemple de prisme ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
 id: ppp:solidShape
 label_fr: forme de volume
 label_en: solid shape
@@ -901,8 +901,9 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
-- 'série 130 (2026-11-26) : PS-A14 (lot 18) : relation avec la forme plane complétée (porteur déclaré : tronc de cône « aucune » en volume, silhouette en trapèze « autre quadrilatère » en plan), même note sur les deux fiches, choix de relecture (2026-11-26)'
-- 'série 128 (2026-11-24) : lot 17 du 2026-11-24 : 11 épisodes à réaliser à la vue (ep-solidShape-01 à 11) et 4 au toucher rédigés par l’équipe (12 à 15) ; décisions en choix de relecture (2026-11-24) :
-  SS-A1 (manques), SS-A2 (repère du cône sans cône de chantier ; épisode 05 rangé dans aucune, avec doute), SS-A3 (manques), SS-A4 et SS-A5 (deux vues déclarées ou objet présent ; une seule photo : doute
-  ; note_conditions), SS-A6 (reliefs exclus : note_categories), SS-A7 (manques), SS-A8 (niveau du porteur, phrase commune aux trois fiches), SS-A9 (dimension déclarée dans chaque consigne), SS-A10 (objets
-  courants décrits admis au toucher ; manques), SS-A11 (la pointe sépare cône et tronc de cône : note_categories)'
+- '2026-11-26 : relation avec la forme plane complétée (porteur déclaré : tronc de cône « aucune » en volume, silhouette en trapèze « autre quadrilatère » en plan), même note sur les deux fiches, choix
+  de relecture (2026-11-26)'
+- '2026-11-24 : proposition d’épisodes du 2026-11-24 : 11 épisodes à réaliser à la vue (ep-solidShape-01 à 11) et 4 au toucher rédigés par l’équipe (12 à 15) ; décisions en choix de relecture (2026-11-24)
+  : trois points renvoyés aux manques ; repère du cône sans cône de chantier (épisode 05 rangé dans aucune, avec doute) ; deux vues déclarées ou objet présent, une seule photo : doute (note_conditions)
+  ; reliefs exclus (note_categories) ; niveau du porteur, phrase commune aux trois fiches de forme ; dimension déclarée dans chaque consigne ; objets courants décrits admis au toucher (manques) ; la pointe
+  sépare cône et tronc de cône (note_categories)'

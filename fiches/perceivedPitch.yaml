@@ -1,7 +1,7 @@
 # Fiche de type PPP — ppp:perceivedPitch — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 93 (2026-11-02) : fiche rédigée ; série 96 (2026-11-03) : relecture explicative faite (choix de relecture), fiche publiée (palier 2, épisodes à réaliser, X17).
-# Série 112 (2026-11-15) : champ optionnel condition_NA_region_base (noPitch de ppp:pitchClarity) renseigné (PPP_FicheType.md ; choix de relecture (2026-11-15)).
+# 2026-11-02 : fiche rédigée ; 2026-11-03 : relecture explicative faite (choix de relecture), fiche publiée (palier 2, épisodes à réaliser, X17).
+# 2026-11-15 : champ optionnel condition_NA_region_base (noPitch de ppp:pitchClarity) renseigné (PPP_FicheType.md ; choix de relecture (2026-11-15)).
 id: ppp:perceivedPitch
 label_fr: hauteur perçue
 label_en: perceived pitch
@@ -279,7 +279,7 @@ relecture_explicative:
   - 'contre_exemple, identite, relations (alignés sur l’acuité du son : clair ou sombre ; réciproque, choix de relecture (2026-11-05))'
   - 'condition_NA (région de la base qui rend le type sans objet : « aucune hauteur repérable » de la netteté de la hauteur) : champ ajouté le 2026-11-15, relu avec son ajout (choix de relecture (2026-11-15))'
   a_reconfirmer: []
-# Série 93 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-02)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
+# 2026-11-02 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-02)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
 # Enregistrements CC0 (Creative Commons 0), pages vérifiées le 2026-11-02 ; fréquences fondamentales mesurées par l’équipe sur l’aperçu MP3 de chaque page (autocorrélation), indicatives, non vérifiées comme bornes.
 episodes_a_realiser:
 - id: ppp-a:ep-perceivedPitch-01

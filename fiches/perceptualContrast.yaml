@@ -1,7 +1,7 @@
 # Fiche de type PPP — ppp:perceptualContrast — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par.
-# Série 114 (2026-11-15) : lot 14 : neuf épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; condition critique « distance » et note sur les conditions ; identité précisée face aux contrastes spécialisés, sans fusion ni retrait (choix de relecture (2026-11-15)).
-# Série 114 ter (2026-11-15) : épisodes du lot 14 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
+# 2026-11-15 : neuf épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; condition critique « distance » et note sur les conditions ; identité précisée face aux contrastes spécialisés, sans fusion ni retrait (choix de relecture (2026-11-15)).
+# 2026-11-15 : épisodes du 2026-11-15 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
 id: ppp:perceptualContrast
 label_fr: contraste perceptif
 label_en: perceptual contrast
@@ -161,9 +161,9 @@ modifie_en:
 remplace_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme
-  les labels FR faible, modéré, évident, maximal ; à relire ; validé en série 31'
-- 'lot 14 (2026-11-15, choix de relecture (2026-11-15)) : identité du type général face aux contrastes spécialisés ; option A, gardée : type générique, qui renvoie aux contrastes spécialisés (relations
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels
+  FR faible, modéré, évident, maximal ; à relire ; validé le 2026-10-12'
+- '2026-11-15 (choix de relecture, relecture des fiches) : identité du type général face aux contrastes spécialisés ; option A, gardée : type générique, qui renvoie aux contrastes spécialisés (relations
   specializes déjà déclarées par chacun) avec un critère d’identité précisé ; option B : retirer le type général et reporter ses exemplaires sur les spécialisés (changement d’identité, non fait) ; rien
   n’est fusionné ni supprimé ; dimension comparée des épisodes : champ dimension_comparee (PPP_FicheType.md)'
 relecture_explicative:

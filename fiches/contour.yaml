@@ -1,14 +1,16 @@
 # Fiche de type PPP — ppp:contour — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par.
+# 2026-11-27 : renvoi à un code de question retiré de l’avertissement sur le label (choix de relecture (2026-11-27)).
+# 2026-11-27 : label anglais « edge sharpness », aligné sur la traduction anglaise de la fiche et le libellé préféré de l’export SKOS ; « contour » reste libellé alternatif ; proposé par la relecture, choix de relecture (2026-11-27).
 id: ppp:contour
 label_fr: netteté du bord
-label_en: contour
+label_en: edge sharpness
 labels_alternatifs:
 - contour
 - bord
 - limite
 avertissement_label: 'Label alternatif « contour » : en français courant, il désigne souvent la silhouette. Ce type ne dit rien du tracé ; il qualifie seulement la netteté du bord (franc, progressif, flou).
-  Label canonique « netteté du bord » depuis la spec 2.2.3 (T18).'
+  Label canonique « netteté du bord » depuis la spec 2.2.3.'
 patron: P1
 sorte: qualité
 sous_sorte: —

@@ -169,9 +169,11 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en « perceived depth » remplacé par « layering into planes » ; ancien label anglais gardé ici, faute de champ pour les labels alternatifs anglais (labels_alternatifs est en français) ; avertissement_label aligné ; à relire ; validé en série 31'
-- 'série 34 (2026-10-12, décision de l’éditeur du projet sur T38) : ancien label anglais « perceived depth » rangé dans le nouveau champ labels_alternatifs_en ; à relire'
-- 'série 35 (2026-10-12) : labels_alternatifs_en validé par la relecture explicative (ancien label anglais) ; plus rien à relire ; suggestion de la relecture : ajouter « scene depth », pendant anglais du label alternatif « profondeur de la scène » (appliquée en série 35)'
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en « perceived depth » remplacé par « layering into planes » ; ancien label anglais gardé ici, faute de champ pour
+  les labels alternatifs anglais (labels_alternatifs est en français) ; avertissement_label aligné ; à relire ; validé le 2026-10-12'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des labels alternatifs anglais) : ancien label anglais « perceived depth » rangé dans le nouveau champ labels_alternatifs_en ; à relire'
+- '2026-10-12 : labels_alternatifs_en validé par la relecture explicative (ancien label anglais) ; plus rien à relire ; suggestion de la relecture : ajouter « scene depth », pendant anglais du label alternatif
+  « profondeur de la scène » (appliquée le 2026-10-12)'
 relecture_explicative:
   date: '2026-10-12'
   champs:

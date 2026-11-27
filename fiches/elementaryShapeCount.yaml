@@ -1,11 +1,11 @@
 # Fiche de type PPP — ppp:elementaryShapeCount — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, remarque (résumés des modifications, non compté comme champ), note_base, note_conditions, note_tolerance, bloque_par.
-# Série 107 (2026-11-11) : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours bloquée par T37.
-# Série 107 bis (2026-11-11) : a_relire complété (episodes_a_realiser) ; manques et bloque_par (question 1) complétés, sans trancher.
-# Série 128 (2026-11-24) : note de la relation avec l’emboîtement complétée par la phrase commune aux fiches de forme sur le niveau du porteur (choix de relecture (2026-11-24)).
-# Série 125 bis (2026-11-23) : après relecture : notes de conditions des épisodes 01 à 07 mises à jour (liste fermée, sans renvois) ; codes de facettes remplacés par des mots dans note_conditions.
-# Série 125 (2026-11-23), suite : proposition d’exemples du 2026-11-23 (lot 16, hors dépôt) prise en compte : épisode 07 à réaliser (table tripode de Lidar Höyük) ; anomalies ESC-A1 à A10 en règles de description, cas à éprouver ou manques ; essai d’accord cité comme épreuve proposée.
-# Série 125 (2026-11-23) : T37, questions 1, 4, 5 et 6 tranchées par l’équipe (choix de relecture (2026-11-23)) : base = ppp:planarShape, ppp:solidShape et ppp:curvature (ppp:contour retiré) ; compte à plat sur les pièces terminales ; dimension déclarée à chaque assertion ; bloque_par vidé ; champs modifiés dans a_relire ; fiche toujours non publique.
+# 2026-11-11 : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours bloquée par la question du nombre de formes élémentaires.
+# 2026-11-11 : a_relire complété (episodes_a_realiser) ; manques et bloque_par (question 1) complétés, sans trancher.
+# 2026-11-24 : note de la relation avec l’emboîtement complétée par la phrase commune aux fiches de forme sur le niveau du porteur (choix de relecture (2026-11-24)).
+# 2026-11-23 : après relecture : notes de conditions des épisodes 01 à 07 mises à jour (liste fermée, sans renvois) ; codes de facettes remplacés par des mots dans note_conditions.
+# 2026-11-23, suite : proposition d’exemples du 2026-11-23 (hors dépôt) prise en compte : épisode 07 à réaliser (table tripode de Lidar Höyük) ; dix cas relevés, rangés en règles de description, cas à éprouver ou manques ; essai d’accord cité comme épreuve proposée.
+# 2026-11-23 : question du nombre de formes élémentaires, points 1, 4, 5 et 6 tranchés par l’équipe (choix de relecture (2026-11-23)) : base = ppp:planarShape, ppp:solidShape et ppp:curvature (ppp:contour retiré) ; compte à plat sur les pièces terminales ; dimension déclarée à chaque assertion ; bloque_par vidé ; champs modifiés dans a_relire ; fiche toujours non publique.
 id: ppp:elementaryShapeCount
 label_fr: nombre de formes élémentaires nécessaires
 label_en: number of elementary shapes needed
@@ -233,8 +233,8 @@ remplace_par: []
 source_de_la_fiche: 'crash test 03 (docs/crash-test-03-annotation-deux-objets.md §4, proposition de texte) ; décisions de l’éditeur du projet du 2026-10-11 (T37 : formes répétées et percements comptent,
   « plusieurs mètres » = room) ; fiche créée le 2026-10-11 (série 9) par l’équipe, sur décision relayée par la coordination ; texte révisé de T37 ; révisée le 2026-11-23 (série 125) d’après docs/formes-simples-proposition.md,
   sur décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)), sur délégation de l’éditeur du projet du 2026-10-16 : base, dimension déclarée, compte à plat'
-# Série 107 (2026-11-11) : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail du lot et codage des facettes : choix de relecture) ;
-# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition de lot 10 (six épisodes sur huit) ; ids renumérotés ; la fiche reste bloquée par T37.
+# 2026-11-11 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail du lot et codage des facettes : choix de relecture) ;
+# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition d’épisodes (six épisodes sur huit) ; ids renumérotés ; la fiche reste bloquée par la question du nombre de formes élémentaires.
 episodes_a_realiser:
 - id: ppp-a:ep-elementaryShapeCount-01
   realisation: a_realiser
@@ -556,31 +556,30 @@ a_relire:
 - enonces_testables
 - manques
 remarque:
-- 'série 12 : references modifiées (biederman1987.reprend ; hoffman_richards1984 : reprend « rien que le titre » ; kaufman1949.ne_reprend_pas)'
-- 'série 12 (corrections de la relecture explicative) : label_court, définition, contre_exemple, note_conditions, condition_NA, espace_valeurs.regions.oneShape.repere, relations.note (ppp:perceivedSize),
+- '2026-10-11 : references modifiées (biederman1987.reprend ; hoffman_richards1984 : reprend « rien que le titre » ; kaufman1949.ne_reprend_pas)'
+- '2026-10-11 (corrections de la relecture explicative) : label_court, définition, contre_exemple, note_conditions, condition_NA, espace_valeurs.regions.oneShape.repere, relations.note (ppp:perceivedSize),
   etat_de_l_art modifiés selon les formulations demandées ; à re-confirmer'
-- 'série 14 (reconfirmation de la relecture explicative) : references (rôle contraste pour hoffman_richards1984, mandler_shebo1982, dehaene1992), enonces_testables (E2, E3), identite, relations.note (ppp:curvature,
+- '2026-10-11 (reconfirmation de la relecture explicative) : references (rôle contraste pour hoffman_richards1984, mandler_shebo1982, dehaene1992), enonces_testables (E2, E3), identite, relations.note (ppp:curvature,
   ppp:symmetry), grandeur_physique_homonyme, définition, note_conditions modifiés selon les formulations demandées ; à re-confirmer'
-- 'série 15 : levées validées (relecture_explicative.champs) ; E3 reformulé (contour = netteté du bord) ; note_base complétée (« répertoire » expliqué, E3 mis en défaut, base à compléter, T37 question 6)
-  ; à relire'
-- 'série 16 : enonces_testables validé (E3), archivé dans relecture_explicative.champs ; note_base : « base à revoir (… la compléter ou n’en déclarer aucune) » ; à relire'
-- 'série 17 : note_base validée, archivée dans relecture_explicative.champs (19 champs) ; a_relire : mesure, episodes_a_realiser (état au 2026-11-11 ; choix de relecture (2026-11-11))'
-- 'série 107 (2026-11-11) : episodes_a_realiser ajoutés (six épisodes à réaliser : deux en vue, quatre au toucher) ; manques (exemplaires) mis à jour ; a_relire et bloque_par inchangés (choix de relecture
-  (2026-11-11))'
-- 'série 107 bis (2026-11-11) : a_relire complété (episodes_a_realiser, comme le veut PPP_FicheType) ; remarque de la série 17 corrigée ; manques : « quelques formes » sans épisode net, épisodes de vue
-  à convertir en exemplaires après T37 ; bloque_par, question 1 : tore et cylindre à axe courbe proposés, sans trancher (choix de relecture (2026-11-11))'
-- 'série 125 (2026-11-23) : T37, questions 1, 4, 5 et 6 tranchées par l’équipe le 2026-11-23 (choix de relecture (2026-11-23)), sur délégation de l’éditeur du projet du 2026-10-16, révisable si l’éditeur
-  du projet en décide autrement : liste fermée (ppp:planarShape, 9 + 1 valeurs ; ppp:solidShape, 9 + 1) ; compte à plat sur les pièces terminales ; deux types à liste, non un second compte, la forme éloignée
-  de toute forme simple étant la valeur « aucune forme simple de la liste » ; base = les deux types à liste et ppp:curvature, ppp:contour retiré, facteur « répertoire » retiré ; dimension déclarée à chaque
-  assertion. bloque_par vidé (les quatre lignes de T37 retirées, comme le veut la convention des fiches) ; base_dependance, note_base, définition, question_attentionnelle, note_tolerance, ancrage (note
-  et empreinte), condition_NA, repère de beyondCount, identite, relations (partNesting ; planarShape et solidShape ajoutées, mêmes notes que sur ces fiches), references (biederman1987, hoffman_richards1984,
-  mandler_shebo1982), etat_de_l_art, transfert, E3, mesure.synthese, manques et source_de_la_fiche modifiés ; champs relus modifiés remis dans a_relire'
-- 'série 125, suite (2026-11-23) : proposition d’exemples du 2026-11-23 (hors dépôt, une seule personne) prise en compte : épisode à réaliser 07 ajouté (table tripode de Lidar Höyük, CC BY-SA 4.0, Dosseman,
-  quatre formes, « quelques formes », notice du musée non lue ; aucun exemplaire créé) ; anomalies : ESC-A5 (cannage vu de près) et ESC-A10 (« aucune » compte pour une) appliquées en règles de description
-  (note_conditions, définition) ; ESC-A1, A3 et A8 (nom hésitant, compte inchangé) dans note_tolerance et manques ; ESC-A2 et A4 dans les fiches planarShape et solidShape ; ESC-A6, A7 et A9 dans manques
-  ; essai d’accord sur huit objets cité comme épreuve proposée, non comme résultat ; renvois internes retirés des textes affichés (note_conditions, notes des relations avec symmetry et curvature, E1, manques
-  ; gabarit anglais mis à jour) ; note_conditions et manques ajoutés à a_relire (choix de relecture (2026-11-23))'
-- 'série 125 bis (2026-11-23) : après relecture du 2026-11-23 : conditions.note et note_en des épisodes 01 à 06 réécrites d’après la liste fermée (« répertoire de formes non fermé » retiré, renvois internes
-  retirés) ; épisode 07 : renvoi de série retiré ; épisode 04 : renvoi à E1 retiré du motif de doute ; note_conditions : codes de facettes remplacés par des mots ; champs déjà dans a_relire (episodes_a_realiser,
-  note_conditions) (choix de relecture (2026-11-23))'
-- 'série 128 (2026-11-24) : relations.note (ppp:partNesting) complétée par la phrase commune aux trois fiches de forme sur le niveau du porteur (PS-A11, SS-A8 ; choix de relecture (2026-11-24))'
+- '2026-10-11 : levées validées (relecture_explicative.champs) ; E3 reformulé (contour = netteté du bord) ; note_base complétée (« répertoire » expliqué, E3 mis en défaut, base à compléter, sixième point
+  de la question du nombre de formes élémentaires) ; à relire'
+- '2026-10-11 : enonces_testables validé (E3), archivé dans relecture_explicative.champs ; note_base : « base à revoir (… la compléter ou n’en déclarer aucune) » ; à relire'
+- '2026-10-11 : note_base validée, archivée dans relecture_explicative.champs (19 champs) ; a_relire : mesure, episodes_a_realiser (état au 2026-11-11 ; choix de relecture (2026-11-11))'
+- '2026-11-11 : episodes_a_realiser ajoutés (six épisodes à réaliser : deux en vue, quatre au toucher) ; manques (exemplaires) mis à jour ; a_relire et bloque_par inchangés (choix de relecture (2026-11-11))'
+- '2026-11-11 : a_relire complété (episodes_a_realiser, comme le veut PPP_FicheType) ; remarque du 2026-10-11 corrigée ; manques : « quelques formes » sans épisode net, épisodes de vue à convertir en exemplaires
+  une fois tranchée la question du nombre de formes élémentaires ; bloque_par, premier point : tore et cylindre à axe courbe proposés, sans trancher (choix de relecture (2026-11-11))'
+- '2026-11-23 : question du nombre de formes élémentaires, points 1, 4, 5 et 6 tranchés par l’équipe le 2026-11-23 (choix de relecture (2026-11-23)), sur délégation de l’éditeur du projet du 2026-10-16,
+  révisable si l’éditeur du projet en décide autrement : liste fermée (ppp:planarShape, 9 + 1 valeurs ; ppp:solidShape, 9 + 1) ; compte à plat sur les pièces terminales ; deux types à liste, non un second
+  compte, la forme éloignée de toute forme simple étant la valeur « aucune forme simple de la liste » ; base = les deux types à liste et ppp:curvature, ppp:contour retiré, facteur « répertoire » retiré
+  ; dimension déclarée à chaque assertion. bloque_par vidé (les quatre lignes de cette question retirées, comme le veut la convention des fiches) ; base_dependance, note_base, définition, question_attentionnelle,
+  note_tolerance, ancrage (note et empreinte), condition_NA, repère de beyondCount, identite, relations (partNesting ; planarShape et solidShape ajoutées, mêmes notes que sur ces fiches), references (biederman1987,
+  hoffman_richards1984, mandler_shebo1982), etat_de_l_art, transfert, E3, mesure.synthese, manques et source_de_la_fiche modifiés ; champs relus modifiés remis dans a_relire'
+- '2026-11-23, suite : proposition d’exemples du 2026-11-23 (hors dépôt, une seule personne) prise en compte : épisode à réaliser 07 ajouté (table tripode de Lidar Höyük, CC BY-SA 4.0, Dosseman, quatre
+  formes, « quelques formes », notice du musée non lue ; aucun exemplaire créé) ; cas relevés : le cannage vu de près, et « aucune » qui compte pour une, appliqués en règles de description (note_conditions,
+  définition) ; trois cas de nom hésitant, compte inchangé, dans note_tolerance et manques ; deux cas reportés dans les fiches planarShape et solidShape ; trois autres dans manques ; essai d’accord sur
+  huit objets cité comme épreuve proposée, non comme résultat ; renvois internes retirés des textes affichés (note_conditions, notes des relations avec symmetry et curvature, E1, manques ; gabarit anglais
+  mis à jour) ; note_conditions et manques ajoutés à a_relire (choix de relecture (2026-11-23))'
+- '2026-11-23 : après relecture du 2026-11-23 : conditions.note et note_en des épisodes 01 à 06 réécrites d’après la liste fermée (« répertoire de formes non fermé » retiré, renvois internes retirés) ;
+  épisode 07 : renvoi interne retiré ; épisode 04 : renvoi à E1 retiré du motif de doute ; note_conditions : codes de facettes remplacés par des mots ; champs déjà dans a_relire (episodes_a_realiser, note_conditions)
+  (choix de relecture (2026-11-23))'
+- '2026-11-24 : relations.note (ppp:partNesting) complétée par la phrase commune aux trois fiches de forme sur le niveau du porteur (même phrase dans planarShape et solidShape ; choix de relecture (2026-11-24))'

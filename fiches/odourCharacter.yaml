@@ -1,10 +1,10 @@
 # Fiche de type PPP — ppp:odourCharacter — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
-# Série 106 (2026-11-11) : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours en préparation, aucun champ relu.
-# Série 110 bis (2026-11-12) : ISO/TS 16922 citée dans son édition en vigueur (2022) seulement, l’édition annulée de 2002 retirée (choix de relecture (2026-11-12)) ; references et etat_de_l_art restent à relire.
-# Série 111 (2026-11-14) : relecture explicative complète, champ par champ ; a_relire vidé, fiche publiable (choix de relecture (2026-11-14)).
-# Série 112 (2026-11-15) : champs optionnels espace_valeurs.choix_multiples (oui) et condition_NA_region_base (noOdour) renseignés (PPP_FicheType.md ; choix de relecture (2026-11-15)).
+# 2026-10-15 : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
+# 2026-11-11 : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours en préparation, aucun champ relu.
+# 2026-11-12 : ISO/TS 16922 citée dans son édition en vigueur (2022) seulement, l’édition annulée de 2002 retirée (choix de relecture (2026-11-12)) ; references et etat_de_l_art restent à relire.
+# 2026-11-14 : relecture explicative complète, champ par champ ; a_relire vidé, fiche publiable (choix de relecture (2026-11-14)).
+# 2026-11-15 : champs optionnels espace_valeurs.choix_multiples (oui) et condition_NA_region_base (noOdour) renseignés (PPP_FicheType.md ; choix de relecture (2026-11-15)).
 id: ppp:odourCharacter
 label_fr: caractère de l’odeur
 label_en: odour character
@@ -276,8 +276,8 @@ modifie_en: []
 remplace_par: []
 source_de_la_fiche: 'proposition de famille « Odorat » (docs/famille-odorat-proposition.md (document de travail, non publié), séries 41 à 43) ; premier lot : décision 3 du 2026-10-14 (série 43), recommandation
   suivie ; fiche rédigée le 2026-10-15 par l’équipe ; épisodes proposés le 2026-11-11 ; relecture explicative le 2026-11-14 (choix de relecture (2026-11-14))'
-# Série 106 (2026-11-11) : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs, détail du lot et codage des facettes : choix de relecture) ;
-# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition de lot 9, révisés (choix de relecture (2026-11-02)) ; ids renumérotés.
+# 2026-11-11 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs, détail du lot et codage des facettes : choix de relecture) ;
+# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition d’épisodes, révisés (choix de relecture (2026-11-02)) ; ids renumérotés.
 episodes_a_realiser:
 - id: ppp-a:ep-odourCharacter-01
   realisation: a_realiser

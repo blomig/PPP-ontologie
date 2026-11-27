@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:translucency — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par.
-# Série 114 bis (2026-11-15) : note de la relation avec surfaceGloss complétée (verre et vitre), la même note étant écrite dans surfaceGloss (choix de relecture (2026-11-15)).
+# 2026-11-15 : note de la relation avec surfaceGloss complétée (verre et vitre), la même note étant écrite dans surfaceGloss (choix de relecture (2026-11-15)).
 id: ppp:translucency
 label_fr: transparence
 label_en: translucency

@@ -1,11 +1,11 @@
 # Fiche de type PPP — ppp:odourIntensity — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
-# Série 106 (2026-11-11) : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours en préparation, aucun champ relu.
-# Série 110 (2026-11-12) : relecture explicative faite (choix de relecture (2026-11-12)) ; fiche publiable (épisodes à réaliser, X17).
-# Série 110 bis (2026-11-12) : ISO 5492 fonde, ISO/TS 16922 (édition 2022 seulement) alimente (choix de relecture (2026-11-12)).
-# Série 110 ter (2026-11-12) : statut de lecture d’ISO 5496 harmonisé (choix de relecture (2026-11-12)) ; ajout de VDI 3882 Blatt 1 et de la LMS à mesure.methodes suspendu (règle du gabarit, voir le journal de la spec).
-# Série 110 quater (2026-11-12) : VDI 3882 Blatt 1 et la LMS rangées dans mesure.non_retenues (règle du 2026-10-19 gardée ; choix de relecture (2026-11-12)).
+# 2026-10-15 : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
+# 2026-11-11 : épisodes proposés « à réaliser » ajoutés (episodes_a_realiser) ; fiche toujours en préparation, aucun champ relu.
+# 2026-11-12 : relecture explicative faite (choix de relecture (2026-11-12)) ; fiche publiable (épisodes à réaliser, X17).
+# 2026-11-12 : ISO 5492 fonde, ISO/TS 16922 (édition 2022 seulement) alimente (choix de relecture (2026-11-12)).
+# 2026-11-12 : statut de lecture d’ISO 5496 harmonisé (choix de relecture (2026-11-12)) ; ajout de VDI 3882 Blatt 1 et de la LMS à mesure.methodes suspendu (règle du gabarit, voir le journal de la spec).
+# 2026-11-12 : VDI 3882 Blatt 1 et la LMS rangées dans mesure.non_retenues (règle du 2026-10-19 gardée ; choix de relecture (2026-11-12)).
 id: ppp:odourIntensity
 label_fr: intensité de l’odeur
 label_en: odour intensity
@@ -251,8 +251,8 @@ modifie_en: []
 remplace_par: []
 source_de_la_fiche: 'proposition de famille « Odorat » (docs/famille-odorat-proposition.md (document de travail, non publié), séries 41 à 43) ; premier lot : décision 3 du 2026-10-14 (série 43), recommandation
   suivie ; fiche rédigée le 2026-10-15 par l’équipe ; épisodes proposés le 2026-11-11 ; relecture explicative le 2026-11-12 (choix de relecture (2026-11-12))'
-# Série 106 (2026-11-11) : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs, détail du lot et codage des facettes : choix de relecture) ;
-# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition de lot 9, révisés (choix de relecture (2026-11-02)) ; ids renumérotés.
+# 2026-11-11 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs, détail du lot et codage des facettes : choix de relecture) ;
+# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition d’épisodes, révisés (choix de relecture (2026-11-02)) ; ids renumérotés.
 episodes_a_realiser:
 - id: ppp-a:ep-odourIntensity-01
   realisation: a_realiser

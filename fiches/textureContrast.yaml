@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:textureContrast — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par.
-# Série 109 (2026-11-11) : relecture_explicative : épisodes ajoutés le 2026-11-11 relus avec leur ajout (choix de relecture (2026-11-11)) ; quatre épisodes au toucher ajoutés.
+# 2026-11-11 : relecture_explicative : épisodes ajoutés le 2026-11-11 relus avec leur ajout (choix de relecture (2026-11-11)) ; quatre épisodes au toucher ajoutés.
 id: ppp:textureContrast
 label_fr: contraste de texture
 label_en: texture contrast
@@ -181,7 +181,8 @@ remplace_par: []
 statut_note: 'Position de travail : les régions de ce contraste se lisent avec celles de la texture (lisse, fine, moyenne, grosse), qui restent elles-mêmes en position de travail et peuvent encore changer.'
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels FR faible, modéré, évident, maximal ; à relire ; validé en série 31'
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels
+  FR faible, modéré, évident, maximal ; à relire ; validé le 2026-10-12'
 relecture_explicative:
   date: '2026-10-12'
   champs:
@@ -209,8 +210,8 @@ relecture_explicative:
       une moyenne, ou une fine et une grosse) ou maximale (une lisse et une grosse) ?
     remarque: 'T3 option A : question reprise par la relecture explicative ; chaque mot-label porte entre parenthèses le repère de sa région, pour que « évident » (visible d’emblée) et « maximal » (aux deux bouts
       de la dimension) ne se lisent pas comme des synonymes de « fort »'
-# Série 109 (2026-11-11) : épisodes proposés « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
-# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition de lot 12 (épisodes au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml) ; relus avec leur ajout.
+# 2026-11-11 : épisodes proposés « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
+# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition d’épisodes (épisodes au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml) ; relus avec leur ajout.
 episodes_a_realiser:
 - id: ppp-a:ep-textureContrast-01
   realisation: a_realiser

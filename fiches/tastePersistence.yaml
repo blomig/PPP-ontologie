@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:tastePersistence — format : PPP_FicheType.md (spec v2.8)
-# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée en série 53, docs/proposition-rubrique-mesure.md).
-# Série 78 (2026-10-20) : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
+# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
 id: ppp:tastePersistence
 label_fr: longueur
 label_en: length
@@ -59,10 +59,10 @@ conditions_critiques:
 conditions_fixees:
   moment: residual
 note_conditions: 'règle 12 (spec §9.7 H) : `nez` est critique, déclaré par la fiche (la règle ne le rend critique que pour les types de saveur) ; `nez` est déclaré à chaque épisode : `open` pour la longueur
-  de l’ensemble (saveur et arôme), `pinched` pour la seule saveur ; E1 compare à `nez` égal (choix de relecture (2026-10-20), série 78 bis). `moment` vaut `residual` par définition : la phase est fixée
-  dans la définition, et `moment` n’est pas déclaré critique. Une assertion faite à une autre phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse
-  ; l’observation reste en note d’épisode. `unknown` est accepté, mais exclu de E1 (choix de relecture (2026-10-20), série 78 bis). `temperature_bouchee` et `avant` sont à éprouver. Avalé ou recraché va
-  dans l’épisode.'
+  de l’ensemble (saveur et arôme), `pinched` pour la seule saveur ; E1 compare à `nez` égal (choix de relecture (2026-10-20)). `moment` vaut `residual` par définition : la phase est fixée dans la définition,
+  et `moment` n’est pas déclaré critique. Une assertion faite à une autre phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse ; l’observation reste en note
+  d’épisode. `unknown` est accepté, mais exclu de E1 (choix de relecture (2026-10-20)). `temperature_bouchee` et `avant` sont à éprouver. Avalé ou recraché va dans l’épisode. Portion, température, rinçage,
+  nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle 13).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -276,11 +276,14 @@ a_relire:
 - enonces_testables
 - statut_note
 remarque:
-- 'série 78 bis (choix de relecture (2026-10-20), corrections de relecture) : note_conditions : facette `nez` et phase fixée par la définition ; identite ; label EN « lingers for a long time » ; manques ; à relire'
-- 'série 78 ter (choix de relecture (2026-10-20), conditions fixées) : champ `conditions_fixees` rempli (`moment: residual`, PPP_FicheType.md, spec §9.7 H, règle 12) ; note_conditions : phrase sur la phase reformulée sans double parenthèse, sans changement de fond ; à relire'
-- 'série 78 quater (choix de relecture (2026-10-20), retouches de relecture) : note_conditions : « le contrôle la refusera (contrôle à écrire) » ; à relire'
-- 'série 78 quinquies (choix de relecture (2026-10-20), retouches de relecture) : note_conditions : « le contrôle du site la refuse » ; référence Jackson (2002) : ISBN déplacé dans la citation, doi_ou_url vide ; à relire'
-- 'série 90 (choix de relecture (2026-11-02), suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : les crans se jugent à la durée d’une trace, qu’aucune solution de la norme ne fixe ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : note_conditions : facette `nez` et phase fixée par la définition ; identite ; label EN « lingers for a long time » ; manques ; à relire'
+- '2026-10-20 (choix de relecture, conditions fixées) : champ `conditions_fixees` rempli (`moment: residual`, PPP_FicheType.md, spec §9.7 H, règle 12) ; note_conditions : phrase sur la phase reformulée
+  sans double parenthèse, sans changement de fond ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : note_conditions : « le contrôle la refusera (contrôle à écrire) » ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : note_conditions : « le contrôle du site la refuse » ; référence Jackson (2002) : ISBN déplacé dans la citation, doi_ou_url vide ; à relire'
+- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : les crans se jugent à la
+  durée d’une trace, qu’aucune solution de la norme ne fixe ; à relire'
+- '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
 relecture_explicative:
   date: null
   champs: []

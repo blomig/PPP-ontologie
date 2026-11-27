@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:oralPungency — format : PPP_FicheType.md (spec v2.8)
-# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée en série 53, docs/proposition-rubrique-mesure.md).
-# Série 78 (2026-10-20) : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
+# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
 id: ppp:oralPungency
 label_fr: piquant en bouche
 label_en: oral pungency
@@ -73,7 +73,7 @@ conditions_critiques:
 note_conditions: 'règle 12 (spec §9.7 H) : `avant` est critique, parce que la brûlure s’accumule d’une prise à l’autre, et que l’irritation par l’éthanol diminue au contraire à force de répéter (Prescott
   et Swain-Campbell, 2000 [[prescott2000]]). `duree` compte : la sensation monte et dure, on ne juge pas à la première seconde ; le temps passé en bouche avant de juger est déclaré. `nez` n’est pas critique
   (ce n’est pas une saveur) ; `temperature_bouchee` est à éprouver (la capsaïcine active un canal qui répond aussi à la chaleur [[caterina1997]]). L’état de l’observateur (supergoûteurs) est une note facultative
-  qui n’identifie personne.'
+  qui n’identifie personne. Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle 13).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -312,8 +312,10 @@ a_relire:
 - enonces_testables
 - statut_note
 remarque:
-- 'série 78 bis (choix de relecture (2026-10-20), corrections de relecture) : glose de « trijumeau » à la première occurrence ; à relire'
-- 'série 90 (choix de relecture (2026-11-02), suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : aucun repère public sûr ; l’eau seule ne compte pas comme repère calé ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : glose de « trijumeau » à la première occurrence ; à relire'
+- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : aucun repère public sûr
+  ; l’eau seule ne compte pas comme repère calé ; à relire'
+- '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
 relecture_explicative:
   date: null
   champs: []

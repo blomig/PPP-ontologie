@@ -1,9 +1,9 @@
 # Fiche de type PPP — ppp:hardnessToTouch — format : PPP_FicheType.md (spec v2.8)
-# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, mesure (rubrique proposée en série 53, docs/proposition-rubrique-mesure.md, gabarit relu ; pas encore dans PPP_FicheType.md ni lue par la maquette).
-# Série 54 (2026-10-16) : fiche en préparation, rédigée sans exemplaire à partir du ticket n° 4 (https://github.com/blomig/PPP-ontologie/issues/4) et de la proposition « Toucher » ; aucun champ n’est encore relu. Première fiche propre au toucher.
-# Série 105 (2026-11-11) : relecture explicative faite (choix de relecture (2026-11-11)) ; fiche publiable (épisodes à réaliser, X17).
-# Série 105 bis (2026-11-11) : « souplesse mesurée » devient « déformabilité mesurée » (état de l’art, mesure, référence Srinivasan et LaMotte) ; choix de relecture (2026-11-11).
-# Série 105 ter (2026-11-11) : définition (« cède ») et note de l’échelle (labels au lieu des clés de région) corrigées ; choix de relecture (2026-11-11).
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md, gabarit relu ; pas encore dans PPP_FicheType.md ni lue par la maquette).
+# 2026-10-16 : fiche en préparation, rédigée sans exemplaire à partir du ticket n° 4 (https://github.com/blomig/PPP-ontologie/issues/4) et de la proposition « Toucher » ; aucun champ n’est encore relu. Première fiche propre au toucher.
+# 2026-11-11 : relecture explicative faite (choix de relecture (2026-11-11)) ; fiche publiable (épisodes à réaliser, X17).
+# 2026-11-11 : « souplesse mesurée » devient « déformabilité mesurée » (état de l’art, mesure, référence Srinivasan et LaMotte) ; choix de relecture (2026-11-11).
+# 2026-11-11 : définition (« cède ») et note de l’échelle (labels au lieu des clés de région) corrigées ; choix de relecture (2026-11-11).
 id: ppp:hardnessToTouch
 label_fr: dureté au toucher
 label_en: hardness to the touch
@@ -271,8 +271,8 @@ remplace_par: []
 source_de_la_fiche: ticket n° 4 (https://github.com/blomig/PPP-ontologie/issues/4, suggestion de type « Dureté ») ; proposition de famille « Toucher » (docs/famille-toucher-proposition.md (document de travail,
   non publié), §2.2, premier lot, décisions 3 et 9) ; protocole d’échantillons (docs/protocole-echantillons-toucher.md §4.1) ; fiche rédigée le 2026-10-16 par l’équipe ; relecture explicative le 2026-11-11
   (choix de relecture (2026-11-11))
-# Série 90 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs et détail du lot : choix de relecture (2026-11-02)) ; ni épreuve faite ni accord entre observateurs ;
-# ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition de lot 7, révisés : choix de relecture (2026-11-02).
+# 2026-11-02 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs et détail du lot : choix de relecture (2026-11-02)) ; ni épreuve faite ni accord entre observateurs ;
+# ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition d’épisodes, révisés : choix de relecture (2026-11-02).
 episodes_a_realiser:
 - id: ppp-a:ep-hardnessToTouch-01
   realisation: a_realiser
@@ -424,9 +424,14 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 78 bis (choix de relecture (2026-10-20), corrections de relecture) : identite complétée (pas la dureté en bouche, `ppp:hardnessInMouth`, sans relation) ; à relire'
-- 'série 90 (2026-11-02) : épisodes proposés « à réaliser » du lot 7 repris dans la fiche (décision de l’éditeur du projet du 2026-11-02 : « B : publier avec des épisodes proposés marqués « à réaliser » ») ; choix de relecture (2026-11-02) : repère « éponge synthétique (mousse) sèche » (Rey et Vandamme 2013, résumé lu, ajouté aux références) ; « cède un peu » : balle de mousse dense en repère principal, chapeau de champignon frais en second, fraîcheur déclarée ; gomme et bouchon de liège à « cède à peine » ; appui ferme appris avant l’épreuve sur une balance de cuisine (environ 1 kg), puis pression à la main. Repères, note_conditions et note_echelle mis à jour (EN et empreintes).'
-- 'série 90, correctif (choix de relecture (2026-11-02)) : épisodes réalignés sur la version révisée du lot 7 (hors dépôt) : cinq champs explicites par épisode (objet, preparation, consigne, conditions, region_attendue), éponge synthétique sans doute, balle de mousse en exemplaire principal (02) et champignon en second (03), gomme et bouchon à « cède à peine », étalonnage à environ 1 kg refait une fois à mi-épreuve ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : identite complétée (pas la dureté en bouche, `ppp:hardnessInMouth`, sans relation) ; à relire'
+- '2026-11-02 : épisodes proposés « à réaliser » de la proposition d’épisodes du toucher repris dans la fiche (décision de l’éditeur du projet du 2026-11-02 : « B : publier avec des épisodes proposés marqués
+  « à réaliser » ») ; choix de relecture (2026-11-02) : repère « éponge synthétique (mousse) sèche » (Rey et Vandamme 2013, résumé lu, ajouté aux références) ; « cède un peu » : balle de mousse dense en
+  repère principal, chapeau de champignon frais en second, fraîcheur déclarée ; gomme et bouchon de liège à « cède à peine » ; appui ferme appris avant l’épreuve sur une balance de cuisine (environ 1 kg),
+  puis pression à la main. Repères, note_conditions et note_echelle mis à jour (EN et empreintes).'
+- '2026-11-02, correctif (choix de relecture) : épisodes réalignés sur la version révisée de la proposition d’épisodes (hors dépôt) : cinq champs explicites par épisode (objet, preparation, consigne, conditions,
+  region_attendue), éponge synthétique sans doute, balle de mousse en exemplaire principal (02) et champignon en second (03), gomme et bouchon à « cède à peine », étalonnage à environ 1 kg refait une fois
+  à mi-épreuve ; à relire'
 relecture_explicative:
   date: '2026-11-11'
   champs:

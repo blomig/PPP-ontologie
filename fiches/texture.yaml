@@ -1,8 +1,8 @@
 # Fiche de type PPP — ppp:texture — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par, note_label_alternatif.
-# Série 108 (2026-11-11) : un épisode proposé « à réaliser » au toucher ajouté (episodes_a_realiser) ; a_relire reste vide, fiche publiée.
-# Série 108 bis (2026-11-11) : consigne de l’épisode au toucher : phrase qui ne définissait que la région attendue retirée (choix de relecture (2026-11-11)).
-# Série 109 (2026-11-11) : relecture_explicative : épisodes ajoutés le 2026-11-11 relus avec leur ajout (choix de relecture (2026-11-11)).
+# 2026-11-11 : un épisode proposé « à réaliser » au toucher ajouté (episodes_a_realiser) ; a_relire reste vide, fiche publiée.
+# 2026-11-11 : consigne de l’épisode au toucher : phrase qui ne définissait que la région attendue retirée (choix de relecture (2026-11-11)).
+# 2026-11-11 : relecture_explicative : épisodes ajoutés le 2026-11-11 relus avec leur ajout (choix de relecture (2026-11-11)).
 id: ppp:texture
 label_fr: texture
 label_en: texture
@@ -250,8 +250,8 @@ modifie_en:
 - 2.3.2
 - '2.5'
 remplace_par: []
-# Série 108 (2026-11-11) : épisode proposé « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
-# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition de lot 11 (épisode au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml).
+# 2026-11-11 : épisode proposé « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
+# ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition d’épisodes (épisode au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml).
 episodes_a_realiser:
 - id: ppp-a:ep-texture-01
   realisation: a_realiser

@@ -354,7 +354,9 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 81 (choix de relecture (2026-10-22), sur décision du fond prise pour le modèle) : condition_NA précisée (régularité d’ensemble : ordre perceptible sur le porteur ou la partie, naturel ou inexact, variations présentes partout comprises ; non applicable sans aucun ordre) ; contre_exemple : écorce de chêne et tas de cailloux ; état de l’art : Nothdurft (1991) et Julesz (1981), aucune échelle connue ; relu en relecture explicative le 2026-10-22'
+- '2026-10-22 (choix de relecture, sur décision du fond prise pour le modèle) : condition_NA précisée (régularité d’ensemble : ordre perceptible sur le porteur ou la partie, naturel ou inexact, variations
+  présentes partout comprises ; non applicable sans aucun ordre) ; contre_exemple : écorce de chêne et tas de cailloux ; état de l’art : Nothdurft (1991) et Julesz (1981), aucune échelle connue ; relu en
+  relecture explicative le 2026-10-22'
 relecture_explicative:
   date: '2026-10-22'
   champs:

@@ -1,7 +1,7 @@
 # Fiche de type PPP — ppp:scaleContrast — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par, note_labels_regions.
-# Série 114 (2026-11-15) : lot 14 : sept épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; condition critique « distance » et note sur les conditions (taille perçue des choses, étendue comparée) (choix de relecture (2026-11-15)).
-# Série 114 ter (2026-11-15) : épisodes du lot 14 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
+# 2026-11-15 : sept épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; condition critique « distance » et note sur les conditions (taille perçue des choses, étendue comparée) (choix de relecture (2026-11-15)).
+# 2026-11-15 : épisodes du 2026-11-15 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
 id: ppp:scaleContrast
 label_fr: contraste d’échelle
 label_en: scale contrast
@@ -205,7 +205,8 @@ modifie_en:
 remplace_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels FR faible, modéré, évident, maximal ; à relire ; validé en série 31 ; labels propres (labels_regions_propres) inchangés'
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels
+  FR faible, modéré, évident, maximal ; à relire ; validé le 2026-10-12 ; labels propres (labels_regions_propres) inchangés'
 relecture_explicative:
   date: '2026-10-12'
   champs:

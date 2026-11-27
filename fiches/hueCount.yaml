@@ -159,9 +159,10 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en « hue count » remplacé par « number of hues » ; ancien label anglais gardé ici, faute de champ pour les labels alternatifs anglais (labels_alternatifs est en français) ; à relire ; validé en série 31'
-- 'série 34 (2026-10-12, décision de l’éditeur du projet sur T38) : ancien label anglais « hue count » rangé dans le nouveau champ labels_alternatifs_en ; à relire'
-- 'série 35 (2026-10-12) : labels_alternatifs_en validé par la relecture explicative (ancien label anglais) ; plus rien à relire'
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en « hue count » remplacé par « number of hues » ; ancien label anglais gardé ici, faute de champ pour les labels
+  alternatifs anglais (labels_alternatifs est en français) ; à relire ; validé le 2026-10-12'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des labels alternatifs anglais) : ancien label anglais « hue count » rangé dans le nouveau champ labels_alternatifs_en ; à relire'
+- '2026-10-12 : labels_alternatifs_en validé par la relecture explicative (ancien label anglais) ; plus rien à relire'
 relecture_explicative:
   date: '2026-10-12'
   champs:

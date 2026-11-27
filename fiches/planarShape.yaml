@@ -1,10 +1,10 @@
 # Fiche de type PPP — ppp:planarShape — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, note_conditions, note_tolerance.
-# Série 125 (2026-11-23) : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
-# Série 128 (2026-11-24) : 17 épisodes « à réaliser » (lot de propositions du 2026-11-24) ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
-# Série 130 bis (2026-11-26) : épisode 20 retiré ; notes de 18 et 19 : angles et rapports donnés comme mesures associées ; textes de prédiction précisés (choix de relecture (2026-11-26)).
-# Série 130 (2026-11-26) : épisodes 18 à 20 (« autre quadrilatère ») d’après un lot de propositions du 2026-11-26 ; règles de description en choix de relecture (2026-11-26) ; champs modifiés déjà dans a_relire.
-# Série 125 bis (2026-11-23) : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
+# 2026-11-23 : fiche rédigée, en préparation, sans exemplaire, à partir de docs/formes-simples-proposition.md (liste du § 5 validée) ; décisions de l’équipe du 2026-11-23 (choix de relecture (2026-11-23)) ; aucun champ n’est encore relu.
+# 2026-11-24 : 17 épisodes « à réaliser » (lot de propositions du 2026-11-24) ; règles de description tranchées en choix de relecture (2026-11-24) ; tous les champs modifiés dans a_relire.
+# 2026-11-26 : épisode 20 retiré ; notes de 18 et 19 : angles et rapports donnés comme mesures associées ; textes de prédiction précisés (choix de relecture (2026-11-26)).
+# 2026-11-26 : épisodes 18 à 20 (« autre quadrilatère ») d’après un lot de propositions du 2026-11-26 ; règles de description en choix de relecture (2026-11-26) ; champs modifiés déjà dans a_relire.
+# 2026-11-23 : après relecture : « partition » définie en une phrase là où elle apparaît ; codes de facettes remplacés par des mots dans note_conditions ; gabarit anglais mis à jour ; tous les champs restent dans a_relire.
 id: ppp:planarShape
 label_fr: forme plane
 label_en: planar shape
@@ -1017,10 +1017,14 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
-- 'série 130 bis (2026-11-26) : version corrigée du lot 18, validée en relecture : épisode 20 (tangram magnétique) retiré, non intégré ; notes de 18 et 19 : angles et rapports = mesures associées faites sur l’image, pas une valeur de région ; texte_fr et texte_en de 18 et 19 (« un trapèze, donc… », « un parallélogramme, donc… ») ; 19 épisodes ; PS-A13 à A16 inchangés ; choix de relecture (2026-11-26)'
-- 'série 130 (2026-11-26) : lot 18 du 2026-11-26 : épisodes 18 à 20 (18 et 19 sans doute, 20 douteux) ; décisions en choix de relecture (2026-11-26) : manque « autre quadrilatère » levé, épisodes 09 et 10 gardés comme épisodes de tolérance (PS-A17) ; PS-A13 (vue de face contrôlée par une pièce de forme connue : note_conditions) ; PS-A14 (porteur déclaré, tronc de cône : relation avec la forme de volume, même note des deux côtés) ; PS-A15 (quadrilatère concave dans « aucune » : repère, note_categories, manques) ; PS-A16 (voisinage triangle et autre quadrilatère : voisinages, note_categories, manques)'
-- 'série 128 (2026-11-24) : lot 17 du 2026-11-24 : 17 épisodes à réaliser (ep-planarShape-01 à 17) ; décisions en choix de relecture (2026-11-24) : PS-A1 (disque plein, cercle tracé = trait courbe ; label
-  « disque (cercle) » ramené à « disque »), PS-A2 (orientation sans effet, « losange » lecture courante), PS-A3 (manques), PS-A4 (coins arrondis : règle générale), PS-A5 (ovale à pointes, ovoïde plan :
-  aucune ; épisode 04 rangé dans aucune), PS-A6 (partie visible, sinon NA ; consigne de l’épisode 04 sans complétion), PS-A7 (trait mixte découpé ; épisode 17 ramené au bec, trait droit), PS-A8 (traits
-  et angle : note_conditions), PS-A9 (porteurs emboîtés nommés : note_conditions), PS-A10 (titres non montrés : note_conditions), PS-A11 (niveau du porteur, phrase commune aux trois fiches), PS-A12 (manques)
-  ; a_relire complété (note_tolerance, episodes_a_realiser, manques)'
+- '2026-11-26 : version corrigée de la proposition d’épisodes, validée en relecture : épisode 20 (tangram magnétique) retiré, non intégré ; notes de 18 et 19 : angles et rapports = mesures associées faites
+  sur l’image, pas une valeur de région ; texte_fr et texte_en de 18 et 19 (« un trapèze, donc… », « un parallélogramme, donc… ») ; 19 épisodes ; les autres décisions de la veille inchangées ; choix de
+  relecture (2026-11-26)'
+- '2026-11-26 : proposition d’épisodes du 2026-11-26 : épisodes 18 à 20 (18 et 19 sans doute, 20 douteux) ; décisions en choix de relecture (2026-11-26) : manque « autre quadrilatère » levé, épisodes 09
+  et 10 gardés comme épisodes de tolérance ; vue de face contrôlée par une pièce de forme connue (note_conditions) ; porteur déclaré, tronc de cône : relation avec la forme de volume, même note des deux
+  côtés ; quadrilatère concave dans « aucune » (repère, note_categories, manques) ; voisinage triangle et autre quadrilatère (voisinages, note_categories, manques)'
+- '2026-11-24 : proposition d’épisodes du 2026-11-24 : 17 épisodes à réaliser (ep-planarShape-01 à 17) ; décisions en choix de relecture (2026-11-24) : disque plein, cercle tracé = trait courbe, label «
+  disque (cercle) » ramené à « disque » ; orientation sans effet, « losange » lecture courante ; deux points renvoyés aux manques ; coins arrondis : règle générale ; ovale à pointes, ovoïde plan : aucune
+  (épisode 04 rangé dans aucune) ; partie visible, sinon NA (consigne de l’épisode 04 sans complétion) ; trait mixte découpé (épisode 17 ramené au bec, trait droit) ; traits et angle (note_conditions) ;
+  porteurs emboîtés nommés (note_conditions) ; titres non montrés (note_conditions) ; niveau du porteur, phrase commune aux trois fiches de forme ; un dernier point renvoyé aux manques ; a_relire complété
+  (note_tolerance, episodes_a_realiser, manques)'

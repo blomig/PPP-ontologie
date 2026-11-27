@@ -1,7 +1,7 @@
 # Fiche de type PPP — ppp:surfaceGloss — format : PPP_FicheType.md (spec v2.4)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_joint, avertissement_label, note_categories, note_reference, note_dimension, note_conditions, note_echelle, note_porteur, note_base, bloque_par, note_labels_regions.
-# Série 114 bis (2026-11-15) : lot 14 : quinze épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; repère « mat » vérifiable ; note sur les conditions : consigne sur image ; relations avec translucency et subsurfaceDepth écrites aussi de ce côté (choix de relecture (2026-11-15)).
-# Série 114 ter (2026-11-15) : épisodes du lot 14 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
+# 2026-11-15 : quinze épisodes proposés « à réaliser » ajoutés (vue : sans effet sur les paliers) ; repère « mat » vérifiable ; note sur les conditions : consigne sur image ; relations avec translucency et subsurfaceDepth écrites aussi de ce côté (choix de relecture (2026-11-15)).
+# 2026-11-15 : épisodes du 2026-11-15 : anglais de la préparation, de la note et du motif de doute ; crédits des images ; identifiants internes remplacés par des mots dans les textes des épisodes (choix de relecture (2026-11-15)).
 id: ppp:surfaceGloss
 label_fr: brillance de surface
 label_en: surface gloss
@@ -340,11 +340,11 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 79 (choix de relecture (2026-10-20)) : référence oqlf_brillance scindée : doi_ou_url ne garde que la fiche « brillance » ; la fiche « luminance lumineuse », sur laquelle s’appuie l’avertissement
-  de label, devient la référence oqlf_luminance (même statut, même date de vérification) ; appel de l’état de l’art sur « l’ancien nom de la luminance » porté sur oqlf_luminance ; à relire'
-- 'lot 14 (2026-11-15, choix de relecture (2026-11-15)) : relations avec ppp:translucency (separableFrom) et ppp:subsurfaceDepth (confusableWith) écrites aussi dans cette fiche, comme dans les fiches cibles
-  (relations symétriques écrites des deux côtés, comme pour T31) ; frontière brillant / miroir : option A, gardée : laissée à E1 ; option B, non faite : préciser le repère « miroir » (on reconnaît ce qui
-  est reflété)'
+- '2026-10-20 (choix de relecture) : référence oqlf_brillance scindée : doi_ou_url ne garde que la fiche « brillance » ; la fiche « luminance lumineuse », sur laquelle s’appuie l’avertissement de label,
+  devient la référence oqlf_luminance (même statut, même date de vérification) ; appel de l’état de l’art sur « l’ancien nom de la luminance » porté sur oqlf_luminance ; à relire'
+- '2026-11-15 (choix de relecture, relecture des fiches) : relations avec ppp:translucency (separableFrom) et ppp:subsurfaceDepth (confusableWith) écrites aussi dans cette fiche, comme dans les fiches cibles
+  (relations symétriques écrites des deux côtés, comme pour les autres relations de ce genre) ; frontière brillant / miroir : option A, gardée : laissée à E1 ; option B, non faite : préciser le repère «
+  miroir » (on reconnaît ce qui est reflété)'
 relecture_explicative:
   date: '2026-10-11'
   champs:

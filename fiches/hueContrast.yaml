@@ -244,7 +244,8 @@ modifie_en:
 remplace_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels FR faible, modéré, évident, maximal ; à relire ; validé en série 31'
+- '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels
+  FR faible, modéré, évident, maximal ; à relire ; validé le 2026-10-12'
 relecture_explicative:
   date: '2026-10-12'
   champs:

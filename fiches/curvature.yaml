@@ -161,10 +161,12 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, décision de l’éditeur du projet sur T22, question 11 de docs/famille-toucher-proposition.md) : conditions_critiques vidé (angle et distance, critiques à la vue seulement, passent en note_conditions) ; note_conditions et bloque_par (T30) réécrits en conséquence ; à relire'
-- 'série 31 (2026-10-12) : conditions_critiques et bloque_par validés par la relecture explicative ; note_conditions corrigée (« en suivant le bord du bout des doigts, geste `contourFollowing` ») ; reste à relire'
-- 'série 32 (2026-10-12) : note_conditions validée par la relecture explicative ; plus rien à relire'
-- 'série 34 (2026-10-12, décision de l’éditeur du projet sur T22, question 13 de docs/famille-toucher-proposition.md, option (b)) : angle et distance de nouveau critiques (retour sur la série 29) ; note_conditions et bloque_par (T30) réécrits en conséquence ; à relire ; validé en série 35'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des conditions critiques par modalité, question 11 de docs/famille-toucher-proposition.md) : conditions_critiques vidé (angle et distance,
+  critiques à la vue seulement, passent en note_conditions) ; note_conditions et bloque_par (question de la courbure : jugement local, distance critique) réécrits en conséquence ; à relire'
+- '2026-10-12 : conditions_critiques et bloque_par validés par la relecture explicative ; note_conditions corrigée (« en suivant le bord du bout des doigts, geste `contourFollowing` ») ; reste à relire'
+- '2026-10-12 : note_conditions validée par la relecture explicative ; plus rien à relire'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des conditions critiques par modalité, question 13 de docs/famille-toucher-proposition.md, option (b)) : angle et distance de nouveau critiques
+  (retour sur la décision prise plus tôt le même jour) ; note_conditions et bloque_par (question de la courbure : jugement local, distance critique) réécrits en conséquence ; à relire ; validé le 2026-10-12'
 relecture_explicative:
   date: '2026-10-12'
   champs:

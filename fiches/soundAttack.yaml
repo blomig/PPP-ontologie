@@ -1,10 +1,10 @@
 # Fiche de type PPP — ppp:soundAttack — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
-# Série 97 (2026-11-04) : sources lues et mesures complétées, porteur élargi à l’appareil et à la voix, épisodes proposés « à réaliser » ; relecture explicative à faire.
-# Série 97 bis (2026-11-04) : relecture appliquée (19 points, choix de relecture (2026-11-04)) ; références en double retirées ; note_categories ajoutée.
-# Série 101 (2026-11-06) : relecture explicative faite (choix de relecture (2026-11-06)) ; état de l’art ramené à cinq phrases ; fiche publiable (palier 2, épisodes à réaliser).
-# Série 101 bis (2026-11-06) : pincement noté `deformation`, décidé (choix de relecture (2026-11-06)) ; état de l’art, phrase 1 : « dans ces 18 sons ».
+# 2026-10-15 : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
+# 2026-11-04 : sources lues et mesures complétées, porteur élargi à l’appareil et à la voix, épisodes proposés « à réaliser » ; relecture explicative à faire.
+# 2026-11-04 : relecture appliquée (19 points, choix de relecture (2026-11-04)) ; références en double retirées ; note_categories ajoutée.
+# 2026-11-06 : relecture explicative faite (choix de relecture (2026-11-06)) ; état de l’art ramené à cinq phrases ; fiche publiable (palier 2, épisodes à réaliser).
+# 2026-11-06 : pincement noté `deformation`, décidé (choix de relecture (2026-11-06)) ; état de l’art, phrase 1 : « dans ces 18 sons ».
 id: ppp:soundAttack
 label_fr: attaque du son
 label_en: sound attack
@@ -249,7 +249,7 @@ relecture_explicative:
     identite, relations, references, nanay, transfert, enonces_testables, mesure : relus en langage courant le 2026-11-06, validés tels quels'
   - 'etat_de_l_art, statut_note, episodes_a_realiser : relus et corrigés en langage courant le 2026-11-06'
   a_reconfirmer: []
-# Série 97 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-04)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
+# 2026-11-04 : épisodes proposés « à réaliser » (spec X17 ; choix de relecture (2026-11-04)) ; ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat.
 # Enregistrements CC0 (Creative Commons 0 : lien vers la licence lu sur chaque page), pages vérifiées le 2026-11-04 ; montées mesurées par l’équipe sur l’aperçu MP3 de chaque page (enveloppe en décibels), indicatives, non vérifiées comme bornes.
 episodes_a_realiser:
 - id: ppp-a:ep-soundAttack-01

@@ -157,8 +157,11 @@ manques:
 bloque_par: []
 a_relire: []
 remarque:
-- 'série 29 (2026-10-12, décision de l’éditeur du projet sur T22, question 11 de docs/famille-toucher-proposition.md) : conditions_critiques vidé (angle, critique à la vue seulement, passe en note_conditions) ; note_conditions réécrite ; à relire ; validé en série 31'
-- 'série 34 (2026-10-12, décision de l’éditeur du projet sur T22, question 13 de docs/famille-toucher-proposition.md, option (b)) : angle et distance déclarés critiques (angle rétabli, retour sur la série 29 ; distance ajoutée en série 34, jamais déclarée critique avant la série 34) ; note_conditions réécrite (série 35 : « de loin, un léger décalage paraît de même plan ») ; à relire ; validé en série 37'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des conditions critiques par modalité, question 11 de docs/famille-toucher-proposition.md) : conditions_critiques vidé (angle, critique à la
+  vue seulement, passe en note_conditions) ; note_conditions réécrite ; à relire ; validé le 2026-10-12'
+- '2026-10-12 (décision de l’éditeur du projet sur la question des conditions critiques par modalité, question 13 de docs/famille-toucher-proposition.md, option (b)) : angle et distance déclarés critiques
+  (angle rétabli, retour sur la décision prise plus tôt le même jour ; distance ajoutée ce jour-là, jamais déclarée critique auparavant) ; note_conditions réécrite (relecture du 2026-10-12 : « de loin,
+  un léger décalage paraît de même plan ») ; à relire ; validé le 2026-10-13'
 relecture_explicative:
   date: '2026-10-12'
   champs:

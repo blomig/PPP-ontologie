@@ -1,6 +1,6 @@
 # Fiche de type PPP — ppp:hardnessInMouth — format : PPP_FicheType.md (spec v2.8)
-# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée en série 53, docs/proposition-rubrique-mesure.md).
-# Série 78 (2026-10-20) : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
+# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
 id: ppp:hardnessInMouth
 label_fr: dureté en bouche
 label_en: hardness in the mouth
@@ -81,10 +81,11 @@ conditions_critiques:
 conditions_fixees:
   moment: firstBite
 note_conditions: 'règle 12 (spec §9.7 H) : `moment` est critique pour les types de texture ; la définition fixe `firstBite` (la première bouchée, ou la première pression) : une assertion faite à une autre
-  phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse ; l’observation reste en note d’épisode. `unknown` est accepté, mais exclu de E1 (choix
-  de relecture (2026-10-20), série 78 bis). Juger la dureté puis une autre texture d’une même bouchée donne deux épisodes. `nez` n’est pas critique ; `temperature_bouchee` et `avant` sont à éprouver. Le
-  nombre de coups de dent et la taille de la bouchée vont dans l’épisode, sans facette ; la salive est une note d’épisode ; la dentition relève de l’état de l’observateur (note facultative), chacun mâchant
-  à sa façon (Brown et al., 1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]).'
+  phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse ; l’observation reste en note d’épisode. `unknown` est accepté, mais exclu de E1 (choix de relecture
+  (2026-10-20)). Juger la dureté puis une autre texture d’une même bouchée donne deux épisodes. `nez` n’est pas critique ; `temperature_bouchee` et `avant` sont à éprouver. Le nombre de coups de dent et
+  la taille de la bouchée vont dans l’épisode, sans facette ; la salive est une note d’épisode ; la dentition relève de l’état de l’observateur (note facultative), chacun mâchant à sa façon (Brown et al.,
+  1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7
+  H, règle 13).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -379,11 +380,14 @@ a_relire:
 - enonces_testables
 - statut_note
 remarque:
-- 'série 78 bis (choix de relecture (2026-10-20), corrections de relecture) : « tendre » retiré des labels alternatifs (note_label_alternatif) ; crans et repères provisoires (note_echelle, manques) ; phase fixée par la définition (note_conditions) ; labels EN « noticeable force », « a lot of force » ; à relire'
-- 'série 78 ter (choix de relecture (2026-10-20), conditions fixées) : champ `conditions_fixees` rempli (`moment: firstBite`, PPP_FicheType.md, spec §9.7 H, règle 12) ; à relire'
-- 'série 78 quater (choix de relecture (2026-10-20), retouches de relecture) : note_conditions : « le contrôle la refusera (contrôle à écrire) » ; à relire'
-- 'série 78 quinquies (choix de relecture (2026-10-20), retouches de relecture) : note_conditions : « le contrôle du site la refuse » ; à relire'
-- 'série 90 (choix de relecture (2026-11-02), suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : repères alimentaires, hors de la décision (qui ne vise que des solutions) ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : « tendre » retiré des labels alternatifs (note_label_alternatif) ; crans et repères provisoires (note_echelle, manques) ; phase fixée par la
+  définition (note_conditions) ; labels EN « noticeable force », « a lot of force » ; à relire'
+- '2026-10-20 (choix de relecture, conditions fixées) : champ `conditions_fixees` rempli (`moment: firstBite`, PPP_FicheType.md, spec §9.7 H, règle 12) ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : note_conditions : « le contrôle la refusera (contrôle à écrire) » ; à relire'
+- '2026-10-20 (choix de relecture, retouches de relecture) : note_conditions : « le contrôle du site la refuse » ; à relire'
+- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : repères alimentaires, hors
+  de la décision (qui ne vise que des solutions) ; à relire'
+- '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
 relecture_explicative:
   date: null
   champs: []

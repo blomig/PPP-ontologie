@@ -1,10 +1,10 @@
 # Fiche de type PPP — ppp:soundSharpness — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_categories, avertissement_label.
-# Série 50 (2026-10-15) : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
-# Série 99 (2026-11-05) : sources lues et mesures complétées, porteur élargi à l’appareil et à la voix, épisodes proposés « à réaliser » ; relecture explicative à faire.
-# Série 99 bis (2026-11-05) : relecture appliquée ; label anglais « sound sharpness », « brillance » en alternatif ; régions « sombre / ni sombre ni clair / clair » ; réciproque confusableWith vers perceivedPitch ; relecture explicative à faire.
-# Série 103 (2026-11-09) : relecture explicative faite (choix de relecture (2026-11-09)), champs validés tels quels ; fiche publiable (palier 2, épisodes à réaliser, tous avec doute).
-# Série 103 bis (2026-11-09) : épisode 01, texte affiché « sourd et sombre » au lieu de « grave et sourd » (« dull and dark » en anglais) (choix de relecture (2026-11-09)).
+# 2026-10-15 : fiche en préparation, rédigée sans exemplaire ; aucun champ n’est encore relu.
+# 2026-11-05 : sources lues et mesures complétées, porteur élargi à l’appareil et à la voix, épisodes proposés « à réaliser » ; relecture explicative à faire.
+# 2026-11-05 : relecture appliquée ; label anglais « sound sharpness », « brillance » en alternatif ; régions « sombre / ni sombre ni clair / clair » ; réciproque confusableWith vers perceivedPitch ; relecture explicative à faire.
+# 2026-11-09 : relecture explicative faite (choix de relecture (2026-11-09)), champs validés tels quels ; fiche publiable (palier 2, épisodes à réaliser, tous avec doute).
+# 2026-11-09 : épisode 01, texte affiché « sourd et sombre » au lieu de « grave et sourd » (« dull and dark » en anglais) (choix de relecture (2026-11-09)).
 id: ppp:soundSharpness
 label_fr: acuité du son
 label_en: sound sharpness
