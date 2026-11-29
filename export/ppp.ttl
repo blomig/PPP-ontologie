@@ -1,5 +1,5 @@
 # PPP, export SKOS des fiches publiques ; ne pas modifier à la main.
-# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-11-27. Pour citer : CITATION.cff.
+# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-11-29. Pour citer : CITATION.cff.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -20,7 +20,7 @@
         "SKOS vocabulary of the published PPP types (public entries), their regions, scales and reading families. The YAML entries of the repository are the source; this export is derived from them."@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:versionInfo "2.8" ;
-    dct:modified "2026-11-27"^^xsd:date ;
+    dct:modified "2026-11-29"^^xsd:date ;
     dct:creator "Lomig Unger" ,
         "Grok Bot" ;
     dct:rightsHolder "Lomig Unger" ;
@@ -3004,8 +3004,8 @@ ppp:perceivedSize
         "Next to my body, does this element look smaller than a fingertip (like a grain of rice), hand-sized (like a cup), body-sized (like a chair) or larger than a human body (like a house)?"@en ,
         "« La tour paraît bien plus haute que la maison voisine » compare deux éléments : c’est un contraste d’échelle, pas la taille perçue de la tour seule. Sa hauteur en mètres est une mesure, pas la taille perçue."@fr ,
         "“The tower looks much taller than the house next to it” compares two elements: that is a scale contrast, not the perceived size of the tower alone. Its height in metres is a measurement, not the perceived size."@en ,
-        "Les crans se jugent d’après des parties du corps de celui qui regarde (le bout du doigt, la main, le corps entier), pas d’après une mesure (contre-exemple : « sa hauteur en mètres est une mesure, pas la taille perçue »). Ordres de grandeur seulement indicatifs, pour se repérer : jusqu’à un ou deux centimètres environ ; jusqu’à une vingtaine de centimètres ; jusqu’à la taille d’une personne ; au-delà. Quatrième cran (`fingertipSized`) ajouté sur demande de l’éditeur du projet (on perçoit des détails et des objets plus petits que la main) ; découpage confirmé par l’éditeur du projet, avec le label « plus petit que le bout du doigt » : un élément peut être plus petit sans, à proprement parler, tenir sur le bout d’un doigt. La clé `fingertipSized` est gardée (aucune clé n’est réemployée, elle n’est pas affichée)."@fr ,
-        "The steps are judged by parts of the body of the person looking (the fingertip, the hand, the whole body), not by a measurement (counter-example: “its height in metres is a measurement, not the perceived size”). Orders of magnitude only as a rough guide: up to about one or two centimetres; up to about twenty centimetres; up to the size of a person; beyond. Fourth step (`fingertipSized`) added at the request of the project editor (we perceive details and objects smaller than the hand); division confirmed by the project editor, with the label “smaller than a fingertip”: an element can be smaller without, strictly speaking, fitting on a fingertip. The key `fingertipSized` is kept (no key is reused, it is not displayed)."@en ;
+        "Les crans se jugent d’après des parties du corps de celui qui regarde (le bout du doigt, la main, le corps entier), pas d’après une mesure (contre-exemple : « sa hauteur en mètres est une mesure, pas la taille perçue »). Ordres de grandeur seulement indicatifs, pour se repérer : jusqu’à un ou deux centimètres environ ; jusqu’à une vingtaine de centimètres ; jusqu’à la taille d’une personne ; au-delà. Quatrième cran (`fingertipSized`) ajouté le 2026-10-11 sur demande de l’éditeur du projet (on perçoit des détails et des objets plus petits que la main) ; découpage confirmé par l’éditeur du projet le 2026-10-11, avec le label « plus petit que le bout du doigt » : un élément peut être plus petit sans, à proprement parler, tenir sur le bout d’un doigt. La clé `fingertipSized` est gardée (aucune clé n’est réemployée, elle n’est pas affichée)."@fr ,
+        "The steps are judged by parts of the body of the person looking (the fingertip, the hand, the whole body), not by a measurement (counter-example: “its height in metres is a measurement, not the perceived size”). Orders of magnitude only as a rough guide: up to about one or two centimetres; up to about twenty centimetres; up to the size of a person; beyond. Fourth step (`fingertipSized`) added on 2026-10-11 at the request of the project editor (we perceive details and objects smaller than the hand); division confirmed by the project editor on 2026-10-11, with the label “smaller than a fingertip”: an element can be smaller without, strictly speaking, fitting on a fingertip. The key `fingertipSized` is kept (no key is reused, it is not displayed)."@en ;
     skos:note "candidat ; non éprouvé"@fr ,
         "candidate; untested"@en ;
     skos:related ppp:scaleContrast ,

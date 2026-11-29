@@ -57,7 +57,7 @@ introduit_en: '2.0'
 modifie_en: []
 remplace_par: []
 manques:
-- 'réservé hors V1 (spec §9.9, v2.2.3) : pas de fiche V1 ; conservé pour trace'
+- 'réservé hors du premier cycle (spec §9.9, v2.2.3) : pas de fiche dans le premier cycle ; conservé pour trace'
 a_relire:
 - question_attentionnelle
 - définition

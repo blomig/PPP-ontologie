@@ -83,10 +83,9 @@ espace_valeurs:
     repere: ce qui dépasse nettement la taille d’une personne (une maison, un arbre adulte, une façade)
     exemplaires:
     - ppp-a:pilote-0801
-note_echelle: 'Les crans se jugent d’après des parties du corps de celui qui regarde (le bout du doigt, la main, le corps entier), pas d’après une mesure (T8 ; contre_exemple : « sa hauteur en mètres est
+note_echelle: 'Les crans se jugent d’après des parties du corps de celui qui regarde (le bout du doigt, la main, le corps entier), pas d’après une mesure (contre_exemple : « sa hauteur en mètres est
   une mesure, pas la taille perçue »). Ordres de grandeur seulement indicatifs, pour se repérer : jusqu’à un ou deux centimètres environ ; jusqu’à une vingtaine de centimètres ; jusqu’à la taille d’une
-  personne ; au-delà. Quatrième cran (`fingertipSized`) ajouté en série 17 sur demande de l’éditeur du projet (on perçoit des détails et des objets plus petits que la main) ; découpage confirmé par l’éditeur
-  du projet en série 18, avec le label « plus petit que le bout du doigt » : un élément peut être plus petit sans, à proprement parler, tenir sur le bout d’un doigt (T8). La clé `fingertipSized` est gardée
+  personne ; au-delà. Quatrième cran (`fingertipSized`) ajouté le 2026-10-11 sur demande de l’éditeur du projet (on perçoit des détails et des objets plus petits que la main) ; découpage confirmé par l’éditeur du projet le 2026-10-11, avec le label « plus petit que le bout du doigt » : un élément peut être plus petit sans, à proprement parler, tenir sur le bout d’un doigt. La clé `fingertipSized` est gardée
   (aucune clé n’est réemployée, spec §9.7 C ; elle n’est pas affichée).'
 note_reference: 'On juge la taille de l’élément dans la scène qu’on voit, pas celle de son image : la photo d’une maison montre un élément qui dépasse le corps (position de l’équipe, révisable ; T8).'
 identite: Taille d’un seul élément, pas la différence de taille entre deux éléments (contraste d’échelle).

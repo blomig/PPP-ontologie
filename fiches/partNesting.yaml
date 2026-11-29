@@ -12,7 +12,7 @@ base_dependance:
   types:
   - ppp:contour
   facteurs_non_perceptuels: []
-note_base: 'Base (2.3.2, position de travail, révisable par l’éditeur du projet ; T25, C4 point 5) : `ppp:contour` (formel, A9), parce qu’il faut des bords perçus pour voir des parties ; plus une relation entre parties,
+note_base: 'Base (2.3.2, position de travail, révisable par l’éditeur du projet ; question de l’étagement en plans et de la base de l’emboîtement, C4 point 5) : `ppp:contour` (formel, A9), parce qu’il faut des bords perçus pour voir des parties ; plus une relation entre parties,
   non typée : une partie paraît contenue dans une autre, plus grande qu’elle (taille relative des parties entre elles). Cette relation n’est pas une qualité : elle relève de la description de l’objet (spec
   §9.7 I) et n’a pas d’id. `ppp:perceivedSize` est retiré de la base : il rapporte la taille au corps de l’observateur, alors que l’emboîtement ne dépend que de la taille des parties les unes par rapport
   aux autres (une façade et une boîte à bijoux peuvent avoir le même emboîtement). `ppp:scaleContrast` n’est pas une base non plus : il compare deux éléments vus côte à côte (contre-exemple).'
@@ -149,7 +149,7 @@ remplace_par: []
 source_de_la_fiche: crash tests, partie 1 (spec 2.3, docs/questions-crash-tests.md C4) ; fiche préremplie le 2026-10-10 par l’équipe, champs en langage courant à valider par la relecture explicative
 manques:
 - '« niveaux d’échelle » (stock v0.2) fusionné dans ce type, sans devenir un label ; « hiérarchie » ne reçoit pas de fiche (décision de l’éditeur du projet du 2026-10-14)'
-- 'exemplaires (lot 3, 2026-10-14) : 2801 un seul niveau, 2802 deux niveaux, 2803 trois niveaux ou plus ; relus et validés par la relecture explicative (lot 3 bis, 2026-10-14)'
+- 'exemplaires (2026-10-14) : 2801 un seul niveau, 2802 deux niveaux, 2803 trois niveaux ou plus ; relus et validés par la relecture explicative (2026-10-14)'
 bloque_par: []
 a_relire: []
 relecture_explicative:

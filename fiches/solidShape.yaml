@@ -105,7 +105,7 @@ espace_valeurs:
   - cle: cube
     label_fr: cube
     label_en: cube
-    repere: six faces carrées (un dé, un morceau de sucre) ; « pavé » au-delà de la tolérance déclarée
+    repere: six faces carrées (un dé à jouer moderne) ; « pavé » au-delà de la tolérance déclarée
     exemplaires: []
   - cle: cuboid
     label_fr: pavé
@@ -274,7 +274,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-24) : fiche rédigée, sans exemplaire, avec 15 épisodes proposés « à réaliser » (11 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-29) : fiche rédigée, sans exemplaire, avec 24 épisodes proposés « à réaliser » (20 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -310,9 +310,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; boule vue d’en haut et un peu de côté, à quelques mètres ; une seule vue ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; boule vue d’en haut et un peu de côté, à quelques mètres ; une seule vue ; dimension
       déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ball seen from above and slightly from the side, from a few metres; a single view; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; ball seen from above and slightly from the side, from a few metres; a single view; declared dimension:
       in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; vue d’en haut seulement : la sphère et
@@ -349,9 +349,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; photo de studio, de près, fond noir, éclairage dirigé ; une seule vue ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; photo de studio, de près, fond noir, éclairage dirigé ; une seule vue ; dimension
       déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; studio photograph, close up, black ground, directional lighting; a single view; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; studio photograph, close up, black ground, directional lighting; a single view; declared dimension:
       in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; l’œuf est à peine plus large d’un bout
@@ -365,7 +365,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-03
   realisation: a_realiser
   region_attendue: cylinder
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: sceau-cylindre en pierre sombre, musée du Louvre, AM 1669 (titre et catégorie de la page Commons), monté debout sur une tige, à côté de son empreinte moderne en argile ; la surface est gravée d’animaux
     et de personnages ; la page ne donne ni date ni matière ; notice du musée non lue ; photographie de Jastrow, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cylinder_seal_Louvre_AM1669.jpg),
     domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
@@ -388,9 +388,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, sceau vu de côté et de près ; une seule vue ; gravures : relief de surface,
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; vitrine, sceau vu de côté et de près ; une seule vue ; gravures : relief de surface,
       sans effet sur la valeur ; dimension déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, seal seen from the side and close up; a single view; engravings: surface relief, with
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; display case, seal seen from the side and close up; a single view; engravings: surface relief, with
       no effect on the value; declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; les bords francs et la section ronde se
@@ -427,9 +427,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, objet vu de côté, un peu d’en haut ; reflets de la vitre ; une seule
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; vitrine, objet vu de côté, un peu d’en haut ; reflets de la vitre ; une seule
       vue ; dimension déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, object seen from the side, slightly from above; reflections on the glass; a single view;
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; display case, object seen from the side, slightly from above; reflections on the glass; a single view;
       declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le bout du haut est arrondi, pas pointu,
@@ -466,8 +466,8 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; objet vu de côté, de près ; une seule vue ; dimension déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; object seen from the side, close up; a single view; declared dimension: in volume'
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; objet vu de côté, de près ; une seule vue ; dimension déclarée : en volume'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; object seen from the side, close up; a single view; declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le corps est coupé en haut : un tronc de
     cône, rangé dans « aucune forme simple de la liste » ; l’usage dit « cône », et l’on peut répondre « cône »'
@@ -507,9 +507,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; dé d’environ 1 cm vu de près, de trois quarts ; une seule vue ; points creusés
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dé d’environ 1 cm vu de près, de trois quarts ; une seule vue ; points creusés
       : relief de surface, sans effet sur la valeur ; dimension déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; die of about 1 cm seen close up, three-quarters on; a single view; sunk pips: surface relief, with
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; die of about 1 cm seen close up, three-quarters on; a single view; sunk pips: surface relief, with
       no effect on the value; declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la page donne 9,8 × 8,3 × 8,8 mm, soit
@@ -548,9 +548,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vitrine, brique vue d’au-dessus et de trois quarts ; une seule vue ; inscription
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; vitrine, brique vue d’au-dessus et de trois quarts ; une seule vue ; inscription
       en creux : relief de surface, sans effet sur la valeur ; dimension déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; display case, brick seen from above and three-quarters on; a single view; sunken inscription: surface
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; display case, brick seen from above and three-quarters on; a single view; sunken inscription: surface
       relief, with no effect on the value; declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; trois faces se voient, la face de dessous
@@ -566,7 +566,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-08
   realisation: a_realiser
   region_attendue: prism
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: 'prisme de verre à section triangulaire, posé debout sur une de ses bases triangulaires, sur une paillasse sombre (description de la page Commons) ; vu de trois quarts : une base triangulaire en
     haut, deux faces latérales visibles ; photo très retouchée (couleurs poussées, reflets) ; photographie de Jeremyida002, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Triangular_Glass_Prism.jpg),
     licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -589,9 +589,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; objet vu de près, de trois quarts ; une seule vue ; photo très retouchée ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; objet vu de près, de trois quarts ; une seule vue ; photo très retouchée ; dimension
       déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; object seen close up, three-quarters on; a single view; heavily retouched photograph; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; object seen close up, three-quarters on; a single view; heavily retouched photograph; declared dimension:
       in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; on voit une base triangulaire, pas les
@@ -605,7 +605,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-09
   realisation: a_realiser
   region_attendue: pyramid
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: 'pyramide de Cestius, Rome (titre du fichier) : un monument à faces triangulaires de marbre clair qui se rejoignent en une pointe, vu d’une arête, de face ; à gauche, un mur de briques accolé ;
     au pied, des palissades de chantier, hors porteur ; photographie de Livioandronico2013, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg), licence CC BY-SA 4.0 ; licence
     relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -628,9 +628,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; monument vu de loin, d’une arête ; soleil, ciel bleu ; une seule vue ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; monument vu de loin, d’une arête ; soleil, ciel bleu ; une seule vue ; dimension
       déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; monument seen from afar, from one edge; sunlight, blue sky; a single view; declared dimension: in
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; monument seen from afar, from one edge; sunlight, blue sky; a single view; declared dimension: in
       volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la pointe et deux faces se voient, la base
@@ -667,9 +667,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; bouée à plat sur l’eau, vue de biais, d’un peu au-dessus ; une seule vue ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; bouée à plat sur l’eau, vue de biais, d’un peu au-dessus ; une seule vue ; dimension
       déclarée : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; buoy lying flat on the water, seen at an angle, slightly from above; a single view; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; buoy lying flat on the water, seen at an angle, slightly from above; a single view; declared dimension:
       in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; la section ronde se voit sur le bord tourné
@@ -683,7 +683,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-11
   realisation: a_realiser
   region_attendue: noListedShape
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: 'Vénus de Willendorf, Naturhistorisches Museum de Vienne (description de la page Commons) : figurine de pierre d’un seul tenant, vue de face sur fond sombre ; tête couverte de rangs en relief,
     corps aux volumes arrondis ; notice du musée non lue ; photographie de Jakub Hałun, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf,_20210730_1214_1255.jpg), licence
     CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -706,9 +706,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; figurine vue de face, de près, fond sombre ; une seule vue ; dimension déclarée
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; figurine vue de face, de près, fond sombre ; une seule vue ; dimension déclarée
       : en volume'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; figurine seen from the front, close up, dark ground; a single view; declared dimension: in volume'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; figurine seen from the front, close up, dark ground; a single view; declared dimension: in volume'
   doute: oui
   motif_doute: 'une seule vue : un volume se juge sur l’objet présent, ou sur au moins deux vues déclarées ; sur une seule photographie, l’épisode reste douteux ; le dos ne se voit pas'
   motif_doute_en: 'a single view: a solid is judged on the object present, or on at least two declared views; on a single photograph, the episode remains doubtful; the back is not visible'
@@ -844,16 +844,252 @@ episodes_a_realiser:
   note_en: 'an everyday object, described, with no public photograph; the wafer pattern is surface relief; the cone is hollow and open at the top: one judges the volume of the piece, not its hollow'
   texte_fr: 'Un cornet de glace vide, exploré yeux fermés : un cône (prédiction, à éprouver).'
   texte_en: 'An empty ice-cream cone, explored with eyes closed: a cone (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-16
+  realisation: a_realiser
+  region_attendue: cylinder
+  rang_exemplaire: principal
+  objet: 'sceau-cylindre gravé d’une déesse et d’un homme barbu, avec une inscription cunéiforme, Mésopotamie, période paléo-babylonienne (entre 1970 et 1670 av. J.-C. selon la page Commons), Walters Art Museum, Baltimore, n° 42780 ; deux photos du musée : de côté (« Side A ») et par un bout (« Top »), où l’on voit le trou qui le perce dans sa longueur ; vues : https://commons.wikimedia.org/wiki/File:Near_Eastern_-_Cylinder_Seal_with_Two_Figures_and_Inscriptions_-_Walters_42780_-_Side_A.jpg (domaine public selon l’API, 1216 × 1799 px) ; https://commons.wikimedia.org/wiki/File:Near_Eastern_-_Cylinder_Seal_with_Two_Figures_and_Inscriptions_-_Walters_42780_-_Top.jpg (domaine public selon l’API, 1796 × 1800 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'cylinder seal engraved with a goddess and a bearded man, with a cuneiform inscription, Mesopotamia, Old Babylonian period (between 1970 and 1670 BC according to the Commons page), Walters Art Museum, Baltimore, no. 42780; two museum photographs: from the side (“Side A”) and from one end (“Top”), where the hole running through its length is visible; views: https://commons.wikimedia.org/wiki/File:Near_Eastern_-_Cylinder_Seal_with_Two_Figures_and_Inscriptions_-_Walters_42780_-_Side_A.jpg (public domain according to the API, 1216 × 1799 px); https://commons.wikimedia.org/wiki/File:Near_Eastern_-_Cylinder_Seal_with_Two_Figures_and_Inscriptions_-_Walters_42780_-_Top.jpg (public domain according to the API, 1796 × 1800 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le sceau entier, de côté et par le bout. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole seal, from the side and from the end. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: non
+  note: 'deux vues déclarées par les titres des fichiers : le doute d’une seule vue est levé ; le trou de perçage ne change pas la valeur (la section extérieure reste ronde, de même taille d’un bout à l’autre) ; lève le doute d’image de l’épisode 03 (autre sceau, une seule vue) ; mention de la licence : aucune (domaine public ou CC0 selon l’API)'
+  note_en: 'two views declared by the file titles: the single-view doubt is removed; the drilled hole does not change the value (the outer cross-section remains round and of the same size from end to end); removes the image doubt of episode 03 (another seal, a single view); licence credit: none (public domain or CC0 according to the API)'
+  texte_fr: 'Un sceau-cylindre du Walters Art Museum (42780), vu de côté et par le bout : un cylindre (prédiction, à éprouver).'
+  texte_en: 'A cylinder seal at the Walters Art Museum (42780), seen from the side and from the end: a cylinder (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-17
+  realisation: a_realiser
+  region_attendue: prism
+  rang_exemplaire: principal
+  objet: 'prisme d’argile à six faces, couvert d’écriture cunéiforme, au nom de Sennachérib, roi d’Assyrie (704-681 av. J.-C.), exposé debout dans une vitrine du musée de l’Oriental Institute, Université de Chicago (titres des fichiers) ; deux photos de Daderot, du 2014-08-22, prises face à la face 1 puis face à la face 2 (titres des fichiers) ; vues : https://commons.wikimedia.org/wiki/File:Six-sided_clay_prism,_side_1,_written_on_behalf_of_Sennacherib,_king_of_Assyria,_and_containing_narratives_of_his_military_campaigns,_704-681_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07599.JPG (CC0, 3648 × 5472 px) ; https://commons.wikimedia.org/wiki/File:Six-sided_clay_prism,_side_2,_written_on_behalf_of_Sennacherib,_king_of_Assyria,_and_containing_narratives_of_his_military_campaigns,_704-681_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07601.JPG (CC0, 3648 × 5472 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'six-sided clay prism, covered in cuneiform writing, in the name of Sennacherib, king of Assyria (704-681 BC), displayed upright in a case at the Oriental Institute Museum, University of Chicago (file titles); two photographs by Daderot, of 2014-08-22, taken facing side 1 and then side 2 (file titles); views: https://commons.wikimedia.org/wiki/File:Six-sided_clay_prism,_side_1,_written_on_behalf_of_Sennacherib,_king_of_Assyria,_and_containing_narratives_of_his_military_campaigns,_704-681_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07599.JPG (CC0, 3648 × 5472 px); https://commons.wikimedia.org/wiki/File:Six-sided_clay_prism,_side_2,_written_on_behalf_of_Sennacherib,_king_of_Assyria,_and_containing_narratives_of_his_military_campaigns,_704-681_BC_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07601.JPG (CC0, 3648 × 5472 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le bloc d’argile entier, sans son socle. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole clay block, without its base. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: non
+  note: 'deux vues déclarées par les titres des fichiers (face 1, face 2) ; section à six côtés droits, de même taille de haut en bas : un prisme ; vu de loin, un prisme à nombreux côtés se confondrait avec un cylindre : ici, les arêtes se voient ; lève le doute d’image de l’épisode 08 (autre prisme, une seule photo très retouchée) ; mention de la licence : aucune (domaine public ou CC0 selon l’API)'
+  note_en: 'two views declared by the file titles (side 1, side 2); a cross-section with six straight sides, of the same size from top to bottom: a prism; seen from afar, a many-sided prism would merge with a cylinder: here, the edges are visible; removes the image doubt of episode 08 (another prism, a single, heavily retouched photograph); licence credit: none (public domain or CC0 according to the API)'
+  texte_fr: 'Le prisme de Sennachérib de l’Oriental Institute, vu de deux faces : un prisme (prédiction, à éprouver).'
+  texte_en: 'The Sennacherib prism at the Oriental Institute, seen from two sides: a prism (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-18
+  realisation: a_realiser
+  region_attendue: pyramid
+  rang_exemplaire: principal
+  lie_a: ppp-a:ep-solidShape-09
+  objet: 'pyramide de Cestius, Rome, tombeau en forme de pyramide à faces de marbre clair ; deux photos de Rabax63, déclarées « Nordosten » (2017-05-10) et « Südosten » (2016-11-12) dans leurs descriptions ; vues : https://commons.wikimedia.org/wiki/File:CestiusPyramideNordOst.jpg (CC BY-SA 4.0, 3935 × 5935 px) ; https://commons.wikimedia.org/wiki/File:CestiusPyramideSüdOst.jpg (CC BY-SA 4.0, 3813 × 3865 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'pyramid of Cestius, Rome, a pyramid-shaped tomb with faces of pale marble; two photographs by Rabax63, declared “Nordosten” (2017-05-10) and “Südosten” (2016-11-12) in their descriptions; views: https://commons.wikimedia.org/wiki/File:CestiusPyramideNordOst.jpg (CC BY-SA 4.0, 3935 × 5935 px); https://commons.wikimedia.org/wiki/File:CestiusPyramideSüdOst.jpg (CC BY-SA 4.0, 3813 × 3865 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le monument entier, sans les arbres ni les murs qui l’entourent. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole monument, without the trees or walls around it. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: far
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; plein air, de loin ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; open air, from afar; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: non
+  note: 'deux vues déclarées (nord-est et sud-est), à six mois d’écart : même objet, sans changement de forme attendu ; la base n’est pas entièrement visible (murs, sol) ; même objet que l’épisode 09 (une seule vue), dont il lève le doute d’image ; crédits de licence : « CestiusPyramideNordOst », Rabax63, Wikimedia Commons, CC BY-SA 4.0 ; « CestiusPyramideSüdOst », Rabax63, Wikimedia Commons, CC BY-SA 4.0'
+  note_en: 'two declared views (north-east and south-east), six months apart: same object, no change of shape expected; the base is not entirely visible (walls, ground); same object as episode 09 (a single view), whose image doubt it removes; licence credits: « CestiusPyramideNordOst », Rabax63, Wikimedia Commons, CC BY-SA 4.0; « CestiusPyramideSüdOst », Rabax63, Wikimedia Commons, CC BY-SA 4.0'
+  texte_fr: 'La pyramide de Cestius à Rome, vue du nord-est et du sud-est : une pyramide (prédiction, à éprouver).'
+  texte_en: 'The pyramid of Cestius in Rome, seen from the north-east and the south-east: a pyramid (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-19
+  realisation: a_realiser
+  region_attendue: sphere
+  rang_exemplaire: variante
+  objet: 'montre de table sphérique dite « montre de Melanchthon », Allemagne, datée 1530 (gravure du dessous, selon la page Commons), Walters Art Museum, Baltimore, n° 5817 ; boîtier de laiton doré ajouré, posé sur trois petits pieds ; deux photos du musée, fermée : « View A » (de côté) et « View B » (par-dessus) ; vues : https://commons.wikimedia.org/wiki/File:German_-_Spherical_Table_Watch_(Melanchthon''s_Watch)_-_Walters_5817_-_View_A.jpg (domaine public selon l’API, 1799 × 1735 px) ; https://commons.wikimedia.org/wiki/File:German_-_Spherical_Table_Watch_(Melanchthon''s_Watch)_-_Walters_5817_-_View_B.jpg (domaine public selon l’API, 1651 × 1800 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'spherical table watch known as “Melanchthon’s watch”, Germany, dated 1530 (engraving on the underside, according to the Commons page), Walters Art Museum, Baltimore, no. 5817; pierced gilt brass case, standing on three small feet; two museum photographs, closed: “View A” (from the side) and “View B” (from above); views: https://commons.wikimedia.org/wiki/File:German_-_Spherical_Table_Watch_(Melanchthon''s_Watch)_-_Walters_5817_-_View_A.jpg (public domain according to the API, 1799 × 1735 px); https://commons.wikimedia.org/wiki/File:German_-_Spherical_Table_Watch_(Melanchthon''s_Watch)_-_Walters_5817_-_View_B.jpg (public domain according to the API, 1651 × 1800 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez seulement le boîtier rond, fermé, sans les petits pieds. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look only at the round case, closed, without the small feet. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'pieds, charnière et ajours : la valeur porte sur le boîtier, au niveau déclaré (sans les pieds) ; la sphère passe à l’ellipsoïde au-delà de la tolérance déclarée, qui n’a pas de valeur numérique : un léger aplatissement à la charnière n’est pas mesuré'
+  motif_doute_en: 'feet, hinge and openwork: the value concerns the case, at the declared level (without the feet); the sphere becomes an ellipsoid beyond the declared tolerance, which has no numerical value: a slight flattening at the hinge is not measured'
+  note: 'deux vues déclarées par les titres des fichiers ; lève le doute d’image de l’épisode 01 (autre objet, une seule vue) ; pièce conçue, non une boule pleine : épreuve du niveau des parties ; mention de la licence : aucune (domaine public ou CC0 selon l’API)'
+  note_en: 'two views declared by the file titles; removes the image doubt of episode 01 (another object, a single view); a designed piece, not a solid ball: a test of the level of parts; licence credit: none (public domain or CC0 according to the API)'
+  texte_fr: 'La montre sphérique de 1530 du Walters Art Museum, fermée, vue de côté et par-dessus : une sphère (prédiction incertaine, à éprouver).'
+  texte_en: 'The 1530 spherical watch at the Walters Art Museum, closed, seen from the side and from above: a sphere (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-20
+  realisation: a_realiser
+  region_attendue: cuboid
+  rang_exemplaire: second
+  objet: 'lingot (« saumon ») de plomb coulé, peut-être romain (entre 70 et 410 apr. J.-C.), découverte enregistrée sous le numéro 393627 (titre du fichier) ; un seul fichier montre deux vues : par-dessus et de profil, avec une échelle ; la description de la page dit le lingot « rectangulaire en plan et en coupe (forme de pavé) », long de 500 mm, épais de 130 mm, large de 600 mm au gros bout et de 140 mm au petit ; vues : https://commons.wikimedia.org/wiki/File:Lead_ingot_dating_between_70-410AD._(FindID_393627).jpg (CC BY-SA 4.0, 4797 × 2672 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'cast lead ingot (“pig”), perhaps Roman (between AD 70 and 410), find recorded under number 393627 (file title); a single file shows two views: from above and in profile, with a scale; the page description calls the ingot “rectangular in plan and rectangular in side section (cuboid shape)”, 500 mm long, 130 mm thick, 600 mm wide at the larger end and 140 mm at the narrow end; views: https://commons.wikimedia.org/wiki/File:Lead_ingot_dating_between_70-410AD._(FindID_393627).jpg (CC BY-SA 4.0, 4797 × 2672 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image entière, où figurent plusieurs vues du même objet ; ne rien recadrer
+  preparation_en: display the whole image, which shows several views of the same object; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le lingot entier, par-dessus et de profil. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole ingot, from above and in profile. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'plusieurs vues déclarées sur un seul fichier ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'several declared views on a single file; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'la notice se contredit : une largeur de 600 mm au gros bout dépasse la longueur (500 mm) et ne se voit pas sur la photo ; si le gros bout est un peu plus large que le petit (140 mm), le lingot s’effile : « pavé » dans la tolérance, ou « aucune forme de la liste » au-delà ; surface usée'
+  motif_doute_en: 'the record contradicts itself: a width of 600 mm at the larger end exceeds the length (500 mm) and is not seen on the photograph; if the larger end is somewhat wider than the narrow one (140 mm), the ingot tapers: “rectangular block” within tolerance, or “no listed shape” beyond; worn surface'
+  note: 'deux vues déclarées sur un seul fichier (plan et profil, convention des fiches de découverte) ; lève le doute d’image de l’épisode 07 (autre objet, une seule vue) ; crédits de licence : « Lead ingot dating between 70-410AD. (FindID 393627) », The Portable Antiquities Scheme, Stuart Noon, Wikimedia Commons, CC BY-SA 4.0'
+  note_en: 'two views declared on a single file (plan and profile, the convention of find records); removes the image doubt of episode 07 (another object, a single view); licence credits: « Lead ingot dating between 70-410AD. (FindID 393627) », The Portable Antiquities Scheme, Stuart Noon, Wikimedia Commons, CC BY-SA 4.0'
+  texte_fr: 'Un lingot de plomb, vu par-dessus et de profil : un pavé (prédiction incertaine, à éprouver).'
+  texte_en: 'A lead ingot, seen from above and in profile: a rectangular block (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-21
+  realisation: a_realiser
+  region_attendue: cuboid
+  rang_exemplaire: variante
+  objet: 'dé à jouer romain en os, découverte enregistrée sous le numéro 193121 (titre des fichiers) ; la description de la page lui donne 7 × 8 × 6,5 mm, des faces marquées de cercles pointés, très usées par endroits ; deux photos sur fond noir, avec une échelle, montrant deux faces différentes ; vues : https://commons.wikimedia.org/wiki/File:Roman_bone_die_(FindID_193121).jpg (CC BY-SA 4.0, 518 × 508 px) ; https://commons.wikimedia.org/wiki/File:Roman_bone_die_(FindID_193121-149794).jpg (CC BY-SA 4.0, 542 × 564 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'Roman bone die, find recorded under number 193121 (file titles); the page description gives it 7 × 8 × 6.5 mm, faces marked with ring-and-dots, very worn in places; two photographs on a black ground, with a scale, showing two different faces; views: https://commons.wikimedia.org/wiki/File:Roman_bone_die_(FindID_193121).jpg (CC BY-SA 4.0, 518 × 508 px); https://commons.wikimedia.org/wiki/File:Roman_bone_die_(FindID_193121-149794).jpg (CC BY-SA 4.0, 542 × 564 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le dé entier, sur les deux photos. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole die, on both photographs. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'voisinage du cube et du pavé : un dé, mais des côtés de 6,5 à 8 mm (le plus long dépasse le plus court d’environ 23 %) ; « cube » dans la tolérance déclarée, qui n’a pas de valeur numérique, « pavé » au-delà ; arêtes usées ; images petites (518 et 542 px), mais l’objet ne mesure que 8 mm'
+  motif_doute_en: 'neighbourhood of cube and rectangular block: a die, but sides of 6.5 to 8 mm (the longest exceeds the shortest by about 23 %); “cube” within the declared tolerance, which has no numerical value, “rectangular block” beyond; worn edges; small images (518 and 542 px), but the object measures only 8 mm'
+  note: 'épreuve dure : un dé passe pour un cube, mais un dé ancien n’est pas toujours un cube ; voisin de l’épisode 06 (autre dé ancien, rangé en cube, une seule vue, petite image) ; les deux photos montrent des faces différentes (titres sans mention de vue : deux vues déclarées par le contenu, non par les titres) ; crédits de licence : « Roman bone die (FindID 193121) », Norfolk County Council, Erica Darch, Wikimedia Commons, CC BY-SA 4.0 ; « Roman bone die (FindID 193121-149794) », Norfolk County Council, Erica Darch, Wikimedia Commons, CC BY-SA 4.0'
+  note_en: 'hard test: a die passes for a cube, but an ancient die is not always a cube; neighbour of episode 06 (another ancient die, filed under cube, a single view, small image); the two photographs show different faces (titles without a view label: two views declared by content, not by titles); licence credits: « Roman bone die (FindID 193121) », Norfolk County Council, Erica Darch, Wikimedia Commons, CC BY-SA 4.0; « Roman bone die (FindID 193121-149794) », Norfolk County Council, Erica Darch, Wikimedia Commons, CC BY-SA 4.0'
+  texte_fr: 'Un dé romain en os de 7 × 8 × 6,5 mm : un pavé (prédiction incertaine, à éprouver).'
+  texte_en: 'A Roman bone die of 7 × 8 × 6.5 mm: a rectangular block (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-22
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: second
+  objet: 'bracelet d’argent yéménite, XIXe siècle, portant à l’intérieur le nom de l’orfèvre en hébreu, lu « Sa(lim ?) » sur la page Commons, Walters Art Museum, Baltimore, n° 572316 : un anneau large et plat, en deux moitiés, orné de demi-globes à dents ; deux photos du musée, « View A » et « View B » ; vues : https://commons.wikimedia.org/wiki/File:Salim_-_Bracelet_-_Walters_572316_-_View_A.jpg (domaine public selon l’API, 1452 × 1800 px) ; https://commons.wikimedia.org/wiki/File:Salim_-_Bracelet_-_Walters_572316_-_View_B.jpg (domaine public selon l’API, 1451 × 1800 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'Yemeni silver bracelet, 19th century, bearing inside the silversmith’s name in Hebrew, read “Sa(lim?)” on the Commons page, Walters Art Museum, Baltimore, no. 572316: a wide, flat ring, in two halves, decorated with serrated half-globes; two museum photographs, “View A” and “View B”; views: https://commons.wikimedia.org/wiki/File:Salim_-_Bracelet_-_Walters_572316_-_View_A.jpg (public domain according to the API, 1452 × 1800 px); https://commons.wikimedia.org/wiki/File:Salim_-_Bracelet_-_Walters_572316_-_View_B.jpg (public domain according to the API, 1451 × 1800 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le bracelet entier, sans compter les petits demi-globes comme des formes à part. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole bracelet, without counting the small half-globes as separate shapes. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'une bande large et percée peut se lire cylindre percé (règle du percement : un objet percé garde sa forme), cylindre à axe courbe (le repère cite une bague) ou aucune forme de la liste (section plate) ; la fiche ne tranche pas entre anneau et disque épais percé'
+  motif_doute_en: 'a wide, pierced band may be read as a pierced cylinder (piercing rule: a pierced object keeps its shape), a curved-axis cylinder (the landmark cites a finger ring) or no listed shape (flat cross-section); the sheet does not decide between ring and thick pierced disc'
+  note: 'anneau dont la section est une bande plate, non un rond : il n’est pas un cylindre à axe courbe (section ronde exigée) ; comble le manque « anneau à section plate » ; deux vues déclarées par les titres des fichiers ; on attend la réponse « cylindre à axe courbe » chez qui voit d’abord un anneau : c’est l’épreuve ; mention de la licence : aucune (domaine public ou CC0 selon l’API)'
+  note_en: 'a ring whose cross-section is a flat band, not a round one: it is not a curved-axis cylinder (round cross-section required); fills the gap “ring with a flat cross-section”; two views declared by the file titles; the answer “curved-axis cylinder” is expected from those who first see a ring: that is the test; licence credit: none (public domain or CC0 according to the API)'
+  texte_fr: 'Un bracelet yéménite large et plat du Walters Art Museum : aucune forme simple de la liste (prédiction incertaine, à éprouver).'
+  texte_en: 'A wide, flat Yemeni bracelet at the Walters Art Museum: no simple shape on the list (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-23
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: variante
+  objet: 'balle de fronde romaine en plomb (entre 43 et 200 apr. J.-C.), découverte enregistrée sous le numéro 194520 (titre du fichier) ; la description de la page la dit biconique, effilée vers les bouts, qui portent de légers creux, longue de 31,5 mm, large de 19,2 mm, épaisse de 16,6 mm ; un seul fichier montre trois vues, avec une échelle ; vues : https://commons.wikimedia.org/wiki/File:Roman_lead_sling_shot._(FindID_194520).jpg (CC BY-SA 4.0, 1076 × 888 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'Roman lead sling bullet (between AD 43 and 200), find recorded under number 194520 (file title); the page description calls it biconical, tapering towards the ends, which bear slight depressions, 31.5 mm long, 19.2 mm wide, 16.6 mm thick; a single file shows three views, with a scale; views: https://commons.wikimedia.org/wiki/File:Roman_lead_sling_shot._(FindID_194520).jpg (CC BY-SA 4.0, 1076 × 888 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image entière, où figurent plusieurs vues du même objet ; ne rien recadrer
+  preparation_en: display the whole image, which shows several views of the same object; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez la balle entière, sur les trois vues. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole bullet, in the three views. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'plusieurs vues déclarées sur un seul fichier ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'several declared views on a single file; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'voisinage de l’ellipsoïde : biconique, donc à pointes (« aucune forme de la liste ») ; mais les bouts sont émoussés et creusés, et l’on peut y voir un ellipsoïde allongé ; le repère de l’ellipsoïde exclut pointe et arête'
+  motif_doute_en: 'neighbourhood of the ellipsoid: biconical, hence pointed (“no listed shape”); but the ends are blunted and hollowed, and one may see an elongated ellipsoid; the ellipsoid’s landmark excludes point and edge'
+  note: 'trois vues déclarées sur un seul fichier (convention des fiches de découverte) ; mesures de la notice ; crédits de licence : « Roman lead sling shot. (FindID 194520) », Laura Laakso, Wikimedia Commons, CC BY-SA 4.0'
+  note_en: 'three views declared on a single file (the convention of find records); measurements from the record; licence credits: « Roman lead sling shot. (FindID 194520) », Laura Laakso, Wikimedia Commons, CC BY-SA 4.0'
+  texte_fr: 'Une balle de fronde romaine biconique : aucune forme simple de la liste (prédiction incertaine, à éprouver).'
+  texte_en: 'A biconical Roman sling bullet: no simple shape on the list (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-24
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: principal
+  lie_a: ppp-a:ep-solidShape-11
+  objet: 'Vénus de Willendorf, Naturhistorisches Museum de Vienne (description de la page Commons, janvier 2020) : un seul fichier assemble quatre vues de la figurine (face, profils, dos), photos de Bjørn Christian Tørrissen ; vues : https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf_-_All_sides.jpg (CC BY-SA 4.0, 9710 × 4573 px) ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'Venus of Willendorf, Naturhistorisches Museum in Vienna (Commons page description, January 2020): a single file assembles four views of the figurine (front, profiles, back), photographs by Bjørn Christian Tørrissen; views: https://commons.wikimedia.org/wiki/File:Venus_of_Willendorf_-_All_sides.jpg (CC BY-SA 4.0, 9710 × 4573 px); licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image entière, où figurent plusieurs vues du même objet ; ne rien recadrer
+  preparation_en: display the whole image, which shows several views of the same object; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez la figurine entière, sur les quatre vues. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole figurine, in the four views. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'plusieurs vues déclarées sur un seul fichier ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'several declared views on a single file; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: non
+  note: 'même objet que l’épisode 11, avec quatre vues déclarées : le doute d’une seule vue est levé ; l’épisode 11 (même objet, une seule vue) passe en variante ; crédits de licence : « Venus of Willendorf - All sides », Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 4.0'
+  note_en: 'same object as episode 11, with four declared views: the single-view doubt is removed; episode 11 (same object, a single view) moves to variant; licence credits: « Venus of Willendorf - All sides », Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 4.0'
+  texte_fr: 'La Vénus de Willendorf, vue sous quatre faces : aucune forme simple de la liste (prédiction, à éprouver).'
+  texte_en: 'The Venus of Willendorf, seen from four sides: no simple shape on the list (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 15 épisodes proposés « à réaliser » le 2026-11-24 (episodes_a_realiser) : 11 à la vue, sur des photos de Wikimedia Commons, licences relevées par l’API, tous douteux faute d’une
-  seconde vue ; 4 au toucher, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue
-  ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, aucune paire sans doute tant que chaque photo n’offre qu’une vue'
+- 'exemplaires (aucun) ; 24 épisodes proposés « à réaliser » (episodes_a_realiser) : 20 à la vue, sur des photos de Wikimedia Commons, licences relevées par l’API (11 le 2026-11-24, tous douteux faute d’une seconde vue ; 9 le 2026-11-29, sous deux vues déclarées ou plus, dont 4 sans doute) ; 4 au toucher le 2026-11-24, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, quatre valeurs ont un épisode sans doute (cylindre, prisme, pyramide, aucune forme de la liste), d’où des paires non voisines sans doute, comme le cylindre et la pyramide'
 - 'toucher : aucun objet public n’est disponible au toucher ; les épisodes au toucher portent sur des objets courants décrits, sans photographie publique (choix de relecture (2026-11-24)) ; le toucher s’éprouve
   à part, et ses réponses ne s’ajoutent pas à celles de la vue'
-- 'vues : pour chaque valeur, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver'
-- le dé ancien (environ 18 % d’écart entre arêtes) reste douteux, cube ou pavé, tant que la tolérance n’a pas de valeur
+- 'vues : deux vues déclarées ou plus trouvées le 2026-11-29 pour le cylindre, le prisme, la pyramide, la sphère, le pavé et « aucune forme de la liste » (épisodes 16 à 24) ; pour l’ellipsoïde, le cône, le cylindre à axe courbe et le cube, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver ; recherche rapide du 2026-11-29, non systématique : un œuf photographié deux fois du même côté, des cônes de fondation à une seule vue et à tête, des bagues à chaton écartés ; collections en CC0 du Metropolitan Museum of Art non fouillées'
+- 'les dés anciens restent douteux, cube ou pavé, tant que la tolérance n’a pas de valeur : le dé en alliage de l’épisode 06, rangé en cube (environ 18 % d’écart entre arêtes d’après la page Commons ; fiche de découverte non lue), et le dé en os de l’épisode 21, rangé en pavé (environ 23 %) ; un dé ancien n’est pas toujours un cube : le repère du cube cite donc un dé à jouer moderne, et non plus un morceau de sucre (choix de relecture (2026-11-29))'
 - 'ovoïde (un œuf, à peine plus large d’un bout) : ellipsoïde ou « aucune », non tranché ; la règle de l’ovoïde plan (« aucune ») n’est pas étendue au volume'
 - 'tolérance numérique (cube et pavé, sphère et ellipsoïde ; flexion de l’axe entre cylindre et cylindre à axe courbe) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée'
+- 'tolérance du cube et du pavé (écart entre les arêtes) : à fixer dans le protocole d’accord d’après un état de l’art ; aucune valeur dans la fiche (choix de relecture (2026-11-29)) ; d’ici là, les épisodes de tolérance (les dés anciens) restent douteux ; sources repérées, sur des figures planes : S. Appelle, 1972, « Perception and discrimination as a function of stimulus orientation: the “oblique effect” in man and animals », Psychological Bulletin 78(4), 266-278, doi:10.1037/h0033117 (références vérifiées ; pas de résumé sur PubMed ; lecture d’un extrait du texte non vérifiée : performances meilleures pour les orientations horizontale et verticale qu’obliques, sans seuil chiffré retenu) ; D. Regan et S. J. Hamstra, 1992, « Shape discrimination and the judgement of perfect symmetry: dissociation of shape from size », Vision Research 32(10), 1845-1864, doi:10.1016/0042-6989(92)90046-L (résumé lu : erreur de 0,4 à 0,7 % pour juger un carré parfait ; seuil de discrimination du rapport des côtés de 1,6 % au mieux, pour une référence carrée ou ronde, plus élevé quand la référence s’en éloigne, en laboratoire ; article non lu) ; aucune source sur les volumes repérée ; ces chiffres de laboratoire ne valent pas tolérance (les épisodes se jugent à l’écran, sans comparaison directe) ; ils ne sont donnés que pour l’état de l’art'
 - 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (un galet irrégulier, un drapé, un nuage), les surfaces gauches générales (surfaces sculptées), le tore comme valeur à
   part (l’anneau est rangé dans le cylindre à axe courbe), les polyèdres savants (octaèdre, dodécaèdre, icosaèdre, solides d’Archimède, de Catalan, de Johnson), le tronc de cône et le tronc de pyramide,
   les solides à bords droits dont la section croît puis décroît : tout cela va dans « aucune forme simple de la liste » ; les volumes figurés dans un tableau sont à instruire'
@@ -901,6 +1137,7 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
+- '2026-11-29 : proposition d’épisodes du 2026-11-29, validée et corrigée en relecture : épisodes 16 à 24 ajoutés, sur des objets photographiés sous deux vues déclarées ou plus (16, 17, 18 et 24 sans doute ; 19 à 23 douteux) ; rangs revus sans doublon : 16 principal du cylindre (03 en variante), 17 principal du prisme (08 en second), 18 principal de la pyramide (09, même objet, en second), 24 principal de « aucune forme de la liste » (11, même objet, en variante) ; protocole d’écran des épisodes 01 à 11 aligné sur celui des épisodes neufs (écran d’au moins 50 cm de diagonale, vu à environ 50 à 70 cm, sans zoomer ni se rapprocher, 60 s au plus) ; repère du cube : « un dé à jouer moderne », le morceau de sucre retiré ; tolérance du cube et du pavé : pas de valeur dans la fiche, sources repérées (manques) ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
 - '2026-11-26 : relation avec la forme plane complétée (porteur déclaré : tronc de cône « aucune » en volume, silhouette en trapèze « autre quadrilatère » en plan), même note sur les deux fiches, choix
   de relecture (2026-11-26)'
 - '2026-11-24 : proposition d’épisodes du 2026-11-24 : 11 épisodes à réaliser à la vue (ep-solidShape-01 à 11) et 4 au toucher rédigés par l’équipe (12 à 15) ; décisions en choix de relecture (2026-11-24)

@@ -21,10 +21,9 @@ base_dependance:
   - ppp:astringency
   facteurs_non_perceptuels: []
 note_base: 'Base proposée (strate semi-formel, à vérifier ; proposition « Goût », 2.8) : la force du mélange perçu comme un tout (une qualité d’ensemble), dont la base est la liste des composantes en bouche
-  (réponse proposée à A9 ; choix de relecture, 2026-10-20). La proximité avec ce qui attire l’attention (notion réservée hors V1, spec §9.9) reste à éprouver par E1. L’intensité perceptive commune à tous les sens (notion mise en attente, T10, spec §9.9) n’est pas rouverte ; si T10 est repris,
+  (réponse proposée à A9 ; choix de relecture, 2026-10-20). La proximité avec ce qui attire l’attention (notion réservée hors du premier cycle, spec §9.9) reste à éprouver par E1. L’intensité perceptive commune à tous les sens (notion mise en attente, spec §9.9) n’est pas rouverte ; si elle est reprise,
   ce type en deviendra la spécialisation pour le goût (piste de ceinture). Seuls des ids définis sont cités (A12) : l’amer, le piquant en bouche et l’astringence, tous trois formels (A9). Le sucré, l’acide,
-  le salé, l’umami et l’arôme en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture du premier
-  lot n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20), série 78 bis).'
+  le salé, l’umami et l’arôme en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
 facettes:
 - gout
 définition: 'La force globale de ce qui est perçu dans la portion en bouche, toutes qualités confondues (saveurs, arômes par voie rétronasale (de l’arrière de la bouche vers le nez), sensations du trijumeau
@@ -84,7 +83,7 @@ ancrage:
   motif_doute: 'la force se juge à un moment déclaré ; on peut soutenir que le déroulement est le cadre du jugement et non ce qui le constitue'
   motif_doute_en: 'the strength is judged at a declared moment; one can argue that the unfolding is the frame of the judgement rather than what constitutes it'
 porteur: la portion en bouche (la gorgée ou la bouchée) d’un produit identifié, voie rétronasale comprise
-note_porteur: 'porteur des trois premiers types du lot CIEL (choix de relecture, 2026-10-20 ; proposition « Goût », 2.8) : la portion en bouche, et non le produit identifié, parce que ces jugements portent
+note_porteur: 'porteur commun au nombre de composantes distinguées, à l’intensité (goût) et à la composante dominante (choix de relecture, 2026-10-20 ; proposition « Goût », 2.8) : la portion en bouche, et non le produit identifié, parce que ces jugements portent
   sur ce qui est en bouche à un moment donné et changent pendant la dégustation [[pineau2009]]. L’objet du registre reste le produit identifié ; la portion en est la partie jugée (§9.7 I).'
 arité: 1
 condition_NA: 'objet non destiné à la bouche (un cuir, un bois verni, un métal : ce n’est ni sûr ni reproductible) ; produit qu’on ne goûte pas (photo, description) : une photo ne compte jamais'
@@ -117,11 +116,11 @@ espace_valeurs:
     rang: 4
     repere: aucun repère fixé (à choisir avant l’épreuve)
     exemplaires: []
-note_echelle: 'ordinal, sur le modèle des types du premier lot ; clés reprises de `odourIntensity` et de `bitterness` (proposition « Goût », 2.8.2). Le repère de région reste à choisir : aucune solution
+note_echelle: 'ordinal, sur le modèle de l’amer, du piquant en bouche, de l’astringence, de la dureté en bouche et de l’épaisseur en bouche ; clés reprises de `odourIntensity` et de `bitterness` (proposition « Goût », 2.8.2). Le repère de région reste à choisir : aucune solution
   d’ISO 3972 ne vaut pour l’ensemble.'
-identite: 'La force de l’ensemble de ce qui est perçu en bouche, et non l’intensité propre d’une qualité, qui reste une dimension des types du premier lot (leurs régions) ; pas la somme des intensités ;
+identite: 'La force de l’ensemble de ce qui est perçu en bouche, et non l’intensité propre d’une qualité, qui reste une dimension de l’amer, du piquant en bouche, de l’astringence, de la dureté en bouche et de l’épaisseur en bouche (leurs régions) ; pas la somme des intensités ;
   pas le nombre de composantes ; pas l’agrément. Rapprochement avec l’intensité de l’odeur (`ppp:odourIntensity`, famille Odorat : l’odeur au nez, par voie orthonasale), sans relation. Ce n’est pas l’intensité
-  perceptive commune à tous les sens (notion mise en attente, T10, spec §9.9).'
+  perceptive commune à tous les sens (notion mise en attente, spec §9.9).'
 relations:
 - type: confusableWith
   cible: ppp:bitterness
@@ -296,8 +295,8 @@ transfert: objet conçu oui (une recette, une boisson) | tableau non | cuisine o
 enonces_testables:
 - id: E1
   nature: existence
-  enonce: après l’épreuve du premier lot, sur 6 à 10 produits identifiés (portions du même lot, au même moment), accord inter-observateurs à une région près, au-dessus du seuil fixé avant l’épreuve, à `nez`,
-    `moment`, `temperature_bouchee` et `avant` égaux (spec §9.7 H, règle 12) ; la proximité avec ce qui attire l’attention (notion réservée hors V1, spec §9.9) est à éprouver dans la même épreuve
+  enonce: après l’épreuve des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche), sur 6 à 10 produits identifiés (portions du même lot, au même moment), accord inter-observateurs à une région près, au-dessus du seuil fixé avant l’épreuve, à `nez`,
+    `moment`, `temperature_bouchee` et `avant` égaux (spec §9.7 H, règle 12) ; la proximité avec ce qui attire l’attention (notion réservée hors du premier cycle, spec §9.9) est à éprouver dans la même épreuve
   statut_epistemique: non éprouvé
   epreuve: null
 - id: E4
@@ -307,21 +306,21 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-10-20) : fiche créée en série 78, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-10-20) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
 remplace_par: []
-source_de_la_fiche: 'création du type : décision de l’éditeur du projet (2026-10-20, série 77 ; lot CIEL, proposition « Goût », 2.8 et 8.3) ; famille « Goût (en bouche) » : décision de l’éditeur du projet
+source_de_la_fiche: 'création du type : décision de l’éditeur du projet (2026-10-20 ; l’une des quatre fiches tirées de la grille CIEL, proposition « Goût », 2.8 et 8.3) ; famille « Goût (en bouche) » : décision de l’éditeur du projet
   (2026-10-19, décision 1) ; contenu repris de la proposition « Goût » (docs/famille-gout-proposition.md (document de travail, non publié), sections 2, 5, 6 et 7) ; le reste (porteur, crans, repères, facettes
-  critiques, classement des mesures, rédaction) : choix de relecture (2026-10-19 et 2026-10-20) ; fiche créée le 2026-10-20 (série 78)'
+  critiques, classement des mesures, rédaction) : choix de relecture (2026-10-19 et 2026-10-20) ; fiche créée le 2026-10-20'
 manques:
-- 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire en V1 pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
-- 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2) ; elle suit celle du premier lot (lot CIEL)'
+- 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire dans le premier cycle pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
+- 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2) ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche) ; cette fiche est l’une des quatre tirées de la grille CIEL'
 - repère de région à choisir (aucune solution d’ISO 3972 ne vaut pour l’ensemble)
 - aucune source lue ne teste l’accord sur une intensité globale de flaveur
 - 'base incomplète : le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont en réserve, sans id ; la fiche ne cite que des ids définis (A12)'
-- 'repères « à caler » (X17, série 90) : tous ; aucune solution d’ISO 3972 ne vaut pour l’ensemble ; l’eau seule ne compte pas comme repère calé ; X17 non satisfait'
+- 'repères « à caler » (X17, 2026-11-02) : tous ; aucune solution d’ISO 3972 ne vaut pour l’ensemble ; l’eau seule ne compte pas comme repère calé ; X17 non satisfait'
 bloque_par: []
 a_relire:
 - label_fr

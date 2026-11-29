@@ -53,7 +53,7 @@ modalites:
 mode_de_presentation: image
 conditions_critiques:
 - presentation
-note_conditions: sur un écran ou un imprimé, la teinte peut différer de celle de l’objet ; la couleur de la lumière n’a pas encore de facette (T23)
+note_conditions: sur un écran ou un imprimé, la teinte peut différer de celle de l’objet ; la couleur de la lumière n’a pas encore de facette
 ancrage:
   dimension: espace
   dimension_en: space
@@ -250,7 +250,7 @@ modifie_en:
 remplace_par: []
 manques:
 - 'régions sans exemplaire : `orange`, `yellow`, `green`, `blue`, `purple`'
-- un exemplaire de brun et un de rose, pour éprouver la règle (T6)
+- un exemplaire de brun et un de rose, pour éprouver la règle des catégories de teinte
 bloque_par: []
 a_relire: []
 relecture_explicative:

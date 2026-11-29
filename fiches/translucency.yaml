@@ -61,7 +61,7 @@ mode_de_presentation: échantillon
 conditions_critiques:
 - lumiere
 - presentation
-note_conditions: la transparence se juge à contre-jour ou devant un fond ; valeur `backlit` de la facette lumière proposée en spec 2.3.1 (T23)
+note_conditions: la transparence se juge à contre-jour ou devant un fond ; valeur `backlit` de la facette lumière proposée en spec 2.3.1
 ancrage:
   dimension: espace
   dimension_en: space
@@ -213,8 +213,8 @@ remplace_par: []
 source_de_la_fiche: crash tests, partie 1 (spec 2.3, docs/questions-crash-tests.md C4) ; fiche préremplie le 2026-10-10 par l’équipe, champs en langage courant à valider par la relecture explicative
 manques:
 - 'strate : « formel » tient comme position de travail, avec une réserve : on juge en partie la netteté des formes vues à travers ; ce n’est pas le bord d’un autre porteur : c’est un effet de la matière ; confirmé par l’éditeur du projet le 2026-10-14 (famille « matière », formel comme position de travail)'
-- 'règle de porteur pour une couche mince sur un support opaque (C12) : écrite dans note_porteur au lot 2 (2026-10-14), position de travail, validée par la relecture explicative (lot 2 bis)'
-- 'exemplaires (lot 2, 2026-10-14) : 2304 opaque, 2302 translucide, 2303 transparent ; relus et validés par la relecture explicative (lot 3 bis, 2026-10-14) ; 2301 retirée (planche vue de dessus, lot 2 bis)'
+- 'règle de porteur pour une couche mince sur un support opaque (C12) : écrite dans note_porteur le 2026-10-14, position de travail, validée par la relecture explicative'
+- 'exemplaires (2026-10-14) : 2304 opaque, 2302 translucide, 2303 transparent ; relus et validés par la relecture explicative (2026-10-14) ; 2301 retirée (planche vue de dessus)'
 bloque_par: []
 a_relire: []
 relecture_explicative:

@@ -345,12 +345,12 @@ modifie_en:
 - '2.8'
 remplace_par: []
 source_de_la_fiche: 'ex-« rugosité » v0.2 ; la définition v0.2 portait une valence (« imperfections », « augmentent la présence ») et n’est pas reprise ; « rugosité » retiré des labels alternatifs (2026-10-10)
-  : c’est de la texture (annexe A alignée en série 24, T19)'
+  : c’est de la texture (annexe A alignée le 2026-10-12)'
 manques:
-- 'exemplaires (lot 3, 2026-10-14) : 2701 aucune, 2702 légère, 2703 marquée ; relus et validés par la relecture explicative (lot 3 bis, 2026-10-14)'
-- 'base de dépendance (texture, netteté du bord) confirmée (T11, série 48), révisable après épreuve ; la transparence reste hors de la base (série 67 : condition d’accès à l’intérieur, note_porteur)'
-- 'série 67 (2026-10-17) : aucun exemplaire dans l’intérieur d’une matière ; à proposer sur des objets publics (verre soufflé à bulles isolées, résine coulée à inclusions), image sous licence vérifiée'
-- 'série 67 : indices bulle / piqûre (parallaxe, reflet) et énoncé E2 à éprouver'
+- 'exemplaires (2026-10-14) : 2701 aucune, 2702 légère, 2703 marquée ; relus et validés par la relecture explicative (2026-10-14)'
+- 'base de dépendance (texture, netteté du bord) confirmée (question des bases de l’irrégularité locale, 2026-10-14), révisable après épreuve ; la transparence reste hors de la base (2026-10-17 : condition d’accès à l’intérieur, note_porteur)'
+- '2026-10-17 : aucun exemplaire dans l’intérieur d’une matière ; à proposer sur des objets publics (verre soufflé à bulles isolées, résine coulée à inclusions), image sous licence vérifiée'
+- '2026-10-17 : indices bulle / piqûre (parallaxe, reflet) et énoncé E2 à éprouver'
 bloque_par: []
 a_relire: []
 remarque:

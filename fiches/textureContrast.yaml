@@ -241,10 +241,10 @@ episodes_a_realiser:
     yeux_en: closed (or blindfolded)
     note: 'la rondelle posée à plat sur une table, face poncée vers le haut ; le préparateur guide la main vers A puis vers B (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts,
       sans appuyer, A puis B, une fois chacun, puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher
-      seul, séparée de la vue (T22) ; codage des facettes : choix de relecture (2026-11-11) ; terme A : la face poncée ; terme B : l’écorce du pourtour ; deux zones d’un même objet, ce qui neutralise les
+      seul, séparée de la vue ; codage des facettes : choix de relecture (2026-11-11) ; terme A : la face poncée ; terme B : l’écorce du pourtour ; deux zones d’un même objet, ce qui neutralise les
       autres différences (matière, chaleur) ; se laver les mains après'
     note_en: 'the slice laid flat on a table, sanded face up; the preparer guides the hand to A then to B (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without pressing, A
-      then B, once each, then freely (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight (T22); facet
+      then B, once each, then freely (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight; facet
       coding: review choice (2026-11-11); term A: the sanded face; term B: the bark on the rim; two zones of one object, which neutralises other differences (material, warmth); wash hands afterwards'
   doute: oui
   motif_doute: 'le bois poncé garde un fil sensible au doigt : il peut être jugé « fin » plutôt que « lisse », et le contraste tomberait à « évident » ; un ponçage plus fin (grain 400) réduit ce risque'
@@ -280,10 +280,10 @@ episodes_a_realiser:
     yeux: fermés (ou bandés)
     yeux_en: closed (or blindfolded)
     note: 'deux objets posés côte à côte sur une table, A à gauche, B à droite (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts, sans appuyer, A puis B, une fois chacun,
-      puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée de la vue (T22) ; codage
+      puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée de la vue ; codage
       des facettes : choix de relecture (2026-11-11) ; terme A : la face émaillée du carreau ; terme B : la face externe de l’écorce ; se laver les mains après'
     note_en: 'two objects side by side on a table, A on the left, B on the right (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without pressing, A then B, once each, then freely
-      (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight (T22); facet coding: review choice (2026-11-11);
+      (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight; facet coding: review choice (2026-11-11);
       term A: the glazed face of the tile; term B: the outer face of the bark; wash hands afterwards'
   doute: non
   note: 'variante à deux objets de l’épisode 01 (choix de relecture (2026-11-02)) ; repères de la fiche « texture » : « une glaçure » (lisse) et « une écorce » (grosse)'
@@ -313,11 +313,9 @@ episodes_a_realiser:
     yeux: fermés (ou bandés)
     yeux_en: closed (or blindfolded)
     note: 'deux surfaces côte à côte sur une table, A à gauche, B à droite (ou A posé contre le mur taloché) (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts, sans appuyer,
-      A puis B, une fois chacun, puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée
-      de la vue (T22) ; codage des facettes : choix de relecture (2026-11-11) ; terme A : la face émaillée du carreau ; terme B : l’enduit taloché'
+      A puis B, une fois chacun, puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée de la vue ; codage des facettes : choix de relecture (2026-11-11) ; terme A : la face émaillée du carreau ; terme B : l’enduit taloché'
     note_en: 'two surfaces side by side on a table, A on the left, B on the right (or A held against the floated wall) (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without
-      pressing, A then B, once each, then freely (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight
-      (T22); facet coding: review choice (2026-11-11); term A: the glazed face of the tile; term B: the float-finished render'
+      pressing, A then B, once each, then freely (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight; facet coding: review choice (2026-11-11); term A: the glazed face of the tile; term B: the float-finished render'
   doute: oui
   motif_doute: 'le grain d’un taloché varie : fin, il serait « fin » (contraste modéré) ; gros (enduit gratté ou projeté), il serait « gros » (contraste maximal) ; la taille du grain est donc notée'
   motif_doute_en: 'float-finish grain varies: if fine it would be “fine” (moderate contrast); if coarse (scraped or sprayed render) it would be “coarse” (maximal contrast); grain size is therefore noted'
@@ -349,10 +347,10 @@ episodes_a_realiser:
     yeux: fermés (ou bandés)
     yeux_en: closed (or blindfolded)
     note: 'deux objets posés côte à côte sur une table, A à gauche, B à droite (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts, sans appuyer, A puis B, une fois chacun,
-      puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée de la vue (T22) ; codage
+      puis librement (`lateralMotion`) ; objets dans la pièce depuis au moins une heure (`ambient`) ; 30 s au plus pour les deux surfaces (`exam`) ; épreuve au toucher seul, séparée de la vue ; codage
       des facettes : choix de relecture (2026-11-11) ; terme A : la face émaillée du carreau ; terme B : la feuille de papier'
     note_en: 'two objects side by side on a table, A on the left, B on the right (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without pressing, A then B, once each, then freely
-      (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight (T22); facet coding: review choice (2026-11-11);
+      (`lateralMotion`); objects in the room for at least one hour (`ambient`); 30 s at most for both surfaces (`exam`); test by touch alone, separate from sight; facet coding: review choice (2026-11-11);
       term A: the glazed face of the tile; term B: the paper sheet'
   doute: oui
   motif_doute: 'un papier à grain très fin peut se sentir lisse : le contraste tomberait à « faible » ; un grain plus marqué le pousserait vers « évident »'
@@ -364,6 +362,6 @@ episodes_a_realiser:
   texte_fr: 'Un carreau émaillé et une feuille de papier à dessin, au toucher : contraste de texture modéré (prédiction, à éprouver).'
   texte_en: 'A glazed tile and a sheet of drawing paper, by touch: moderate texture contrast (prediction, to be tested).'
 manques:
-- 'exemplaires (au 2026-10-14) : 1401 faible relu ; 1404 modéré, 1403 évident à relire, non montrés ; sans exemplaire : maximal ; 1402 retiré, réserve T24 maintenue'
-- 'dépend des régions de la texture, elles-mêmes en position de travail (T1) ; signalé dans statut_note (série 44, à relire)'
+- 'exemplaires (au 2026-10-14) : 1401 faible relu ; 1404 modéré, 1403 évident à relire, non montrés ; sans exemplaire : maximal ; 1402 retiré, réserve sur l’objet de Shap Wells maintenue'
+- 'dépend des régions de la texture, elles-mêmes en position de travail (question de l’échelle de la texture) ; signalé dans statut_note (2026-10-14, à relire)'
 bloque_par: []

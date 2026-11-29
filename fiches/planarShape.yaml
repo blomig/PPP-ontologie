@@ -251,7 +251,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-26) : fiche rédigée, sans exemplaire, avec 19 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-29) : fiche rédigée, sans exemplaire, avec 21 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -286,9 +286,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue à peu près de face, à quelques mètres ; lumière du jour, ciel couvert,
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; plaque vue à peu près de face, à quelques mètres ; lumière du jour, ciel couvert,
       non dite par la page ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen roughly from the front, from a few metres; daylight, overcast sky, not given by the page;
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen roughly from the front, from a few metres; daylight, overcast sky, not given by the page;
       declared dimension: in the plane'
   doute: non
   note: 'les chiffres sont des pièces de plus pour le nombre de formes, non la forme de la plaque ; mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons,
@@ -325,9 +325,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; salle de musée, tableaux vus de face à quelques mètres ; lumière de salle ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; salle de musée, tableaux vus de face à quelques mètres ; lumière de salle ; dimension
       déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; museum gallery, paintings seen from the front from a few metres; gallery lighting; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; museum gallery, paintings seen from the front from a few metres; gallery lighting; declared dimension:
       in the plane'
   doute: non
   note: 'le tableau carré qui porte la forme est un autre porteur : la consigne nomme la pièce jugée ; mention de la licence : « Malevich''s black suprematist paintings (GRM) by shakko 01 », shakko, Wikimedia
@@ -362,9 +362,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; miniature vue de face et de près, à l’échelle de l’image ; dimension déclarée
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; miniature vue de face et de près, à l’échelle de l’image ; dimension déclarée
       : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; miniature seen from the front and close up, at the scale of the image; declared dimension: in the
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; miniature seen from the front and close up, at the scale of the image; declared dimension: in the
       plane'
   doute: non
   note: 'deux ovales emboîtés (la plaque et l’ouverture du cadre) : la consigne nomme la plaque ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : anonyme (musée
@@ -402,9 +402,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat du tableau, vue de face ; on nomme la partie visible, jamais
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; reproduction à plat du tableau, vue de face ; on nomme la partie visible, jamais
       la forme complétée ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction of the painting, seen from the front; one names the visible part, never the completed
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; flat reproduction of the painting, seen from the front; one names the visible part, never the completed
       shape; declared dimension: in the plane'
   doute: oui
   motif_doute: 'un ovale à pointes n’est pas une ellipse : la règle de la fiche le range dans « aucune forme simple de la liste », à éprouver ; la croix couvre une partie de la forme : si la forme de la
@@ -443,9 +443,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat, vue de face ; craquelures du noir : relief de surface, sans
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; reproduction à plat, vue de face ; craquelures du noir : relief de surface, sans
       effet sur la valeur ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction, seen from the front; cracks in the black: surface relief, with no effect on the
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; flat reproduction, seen from the front; cracks in the black: surface relief, with no effect on the
       value; declared dimension: in the plane'
   doute: non
   note: 'boîte englobante relevée sur l’image : 1233 × 1245 px (rapport 1,01) ; la toile, carrée elle aussi, est un autre porteur ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné
@@ -480,9 +480,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue à peu près de face, un peu d’en bas, à quelques mètres ; l’orientation
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; plaque vue à peu près de face, un peu d’en bas, à quelques mètres ; l’orientation
       ne change pas la valeur ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen roughly from the front, slightly from below, from a few metres; orientation does not change
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen roughly from the front, slightly from below, from a few metres; orientation does not change
       the value; declared dimension: in the plane'
   doute: oui
   motif_doute: la règle de la fiche range la plaque parmi les carrés (l’orientation ne change pas la valeur) ; mais le mot courant « losange » peut faire répondre « autre quadrilatère » ; la vue un peu
@@ -519,9 +519,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; panonceau vu de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; panonceau vu de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
       ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
       dimension: in the plane'
   doute: non
   note: 'environ trois fois plus large que haut, à l’œil ; mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -554,9 +554,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; plaque vue de face ; ses coins un peu arrondis relèvent de la tolérance déclarée
       ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen from the front; its slightly rounded corners fall under the declared tolerance; declared
       dimension: in the plane'
   doute: non
   note: 'mention de la licence : « Panneaux de signalisation - B14, A14 et M9z », Mathis Bqt, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -589,8 +589,8 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; mur vu de face, à quelques mètres ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; wall seen from the front, from a few metres; declared dimension: in the plane'
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; mur vu de face, à quelques mètres ; dimension déclarée : en plan'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; wall seen from the front, from a few metres; declared dimension: in the plane'
   doute: oui
   motif_doute: 'l’ouverture n’est qu’un peu plus étroite en haut qu’en bas : « rectangle » si l’écart est sous la tolérance, « autre quadrilatère » sinon ; et le porteur est un vide, non une pièce'
   motif_doute_en: 'the opening is only slightly narrower at the top than at the bottom: “rectangle” if the difference is under the tolerance, “another quadrilateral” otherwise; and the bearer is a void,
@@ -626,9 +626,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; reproduction à plat, vue de face, de petite taille (673 × 700 px) ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; reproduction à plat, vue de face, de petite taille (673 × 700 px) ; dimension
       déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; flat reproduction, seen from the front, small (673 × 700 px); declared dimension: in the plane'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; flat reproduction, seen from the front, small (673 × 700 px); declared dimension: in the plane'
   doute: oui
   motif_doute: 'quadrilatère presque carré : bord du haut incliné d’environ 2,6°, côtés gauche et droit de 532 et 548 px sur l’image ; « carré » ou « autre quadrilatère » selon la tolérance ; reproduction
     de provenance faible'
@@ -664,8 +664,8 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face, cadrée serrée ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front, tightly framed; declared dimension: in the plane'
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; plaque vue de face, cadrée serrée ; dimension déclarée : en plan'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen from the front, tightly framed; declared dimension: in the plane'
   doute: non
   note: 'cadrage serré : l’épisode n’éprouve pas le voisinage du polygone et du disque vus de loin ; mention de la licence : « Luang-Prabang Laos Stop-Sign-01 », CEphoto, Uwe Aranas, Wikimedia Commons,
     CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
@@ -699,9 +699,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu d’au-dessus, de près ; coins un peu arrondis : tolérance déclarée ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; sol vu d’au-dessus, de près ; coins un peu arrondis : tolérance déclarée ; dimension
       déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; floor seen from above, close up; slightly rounded corners: declared tolerance; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; floor seen from above, close up; slightly rounded corners: declared tolerance; declared dimension:
       in the plane'
   doute: non
   note: 'mention de la licence : « Hexagonal floor tiles », Epolk, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -734,9 +734,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu debout, en biais ; une ligne droite reste droite en projection ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; sol vu debout, en biais ; une ligne droite reste droite en projection ; dimension
       déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ground seen standing, at an angle; a straight line stays straight in projection; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; ground seen standing, at an angle; a straight line stays straight in projection; declared dimension:
       in the plane'
   doute: non
   note: 'mention de la licence : « Washington Market Park td (2024-06-15) 013a - Basketball Courts », Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -769,9 +769,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; sol vu debout, en biais ; une ligne courbe reste courbe en projection ; dimension
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; sol vu debout, en biais ; une ligne courbe reste courbe en projection ; dimension
       déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; ground seen standing, at an angle; a curved line stays curved in projection; declared dimension: in
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; ground seen standing, at an angle; a curved line stays curved in projection; declared dimension: in
       the plane'
   doute: non
   note: 'mention de la licence : « Washington Market Park td (2024-06-15) 013a - Basketball Courts », Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -804,8 +804,8 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; rouleau vu de face ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; scroll seen from the front; declared dimension: in the plane'
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; rouleau vu de face ; dimension déclarée : en plan'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; scroll seen from the front; declared dimension: in the plane'
   doute: oui
   motif_doute: 'un cercle seulement tracé est un trait courbe, non un disque (règle de la fiche) ; mais le trait est épais (environ un cinquième du diamètre, à l’œil) : il peut se lire comme un anneau plat,
     donc « aucune forme simple de la liste », si sa largeur n’est plus négligeable devant sa longueur'
@@ -843,9 +843,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; salle de musée, tableaux vus de face à quelques mètres ; dimension déclarée :
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; salle de musée, tableaux vus de face à quelques mètres ; dimension déclarée :
       en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; museum gallery, paintings seen from the front from a few metres; declared dimension: in the plane'
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; museum gallery, paintings seen from the front from a few metres; declared dimension: in the plane'
   doute: non
   note: 'la valeur se dit du porteur déclaré, ici l’objet entier ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré ; pour le nombre
     de formes, on compte les pièces terminales du découpage : la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; mention de la licence : « Malevich''s black suprematist paintings
@@ -881,9 +881,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; vue aérienne, presque à la verticale (de face pour le sol), de loin ; soleil
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; vue aérienne, presque à la verticale (de face pour le sol), de loin ; soleil
       ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; aerial view, almost vertical (from the front for the ground), from afar; sunlight; declared dimension:
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; aerial view, almost vertical (from the front for the ground), from afar; sunlight; declared dimension:
       in the plane'
   doute: oui
   motif_doute: 'la ligne de l’oiseau, faite de segments droits et de virages, n’a pas une seule valeur : elle se découpe en pièces, chacune nommée ; le porteur est donc une pièce, le bec ; le doute porte
@@ -922,9 +922,9 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie affichée en plein écran, sans recadrage, sur un écran d’au moins 30 cm de diagonale ; 30 s au plus ; plaque vue de face, de près ; la plaquette rectangulaire juste dessous, de forme
+    note: 'photographie entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; plaque vue de face, de près ; la plaquette rectangulaire juste dessous, de forme
       connue, garde des bords verticaux et contrôle la vue de face ; lumière du jour ; image retouchée selon la page, retouche non décrite ; dimension déclarée : en plan'
-    note_en: 'photograph shown full screen, uncropped, on a screen at least 30 cm across; 30 s at most; plate seen from the front, close up; the small rectangular plate just below, of known shape, keeps
+    note_en: 'whole photograph, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; plate seen from the front, close up; the small rectangular plate just below, of known shape, keeps
       vertical edges and checks the front view; daylight; image retouched according to the page, retouching not described; declared dimension: in the plane'
   doute: non
   note: 'trapèze isocèle franc : angles mesurés sur l’image d’environ 72° et 108°, bases dans un rapport de 0,57 ; ces angles et ces rapports sont des mesures associées, faites sur l’image, pas une valeur de région ; la région se juge à l’œil, dans la liste de la fiche ; coins légèrement arrondis, sous la tolérance (règle des coins arrondis) ; pièces emboîtées : le trapèze blanc intérieur a la même valeur, le porteur est nommé ; avec l’épisode 19, lève le manque « autre quadrilatère » (choix de relecture (2026-11-26)) ; mention de la licence : « Trapeztafel Ne 1 m Kilometrierung, 1 », Renardo la vulpo, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
@@ -957,19 +957,73 @@ episodes_a_realiser:
     duree: exam
     yeux: ouverts
     yeux_en: open
-    note: 'photographie de collection, pièces vues d’en haut ; la pièce carrée de la même photo, de forme connue, mesure 90° à 0,7° près et contrôle la vue de face ; lumière de studio égale ; 30 s au plus
-      ; écran d’au moins 30 cm de diagonale ; dimension déclarée : en plan (pièce mince)'
-    note_en: 'collection photograph, pieces seen from above; the square piece in the same photograph, of known shape, measures 90° to within 0.7° and checks the front view; even studio light; 30 s at most;
-      screen at least 30 cm across; declared dimension: in the plane (thin piece)'
+    note: 'photographie de collection, pièces vues d’en haut ; la pièce carrée de la même photo, de forme connue, mesure 90° à 0,7° près et contrôle la vue de face ; lumière de studio égale ; image entière, sans recadrage, occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan (pièce mince)'
+    note_en: 'collection photograph, pieces seen from above; the square piece in the same photograph, of known shape, measures 90° to within 0.7° and checks the front view; even studio light; whole image, uncropped, filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane (thin piece)'
   doute: non
   note: 'parallélogramme net : angles mesurés à 45,6 / 134,5 / 45,2 / 134,6°, côtés dans un rapport de 1,41 ; ces angles et ces rapports sont des mesures associées, faites sur l’image, pas une valeur de région ; la région se juge à l’œil, dans la liste de la fiche ; ni rectangle, ni losange, ni carré tourné ; avec l’épisode 18, lève le manque « autre quadrilatère » (choix de relecture (2026-11-26)) ; la même photo donne aussi un carré et des triangles ; mention de la licence : « Aluminium tangram, objectnr 89011-A-G », Museum Rotterdam, Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
   note_en: 'a clear parallelogram: angles measured at 45.6 / 134.5 / 45.2 / 134.6°, sides in a ratio of 1.41; these angles and ratios are associated measurements, made on the image, not a region value; the region is judged by eye, within the list of the entry; neither a rectangle, nor a rhombus, nor a turned square; with episode 18, lifts the gap “other quadrilateral” (review choice (2026-11-26)); the same photograph also gives a square and triangles; licence credit: “Aluminium tangram, objectnr 89011-A-G”, Museum Rotterdam, Wikimedia Commons, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)'
   texte_fr: 'La pièce en parallélogramme d’un tangram en aluminium du Museum Rotterdam : un parallélogramme, donc un autre quadrilatère (prédiction, à éprouver).'
   texte_en: 'The parallelogram piece of an aluminium tangram at the Museum Rotterdam: a parallelogram, hence another quadrilateral (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-20
+  realisation: a_realiser
+  region_attendue: otherQuadrilateral
+  rang_exemplaire: variante
+  lie_a: ppp-a:ep-planarShape-10
+  objet: 'le « Carré rouge » de Malevitch (1915, huile sur toile, 53 × 53 cm selon la page Commons d’une autre reproduction ; Musée russe, Saint-Pétersbourg, « GRM » dans le titre), accroché dans son cadre, photographié de face avec le mur et le cartel (photo de 2019, shakko, https://commons.wikimedia.org/wiki/File:Red_square_by_Malevich_(GRM)_FRAME.jpg), CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique) ; le cadre blanc, à bords droits, sert de pièce témoin d’une vue de face (sur l’image, ses bords extérieurs opposés sont parallèles à environ un demi-degré près, mesure d’appoint grossière) ; l’aplat rouge, lui, a son bord du haut incliné d’environ 1,7° par rapport à celui du bas, son côté droit est plus long que le gauche (446 contre 433 px) ; une reproduction de livre, indépendante (voir la note), donne les mêmes écarts'
+  objet_en: 'Malevich’s “Red Square” (1915, oil on canvas, 53 × 53 cm according to the Commons page of another reproduction; Russian Museum, Saint Petersburg, “GRM” in the title), hanging in its frame, photographed frontally with the wall and the label (photograph of 2019, shakko, https://commons.wikimedia.org/wiki/File:Red_square_by_Malevich_(GRM)_FRAME.jpg), CC BY-SA 4.0; licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice); the white frame, with straight edges, serves as a witness piece for a frontal view (on the image, its opposite outer edges are parallel to within about half a degree, a coarse supporting measure); the red flat area has its top edge tilted by about 1.7° relative to the bottom one, and its right side is longer than the left (446 against 433 px); an independent book reproduction (see the note) gives the same deviations'
+  preparation: afficher l’image entière ; ne rien recadrer ; ne pas montrer le titre du tableau (il dit « carré »), ni lire le cartel
+  preparation_en: display the whole image; no cropping; do not show the title of the painting (it says “square”), nor read the label
+  consigne: 'Regardez seulement l’aplat rouge, sans le fond blanc du tableau ni le cadre. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Le cadre, lui, est droit : servez-vous-en pour voir si la photo est prise de face. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.'
+  consigne_en: 'Look only at the red flat area, without the white ground of the painting or the frame. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. The frame is straight: use it to see whether the photograph is taken from the front. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.'
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'photo de salle, de face, le tableau dans son cadre au centre ; pièce témoin : le cadre ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'gallery photograph, frontal, the painting in its frame in the centre; witness piece: the frame; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'la pièce témoin lève le doute d’angle (la vue est de face), non le doute de tolérance : écarts d’environ 1,7° et de 3 % entre côtés opposés ; « carré » ou « autre quadrilatère » selon la tolérance déclarée, qui n’a pas de valeur numérique'
+  motif_doute_en: 'the witness piece removes the doubt about the angle (the view is frontal), not the doubt about tolerance: deviations of about 1.7° and 3 % between opposite sides; “square” or “another quadrilateral” depending on the declared tolerance, which has no numerical value'
+  note: 'même tableau que l’épisode 10, sur une image nette (4555 × 3351 px) et avec pièce témoin ; mesure d’appoint (coins de l’aplat rouge) : bord du haut -1,74°, du bas 0,00°, côtés gauche 89,7° et droit 91,4° ; côtés 427, 414, 433 et 446 px sur une copie de 1920 px de large ; reproduction de livre indépendante, https://commons.wikimedia.org/wiki/File:Красный_супрематический_квадрат.png (domaine public selon l’API ; source déclarée : le livre « Kazimir Malevitch au Musée russe ») : bord du haut -1,53°, du bas +0,39°, côtés 89,9° et 91,5°, rapport des côtés droit et gauche 1,033 (1,030 ici) : l’écart tient à la pièce, non à la prise de vue ; crédit de licence : « Red square by Malevich (GRM) FRAME », shakko, Wikimedia Commons, CC BY-SA 4.0 ; titre de fichier : « Red square by Malevich (GRM) FRAME »'
+  note_en: 'same painting as episode 10, on a sharp image (4555 × 3351 px) and with a witness piece; supporting measure (corners of the red flat area): top edge -1.74°, bottom 0.00°, left side 89.7° and right side 91.4°; sides 427, 414, 433 and 446 px on a copy 1920 px wide; independent book reproduction, https://commons.wikimedia.org/wiki/File:Красный_супрематический_квадрат.png (public domain according to the API; declared source: the book “Kazimir Malevich in the Russian Museum”): top edge -1.53°, bottom +0.39°, sides 89.9° and 91.5°, ratio of right to left side 1.033 (1.030 here): the deviation belongs to the piece, not to the shot; licence credit: « Red square by Malevich (GRM) FRAME », shakko, Wikimedia Commons, CC BY-SA 4.0; file title: “Red square by Malevich (GRM) FRAME”'
+  texte_fr: 'Le « Carré rouge » de Malevitch dans son cadre, au Musée russe : un quadrilatère presque carré, un autre quadrilatère (prédiction incertaine, à éprouver).'
+  texte_en: 'Malevich’s “Red Square” in its frame, at the Russian Museum: an almost square quadrilateral, another quadrilateral (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-21
+  realisation: a_realiser
+  region_attendue: curvedStroke
+  rang_exemplaire: variante
+  objet: 'ensō (« cercle zen ») attribué à Bankei Yōtaku, mort en 1693 (page Commons) : un trait d’encre épais, presque circulaire, dont le début, en haut à gauche, passe par-dessus la fin, à côté d’une inscription en colonnes et de sceaux ; image de 1280 × 660 px, semble-t-il la photo d’une page imprimée ; source déclarée : « Internet », sans autre précision ; (https://commons.wikimedia.org/?curid=33616083), domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-29 (lecture des règles, pas un avis juridique)'
+  objet_en: 'ensō (“Zen circle”) attributed to Bankei Yōtaku, who died in 1693 (Commons page): a thick ink stroke, almost circular, whose beginning, top left, passes over its end, next to an inscription in columns and seals; image of 1280 × 660 px, apparently a photograph of a printed page; declared source: “Internet”, with nothing more; (https://commons.wikimedia.org/?curid=33616083), public domain according to the API; licence read through the Commons API on 2026-11-29 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image entière ; ne rien recadrer
+  preparation_en: display the whole image; no cropping
+  consigne: Regardez seulement le grand cercle d’encre, à droite, sans l’inscription ni les sceaux. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the large ink circle, on the right, without the inscription or the seals. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen from the front; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'trait épais et presque fermé : « trait courbe », ou « aucune forme de la liste » si l’on voit un anneau, ou « disque » si l’on voit la forme qu’il entoure ; la distance est critique (un trait épais se confond avec une bande) ; provenance faible : source « Internet », attribution non vérifiée'
+  motif_doute_en: 'a thick, almost closed stroke: “curved stroke”, or “no listed shape” if one sees a ring, or “disc” if one sees the shape it encloses; distance is critical (a thick stroke merges with a band); weak provenance: source “Internet”, attribution not checked'
+  note: 'autre ensō, image plus grande et plus nette que celle de l’épisode 15 (499 × 295 px) ; même valeur, même doute de lecture ; mention de la licence : aucune (domaine public selon l’API) ; crédit donné par courtoisie : Bankei Yōtaku, Wikimedia Commons'
+  note_en: 'another ensō, a larger and sharper image than that of episode 15 (499 × 295 px); same value, same reading doubt; licence credit: none (public domain according to the API); courtesy credit: Bankei Yōtaku, Wikimedia Commons'
+  texte_fr: 'Un ensō attribué à Bankei : un trait courbe (prédiction incertaine, à éprouver).'
+  texte_en: 'An ensō attributed to Bankei: a curved stroke (uncertain prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 19 épisodes proposés « à réaliser » (17 le 2026-11-24, 2 le 2026-11-26 ; episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; trois paires de valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe, autre quadrilatère et aucune (la plaque en trapèze du signal ferroviaire, la croix noire)'
+- 'exemplaires (aucun) ; 21 épisodes proposés « à réaliser » (17 le 2026-11-24, 2 le 2026-11-26, 2 le 2026-11-29 ; episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; trois paires de valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe, autre quadrilatère et aucune (la plaque en trapèze du signal ferroviaire, la croix noire)'
 - '« autre quadrilatère » : manque levé (choix de relecture (2026-11-26)) : deux épisodes nets, sans doute, un trapèze (la plaque du signal ferroviaire) et un parallélogramme (une pièce de tangram en aluminium), la vue de face étant contrôlée dans chaque image par une pièce de forme connue ; la fenêtre à peine trapézoïdale et le quadrilatère presque carré restent comme épisodes de tolérance'
 - 'tolérance numérique (carré et rectangle, disque et ellipse, trait et aplat, coins arrondis) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée ; les épisodes de la fenêtre et du quadrilatère presque carré en dépendent'
+- 'tolérance d’angle et de rapport des côtés : à fixer dans le protocole d’accord d’après un état de l’art (en degrés pour les angles, en pourcentage pour les côtés) ; aucune valeur dans la fiche (choix de relecture (2026-11-29)) ; d’ici là, les épisodes de tolérance restent douteux ; sources repérées : S. Appelle, 1972, « Perception and discrimination as a function of stimulus orientation: the “oblique effect” in man and animals », Psychological Bulletin 78(4), 266-278, doi:10.1037/h0033117 (références vérifiées ; pas de résumé sur PubMed ; lecture d’un extrait du texte non vérifiée : performances meilleures pour les orientations horizontale et verticale qu’obliques, sans seuil chiffré retenu) ; D. Regan et S. J. Hamstra, 1992, « Shape discrimination and the judgement of perfect symmetry: dissociation of shape from size », Vision Research 32(10), 1845-1864, doi:10.1016/0042-6989(92)90046-L (résumé lu : erreur de 0,4 à 0,7 % pour juger un carré parfait ; seuil de discrimination du rapport des côtés de 1,6 % au mieux, pour une référence carrée ou ronde, plus élevé quand la référence s’en éloigne, en laboratoire ; article non lu) ; seuils de discrimination d’orientation chiffrés et échelles de forme plane : non lus, à chercher ; ces chiffres de laboratoire ne valent pas tolérance (les épisodes se jugent à l’écran, sans comparaison directe) ; ils ne sont donnés que pour l’état de l’art'
 - 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (une tache, une silhouette de feuille), la goutte (présente seulement chez Biederman), les courbes fermées qui ne sont pas des ellipses (l’ovale à pointes, l’ovoïde plan), les formes non convexes quelconques (une étoile, une croix, un quadrilatère concave : choix de relecture (2026-11-26)), la parabole et l’hyperbole (non bornées) : tout cela va dans « aucune forme simple de la liste » ; le point est écarté (affaire de taille relative) ; les traits ne sont pas des figures au sens d’Euclide et restent hors des typologies de polygones et de coniques'
 - 'coupe entre « autre quadrilatère » et « polygone à cinq côtés ou plus » : un choix, sans seuil perceptif sourcé ; le disque percé contre l’anneau plat reste à éprouver'
 - 'voisinage triangle et autre quadrilatère, déclaré (choix de relecture (2026-11-26)) : un trapèze dont la petite base tend vers un point se lit comme un triangle à pointe coupée ; aucun épisode, à éprouver'
@@ -977,7 +1031,7 @@ manques:
 - 'à éprouver (une seule personne a fait les prédictions) : le carré posé sur une pointe, rangé parmi les carrés, alors que le mot « losange » peut faire répondre autrement ; l’ovale à pointes rangé dans « aucune » ; l’ensō épais, trait courbe ou anneau plat ; la pièce mince d’épaisseur visible quand la dimension n’est pas déclarée ; le disque fait à la main'
 - 'découpe d’un trait continu en pièces : où couper quand un segment droit rejoint une courbe sans arête nette (le bec et la tête du colibri) ; non tranché, comme la découpe des pièces courbées du nombre de formes'
 - 'polygone à nombreux côtés vu de loin contre disque (voisinage déclaré) : non éprouvé, l’épisode du panneau octogonal étant cadré serré ; rien ne casse avec la courbure (disque et ellipse sont tous deux courbes)'
-- 'images : domaine public des œuvres de Malevitch lu sur l’API de Commons, non vérifié pays par pays ; deux images petites (le quadrilatère rouge, 673 px ; l’ensō, 499 px) ; notices des musées non lues'
+- 'images : domaine public des œuvres de Malevitch lu sur l’API de Commons, non vérifié pays par pays ; deux images petites (le quadrilatère rouge, 673 px ; l’ensō, 499 px), complétées le 2026-11-29 par deux épisodes sur des images plus grandes : le même quadrilatère rouge photographié en salle, dans son cadre, et un autre ensō (1280 px) ; notices des musées non lues'
 - 'sources non lues : Apollonius (coniques) ; programme officiel du cycle 3 de 2025 (figures planes) ; définitions I.2 et I.4 d’Euclide (ligne, ligne droite) à reconfirmer'
 - 'toucher : les formes en relief (une pièce découpée qu’on palpe) ne sont pas traitées ; modalité vision seule'
 - 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (courbure, découpure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés ; la relation avec le nombre de formes et celle avec la forme de volume sont écrites des deux côtés, avec la même note'
@@ -1017,6 +1071,7 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
+- '2026-11-29 : proposition d’épisodes du 2026-11-29, validée et corrigée en relecture : épisodes 20 (le quadrilatère rouge de Malevitch photographié en salle, dans son cadre, pièce témoin de la vue de face ; autre quadrilatère, douteux, rang variante, lié à 10) et 21 (un autre ensō ; trait courbe, douteux, rang variante) ajoutés ; protocole d’écran des épisodes 01 à 19 aligné sur celui des épisodes neufs (écran d’au moins 50 cm de diagonale, vu à environ 50 à 70 cm, sans zoomer ni se rapprocher, 60 s au plus) ; tolérance d’angle et de rapport des côtés : pas de valeur dans la fiche, sources repérées (manques) ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
 - '2026-11-26 : version corrigée de la proposition d’épisodes, validée en relecture : épisode 20 (tangram magnétique) retiré, non intégré ; notes de 18 et 19 : angles et rapports = mesures associées faites
   sur l’image, pas une valeur de région ; texte_fr et texte_en de 18 et 19 (« un trapèze, donc… », « un parallélogramme, donc… ») ; 19 épisodes ; les autres décisions de la veille inchangées ; choix de
   relecture (2026-11-26)'

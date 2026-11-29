@@ -247,12 +247,12 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'relue (2026-11-02, série 90 bis) : fiche validée par la relecture explicative ; aucun exemplaire observé : elle repose sur neuf épisodes proposés « à réaliser » (episodes_a_realiser), qui ne sont ni des épreuves faites ni un accord entre observateurs'
+statut_note: 'relue (2026-11-02) : fiche validée par la relecture explicative ; aucun exemplaire observé : elle repose sur neuf épisodes proposés « à réaliser » (episodes_a_realiser), qui ne sont ni des épreuves faites ni un accord entre observateurs'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
 remplace_par: []
-source_de_la_fiche: 'proposition de famille « Toucher » (docs/famille-toucher-proposition.md (document de travail, non publié), §2.5, premier lot, décisions 3 et 6) ; ticket n° 5 (https://github.com/blomig/PPP-ontologie/issues/5, suggestion de type « Densité », intégrée à ce type : décision de l’éditeur du projet, transmise le 2026-10-27 : « Fondue dans « poids perçu » ») ; protocole d’échantillons (docs/protocole-echantillons-toucher.md §4.4) ; fiche rédigée le 2026-10-27 par l’équipe, champs à valider par la relecture explicative'
+source_de_la_fiche: 'proposition de famille « Toucher » (docs/famille-toucher-proposition.md (document de travail, non publié), §2.5, parmi les premières fiches du toucher, décisions 3 et 6) ; ticket n° 5 (https://github.com/blomig/PPP-ontologie/issues/5, suggestion de type « Densité », intégrée à ce type : décision de l’éditeur du projet, transmise le 2026-10-27 : « Fondue dans « poids perçu » ») ; protocole d’échantillons (docs/protocole-echantillons-toucher.md §4.4) ; fiche rédigée le 2026-10-27 par l’équipe, champs à valider par la relecture explicative'
 # 2026-11-02 : épisodes proposés « à réaliser » (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; champs et détail du lot : choix de relecture (2026-11-02)) ; ni épreuve faite ni accord entre observateurs ;
 # ni observateur, ni date, ni résultat. Objets et prédictions repris de la proposition d’épisodes (document de travail, non publié ; révisée : choix de relecture (2026-11-02)).
 episodes_a_realiser:

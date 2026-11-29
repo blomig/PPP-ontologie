@@ -42,7 +42,7 @@ mode_de_presentation: image
 conditions_critiques:
 - angle
 - distance
-note_conditions: 'à la vue, un léger décalage se voit surtout sous un regard rasant ; de loin, un léger décalage paraît de même plan : les repères des régions nomment la distance ; l’angle et la distance sont critiques. Au toucher, la distance vaut toujours `contact` et l’angle est sans objet (le doigt sent la marche en passant d’une surface à l’autre) : ils restent déclarés critiques, et une assertion tactile n’est pas « non tranché » pour autant (spec §9.7 H, règles 3 et 4, décision de l’éditeur du projet du 2026-10-12, T22, option (b)).'
+note_conditions: 'à la vue, un léger décalage se voit surtout sous un regard rasant ; de loin, un léger décalage paraît de même plan : les repères des régions nomment la distance ; l’angle et la distance sont critiques. Au toucher, la distance vaut toujours `contact` et l’angle est sans objet (le doigt sent la marche en passant d’une surface à l’autre) : ils restent déclarés critiques, et une assertion tactile n’est pas « non tranché » pour autant (spec §9.7 H, règles 3 et 4, décision de l’éditeur du projet du 2026-10-12).'
 ancrage:
   dimension: espace
   dimension_en: space

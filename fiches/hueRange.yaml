@@ -79,8 +79,7 @@ espace_valeurs:
     exemplaires:
     - ppp-a:pilote-1202
 note_echelle: 'L’échelle mesure la distance, sur le cercle des couleurs, entre les teintes vues les plus éloignées, pas le nombre de teintes : une zone faite d’un rouge et d’un vert seulement, et une zone
-  de six teintes réparties sur tout le cercle, tombent toutes deux dans `distantHues`. Le nombre de teintes n’est pas noté par ce type. Position de travail, révisable par l’éditeur du projet (T31). Sur
-  le cercle des six teintes (T6) : des teintes voisines sont à un pas l’une de l’autre ; des teintes éloignées, à deux ou trois pas (trois pas : teintes opposées).'
+  de six teintes réparties sur tout le cercle, tombent toutes deux dans `distantHues`. Le nombre de teintes n’est pas noté par ce type. Position de travail, révisable par l’éditeur du projet. Sur le cercle des six teintes : des teintes voisines sont à un pas l’une de l’autre ; des teintes éloignées, à deux ou trois pas (trois pas : teintes opposées).'
 identite: Écart des teintes vues dans une même zone, pas la teinte elle-même (de quelle couleur est la zone), pas l’écart entre deux zones qu’on compare (contraste de teinte), pas les écarts de clarté (un
   camaïeu).
 relations:

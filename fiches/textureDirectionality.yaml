@@ -49,7 +49,7 @@ modalites:
 mode_de_presentation: échantillon
 conditions_critiques:
 - distance
-note_conditions: de loin, des reliefs fins cessent de se voir ; la lumière rasante les révèle à la vue, mais n’est pas critique au toucher (T22)
+note_conditions: de loin, des reliefs fins cessent de se voir ; la lumière rasante les révèle à la vue, mais n’est pas critique au toucher
 ancrage:
   dimension: espace
   dimension_en: space
@@ -197,10 +197,10 @@ modifie_en:
 - 2.3.2
 - '2.5'
 remplace_par: []
-source_de_la_fiche: proposée le 2026-10-10 après la décision de l’éditeur du projet d’intégrer les dimensions de Tamura, Mori et Yamawaki 1978 (T1) ; stock v0.2 « orientation » (T14) sans id
+source_de_la_fiche: proposée le 2026-10-10 après la décision de l’éditeur du projet d’intégrer les dimensions de Tamura, Mori et Yamawaki 1978 ; stock v0.2 « orientation », sans identifiant
 manques:
 - 'régions sans exemplaire : `partlyOriented`'
-- '`nonOriented` : ppp-a:pilote-0502 (Shap Wells) retirée en 2.3.2 (T24), remplacée par ppp-a:pilote-0503 (échantillon bouchardé)'
+- '`nonOriented` : ppp-a:pilote-0502 (Shap Wells) retirée en 2.3.2, remplacée par ppp-a:pilote-0503 (échantillon bouchardé)'
 # 2026-11-11 : épisode proposé « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
 # ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition d’épisodes (épisode au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml).
 episodes_a_realiser:
@@ -224,10 +224,10 @@ episodes_a_realiser:
     yeux: fermés (ou bandés)
     yeux_en: closed (or blindfolded)
     note: 'planche posée à plat sur une table (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts, sans appuyer, dans plusieurs sens (`lateralMotion`) ; objet dans la pièce
-      depuis au moins une heure (`ambient`) ; 30 s au plus (`exam`) ; épreuve au toucher seul, séparée de la vue (T22) ; codage des facettes : choix de relecture (2026-11-11) ; planche non rabotée ; les
+      depuis au moins une heure (`ambient`) ; 30 s au plus (`exam`) ; épreuve au toucher seul, séparée de la vue ; codage des facettes : choix de relecture (2026-11-11) ; planche non rabotée ; les
       traits de scie ne doivent pas croiser le fil (choisir une planche sciée dans le sens du fil)'
     note_en: 'board laid flat on a table (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without pressing, in several directions (`lateralMotion`); object in the room for at
-      least one hour (`ambient`); 30 s at most (`exam`); test by touch alone, separate from sight (T22); facet coding: review choice (2026-11-11); unplaned board; saw marks should not cross the grain (choose
+      least one hour (`ambient`); 30 s at most (`exam`); test by touch alone, separate from sight; facet coding: review choice (2026-11-11); unplaned board; saw marks should not cross the grain (choose
       a board sawn along the grain)'
   doute: oui
   motif_doute: le fil du bois va dans un sens sur la plus grande partie, et tourne autour du nœud ; si le nœud est petit, la planche se juge « orientée » ; les traits de scie peuvent ajouter un autre sens

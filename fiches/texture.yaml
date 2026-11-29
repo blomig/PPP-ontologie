@@ -57,8 +57,7 @@ modalites:
 mode_de_presentation: échantillon
 conditions_critiques:
 - distance
-note_conditions: 'la taille perçue des reliefs dépend de la distance (les repères des régions la nomment) ; la lumière rasante révèle les reliefs à la vue, mais n’est pas critique au toucher : non déclarée
-  critique (T22)'
+note_conditions: 'la taille perçue des reliefs dépend de la distance (les repères des régions la nomment) ; la lumière rasante révèle les reliefs à la vue, mais n’est pas critique au toucher : non déclarée critique (elle ne l’est qu’à la vue, pas au toucher)'
 ancrage:
   dimension: espace
   dimension_en: space
@@ -273,10 +272,10 @@ episodes_a_realiser:
     yeux: fermés (ou bandés)
     yeux_en: closed (or blindfolded)
     note: 'feuille posée à plat sur une table (`tableTop`) ; la personne testée a les yeux fermés (ou bandés) ; bout des doigts, sans appuyer, dans plusieurs sens (`lateralMotion`) ; objet dans la pièce
-      depuis au moins une heure (`ambient`) ; 30 s au plus (`exam`) ; épreuve au toucher seul, séparée de la vue (T22) ; codage des facettes : choix de relecture (2026-11-11) ; papier à grain fin, pas du
+      depuis au moins une heure (`ambient`) ; 30 s au plus (`exam`) ; épreuve au toucher seul, séparée de la vue ; codage des facettes : choix de relecture (2026-11-11) ; papier à grain fin, pas du
       papier à grain torchon (gros grain) ni du papier glacé'
     note_en: 'sheet laid flat on a table (`tableTop`); the participant has eyes closed (or blindfolded); fingertips, without pressing, in several directions (`lateralMotion`); object in the room for at
-      least one hour (`ambient`); 30 s at most (`exam`); test by touch alone, separate from sight (T22); facet coding: review choice (2026-11-11); fine-grain paper, not rough (cold-press torchon) nor glossy
+      least one hour (`ambient`); 30 s at most (`exam`); test by touch alone, separate from sight; facet coding: review choice (2026-11-11); fine-grain paper, not rough (cold-press torchon) nor glossy
       paper'
   doute: oui
   motif_doute: 'un papier à grain très fin peut se sentir lisse sous les doigts : la limite entre « lisse » et « fine » n’est pas fixée au toucher'
@@ -302,6 +301,6 @@ relecture_explicative:
 manques:
 - région « fine » sans exemplaire
 - aucun exemplaire tactile (photos seulement)
-- porteur « matière = surface » à confirmer (T2)
+- porteur « matière = surface » à confirmer (question du porteur de la texture)
 note_label_alternatif: '« grain » est un label alternatif (décision de l’éditeur du projet, 2026-10-10, T1) : aucun type ni aucune région n''a « grain » pour label canonique (A2) ; le sens physique (taille des grains,
   granulométrie) est traité par grandeur_physique_homonyme (spec §9.7 J).'
