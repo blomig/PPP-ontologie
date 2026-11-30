@@ -29,7 +29,7 @@ facettes:
 - forme
 définition: 'Nombre de formes simples de la liste fermée (en plan : disque, carré, triangle… ; en volume : cube, sphère, cylindre, cône, pavé…) qu’il faudrait assembler, ou retirer, pour décrire cet
   objet dans la dimension que déclare l’assertion, à la tolérance que permet le régime déclaré (les conditions dans lesquelles on le regarde). On compte à plat les pièces les plus petites de la description,
-  quel que soit leur niveau. Chaque forme répétée compte une fois de plus ; chaque percement ou creux compte comme une forme ; une pièce qui ne ressemble à aucune forme de la liste compte pour une.'
+  quel que soit leur niveau. Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs ; une pièce qui ne ressemble à aucune forme de la liste compte pour une.'
 question_attentionnelle: Pour décrire cet objet avec des formes simples, en plan (disque, carré, triangle…) ou en volume (cube, sphère, cylindre…) selon la dimension déclarée, en faudrait-il une, quelques-unes,
   beaucoup, ou plus qu’on ne peut en compter ?
 contre_exemple: 'Une sphère est très courbe et n’a besoin que d’une forme : la courbure n’est pas le nombre de formes. Un motif imprimé sur un cube ne change pas le nombre de formes du cube. La densité
@@ -248,11 +248,9 @@ episodes_a_realiser:
   preparation: afficher l’image citée, en plein écran ; ne rien recadrer
   preparation_en: display the cited image full screen; no cropping
   consigne: Regardez l’objet en entier, comme vu à quelques mètres. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…), en faudrait-il une, quelques-unes (deux à cinq), beaucoup
-    (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou ou creux compte comme une forme s’il se voit un à un ;
-    sinon c’est de la texture. Ne comptez ni les motifs imprimés ni les couleurs.
+    (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs.
   consigne_en: Look at the whole object, as seen from a few metres. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would you need one, a few (two to five), many (six to about twenty,
-    still countable), or more than you can count? Each repeated shape counts once more; each hole or hollow counts as a shape if seen one by one; otherwise it is texture. Do not count printed patterns or
-    colours.
+    still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours.
   conditions:
     presentation: screen
     lumiere: unknown
@@ -286,11 +284,9 @@ episodes_a_realiser:
   preparation: afficher l’image citée, en plein écran ; ne rien recadrer
   preparation_en: display the cited image full screen; no cropping
   consigne: Regardez l’objet en entier, comme vu à quelques mètres. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…), en faudrait-il une, quelques-unes (deux à cinq), beaucoup
-    (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou ou creux compte comme une forme s’il se voit un à un ;
-    sinon c’est de la texture. Ne comptez ni les motifs imprimés ni les couleurs.
+    (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs.
   consigne_en: Look at the whole object, as seen from a few metres. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would you need one, a few (two to five), many (six to about twenty,
-    still countable), or more than you can count? Each repeated shape counts once more; each hole or hollow counts as a shape if seen one by one; otherwise it is texture. Do not count printed patterns or
-    colours.
+    still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours.
   conditions:
     presentation: screen
     lumiere: unknown
@@ -322,10 +318,9 @@ episodes_a_realiser:
   preparation: choisir un galet presque sphérique ; le laver, le sécher ; noter ses dimensions et sa masse (balance de cuisine)
   preparation_en: choose an almost spherical pebble; wash and dry it; note its dimensions and mass (kitchen scale)
   consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…),
-    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou
-    compte comme une forme.
+    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas.
   consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would
-    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; each hole counts as a shape.
+    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape; surface relief, including an incised sign or a sunk pattern that does not go through, does not count.
   conditions:
     presentation: inHand
     geste: varied
@@ -353,10 +348,9 @@ episodes_a_realiser:
   preparation: choisir un bouton à quatre trous bien ouverts (on doit pouvoir y glisser la pointe d’un cure-dent) ; noter diamètre et matière
   preparation_en: choose a button with four clearly open holes (a toothpick tip must pass); note diameter and material
   consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…),
-    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou
-    compte comme une forme.
+    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas.
   consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would
-    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; each hole counts as a shape.
+    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape; surface relief, including an incised sign or a sunk pattern that does not go through, does not count.
   conditions:
     presentation: inHand
     geste: varied
@@ -384,10 +378,9 @@ episodes_a_realiser:
   preparation: compter les dents avant (préparateur) et noter le nombre ; choisir un peigne aux dents régulières
   preparation_en: count the teeth beforehand (preparer) and note the number; choose a comb with regular teeth
   consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…),
-    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou
-    compte comme une forme.
+    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas.
   consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would
-    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; each hole counts as a shape.
+    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape; surface relief, including an incised sign or a sunk pattern that does not go through, does not count.
   conditions:
     presentation: inHand
     geste: varied
@@ -416,10 +409,9 @@ episodes_a_realiser:
   preparation: choisir une pomme de pin sans écaille cassée ; la secouer pour ôter graines et débris ; noter sa longueur
   preparation_en: choose a cone with no broken scale; shake it to remove seeds and debris; note its length
   consigne: Les yeux fermés, explorez l’objet des deux mains, sans le casser ni le tordre, pendant 30 secondes au plus. Pour le reconstruire en volume avec des formes simples (cube, sphère, cylindre…),
-    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou
-    compte comme une forme.
+    en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas.
   consigne_en: With your eyes closed, explore the object with both hands, without breaking or bending it, for 30 seconds at most. To rebuild it in volume with simple shapes (cube, sphere, cylinder…), would
-    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; each hole counts as a shape.
+    you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape; surface relief, including an incised sign or a sunk pattern that does not go through, does not count.
   conditions:
     presentation: inHand
     geste: varied
@@ -453,11 +445,9 @@ episodes_a_realiser:
   preparation_en: display the cited image full screen; no cropping; the bearer is the small table alone, not the plinth, the display case, or the object in the background
   consigne: Regardez l’objet en entier, comme vu à quelques mètres. Pour le décrire en volume avec des formes simples de la liste donnée (sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide,
     cylindre à axe courbe, ou « aucune forme simple de la liste », qui compte pour une), en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus
-    qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; chaque trou ou creux compte comme une forme s’il se voit un à un ; sinon c’est de la texture. Ne comptez ni les motifs imprimés
-    ni les couleurs. Écrivez le nombre compté et les formes employées.
+    qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs. Écrivez le nombre compté et les formes employées.
   consigne_en: Look at the whole object, as seen from a few metres. To describe it in volume with simple shapes from the given list (sphere, ellipsoid, cylinder, cone, cube, rectangular block, prism, pyramid,
-    curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated
-    shape counts once more; each hole or hollow counts as a shape if seen one by one; otherwise it is texture. Do not count printed patterns or colours. Write the number counted and the shapes used.
+    curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours. Write the number counted and the shapes used.
   conditions:
     presentation: screen
     lumiere: unknown
@@ -484,16 +474,118 @@ episodes_a_realiser:
     Lidar Höyük - Bronze age in 2024 7492”, Dosseman, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); example proposed on 2026-11-23, image viewed at 3840 × 5760 px'
   texte_fr: 'Une petite table tripode de Lidar Höyük : quelques formes, quatre (prédiction, à éprouver).'
   texte_en: 'A small three-legged table from Lidar Höyük: a few shapes, four (prediction, to be tested).'
+- id: ppp-a:ep-elementaryShapeCount-08
+  realisation: a_realiser
+  region_attendue: oneShape
+  rang_exemplaire: variante
+  objet: 'boucle d’oreille en or, un simple jonc refermé en cercle, Égypte, Deuxième Période intermédiaire, XVe dynastie (vers 1648-1540 av. J.-C.), diamètre 5 cm, épaisseur 0,4 cm (notice), Metropolitan Museum of Art, New York, n° 68.136.12 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/546164) ; deux photos du musée, de face, l’une puis l’autre face ; les bouts du jonc se rejoignent à gauche, avec un raccord visible ; vues : https://images.metmuseum.org/CRDImages/eg/original/68.136.12_EGDP019539.jpg ; https://images.metmuseum.org/CRDImages/eg/original/68.136.12_EGDP019540.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'gold earring, a plain rod closed into a circle, Egypt, Second Intermediate Period, Dynasty 15 (about 1648-1540 BC), 5 cm in diameter, 0.4 cm thick (record), Metropolitan Museum of Art, New York, no. 68.136.12 (record read through the museum API: https://www.metmuseum.org/art/collection/search/546164); two museum photographs, face on, one side then the other; the ends of the rod meet on the left, with a visible join; views: https://images.metmuseum.org/CRDImages/eg/original/68.136.12_EGDP019539.jpg; https://images.metmuseum.org/CRDImages/eg/original/68.136.12_EGDP019540.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet. Regardez la boucle entière, sur les deux vues. Pour le décrire en volume avec des formes simples de la liste donnée (sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide, cylindre à axe courbe, ou « aucune forme simple de la liste », qui compte pour une), en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs. Écrivez le nombre compté et les formes employées.
+  consigne_en: The views show the same object. Look at the whole earring, in both views. To describe it in volume with simple shapes from the given list (sphere, ellipsoid, cylinder, cone, cube, rectangular block, prism, pyramid, curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours. Write the number counted and the shapes used.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; deux vues de face (les deux faces) ; l’épaisseur ne se voit pas, la notice la donne ; objet jugé comme tenu devant soi, à portée de main (`near`), non à quelques mètres : à quelques mètres, un objet de quelques centimètres ne montre plus ses pièces une à une ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume ; liste fermée de la forme de volume'
+    note_en: 'two declared views, on two files; two face-on views (both sides); the thickness is not seen, the record gives it; object judged as held in front of oneself, within reach (`near`), not from a few metres: from a few metres, an object a few centimetres across no longer shows its parts one by one; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume; closed list of the solid shape'
+  doute: oui
+  motif_doute: 'vues de face seulement : la section du jonc ne se voit pas (la notice donne 0,4 cm d’épaisseur, la bande mesure environ 0,34 cm de large sur l’image) ; le raccord des deux bouts compte-t-il pour une pièce ? Pris ici pour un détail sous la tolérance'
+  motif_doute_en: 'face-on views only: the cross-section of the rod is not seen (the record gives a thickness of 0.4 cm, the band measures about 0.34 cm wide on the image); does the join of the two ends count as a part? Taken here as a detail under the tolerance'
+  note: 'forme une paire avec l’épisode 09 : un disque percé, même contour en couronne vu de face, compte différent d’un cran, et la frontière « une forme » / « quelques formes » passe entre les deux ; forme aussi une paire avec l’épisode 10 : une bague à chaton, un chaton de plus, compte différent d’un cran ; compte attendu : un anneau, une forme (le trou de l’anneau fait partie de l’anneau) ; mesure d’appoint : trou / diamètre extérieur 0,87, bande 6,7 % du diamètre, sur les deux vues ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'forms a pair with episode 09: a pierced disc, the same annular outline seen face on, a count one step different, and the “one shape” / “a few shapes” boundary passes between them; also forms a pair with episode 10: a ring with a bezel, one more part, a count one step different; expected count: one ring, one shape (the hole of the ring is part of the ring); supporting measure: hole / outer diameter 0.87, band 6.7 % of the diameter, in both views; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Une boucle d’oreille égyptienne en or, un jonc refermé : une forme, un anneau (prédiction, à éprouver).'
+  texte_en: 'An Egyptian gold earring, a closed rod: one shape, a ring (prediction, to be tested).'
+- id: ppp-a:ep-elementaryShapeCount-09
+  realisation: a_realiser
+  region_attendue: fewShapes
+  rang_exemplaire: variante
+  objet: 'disque bi en jade (néphrite), Chine, néolithique, culture de Liangzhu (milieu du IIIe millénaire av. J.-C.), diamètre 15,6 cm, épaisseur 0,8 cm (notice), Metropolitan Museum of Art, New York, n° 17.118.43 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/49371) ; deux photos du musée, de face, l’une puis l’autre face ; un disque plat, lisse, percé au centre d’un trou rond ; vues : https://images.metmuseum.org/CRDImages/as/original/DP-45474-001.jpg ; https://images.metmuseum.org/CRDImages/as/original/DP-45474-002.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'bi disc of jade (nephrite), China, Neolithic, Liangzhu culture (mid-3rd millennium BC), 15.6 cm in diameter, 0.8 cm thick (record), Metropolitan Museum of Art, New York, no. 17.118.43 (record read through the museum API: https://www.metmuseum.org/art/collection/search/49371); two museum photographs, face on, one side then the other; a flat, smooth disc, pierced in the centre by a round hole; views: https://images.metmuseum.org/CRDImages/as/original/DP-45474-001.jpg; https://images.metmuseum.org/CRDImages/as/original/DP-45474-002.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet. Regardez le disque entier, sur les deux vues. Pour le décrire en volume avec des formes simples de la liste donnée (sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide, cylindre à axe courbe, ou « aucune forme simple de la liste », qui compte pour une), en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs. Écrivez le nombre compté et les formes employées.
+  consigne_en: The views show the same object. Look at the whole disc, in both views. To describe it in volume with simple shapes from the given list (sphere, ellipsoid, cylinder, cone, cube, rectangular block, prism, pyramid, curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours. Write the number counted and the shapes used.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; deux vues de face (les deux faces) ; l’épaisseur ne se voit pas, la notice la donne ; objet jugé comme tenu devant soi, à portée de main (`near`), non à quelques mètres : à quelques mètres, un objet de quelques centimètres ne montre plus ses pièces une à une ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume ; liste fermée de la forme de volume'
+    note_en: 'two declared views, on two files; two face-on views (both sides); the thickness is not seen, the record gives it; object judged as held in front of oneself, within reach (`near`), not from a few metres: from a few metres, an object a few centimetres across no longer shows its parts one by one; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume; closed list of the solid shape'
+  doute: oui
+  motif_doute: 'la règle déjà écrite dit « anneau : une forme ; disque percé : deux, selon l’épaisseur » ; ici la bande pleine fait 36 % du diamètre, le trou 27 % : c’est un disque percé, non un anneau, mais aucun seuil n’est écrit ; vu de face seulement, l’épaisseur (0,8 cm) vient de la notice'
+  motif_doute_en: 'the written rule says “ring: one shape; pierced disc: two, depending on thickness”; here the solid band is 36 % of the diameter, the hole 27 %: it is a pierced disc, not a ring, but no threshold is written; seen face on only, the thickness (0.8 cm) comes from the record'
+  note: 'forme une paire avec l’épisode 08 : un anneau, même contour en couronne, compte différent d’un cran ; compte attendu : un cylindre court (ou disque, selon la tolérance : le nom change, non le compte) et un percement, deux formes, au bas de « quelques formes » ; mesure d’appoint : trou / diamètre extérieur 0,27 et 0,28, bande 36 % du diamètre ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'forms a pair with episode 08: a ring, the same annular outline, a count one step different; expected count: a short cylinder (or disc, depending on tolerance: the name changes, not the count) and a hole, two shapes, at the bottom of “a few shapes”; supporting measure: hole / outer diameter 0.27 and 0.28, band 36 % of the diameter; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un disque bi de jade de la culture de Liangzhu : quelques formes, deux, un disque et son percement (prédiction incertaine, à éprouver).'
+  texte_en: 'A Liangzhu jade bi disc: a few shapes, two, a disc and its hole (uncertain prediction, to be tested).'
+- id: ppp-a:ep-elementaryShapeCount-10
+  realisation: a_realiser
+  region_attendue: fewShapes
+  rang_exemplaire: variante
+  objet: 'bague en faïence bleue, de construction fragile, au chaton ovale gravé d’hiéroglyphes sommaires qui nomment l’Aton, Égypte, époque amarnienne (entre environ 1351 et 1334 av. J.-C. selon la page Commons), Walters Art Museum, Baltimore, n° 42399 ; deux photos du musée : de face (l’anneau et le chaton par la tranche) et de côté (« Side A ») ; vues : https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_42399.jpg (domaine public selon l’API, 921 × 900 px) ; https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_42399_-_Side_A.jpg (domaine public selon l’API, 527 × 900 px) ; licence relevée par l’API de Commons le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'blue faience ring, of flimsy construction, with an oval bezel crudely incised with hieroglyphs naming the Aten, Egypt, Amarna period (between about 1351 and 1334 BC according to the Commons page), Walters Art Museum, Baltimore, no. 42399; two museum photographs: face on (the hoop, and the bezel edge on) and from the side (“Side A”); views: https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_42399.jpg (public domain according to the API, 921 × 900 px); https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_42399_-_Side_A.jpg (public domain according to the API, 527 × 900 px); licence read through the Commons API on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet. Regardez la bague entière, sur les deux vues. Pour le décrire en volume avec des formes simples de la liste donnée (sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide, cylindre à axe courbe, ou « aucune forme simple de la liste », qui compte pour une), en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs. Écrivez le nombre compté et les formes employées.
+  consigne_en: The views show the same object. Look at the whole ring, in both views. To describe it in volume with simple shapes from the given list (sphere, ellipsoid, cylinder, cone, cube, rectangular block, prism, pyramid, curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours. Write the number counted and the shapes used.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; vue de face et vue de côté ; objet jugé comme tenu devant soi, à portée de main (`near`), non à quelques mètres : à quelques mètres, un objet de quelques centimètres ne montre plus ses pièces une à une ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume ; liste fermée de la forme de volume'
+    note_en: 'two declared views, on two files; face-on view and side view; object judged as held in front of oneself, within reach (`near`), not from a few metres: from a few metres, an object a few centimetres across no longer shows its parts one by one; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume; closed list of the solid shape'
+  doute: non
+  note: 'forme une paire avec l’épisode 08 : l’anneau seul, un chaton de plus ici, compte différent d’un cran ; forme aussi une paire avec l’épisode 11 : même compte, autre allure ; les signes gravés du chaton sont un relief de surface et ne comptent pas (consigne, décision du 2026-11-30) ; compte attendu : un anneau et un chaton ovale (ellipsoïde aplati ou « aucune forme simple de la liste », selon la tolérance), deux formes ; mention de la licence : aucune (domaine public selon l’API de Commons)'
+  note_en: 'forms a pair with episode 08: the ring alone, one more part here, the bezel, a count one step different; also forms a pair with episode 11: the same count, another look; the signs incised on the bezel are surface relief and do not count (instruction, decision of 2026-11-30); expected count: a ring and an oval bezel (flattened ellipsoid or “no simple shape on the list”, depending on tolerance), two shapes; licence credit: none (public domain according to the Commons API)'
+  texte_fr: 'Une bague égyptienne en faïence à chaton : quelques formes, deux (prédiction, à éprouver).'
+  texte_en: 'An Egyptian faience ring with a bezel: a few shapes, two (prediction, to be tested).'
+- id: ppp-a:ep-elementaryShapeCount-11
+  realisation: a_realiser
+  region_attendue: fewShapes
+  rang_exemplaire: variante
+  objet: 'bague-sceau massive en argent, coulée d’une pièce, au chaton en forme de cartouche dont les hiéroglyphes, limés, se lisent à peine (nom de trône d’Amenmesses), Égypte, vers 1203-1199 av. J.-C. (page Commons), Walters Art Museum, Baltimore, n° 571488 ; deux photos du musée : de face et de côté (« Side A ») ; vues : https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_571488.jpg (domaine public selon l’API, 900 × 778 px) ; https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_571488_-_Side_A.jpg (domaine public selon l’API, 426 × 900 px) ; licence relevée par l’API de Commons le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'massive silver signet ring, cast in one piece, with a cartouche-shaped bezel whose hieroglyphs, filed down, are barely legible (throne name of Amenmesses), Egypt, about 1203-1199 BC (Commons page), Walters Art Museum, Baltimore, no. 571488; two museum photographs: face on and from the side (“Side A”); views: https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_571488.jpg (public domain according to the API, 900 × 778 px); https://commons.wikimedia.org/wiki/File:Egyptian_-_Ring_-_Walters_571488_-_Side_A.jpg (public domain according to the API, 426 × 900 px); licence read through the Commons API on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet. Regardez la bague entière, sur les deux vues. Pour le décrire en volume avec des formes simples de la liste donnée (sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide, cylindre à axe courbe, ou « aucune forme simple de la liste », qui compte pour une), en faudrait-il une, quelques-unes (deux à cinq), beaucoup (six à une vingtaine, qu’on peut encore compter), ou plus qu’on ne peut en compter ? Chaque forme répétée compte une fois de plus ; un perçage traversant compte comme une forme s’il se voit un à un ; un relief de surface, y compris un signe gravé ou un motif en creux qui ne traverse pas, ne compte pas, pas plus que les motifs imprimés ni les couleurs. Écrivez le nombre compté et les formes employées.
+  consigne_en: The views show the same object. Look at the whole ring, in both views. To describe it in volume with simple shapes from the given list (sphere, ellipsoid, cylinder, cone, cube, rectangular block, prism, pyramid, curved-axis cylinder, or “no simple shape on the list”, which counts as one), would you need one, a few (two to five), many (six to about twenty, still countable), or more than you can count? Each repeated shape counts once more; a hole that goes right through counts as a shape if seen one by one; surface relief, including an incised sign or a sunk pattern that does not go through, does not count, nor do printed patterns or colours. Write the number counted and the shapes used.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; vue de face et vue de côté ; objet jugé comme tenu devant soi, à portée de main (`near`), non à quelques mètres : à quelques mètres, un objet de quelques centimètres ne montre plus ses pièces une à une ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume ; liste fermée de la forme de volume'
+    note_en: 'two declared views, on two files; face-on view and side view; object judged as held in front of oneself, within reach (`near`), not from a few metres: from a few metres, an object a few centimetres across no longer shows its parts one by one; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume; closed list of the solid shape'
+  doute: oui
+  motif_doute: 'découpe non tranchée : un anneau et un chaton (deux formes), ou un bloc percé (un pavé et un percement, deux formes) ; les deux lectures donnent deux ; le raccord entre anneau et chaton est continu (cas renvoyé au contact entre parties)'
+  motif_doute_en: 'cut not settled: a ring and a bezel (two shapes), or a pierced block (a rectangular block and a hole, two shapes); both readings give two; the join between hoop and bezel is continuous (a case referred to contact between parts)'
+  note: 'forme une paire avec l’épisode 10 : même compte, deux, pour une allure très différente (bague fine et légère à chaton ovale, bague massive d’un bloc) ; les signes limés du chaton sont un relief de surface et ne comptent pas (consigne) ; mention de la licence : aucune (domaine public selon l’API de Commons)'
+  note_en: 'forms a pair with episode 10: the same count, two, for a very different look (a thin, light ring with an oval bezel; a massive ring in one block); the filed-down signs on the bezel are surface relief and do not count (instruction); licence credit: none (public domain according to the Commons API)'
+  texte_fr: 'Une bague-sceau égyptienne en argent, massive : quelques formes, deux (prédiction, à éprouver).'
+  texte_en: 'A massive Egyptian silver signet ring: a few shapes, two (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; sept épisodes proposés « à réaliser » (episodes_a_realiser) : trois en vue, sur des photos de Wikimedia Commons sous licence vérifiée (CC BY-SA 4.0), quatre au toucher, sur des
-  objets décrits ; un par région au moins ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire (cela ne vaut que pour le toucher et l’odorat) ; rien ne compte tant que la fiche n’est pas
-  relue (questions tranchées le 2026-11-23)'
-- '« quelques formes » : un épisode en vue proposé le 2026-11-23, une petite table tripode à plateau à peu près rond (quatre formes, au milieu de la région ; notice du musée non lue) ; au toucher, un seul
-  épisode, douteux (le bouton à quatre trous, cinq formes, au seuil) ; la table à quatre pieds du repère donne cinq formes et tombe sur le même seuil'
+- 'exemplaires (aucun) ; onze épisodes proposés « à réaliser » (episodes_a_realiser) : sept en vue (trois le 2026-11-23, sur des photos de Wikimedia Commons sous licence vérifiée (CC BY-SA 4.0) ; quatre le 2026-11-30, sous deux vues déclarées, licences relevées par l’API), quatre au toucher, sur des objets décrits ; un par région au moins ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire (cela ne vaut que pour le toucher et l’odorat) ; rien ne compte tant que la fiche n’est pas relue (questions tranchées le 2026-11-23)'
+- '« quelques formes » : un épisode en vue proposé le 2026-11-23, une petite table tripode à plateau à peu près rond (quatre formes, au milieu de la région ; notice du musée non lue) ; trois variantes en vue le 2026-11-30 (épisodes 09 à 11) ; au toucher, un seul épisode, douteux (le bouton à quatre trous, cinq formes, au seuil) ; la table à quatre pieds du repère donne cinq formes et tombe sur le même seuil'
 - Les questions étant tranchées (2026-11-23), les épisodes de vue 01, 02 et 07 devront devenir des exemplaires cités dans fiches/exemplaires.yaml ; un épisode à réaliser ne tient lieu d’exemplaire que pour
   le toucher et l’odorat (choix de relecture (2026-11-11))
-- 'épisodes à réaliser : rédigés avant la liste fermée, tous en volume ; leurs consignes citent encore des exemples (cube, sphère, cylindre…) plutôt que la liste entière, et ne déclarent pas la dimension
-  ; aucun épisode en plan (choix de relecture (2026-11-23))'
+- 'épisodes à réaliser : tous en volume ; les consignes des épisodes 01 à 06 citent encore des exemples (cube, sphère, cylindre…) plutôt que la liste entière, et ne déclarent pas la dimension ; celles des épisodes 07 à 11 citent la liste fermée et demandent le nombre compté et les formes employées ; aucun épisode en plan (choix de relecture (2026-11-23))'
 - 'dimension plane : repères et épisodes en plan à écrire ; modalités à revoir pour le plan (la vue surtout)'
 - 'base à éprouver : deux objets pareils sur les formes de leurs pièces et sur la courbure ont-ils le même nombre de formes ? La courbure de la fiche est un degré, non le relevé des frontières de Hoffman
   et Richards'
@@ -508,6 +600,8 @@ manques:
   existe, ce n’est pas un résultat d’accord'
 - seuils numériques entre régions et tolérance numérique de l’épreuve
 - cq_couvertes
+- 'anneau (une forme) contre disque percé (deux), « selon l’épaisseur » : aucun seuil n’est écrit ; la paire des épisodes 08 et 09 sert à l’éprouver : elle donne deux points (bande de 6,7 % contre 36 % du diamètre), sans trancher les cas intermédiaires'
+- 'les paires d’objets distincts (épisodes 08 à 11) sont décrites dans la note ; un champ propre aux paires, distinct de lie_a (réservé au même objet), reste une question ouverte'
 bloque_par: []
 relecture_explicative:
   date: '2026-10-11'
@@ -582,3 +676,5 @@ remarque:
   épisode 07 : renvoi interne retiré ; épisode 04 : renvoi à E1 retiré du motif de doute ; note_conditions : codes de facettes remplacés par des mots ; champs déjà dans a_relire (episodes_a_realiser, note_conditions)
   (choix de relecture (2026-11-23))'
 - '2026-11-24 : relations.note (ppp:partNesting) complétée par la phrase commune aux trois fiches de forme sur le niveau du porteur (même phrase dans planarShape et solidShape ; choix de relecture (2026-11-24))'
+- '2026-11-30 : proposition d’épisodes du 2026-11-30, validée et corrigée en relecture : épisodes 08 à 11 ajoutés, en variante, en paires décrites dans la note (boucle et disque bi, bagues) ; 08 et 09 douteux (épaisseur lue dans la notice), 10 sans doute, 11 douteux ; dimension « en volume » conservée ; consigne : un perçage traversant compte, un relief de surface ne compte pas ; manques mis à jour ; choix de relecture (2026-11-30)'
+- '2026-11-30 : la définition, validée le 2026-10-11, a été amendée le 2026-11-30 : désormais seul un perçage traversant, visible un à un, compte ; le relief de surface ne compte pas, signes gravés compris ; aucun épisode déjà présent ne change de compte ni de région ; choix de relecture (2026-11-30)'

@@ -114,7 +114,7 @@ references:
   reprend: rien (mesure associée, rubrique « mesure »)
   ne_reprend_pas: les valeurs de longueur ou de courbure comme bornes de régions
 etat_de_l_art: 'La courbure est étudiée en psychophysique (la mesure de ce que l’on perçoit), à la vue comme au toucher. Pont, Kappers et Koenderink (1997) [[pont1997]] montrent qu’au toucher, distinguer
-  deux courbures dépend surtout de la longueur de contact, ce qui va dans le sens d’un jugement local, sur un tronçon déclaré (T30). Aucune source trouvée ne propose des régions perçues de courbure. Détail
+  deux courbures dépend surtout de la longueur de contact, ce qui va dans le sens d’un jugement local, sur un tronçon déclaré. Aucune source trouvée ne propose des régions perçues de courbure. Détail
   : docs/bibliographie-par-type.md#groupe-forme.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 axiomes:

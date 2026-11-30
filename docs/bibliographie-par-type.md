@@ -546,7 +546,7 @@ Les relateurs de contraste (P2) comparent deux parties sur une dimension. Les so
   - statut : *vérifiée sur la source* ; vérifié sur : texte lu sur Perseus le 2026-11-24 : la peinture imite l’apparence, non la réalité ;
   - usage : `ppp:deviationFromModel` (alimente).
 - Nanay, B. (2016). Aesthetics as Philosophy of Perception. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199658442.001.0001
-  - statut : *vérifiée sur la source* ; vérifié sur : chapitre 3 lu le 2026-11-21 (statut repris de la suggestion de type n° 7) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24, non relue ;
+  - statut : *vérifiée sur la source* ; vérifié sur : chapitre 3 lu le 2026-11-21 (statut repris de la proposition de type à l’origine de cette fiche) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24, non relue ;
   - usage : `ppp:deviationFromModel` (fonde).
 - Goodman, N. (1976). Languages of Art, 2e éd. Indianapolis : Hackett ; rééd. Bloomsbury. https://doi.org/10.5040/9781350928541
   - statut : *vérifiée sur résumé ou source secondaire* ; vérifié sur : métadonnées Crossref ; thèse rapportée par des sources secondaires (la ressemblance est symétrique, la représentation ne l’est pas) ; ouvrage non lu ;

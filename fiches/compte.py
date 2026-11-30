@@ -524,13 +524,14 @@ def ligne_familles(fiches):
 # Série 110 : `odourIntensity` entre (relecture explicative du 2026-11-12, a_relire vide, épisodes à réaliser, X17 ; choix de relecture (2026-11-12)) : 38 fiches.
 # Série 111 : `odourCharacter` entre (relecture explicative du 2026-11-14, a_relire vide, épisodes à réaliser, X17 ; choix de relecture (2026-11-14)) : 39 fiches.
 # Série 113 : `bitterness` entre (relecture explicative du 2026-11-15, a_relire vide, repères de région du goût, X17 ; choix de relecture (2026-11-15)) : 40 fiches.
+# Série 144 : `astringency` entre (relecture explicative du 2026-11-30, a_relire vide, repères de région du goût, X17 ; choix de relecture (2026-11-30)) : 41 fiches.
 FICHES_PUBLIQUES_ATTENDUES = {'hue', 'lightness', 'lightnessContrast', 'perceivedSize', 'perceptualDensity', 'texture',
                               'textureDirectionality', 'distribution', 'hueContrast', 'hueCount', 'hueRange', 'jointLevelOffset',
                               'jointSpacing', 'perceptualContrast', 'saturation', 'scaleContrast', 'surfaceGloss',
                               'contour', 'lightnessRange', 'saturationRange', 'symmetry', 'translucency', 'curvature',
                               'outlineIndentation', 'negativeSpace', 'localIrregularity', 'partNesting', 'subsurfaceDepth', 'perceivedDepth',
                               'textureContrast', 'perceivedWeight', 'pitchClarity', 'perceivedPitch', 'soundAttack', 'soundSharpness', 'soundDecay', 'hardnessToTouch',
-                              'odourIntensity', 'odourCharacter', 'bitterness'}
+                              'odourIntensity', 'odourCharacter', 'bitterness', 'astringency'}
 
 def publiques(paliers):
     return sorted(paliers.get('publiable', []) + paliers.get('publiable avec exemplaires incomplets', []))

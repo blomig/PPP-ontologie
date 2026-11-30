@@ -131,7 +131,7 @@ familles:
       pour tout ce qu’on a en bouche à la fois, le nombre de composantes qu’on distingue, leur force,
       celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du
       goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en
-      préparation : une fiche y est publiée, l’amer.
+      préparation : deux fiches y sont publiées, l’amer et l’astringence.
     # 2026-10-20 : famille inscrite avec ses premières fiches (règle des familles). Label : décision 1 de l'éditeur du projet (2026-10-19),
     # « Goût (en bouche) », taste (in the mouth) ; la première phrase écarte le sens de préférence (même décision).
     # Règle d'appartenance (proposition, section 3) : tous les types dont `modalites` contient `bouche`, et eux seuls.
@@ -144,10 +144,10 @@ hors_registre:
   - cle: temps
     raison: >-
       Citée par la spec (§9.7 L) et prévue par Q1 (organisation temporelle des séquences
-      perçues), mais aucun type V1 n'y appartient. Elle n'entre au registre qu'avec son
+      perçues), mais aucun type du premier cycle n'y appartient. Elle n'entre au registre qu'avec son
       premier type (règle proposée : pas de famille vide dans l'arbre public).
   - cle: attention
-    raison: types attentionnels réservés hors V1 (spec §9.9) ; ne pas l'afficher.
+    raison: types attentionnels réservés hors du premier cycle (spec §9.9) ; ne pas l'afficher.
 
 correspondance_v02:
   note: >-

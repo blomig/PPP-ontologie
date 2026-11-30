@@ -1,5 +1,5 @@
 # PPP, export SKOS des fiches publiques ; ne pas modifier à la main.
-# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-11-29. Pour citer : CITATION.cff.
+# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-11-30. Pour citer : CITATION.cff.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -20,14 +20,15 @@
         "SKOS vocabulary of the published PPP types (public entries), their regions, scales and reading families. The YAML entries of the repository are the source; this export is derived from them."@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:versionInfo "2.8" ;
-    dct:modified "2026-11-29"^^xsd:date ;
+    dct:modified "2026-11-30"^^xsd:date ;
     dct:creator "Lomig Unger" ,
         "Grok Bot" ;
     dct:rightsHolder "Lomig Unger" ;
     dct:rights "Copyright (c) 2026 Lomig Unger et contributeurs du projet PPP" ;
     dct:bibliographicCitation "Unger, Lomig et Grok Bot. PPP — Propriétés Perceptuelles Pertinentes : spécification d'ontologie, version 2.8, 2026-10-11. Licence CC BY 4.0. https://w3id.org/ppp." ;
     dct:source <https://github.com/blomig/PPP-ontologie> ;
-    skos:hasTopConcept ppp:bitterness ,
+    skos:hasTopConcept ppp:astringency ,
+        ppp:bitterness ,
         ppp:contour ,
         ppp:curvature ,
         ppp:distribution ,
@@ -234,6 +235,140 @@ ppp:reason
     rdfs:label "indirecte"@fr ,
         "indirect"@en .
 
+ppp:astringency
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "astringency" ;
+    skos:prefLabel "astringence"@fr ,
+        "astringency"@en ;
+    skos:definition "La force avec laquelle la bouche se sèche, râpe ou se resserre après avoir goûté une portion du produit (vin tannique, thé fort) : un toucher en bouche, et non une saveur."@fr ,
+        "The strength with which the mouth dries, rasps or puckers after tasting a portion of the product (tannic wine, strong tea): a touch in the mouth, not a taste."@en ;
+    skos:scopeNote "Après la gorgée ou la bouchée, la bouche se sèche-t-elle, râpe-t-elle, se resserre-t-elle ? À peine, nettement, ou fortement ?"@fr ,
+        "After the sip or the bite, does the mouth dry, rasp or pucker? Barely, distinctly, or strongly?"@en ,
+        "Ce n’est pas l’amer : l’astringence se sent même entre la gencive et la lèvre, où il n’y a pas de papilles. Ce n’est pas une texture : la texture est une résistance de la bouchée quand on la mâche ; l’astringence est un état de la bouche, qui reste après que l’aliment est parti et s’accumule d’une gorgée à l’autre. « Ce thé est nettement astringent, et c’est un défaut » se dit comme « …et c’est une qualité »."@fr ,
+        "It is not bitterness: astringency is felt even between the gum and the lip, where there are no taste buds. It is not a texture: texture is a resistance of the bite when chewed; astringency is a state of the mouth, which remains after the food has gone and builds up from one sip to the next. “This tea is distinctly astringent, and that is a flaw” is said just as “…and that is a quality”."@en ,
+        "quatre régions, comme pour l’amer, au féminin. ISO 3972 ne donne pas de solution pour l’astringence ; le repère retenu pour « nette » est l’alun à 1 g/l, recommandé comme matériau de référence (Lee et Lawless, 1991) ; des repères de région plutôt que des exemplaires, comme décidé le 2026-10-19. Choix de relecture (2026-11-20) : le cran « nette » est gardé pour l’alun à 1 g/l, et non « forte » : le résumé de Lee et Lawless dit « pronounced » (marqué), qui ne dit pas « fort » ; sur les courbes de la figure 1 de Fleming et al. (2016), lues approximativement, la note d’astringence d’ensemble de l’alun de 1,5 à 6 g/l va d’environ 11 à environ 18 sur une échelle générale d’intensité (gLMS : « faible » 6, « modérée » 17, « forte » 35, ce dernier cran valant pour toutes les sensations, et « astringence » y étant définie par des aliments, non par un étalon), ce qui n’est qu’indicatif et ne place aucun cran de la fiche ; le cran reste douteux, puisqu’aucune source lue ne le confirme et que 1 g/l est sous la plage testée. Plusieurs sous-qualités (sécheresse, râpeux, bouche qui se resserre) sont réunies ici ; des types distincts pourraient les séparer si l’épreuve d’accord ne passe pas, et le calage d’un seul cran d’intensité ne tranche pas ce point. Comme décidé le 2026-11-02, la solution d’alun est préparée dans l’eau neutre d’ISO 3972 (5.1), vers 20 °C (7.2 d). Sa forme est un choix de protocole (choix de relecture (2026-11-20)) : sulfate d’aluminium et de potassium dodécahydraté de qualité alimentaire (E 522, masse molaire 474,38 g/mol, d’après l’avis de l’EFSA de 2018) ; c’est la forme retenue pour la préparation ; Breslin et al. (1993) déclarent la même forme pour leur alun (résumé relu le 2026-11-27), mais Lee et Lawless ne la précisent pas dans leur résumé ; à confirmer par l’épreuve d’accord ; le cran « aucune » est calé sur cette eau. Les crans « à peine perceptible » et « forte » ne sont pas calés : aucune source lue ne donne de solution pour l’un ni pour l’autre, et l’alun n’est pas interchangeable avec les tanins (un acide baisse l’astringence de l’alun et augmente celle des composés phénoliques : Peleg et al., 1998), si bien qu’un repère d’alun peut mal représenter un thé ou un vin ; aucune autre substance n’est proposée à goûter, et le repère n’est pas un aliment. Les candidats sont des suppositions à éprouver, chacun marqué `doute: oui` dans son épisode : pour « à peine perceptible », des dilutions à 0,125, 0,25 et 0,50 g/l de la solution à 1 g/l ; pour « forte », des solutions à 3,00 g/l, puis 4,50 g/l au besoin, 6,00 g/l restant en réserve ; la solution à 1,50 g/l sert de contrôle pour « nette » (épisode 10) et n’est pas candidate à « forte ». Ces concentrations viennent de la série publiée de Fleming et al. (2016), reprises comme candidates et non comme crans ; leur protocole n’est pas repris (gorgées de 10 ml, eau d’osmose inverse, au moins 2 min entre deux prises ; ici, 15 ml, eau d’ISO 3972, 5 min) ; les quatre régions de la fiche sont ordonnées entre elles et ne sont pas rapportées aux crans de l’échelle générale d’intensité, et l’on ne convertit pas l’une dans l’autre ; il se peut qu’aucune de ces concentrations ne soit jugée « forte » par les observateurs. Choix de relecture (2026-11-27) : une échelle de jury publiée, de 0 (aucune) à 15 (extrême), prend trois solutions d’alun pour repères d’astringence, notées 1,5 (0,03 %), 2,5 (0,05 %) et 5 (0,10 %) (Kim et al., 2018 ; environ 0,3, 0,5 et 1 g/l si ce sont des masses par volume, ce que la source ne précise pas) : cela situe les dilutions candidates bas sur cette échelle et le 1 g/l au tiers, plutôt « nette » que « forte », sans placer aucun cran de la fiche ni changer les candidats. Repères du quotidien, comme illustrations non calées (ni repères de région ni exemplaires) : l’eau plate du quotidien, proche du repère calé de « aucune » (eau neutre d’ISO 3972), sans le remplacer ; une infusion de thé préparée selon une méthode normalisée (3 g de feuilles pour 150 ml d’eau à 85 °C, 5 min, filtrée, refroidie vers 25 °C) est moins astringente pour un thé noir que pour un thé vert : dans une même étude, deux thés noirs ont une astringence maximale de 3,0 et 4,4 sur 10, deux oolongs de 5,1 et 6,7, deux thés verts de 7,3 et 8,3 (Mao et al., 2026) ; cet ordre vaut pour ces thés et cette préparation, et aucune de ces notes ne se convertit en région de la fiche. Supposition, à éprouver : un même thé noir infusé plus ou moins longtemps donnerait une série du quotidien à goûter à côté de l’alun ; aucune source lue ne relie une durée d’infusion à un cran. Le kaki pas mûr, souvent cité pour la bouche qui se resserre, n’est pas retenu : sa variété et sa maturité le rendent peu reproductible, et la source qui le décrit n’est connue que par une citation. La décision du 2026-11-02 limitant les repères de région à des solutions, ces illustrations restent hors des régions. Critères de décision pour un calage : « à peine perceptible » serait la plus forte des dilutions sous 1 g/l que tous les observateurs distinguent de l’eau et que les deux tiers au moins jugent « à peine perceptible » ; « forte » serait la plus faible des candidates (3,00 g/l, puis 4,50 g/l, puis 6,00 g/l si besoin) que les deux tiers au moins jugent « forte » et que tous jugent au moins « nette » ; « nette » serait la concentration que les deux tiers au moins jugent « nette » : si le 1 g/l n’est pas jugé « nette » par les deux tiers au moins, le cran « nette » est recalé sur la concentration qui répond à ce critère, sans préjuger de laquelle ; si aucune concentration ne remplit ces conditions, aucun repère n’est fixé. La décision se prend sur le dépouillement, selon ces critères et sur l’effectif annoncé à l’avance. La sensation pouvant s’accumuler d’une prise à l’autre (Green, 1993), l’ordre est croissant, les séances sont limitées, et les crans calés vaudront pour les conditions déclarées (`avant`, délai de jugement), non « en soi »."@fr ,
+        "four regions, as for bitterness, in the feminine in French. ISO 3972 gives no solution for astringency; the reference retained for “distinct” is alum at 1 g/l, recommended as a reference material (Lee and Lawless, 1991); region reference points rather than exemplars, as decided on 2026-10-19. Review choice (2026-11-20): the “distinct” step is kept for alum at 1 g/l, rather than “strong”: the abstract of Lee and Lawless says “pronounced” (marked), which does not say “strong”; on the curves of figure 1 of Fleming et al. (2016), read approximately, the overall astringency rating of alum from 1.5 to 6 g/l runs from about 11 to about 18 on a general intensity scale (gLMS: “weak” 6, “moderate” 17, “strong” 35, the last step applying to all sensations, and “astringency” being defined there by foods, not by a reference material), which is indicative only and places no step of the entry; the step remains doubtful, since no source read confirms it and 1 g/l is below the tested range. Several sub-qualities (dryness, roughness, puckering of the mouth) are brought together here; separate types could split them if the agreement test fails, and calibrating a single intensity step does not settle this point. As decided on 2026-11-02, the alum solution is prepared in the neutral water of ISO 3972 (5.1), at about 20 °C (7.2 d). Its form is a protocol choice (review choice (2026-11-20)): food-grade aluminium potassium sulphate dodecahydrate (E 522, molar mass 474.38 g/mol, according to the 2018 EFSA opinion); it is the form retained for the preparation; Breslin et al. (1993) declare the same form for their alum (abstract re-read on 2026-11-27), but Lee and Lawless do not state it in their abstract; to be confirmed by the agreement test; the “none” step is set on this water. The “faint” and “strong” steps are not calibrated: no source read gives a solution for either, and alum is not interchangeable with tannins (an acid lowers the astringency of alum and raises that of phenolic compounds: Peleg et al., 1998), so an alum reference point may represent a tea or a wine poorly; no other substance is proposed for tasting, and the reference point is not a food. The candidates are suppositions to be tested, each marked `doute: oui` in its episode: for “faint”, dilutions at 0.125, 0.25 and 0.50 g/l of the 1 g/l solution; for “strong”, solutions at 3.00 g/l, then 4.50 g/l if needed, 6.00 g/l being kept in reserve; the 1.50 g/l solution serves as a control for “distinct” (episode 10) and is not a candidate for “strong”. These concentrations come from the published series of Fleming et al. (2016), taken as candidates and not as steps; their protocol is not taken over (sips of 10 ml, reverse-osmosis water, at least 2 min between samples; here, 15 ml, ISO 3972 water, 5 min); the four regions of the entry are ordered among themselves and are not matched to the steps of the general intensity scale, and one is not converted into the other; none of these concentrations may be judged “strong” by the observers. Review choice (2026-11-27): a published panel scale, from 0 (none) to 15 (extreme), takes three alum solutions as astringency reference points, rated 1.5 (0.03%), 2.5 (0.05%) and 5 (0.10%) (Kim et al., 2018; about 0.3, 0.5 and 1 g/l if these are mass per volume, which the source does not state): this puts the candidate dilutions low on that scale and 1 g/l a third of the way up, rather “distinct” than “strong”, without placing any step of the entry or changing the candidates. Everyday reference points, as uncalibrated illustrations (neither region reference points nor exemplars): everyday still water, close to the calibrated reference point of “none” (neutral water of ISO 3972), without replacing it; a tea infusion prepared by a standardised method (3 g of leaves for 150 ml of water at 85 °C, 5 min, filtered, cooled to about 25 °C) is less astringent for a black tea than for a green tea: in one and the same study, two black teas have a maximum astringency of 3.0 and 4.4 out of 10, two oolongs of 5.1 and 6.7, two green teas of 7.3 and 8.3 (Mao et al., 2026); this order holds for those teas and that preparation, and none of these ratings converts into a region of the entry. Supposition, to be tested: one black tea brewed for more or less time would give an everyday series to taste alongside the alum; no source read links a brewing time to a step. Unripe persimmon, often cited for puckering, is not retained: its variety and ripeness make it hardly reproducible, and the source describing it is known only through a citation. As the decision of 2026-11-02 limits region reference points to solutions, these illustrations stay outside the regions. Decision criteria for a calibration: “faint” would be the strongest of the dilutions below 1 g/l that all observers tell apart from water and that at least two thirds judge “faint”; “strong” would be the weakest of the candidates (3.00 g/l, then 4.50 g/l, then 6.00 g/l if needed) that at least two thirds judge “strong” and that all judge at least “distinct”; “distinct” would be the concentration that at least two thirds judge “distinct”: if 1 g/l is not judged “distinct” by at least two thirds, the “distinct” step is reset on the concentration that meets this criterion, without prejudging which; if no concentration meets these conditions, no reference point is set. The decision is taken on the tally, according to these criteria and to the number of observers announced in advance. Since the sensation can build up from one sample to the next (Green, 1993), the order is ascending, sessions are limited, and the calibrated steps will hold for the declared conditions (`avant`, delay before judging), not “in themselves”."@en ;
+    skos:note "candidat ; non éprouvé"@fr ,
+        "candidate; untested"@en ;
+    skos:topConceptOf <https://w3id.org/ppp/> ;
+    ppp:measurementState <https://w3id.org/ppp/mesure/etat/methodes> ;
+    ppp:measurementSummary "Une mesure associée indirecte existe pour le thé seulement : les polyphénols totaux par la méthode au réactif de Folin-Ciocalteu (ISO 14502-1). Les polyphénols totaux ne sont pas l’astringence perçue. Des mesures de laboratoire (frottement, indice de précipitation des protéines de la salive) existent dans la recherche, sans norme ; une revue lue en résumé juge qu’aucune ne suffit seule à prédire l’astringence perçue (Wang et al., 2024). Une échelle générale d’intensité appliquée à des solutions d’alun (Fleming et al., 2016) est un jugement de jury, et l’alun à 0,7 g/l proposé comme étalon pour l’évaluation sensorielle du thé noir (Drobna et al., 2004) est un étalon de matière apparié à un produit : ni l’un ni l’autre ne se rapporte à une référence physique normalisée. Aucune méthode proche n’est connue : aucune ne se rapporte à une référence physique normalisée (recherches du 2026-10-19, du 2026-11-17 et du 2026-11-20)."@fr ,
+        "An indirect associated measurement exists for tea only: total polyphenols by the Folin-Ciocalteu reagent method (ISO 14502-1). Total polyphenols are not perceived astringency. Laboratory measurements (friction, saliva protein precipitation index) exist in research, with no standard; a review read in abstract judges that none is sufficient on its own to predict perceived astringency (Wang et al., 2024). A general intensity scale applied to alum solutions (Fleming et al., 2016) is a panel judgement, and alum at 0.7 g/l proposed as a standard for the sensory evaluation of black tea (Drobna et al., 2004) is a material standard matched to a product: neither refers to a normalised physical reference. No close method is known: none refers to a normalised physical reference (searches of 2026-10-19, 2026-11-17 and 2026-11-20)."@en ;
+    ppp:measurementCaveat "Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen."@fr ,
+        "The regions of this entry remain perceptual: they describe what an observer sees, hears, smells or feels by touch under the declared conditions. An associated measurement can inform an observation, but it does not set the boundaries of the regions and does not replace examination."@en ;
+    ppp:associatedMeasure <https://w3id.org/ppp/astringency/mesure/iso14502_1> ;
+    ppp:notRetainedMeasure <https://w3id.org/ppp/astringency/mesure/non-retenue-1> ,
+        <https://w3id.org/ppp/astringency/mesure/non-retenue-2> ,
+        <https://w3id.org/ppp/astringency/mesure/non-retenue-3> ;
+    ppp:hasScale <https://w3id.org/ppp/astringency/echelle> ;
+    skos:narrower <https://w3id.org/ppp/astringency/none> ,
+        <https://w3id.org/ppp/astringency/faint> ,
+        <https://w3id.org/ppp/astringency/distinct> ,
+        <https://w3id.org/ppp/astringency/strong> ;
+    skos:related ppp:bitterness .
+
+<https://w3id.org/ppp/astringency/mesure/iso14502_1>
+    a ppp:AssociatedMeasure ;
+    rdfs:label "polyphénols totaux du thé, méthode colorimétrique au réactif de Folin-Ciocalteu (ISO 14502-1:2005)"@fr ,
+        "total polyphenols of tea, colorimetric method with Folin-Ciocalteu reagent (ISO 14502-1:2005)"@en ;
+    ppp:quantity "absorbance à 765 nm"@fr ,
+        "absorbance at 765 nm"@en ;
+    ppp:unitOrScale "équivalent acide gallique, en % de la matière sèche"@fr ,
+        "gallic acid equivalent, as % of dry matter"@en ;
+    ppp:gap "les polyphénols totaux ne sont pas l’astringence perçue ; le réactif répond à un large éventail de composés, avec des réponses variables (la norme le dit) ; thé seulement (feuilles et thé instantané, vert et noir)"@fr ,
+        "total polyphenols are not perceived astringency; the reagent responds to a wide range of compounds, with variable responses (the standard says so); tea only (leaf and instant tea, green and black)"@en ;
+    ppp:measurementConditions "celles de la norme"@fr ,
+        "those of the standard"@en ;
+    ppp:proximity <https://w3id.org/ppp/mesure/proximite/indirecte> ;
+    dct:bibliographicCitation "ISO 14502-1:2005. Determination of substances characteristic of green and black tea — Part 1: Content of total polyphenols in tea — Colorimetric method using Folin-Ciocalteu reagent. ISO." .
+
+<https://w3id.org/ppp/astringency/mesure/non-retenue-1>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "méthode temps-intensité (ASTM E1909-24) et TDS"@fr ,
+        "time-intensity method (ASTM E1909-24) and TDS"@en ;
+    ppp:reason "jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord ; le guide ASTM suit une seule sensation après une seule prise, ce qui exclut les prises répétées"@fr ,
+        "panel judgements with no physical reference; to be taken up in the agreement-test protocol; the ASTM guide follows a single sensation after a single sip, which rules out repeated sips"@en ;
+    dct:bibliographicCitation "ASTM E1909-24. Standard Guide for Time-Intensity Evaluation of Sensory Attributes. ASTM International." ,
+        "Lee, C. B. & Lawless, H. T. (1991). Time-course of astringent sensations. Chemical Senses, 16(3), 225–238." ,
+        "Pineau, N., Schlich, P., Cordelle, S. et al. (2009). Temporal Dominance of Sensations: Construction of the TDS curves and comparison with time–intensity. Food Quality and Preference, 20(6), 450–455." .
+
+<https://w3id.org/ppp/astringency/mesure/non-retenue-2>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "échelle générale d’intensité appliquée à des solutions (alun, acide tannique, acide malique) et alun à 0,7 g/l comme étalon proposé pour l’évaluation sensorielle du thé noir"@fr ,
+        "general intensity scale applied to solutions (alum, tannic acid, malic acid) and alum at 0.7 g/l as a proposed standard for the sensory evaluation of black tea"@en ;
+    ppp:reason "un jugement de jury (échelle générale d’intensité gLMS, de « à peine détectable » à « la plus forte sensation imaginable », dont « forte » vaut pour toutes les sensations et où « astringence » est définie par des aliments) et un étalon de matière apparié à un produit (l’alun à 0,7 g/l, retenu pour l’évaluation sensorielle du thé noir parce qu’il est peu amer et peu acide) ; ni l’un ni l’autre ne se rapporte à une référence physique normalisée, et aucun ne donne un niveau sur l’échelle à quatre régions de la fiche ; utiles pour situer des solutions, mais ils ne définissent pas une région"@fr ,
+        "a panel judgement (general labelled magnitude scale, gLMS, from “barely detectable” to “the strongest imaginable sensation”, in which “strong” applies to all sensations and “astringency” is defined by foods) and a material standard matched to a product (alum at 0.7 g/l, retained for the sensory evaluation of black tea because it is low in bitterness and acidity); neither refers to a normalised physical reference, and neither gives a level on the four-region scale of this entry; useful for locating solutions, but they do not define a region"@en ;
+    dct:bibliographicCitation "Fleming, E. E., Ziegler, G. R. & Hayes, J. E. (2016). Investigating mixture interactions of astringent stimuli using the isobole approach. Chemical Senses, 41(7), 601–610." ,
+        "Drobna, Z., Wismer, W. V. & Goonewardene, L. A. (2004). Selection of an astringency reference standard for the sensory evaluation of black tea. Journal of Sensory Studies, 19(2), 119–132." .
+
+<https://w3id.org/ppp/astringency/mesure/non-retenue-3>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "mesures de laboratoire (frottement, indice de précipitation des protéines de la salive)"@fr ,
+        "laboratory measurements (friction, saliva protein precipitation index)"@en ;
+    ppp:reason "méthodes de recherche sans norme ni référence physique normalisée ; chacune ne suit qu’un mécanisme, et aucune ne suffit seule à prédire l’astringence perçue (Wang et al., 2024, résumé)"@fr ,
+        "research methods with no standard and no normalised physical reference; each follows only one mechanism, and none is sufficient on its own to predict perceived astringency (Wang et al., 2024, abstract)"@en ;
+    dct:bibliographicCitation "Bajec, M. R. & Pickering, G. J. (2008). Astringency: Mechanisms and perception. Critical Reviews in Food Science and Nutrition, 48(9), 858–875." ,
+        "Wang, S., Smyth, H. E., Olarte Mantilla, S. M., Stokes, J. R. & Smith, P. A. (2024). Astringency and its sub-qualities: a review of astringency mechanisms and methods for measuring saliva lubrication. Chemical Senses, 49, bjae016." .
+
+<https://w3id.org/ppp/astringency/echelle>
+    a skos:OrderedCollection ;
+    skos:prefLabel "échelle de « astringence »"@fr ,
+        "scale of “astringency”"@en ;
+    skos:memberList ( <https://w3id.org/ppp/astringency/none> <https://w3id.org/ppp/astringency/faint> <https://w3id.org/ppp/astringency/distinct> <https://w3id.org/ppp/astringency/strong> ) .
+
+<https://w3id.org/ppp/astringency/none>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "none" ;
+    skos:prefLabel "astringence : aucune"@fr ,
+        "astringency: none"@en ;
+    skos:hiddenLabel "aucune"@fr ,
+        "none"@en ;
+    skos:example "de l’eau neutre, plate, sans goût ni odeur (ISO 3972, 5.1), vers 20 °C : la bouche reste comme avant"@fr ,
+        "neutral still water, tasteless and odourless (ISO 3972, 5.1), at about 20 °C: the mouth stays as before"@en ;
+    ppp:regionOf ppp:astringency ;
+    skos:broader ppp:astringency .
+
+<https://w3id.org/ppp/astringency/faint>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "faint" ;
+    skos:prefLabel "astringence : à peine perceptible"@fr ,
+        "astringency: faint"@en ;
+    skos:hiddenLabel "à peine perceptible"@fr ,
+        "faint"@en ;
+    skos:example "aucun repère calé ; supposition, à éprouver : des dilutions à 0,125, 0,25 et 0,50 g/l de la solution d’alun du cran « nette » (eau neutre, vers 20 °C) seraient les candidats (épisodes « à réaliser » 07 à 09) ; aucune source lue ne place une concentration à ce cran ; une échelle de jury publiée, de 0 à 15, note l’alun à environ 0,3 g/l à 1,5 et à environ 0,5 g/l à 2,5 (1 g/l : 5 ; Kim et al., 2018), ce qui situe ces dilutions bas sur cette échelle sans les placer à ce cran ; les quatre régions de la fiche sont ordonnées entre elles et ne sont pas rapportées aux crans de l’échelle générale d’intensité"@fr ,
+        "no calibrated reference point; supposition, to be tested: dilutions at 0.125, 0.25 and 0.50 g/l of the alum solution of the “distinct” step (neutral water, about 20 °C) would be the candidates (episodes “to be carried out” 07 to 09); no source read places a concentration at this step; a published panel scale from 0 to 15 rates alum at about 0.3 g/l at 1.5 and at about 0.5 g/l at 2.5 (1 g/l: 5; Kim et al., 2018), which puts these dilutions low on that scale without placing them at this step; the four regions of the entry are ordered among themselves and are not matched to the steps of the general intensity scale"@en ;
+    ppp:regionOf ppp:astringency ;
+    skos:broader ppp:astringency .
+
+<https://w3id.org/ppp/astringency/distinct>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "distinct" ;
+    skos:prefLabel "astringence : nette"@fr ,
+        "astringency: distinct"@en ;
+    skos:hiddenLabel "nette"@fr ,
+        "distinct"@en ;
+    skos:example "une solution d’alun (dodécahydraté de qualité alimentaire, forme retenue pour la préparation) à 1 g/l dans l’eau neutre, vers 20 °C : matériau de référence peu amer et peu acide mais nettement asséchant (Lee et Lawless, 1991) ; cran gardé mais douteux : les sources lues ne confirment pas son niveau ; une échelle de jury publiée, de 0 à 15, note cette concentration 5, au tiers de l’échelle (Kim et al., 2018), ce qui ne dit pas « forte »"@fr ,
+        "an alum solution (food-grade dodecahydrate, form retained for the preparation) at 1 g/l in neutral water, at about 20 °C: reference material low in bitterness and sourness but clearly drying (Lee and Lawless, 1991); step kept but doubtful: the sources read do not confirm its level; a published panel scale from 0 to 15 rates this concentration 5, a third of the way up (Kim et al., 2018), which does not say “strong”"@en ;
+    ppp:regionOf ppp:astringency ;
+    skos:broader ppp:astringency .
+
+<https://w3id.org/ppp/astringency/strong>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "strong" ;
+    skos:prefLabel "astringence : forte"@fr ,
+        "astringency: strong"@en ;
+    skos:hiddenLabel "forte"@fr ,
+        "strong"@en ;
+    skos:example "aucun repère calé ; supposition, à éprouver : des solutions d’alun à 3,00 g/l, puis 4,50 g/l au besoin, seraient les candidates (épisodes « à réaliser » 11 et 12 ; concentrations d’une série publiée, Fleming et al., 2016, reprises comme candidates et non comme crans), 1,50 g/l servant de contrôle pour « nette » et 6,00 g/l restant en réserve ; aucune source lue ne place une concentration à ce cran ; les quatre régions de la fiche sont ordonnées entre elles et ne sont pas rapportées aux crans de l’échelle générale d’intensité"@fr ,
+        "no calibrated reference point; supposition, to be tested: alum solutions at 3.00 g/l, then 4.50 g/l if needed, would be the candidates (episodes “to be carried out” 11 and 12; concentrations from a published series, Fleming et al., 2016, taken as candidates and not as steps), 1.50 g/l serving as a control for “distinct” and 6.00 g/l being kept in reserve; no source read places a concentration at this step; the four regions of the entry are ordered among themselves and are not matched to the steps of the general intensity scale"@en ;
+    ppp:regionOf ppp:astringency ;
+    skos:broader ppp:astringency .
+
 ppp:bitterness
     a skos:Concept ;
     skos:inScheme <https://w3id.org/ppp/> ;
@@ -250,6 +385,7 @@ ppp:bitterness
         "four regions, with the same keys as odour intensity. The reference points are reference solutions, not exemplars, and no brand is cited (decided on 2026-10-19). The steps are calibrated on the solutions of ISO 3972:2011, read in the public preview (decided on 2026-11-02): neutral water (none); caffeine at 0.195 g/l, the identification threshold of table 3 (faint); caffeine at 0.27 g/l, dilution of table 2 (distinct, provisional: the gap from the previous step is only a factor of 1.4). The “strong” step remains to be calibrated. Each preparation is declared with its region."@en ;
     skos:note "candidat ; non éprouvé"@fr ,
         "candidate; untested"@en ;
+    skos:related ppp:astringency ;
     skos:topConceptOf <https://w3id.org/ppp/> ;
     ppp:measurementState <https://w3id.org/ppp/mesure/etat/methodes> ;
     ppp:measurementSummary "Une mesure associée indirecte existe pour la bière et le moût seulement : les unités d’amertume (méthode internationale commune de l’EBC et de l’ASBC). Elle dose surtout les iso-alpha-acides du houblon, pas l’amer perçu, et ne saisit ni l’observateur, ni la température, ni le nez. Aucune méthode proche n’est connue (recherche du 2026-10-19, reprise le 2026-11-15) : les échelles de jugement d’un jury et la méthode de sensibilité au goût, citées par l’état de l’art, ne sont pas des mesures associées."@fr ,
@@ -4841,8 +4977,9 @@ ppp:translucency
     a skos:Collection ;
     skos:prefLabel "Goût (en bouche)"@fr ,
         "Taste (in the mouth)"@en ;
-    skos:scopeNote "Ce qu’on perçoit en bouche, et non ce qu’on aime. On y range les saveurs, ce qui brûle ou pique, ce qui assèche la bouche, la résistance de la bouchée et l’épaisseur de la gorgée. On y range aussi, pour tout ce qu’on a en bouche à la fois, le nombre de composantes qu’on distingue, leur force, celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en préparation : une fiche y est publiée, l’amer."@fr ,
-        "What you perceive in the mouth, not what you like. It covers tastes, what burns or tingles, what dries the mouth, how the mouthful resists and how thick the sip is. It also covers, for everything in the mouth at once, how many components you can tell apart, how strong they are, which one prevails and how long something of it remains. A photo says nothing about taste: the product is described, along with the conditions in which it was tasted. This family is in preparation: one entry is published so far, bitterness."@en ,
+    skos:scopeNote "Ce qu’on perçoit en bouche, et non ce qu’on aime. On y range les saveurs, ce qui brûle ou pique, ce qui assèche la bouche, la résistance de la bouchée et l’épaisseur de la gorgée. On y range aussi, pour tout ce qu’on a en bouche à la fois, le nombre de composantes qu’on distingue, leur force, celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en préparation : deux fiches y sont publiées, l’amer et l’astringence."@fr ,
+        "What you perceive in the mouth, not what you like. It covers tastes, what burns or tingles, what dries the mouth, how the mouthful resists and how thick the sip is. It also covers, for everything in the mouth at once, how many components you can tell apart, how strong they are, which one prevails and how long something of it remains. A photo says nothing about taste: the product is described, along with the conditions in which it was tasted. This family is in preparation: two entries are published so far, bitterness and astringency."@en ,
         "Famille de lecture : aide à s’orienter, pas une hiérarchie."@fr ,
         "Reading family: a guide for orientation, not a hierarchy."@en ;
-    skos:member ppp:bitterness .
+    skos:member ppp:bitterness ,
+        ppp:astringency .

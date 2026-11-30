@@ -132,8 +132,7 @@ references:
   reprend: rien (mesure associée, rubrique « mesure »)
   ne_reprend_pas: les valeurs de distance de symétrie comme bornes de régions
 etat_de_l_art: 'La perception de la symétrie a une littérature abondante : Treder (2010) [[treder2010]] en fait la revue, centrée sur la symétrie bilatérale (en miroir, de part et d’autre d’un axe). Koning
-  et Wagemans (2009) [[koning_wagemans2009]] montrent que symétrie et répétition se détectent différemment selon qu’elles portent sur un objet ou sur deux, ce qui touche directement T9 (la répétition par
-  glissement, ou translation). Wagemans et al. (2012) [[wagemans2012]] situent la symétrie parmi les facteurs de groupement. Détail : docs/bibliographie-par-type.md#groupe-forme.'
+  et Wagemans (2009) [[koning_wagemans2009]] montrent que symétrie et répétition se détectent différemment selon qu’elles portent sur un objet ou sur deux, ce qui touche directement la question de la sorte de symétrie (la répétition par glissement, ou translation). Wagemans et al. (2012) [[wagemans2012]] situent la symétrie parmi les facteurs de groupement. Détail : docs/bibliographie-par-type.md#groupe-forme.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.

@@ -10,7 +10,7 @@ Les champs marqués — ne s’appliquent pas à tous les patrons.
 - sortes alignées sur les patrons ; statut `déprécié` ajouté ;
 - les méta-propriétés OntoClean qualifient le type de qualité.
 
-*v2.2 (2026-10-10)* : `dimension_comparee` fixée par un contraste spécialisé, libre pour le général (spec §9.7 B) ; `ce_qui_est_saillant` réservé hors V1 (spec §9.9) ; `facettes` = familles de lecture (spec §9.7 L, X9) ; plus de mode d’assemblage (spec §9.7 A). Aucun nouveau champ.
+*v2.2 (2026-10-10)* : `dimension_comparee` fixée par un contraste spécialisé, libre pour le général (spec §9.7 B) ; `ce_qui_est_saillant` réservé hors du premier cycle (spec §9.9) ; `facettes` = familles de lecture (spec §9.7 L, X9) ; plus de mode d’assemblage (spec §9.7 A). Aucun nouveau champ.
 
 *2026-10-19 (série 72 bis, décision de l’éditeur du projet ; spec §9.7 P, point 7)* : rappel, dans le patron, de la règle permanente : état de l’art et échelles de mesure existantes, avec sources et statut de lecture. Pour un type, la rubrique `mesure` (gabarit : `docs/proposition-rubrique-mesure.md`) et `references` y satisfont.
 
@@ -91,7 +91,7 @@ ancrage:            # (2026-11-21, spec §9.7 Q) selon quelle dimension la valeu
 porteur:            # P1 : exactement 1. P2 : arité ≥ 2, rôles nommés. P3 : l’épisode.
 arité:              # P2
 dimension_comparee: # P2 contraste : un spécialisé (ex. ppp:lightnessContrast) fixe ici l’id d’un type P1 ; le général (ppp:perceptualContrast) la laisse vide, chaque assertion déclare alors ppp:comparedDimension (spec §9.7 B)
-# ce_qui_est_saillant : réservé hors V1 (spec §9.9), ne pas remplir
+# ce_qui_est_saillant : réservé hors du premier cycle (spec §9.9), ne pas remplir
 condition_NA:       # quand la carte d’identité coche « non applicable » (sans décision de calendrier)
 condition_NA_region_base:  # optionnel (2026-11-15) : la clé de la région de la base qui rend le type sans objet (ex. `noOdour` de ppp:odourIntensity pour ppp:odourCharacter) ; le type qui la porte est cité dans base_dependance.types ; absent : aucune région de la base ne le rend sans objet
 
@@ -209,7 +209,7 @@ episodes_a_realiser:          # toucher, odorat ; ouïe à défaut d'enregistrem
     realisation:    a_realiser      # seule valeur admise ; ni observateur, ni date d'observation, ni résultat
     region_attendue:  # clé d’une région de la fiche : une prédiction, pas une assertion (`region` accepté, forme antérieure)
     rang_exemplaire:  # facultatif : principal | second | variante ; principal : l’épisode qui illustre d’abord la région ; second : le deuxième épisode de la même région ; variante : un épisode de plus, qui ne tient lieu ni du principal ni du second ; c’est en général un épisode lié à un autre, un épisode de tolérance ou un épisode douteux, mais le doute seul n’impose pas ce rang (choix de relecture (2026-11-27))
-    lie_a:          # facultatif : id d’un autre épisode portant sur le même objet (deux vues, deux distances), chacun avec sa propre assertion (choix de relecture (2026-11-02))
+    lie_a:          # facultatif : id d’un autre épisode portant sur le même objet seulement (deux vues, deux distances), ou sur la même paire pour l’écart perçu au modèle, chacun avec sa propre assertion ; une paire d’objets distincts hors ce cas, ou un épisode qui lève un doute sur un autre objet, se décrit dans la note, sans lie_a (choix de relecture (2026-11-30) ; remplace la règle du 2026-11-02, qui l’admettait aussi pour « un épisode qui lève un doute »)
     dimension_comparee: # facultatif (2026-11-15), contraste général et écart au modèle (2026-11-26) : la qualité comparée (`ppp:…`, un type P1), déclarée par l’assertion comme ppp:comparedDimension
     objet:          # description : matériaux, dimensions, état, provenance déclarée ; aucun nom de marchand
     objet_en:
@@ -465,7 +465,7 @@ objets:
 | Champ | P1 Qualité | P2 Relateur | P3 Épisode |
 |---|---|---|---|
 | porteur | 1 objet / partie / zone | 2+ relata, rôles | l’épisode (observateurs, cible, régime de perception) |
-| espace | souvent ordinal | souvent ordinal (contraste) | — en V1 (types de régime réservés, spec §9.9) |
+| espace | souvent ordinal | souvent ordinal (contraste) | — dans le premier cycle (types de régime réservés, spec §9.9) |
 | paramètre | — | `dimension_comparee` : fixée par un spécialisé, libre pour le général (contraste) | — |
 | condition_NA | pas de porteur étendu | moins de deux termes distincts (ex. une seule zone homogène) | pas d’observation |
 | tendsToProduce | rare | possible, depuis une région | — |
@@ -483,7 +483,7 @@ Pour chaque nom de v0.2, une seule case. Les noms v0.2 n’ont pas d’id : le r
 |---|---|
 | **Type P1** | inhère à un porteur, espace de valeurs |
 | **Type P2** | relie ≥ 2 termes (contraste et ses spécialisations, interpénétration) |
-| **Type P3** | caractérise un épisode d’attention ; en V1, verdict **Attente** (types attentionnels réservés, spec §9.9) |
+| **Type P3** | caractérise un épisode d’attention ; dans le premier cycle, verdict **Attente** (types attentionnels réservés, spec §9.9) |
 | **Gestalt** | organisation d’ensemble d’une configuration : P1 seulement (A7). Si c’est une relation entre parties, c’est un relateur P2, pas une gestalt |
 | **Région** | pôle ou étiquette (« symétrie / asymétrie », « focalisée / distribuée » sont des pôles, pas des types) — A2. Les noms de modes d’assemblage (juxtaposition, entrelacement) ne sont ni types ni régions : on décrit le joint par ses qualités (spec §9.7 A) |
 | **Condition de perception** (alt. condition d’observation) | paramètre d’épisode, pas qualité d’objet (ex. « luminosité ambiante » v0.2) |

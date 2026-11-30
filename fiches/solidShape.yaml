@@ -100,7 +100,7 @@ espace_valeurs:
   - cle: cone
     label_fr: cône
     label_en: cone
-    repere: une section ronde qui diminue jusqu’à une pointe, le long d’un axe droit (un cornet de glace, un pain de sucre) ; coupé en haut, c’est un tronc de cône, rangé dans « aucune forme simple de la liste »
+    repere: une section ronde qui diminue jusqu’à une pointe, éventuellement émoussée, le long d’un axe droit (un cornet de glace, un pain de sucre) ; coupé en haut, c’est un tronc de cône, rangé dans « aucune forme simple de la liste »
     exemplaires: []
   - cle: cube
     label_fr: cube
@@ -274,7 +274,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-29) : fiche rédigée, sans exemplaire, avec 24 épisodes proposés « à réaliser » (20 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-30) : fiche rédigée, sans exemplaire, avec 27 épisodes proposés « à réaliser » (23 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -326,7 +326,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-02
   realisation: a_realiser
   region_attendue: ellipsoid
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: œuf d’autruche, n° MHNT.ZOO.2010.11.1.1 (titre du fichier), collection de Jacques Perrin de Brichambaut (description de la page Commons) ; vue de studio sur fond noir, avec une échelle de 1 cm
     ; un volume lisse et allongé, à peine plus large vers le bas que vers le haut ; notice du musée non lue ; photographie de Roger Culos, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Struthio_camelus_MHNT.ZOO.2010.11.1.1.jpg),
     licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)
@@ -404,7 +404,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-04
   realisation: a_realiser
   region_attendue: cone
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: 'pain de sucre d’une raffinerie de Rositz, vers 1890, Musée du sucre de Berlin (description de la page Commons), en vitrine : un haut volume rond qui s’amincit vers le haut, emballé de papier vert
     déchiré, avec une étiquette imprimée ; le bout du haut, à nu, est arrondi ; notice du musée non lue ; photographie de FA2010, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Zuckerhut_Raffinerie_Rositz_c1890_Zucker-Museum.jpg),
     domaine public selon l’API ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -644,7 +644,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-solidShape-10
   realisation: a_realiser
   region_attendue: curvedAxisCylinder
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: 'bouée couronne couverte de givre, attachée à un pieu, lac Siskiyou, Californie (description de la page Commons) : un anneau blanc à section ronde, posé à plat sur l’eau, avec quatre sangles et
     une corde ; vu de biais, d’un peu au-dessus ; photographie de Radomianin, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg), licence CC BY-SA
     4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -1081,11 +1081,95 @@ episodes_a_realiser:
   note_en: 'same object as episode 11, with four declared views: the single-view doubt is removed; episode 11 (same object, a single view) moves to variant; licence credits: « Venus of Willendorf - All sides », Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 4.0'
   texte_fr: 'La Vénus de Willendorf, vue sous quatre faces : aucune forme simple de la liste (prédiction, à éprouver).'
   texte_en: 'The Venus of Willendorf, seen from four sides: no simple shape on the list (prediction, to be tested).'
+- id: ppp-a:ep-solidShape-25
+  realisation: a_realiser
+  region_attendue: ellipsoid
+  rang_exemplaire: principal
+  objet: 'œuf en verre blanc opaque, Europe, fin du XVIIIe ou début du XIXe siècle, long de 6,4 cm, Metropolitan Museum of Art, New York, n° 21.110.193 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/194837) ; deux photos du musée, l’œuf couché sur un fond gris, tourné autrement d’une vue à l’autre ; la seconde montre, à un bout, un petit bout de tige cassé (reste du soufflage, déduit de l’image, non dit par la notice) ; vues : https://images.metmuseum.org/CRDImages/es/original/DP-796-023.jpg (vue 1) ; https://images.metmuseum.org/CRDImages/es/original/DP-796-046.jpg (vue 2) ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'egg of opaque white glass, Europe, late 18th or early 19th century, 6.4 cm long, Metropolitan Museum of Art, New York, no. 21.110.193 (record read through the museum API: https://www.metmuseum.org/art/collection/search/194837); two museum photographs, the egg lying on a grey ground, turned differently from one view to the other; the second shows, at one end, a small broken stub (a remnant of the blowing, inferred from the image, not stated by the record); views: https://images.metmuseum.org/CRDImages/es/original/DP-796-023.jpg (view 1); https://images.metmuseum.org/CRDImages/es/original/DP-796-046.jpg (view 2); CC0 according to the Met open API (“isPublicDomain” true), read on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez l’œuf entier, sur les deux vues, sans le petit bout de tige. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole egg, in both views, without the small stub. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'deux vues déclarées : le doute d’une seule vue est levé ; reste le doute de tolérance : l’œuf est à peine plus large d’un bout que de l’autre (un ovoïde n’est pas exactement un ellipsoïde), et le bout de tige cassé fait une petite saillie ; « ellipsoïde » si ces écarts sont sous la tolérance déclarée, qui n’a pas de valeur numérique'
+  motif_doute_en: 'two declared views: the single-view doubt is removed; the doubt about tolerance remains: the egg is barely wider at one end than at the other (an ovoid is not exactly an ellipsoid), and the broken stub makes a small projection; “ellipsoid” if these deviations are under the declared tolerance, which has no numerical value'
+  note: 'lève le doute d’image de l’épisode 02 (autre œuf, une seule vue) ; mesure d’appoint : une ellipse ajustée au seul contour du haut, loin de l’ombre portée, s’en écarte en moyenne de 1,2 % (vue 1) et de 1,9 % (vue 2) du demi-petit axe ; près du bout droit, l’écart monte à 11 à 13 %, mais la silhouette y touche l’ombre et, sur la vue 2, le bout de tige : ce chiffre ne mesure pas la forme ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'removes the image doubt of episode 02 (another egg, a single view); supporting measure: an ellipse fitted to the top contour alone, away from the cast shadow, deviates from it on average by 1.2 % (view 1) and 1.9 % (view 2) of the semi-minor axis; near the right end the deviation rises to 11 to 13 %, but there the silhouette touches the shadow and, in view 2, the stub: this figure does not measure the shape; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un œuf de verre du Metropolitan Museum of Art (21.110.193), vu sous deux angles : un ellipsoïde (prédiction incertaine, à éprouver).'
+  texte_en: 'A glass egg at the Metropolitan Museum of Art (21.110.193), seen from two angles: an ellipsoid (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-26
+  realisation: a_realiser
+  region_attendue: cone
+  rang_exemplaire: principal
+  objet: 'cône funéraire en terre cuite, Égypte, Nouvel Empire (vers 1550-1300 av. J.-C.), long de 14,8 cm, diamètre 8,9 cm, Metropolitan Museum of Art, New York, n° 15.2.71 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/553124) ; deux photos du musée : la base vue de face, ronde, portant un cartouche estampé, puis le cône de trois quarts, couché, la pointe à gauche ; un dessin de l’estampille, troisième image de la notice, n’est pas une vue de l’objet et n’est pas montré ; vues : https://images.metmuseum.org/CRDImages/eg/original/DP-25199-002.jpg (vue 1, la base) ; https://images.metmuseum.org/CRDImages/eg/original/DP-25199-001.jpg (vue 2, de trois quarts) ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'funerary cone of terracotta, Egypt, New Kingdom (about 1550-1300 BC), 14.8 cm long, 8.9 cm in diameter, Metropolitan Museum of Art, New York, no. 15.2.71 (record read through the museum API: https://www.metmuseum.org/art/collection/search/553124); two museum photographs: the base seen face on, round, bearing a stamped panel, then the cone in three-quarter view, lying down, the point to the left; a drawing of the stamp, the third image of the record, is not a view of the object and is not shown; views: https://images.metmuseum.org/CRDImages/eg/original/DP-25199-002.jpg (view 1, the base); https://images.metmuseum.org/CRDImages/eg/original/DP-25199-001.jpg (view 2, three-quarter); CC0 according to the Met open API (“isPublicDomain” true), read on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez le cône entier, par la base et de trois quarts, sans le petit support blanc. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole cone, from the base and in three-quarter view, without the small white support. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: oui
+  motif_doute: 'deux vues déclarées : le doute d’une seule vue est levé ; la pointe émoussée n’est plus un doute avec le repère « jusqu’à une pointe, éventuellement émoussée » (décision du 2026-11-30) ; reste le doute de tolérance : le flanc, modelé à la main, porte une bosse ; « cône » si cet écart est sous la tolérance déclarée, « aucune forme simple de la liste » sinon'
+  motif_doute_en: 'two declared views: the single-view doubt is removed; the blunt point is no longer a doubt with the reference “to a point, possibly blunt” (decision of 2026-11-30); the doubt about tolerance remains: the hand-modelled side bears a bump; “cone” if this deviation is under the declared tolerance, “no simple shape on the list” otherwise'
+  note: 'lève le doute d’image de l’épisode 04 (autre objet, une seule vue) ; la section ronde se voit sur la vue de la base, l’amincissement vers la pointe sur la vue de trois quarts ; l’estampille de la base est gravée en creux et ne change pas la valeur (consigne) ; aucune mesure retenue : la silhouette automatique prend l’ombre portée et le support, l’essai est écarté ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'removes the image doubt of episode 04 (another object, a single view); the round cross-section is seen in the view of the base, the narrowing towards the point in the three-quarter view; the stamp on the base is sunk and does not change the value (instruction); no measure kept: the automatic silhouette takes in the cast shadow and the support, so the attempt is set aside; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un cône funéraire égyptien du Metropolitan Museum of Art (15.2.71), vu par la base et de trois quarts : un cône (prédiction incertaine, à éprouver).'
+  texte_en: 'An Egyptian funerary cone at the Metropolitan Museum of Art (15.2.71), seen from the base and in three-quarter view: a cone (uncertain prediction, to be tested).'
+- id: ppp-a:ep-solidShape-27
+  realisation: a_realiser
+  region_attendue: curvedAxisCylinder
+  rang_exemplaire: principal
+  lie_a: ppp-a:ep-solidShape-10
+  objet: 'bouée couronne couverte de givre, attachée par une corde à un pieu de bois, près d’un ponton du lac Siskiyou, Californie (descriptions des deux pages Commons) ; deux photos du même matin, 16 mars 2024, à 7 h 02 et à 7 h 18 (heures des fichiers), par deux photographes : Radomianin, puis Frank Schulenburg ; même objet, reconnu sur les deux images au même pieu (mêmes nœuds du bois), à la même corde, aux quatre mêmes sangles et à la même tache sombre sur la bouée (identification faite ici, sur les images) ; les deux vues sont prises d’un peu au-dessus, sous des directions différentes (le pieu et les sangles ne sont pas placés de même) ; vues : https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg (CC BY-SA 4.0, 5293 × 3541 px) ; https://commons.wikimedia.org/wiki/File:Lifebuoy,_Lake_Siskiyou_(2024)-L1005241.jpg (CC BY-SA 4.0, 8547 × 5342 px) ; licence relevée par l’API de Commons le 2026-11-30 (lecture des règles, pas un avis juridique)'
+  objet_en: 'frost-covered ring lifebuoy, tied by a rope to a wooden post, near a dock on Lake Siskiyou, California (descriptions of both Commons pages); two photographs of the same morning, 16 March 2024, at 7:02 and 7:18 (file times), by two photographers: Radomianin, then Frank Schulenburg; the same object, recognised on both images by the same post (the same knots in the wood), the same rope, the same four straps and the same dark mark on the buoy (identification made here, on the images); both views are taken from slightly above, from different directions (the post and the straps are not placed alike); views: https://commons.wikimedia.org/wiki/File:Frost-covered_lifebuoy,_Lake_Siskiyou.jpg (CC BY-SA 4.0, 5293 × 3541 px); https://commons.wikimedia.org/wiki/File:Lifebuoy,_Lake_Siskiyou_(2024)-L1005241.jpg (CC BY-SA 4.0, 8547 × 5342 px); licence read through the Commons API on 2026-11-30 (a reading of the rules, not legal advice)'
+  preparation: monter les vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer
+  preparation_en: mount the views side by side, at the same height, in the order cited; no cropping
+  consigne: Les vues montrent le même objet, sous des angles différents. Regardez la bouée entière, sur les deux vues, sans le pieu ni la corde. On juge la forme en volume. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Ce volume est-il une sphère, un ellipsoïde, un cylindre, un cône, un cube, un pavé, un prisme (une barre à section triangulaire, par exemple), une pyramide, un cylindre à axe courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: The views show the same object, from different angles. Look at the whole buoy, in both views, without the post or the rope. The shape is judged in volume. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this solid a sphere, an ellipsoid, a cylinder, a cone, a cube, a rectangular block, a prism (a bar with a triangular cross-section, for instance), a pyramid, a curved-axis cylinder, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: room
+    angle: varied
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'deux vues déclarées, sur deux fichiers ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en volume'
+    note_en: 'two declared views, on two files; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in volume'
+  doute: non
+  note: 'même objet que l’épisode 10, avec deux vues déclarées : le doute d’une seule vue est levé ; au rang principal ; l’épisode 10 passe en variante dans la fiche (décision du 2026-11-30) ; les deux vues sont d’une hauteur voisine : elles montrent la section ronde sur le bord proche, non le dessous ; aucune mesure retenue : le seuillage perd les sangles et les faces à l’ombre, l’essai est écarté ; crédits de licence : « Frost-covered lifebuoy, Lake Siskiyou », Radomianin, Wikimedia Commons, CC BY-SA 4.0 ; « Lifebuoy, Lake Siskiyou (2024)-L1005241 », Frank Schulenburg, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  note_en: 'same object as episode 10, with two declared views: the single-view doubt is removed; at the principal rank; episode 10 becomes a variant in the sheet (decision of 2026-11-30); both views are from a similar height: they show the round cross-section on the near rim, not the underside; no measure kept: thresholding loses the straps and the shaded faces, so the attempt is set aside; licence credits: “Frost-covered lifebuoy, Lake Siskiyou”, Radomianin, Wikimedia Commons, CC BY-SA 4.0; “Lifebuoy, Lake Siskiyou (2024)-L1005241”, Frank Schulenburg, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)'
+  texte_fr: 'Une bouée couronne sur le lac Siskiyou, vue sur deux photos du même matin : un cylindre à axe courbe refermé, un anneau (prédiction, à éprouver).'
+  texte_en: 'A ring lifebuoy on Lake Siskiyou, seen in two photographs of the same morning: a closed curved-axis cylinder, a ring (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 24 épisodes proposés « à réaliser » (episodes_a_realiser) : 20 à la vue, sur des photos de Wikimedia Commons, licences relevées par l’API (11 le 2026-11-24, tous douteux faute d’une seconde vue ; 9 le 2026-11-29, sous deux vues déclarées ou plus, dont 4 sans doute) ; 4 au toucher le 2026-11-24, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, quatre valeurs ont un épisode sans doute (cylindre, prisme, pyramide, aucune forme de la liste), d’où des paires non voisines sans doute, comme le cylindre et la pyramide'
+- 'exemplaires (aucun) ; 27 épisodes proposés « à réaliser » (episodes_a_realiser) : 23 à la vue, sur des photos dont la licence a été relevée par une API (11 le 2026-11-24, tous douteux faute d’une seconde vue ; 9 le 2026-11-29, sous deux vues déclarées ou plus, dont 4 sans doute ; 3 le 2026-11-30, sous deux vues déclarées, dont 1 sans doute) ; 4 au toucher le 2026-11-24, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, cinq valeurs ont un épisode sans doute (cylindre, prisme, pyramide, cylindre à axe courbe, aucune forme de la liste), d’où des paires non voisines sans doute, comme le cylindre et la pyramide'
 - 'toucher : aucun objet public n’est disponible au toucher ; les épisodes au toucher portent sur des objets courants décrits, sans photographie publique (choix de relecture (2026-11-24)) ; le toucher s’éprouve
   à part, et ses réponses ne s’ajoutent pas à celles de la vue'
-- 'vues : deux vues déclarées ou plus trouvées le 2026-11-29 pour le cylindre, le prisme, la pyramide, la sphère, le pavé et « aucune forme de la liste » (épisodes 16 à 24) ; pour l’ellipsoïde, le cône, le cylindre à axe courbe et le cube, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver ; recherche rapide du 2026-11-29, non systématique : un œuf photographié deux fois du même côté, des cônes de fondation à une seule vue et à tête, des bagues à chaton écartés ; collections en CC0 du Metropolitan Museum of Art non fouillées'
+- 'vues : deux vues déclarées ou plus trouvées le 2026-11-29 pour le cylindre, le prisme, la pyramide, la sphère, le pavé et « aucune forme de la liste » (épisodes 16 à 24), et le 2026-11-30 pour l’ellipsoïde, le cône et le cylindre à axe courbe (épisodes 25 à 27) ; pour le cube, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver'
+- 'la règle « au moins deux vues déclarées » ne dit pas de combien deux vues doivent différer ; l’épisode 27 (deux vues d’une hauteur voisine, de directions différentes, qui montrent la section) est sans doute sur ce point'
+- 'aucun ellipsoïde symétrique net n’a encore été trouvé en deux vues sous licence libre ; l’épisode 25, principal de la région, reste un ovoïde, douteux pour la tolérance'
+- 'le format des objets n’a pas encore de champ pour plusieurs vues ; une seconde vue se range aujourd’hui dans le crédit'
+- 'aucune mesure n’a été retenue pour le cône ni pour la bouée'
 - 'les dés anciens restent douteux, cube ou pavé, tant que la tolérance n’a pas de valeur : le dé en alliage de l’épisode 06, rangé en cube (environ 18 % d’écart entre arêtes d’après la page Commons ; fiche de découverte non lue), et le dé en os de l’épisode 21, rangé en pavé (environ 23 %) ; un dé ancien n’est pas toujours un cube : le repère du cube cite donc un dé à jouer moderne, et non plus un morceau de sucre (choix de relecture (2026-11-29))'
 - 'ovoïde (un œuf, à peine plus large d’un bout) : ellipsoïde ou « aucune », non tranché ; la règle de l’ovoïde plan (« aucune ») n’est pas étendue au volume'
 - 'tolérance numérique (cube et pavé, sphère et ellipsoïde ; flexion de l’axe entre cylindre et cylindre à axe courbe) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée'
@@ -1137,6 +1221,7 @@ relecture_explicative:
   champs: []
   a_reconfirmer: []
 remarque:
+- '2026-11-30 : proposition d’épisodes du 2026-11-30, validée et corrigée en relecture : épisodes 25, 26 et 27 ajoutés, au rang principal, sous deux vues déclarées (œuf de verre, cône funéraire, bouée du lac Siskiyou) ; 25 et 26 douteux, 27 sans doute, lié à l’épisode 10 (même objet) ; rangs revus : 02 second de l’ellipsoïde, 04 variante du cône (15 reste le second), 10 variante de l’anneau ; repère du cône : pointe éventuellement émoussée ; 04 et 26 restent douteux pour la tolérance ; régime « à portée de main » pour les épisodes 25 et 26 ; l’épisode 27, comme l’épisode 10, n’est pas à portée de main ; statut_note et manques mis à jour ; choix de relecture (2026-11-30)'
 - '2026-11-29 : proposition d’épisodes du 2026-11-29, validée et corrigée en relecture : épisodes 16 à 24 ajoutés, sur des objets photographiés sous deux vues déclarées ou plus (16, 17, 18 et 24 sans doute ; 19 à 23 douteux) ; rangs revus sans doublon : 16 principal du cylindre (03 en variante), 17 principal du prisme (08 en second), 18 principal de la pyramide (09, même objet, en second), 24 principal de « aucune forme de la liste » (11, même objet, en variante) ; protocole d’écran des épisodes 01 à 11 aligné sur celui des épisodes neufs (écran d’au moins 50 cm de diagonale, vu à environ 50 à 70 cm, sans zoomer ni se rapprocher, 60 s au plus) ; repère du cube : « un dé à jouer moderne », le morceau de sucre retiré ; tolérance du cube et du pavé : pas de valeur dans la fiche, sources repérées (manques) ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
 - '2026-11-26 : relation avec la forme plane complétée (porteur déclaré : tronc de cône « aucune » en volume, silhouette en trapèze « autre quadrilatère » en plan), même note sur les deux fiches, choix
   de relecture (2026-11-26)'

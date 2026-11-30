@@ -146,7 +146,7 @@ references:
   reprend: 'rien : la définition de Sal, citée dans la rubrique « mesure »'
   ne_reprend_pas: les valeurs des paramètres comme bornes de régions ; les procédés d’interférométrie
 etat_de_l_art: 'Les mesures de texture de Tamura, Mori et Yamawaki (1978) [[tamura1978]] permettent de comparer deux surfaces, mais elles ne définissent pas un contraste perçu entre elles. Aucune source
-  trouvée ne propose une échelle perçue du contraste de texture entre deux parties d''un objet ; les labels des régions restent en position de travail (T3). Détail : docs/bibliographie-par-type.md#groupe-contrastes.'
+  trouvée ne propose une échelle perçue du contraste de texture entre deux parties d''un objet ; les labels des régions sont tranchés (quatre régions et leurs labels, décidés par l’éditeur du projet le 2026-10-10). Détail : docs/bibliographie-par-type.md#groupe-contrastes.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-contrastes
 axiomes:
 - conceptuel: Tout contraste particulier médie exactement deux termes.

@@ -131,8 +131,7 @@ references:
   reprend: 'rien : L*, le chroma et l’angle de teinte y sont des corrélats approchés, calculés ; cités dans la rubrique « mesure »'
   ne_reprend_pas: l’espace CIELAB et ses formules ; aucune région ne s’en déduit
 etat_de_l_art: 'Le système de Munsell (1905) [[munsell1905]] situe les teintes sur un cercle ; l''éventail des teintes d''une zone s''y lit comme une distance sur ce cercle. Aucune source trouvée ne propose
-  une qualité perçue de l''écart des teintes dans une même zone, distincte du contraste entre deux zones et du nombre de couleurs. Les teintes et le cercle sont ceux de la teinte (six teintes, T6, tranché
-  par l’éditeur du projet le 2026-10-11). Détail : docs/bibliographie-par-type.md#groupe-couleur.'
+  une qualité perçue de l''écart des teintes dans une même zone, distincte du contraste entre deux zones et du nombre de couleurs. Les teintes et le cercle sont ceux de la teinte (six teintes, tranché par l’éditeur du projet le 2026-10-11). Détail : docs/bibliographie-par-type.md#groupe-couleur.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-couleur
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.

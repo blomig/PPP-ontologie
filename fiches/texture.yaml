@@ -302,5 +302,5 @@ manques:
 - région « fine » sans exemplaire
 - aucun exemplaire tactile (photos seulement)
 - porteur « matière = surface » à confirmer (question du porteur de la texture)
-note_label_alternatif: '« grain » est un label alternatif (décision de l’éditeur du projet, 2026-10-10, T1) : aucun type ni aucune région n''a « grain » pour label canonique (A2) ; le sens physique (taille des grains,
+note_label_alternatif: '« grain » est un label alternatif (décision de l’éditeur du projet, 2026-10-10) : aucun type ni aucune région n''a « grain » pour label canonique (A2) ; le sens physique (taille des grains,
   granulométrie) est traité par grandeur_physique_homonyme (spec §9.7 J).'

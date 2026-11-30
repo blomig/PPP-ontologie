@@ -144,7 +144,7 @@ enonces_testables:
 - id: E3
   nature: structure
   enonce: 'la découpure ne se juge que là où un bord est perçu : sur un porteur dont on ne perçoit pas le bord contre le fond, les observateurs la déclarent non applicable plutôt que de lui donner une région
-    (sinon la netteté du bord n’est pas la bonne base) ; la base ne contient pas le tracé, qui n’a pas de type (T14) : à instruire'
+    (sinon la netteté du bord n’est pas la bonne base) ; la base ne contient pas le tracé, qui n’a pas de type et reste à instruire'
   statut_epistemique: non éprouvé
   epreuve: null
 cq_couvertes: CQ1, CQ2

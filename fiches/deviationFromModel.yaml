@@ -18,15 +18,14 @@ strate: semi-formel
 base_dependance:
   types: []
   facteurs_non_perceptuels:
-  - facteur: 'savoir qu’il y a un modèle, et lequel : le modèle présent ou la référence déclarée qui le remplace (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée à partir
-      du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24))'
+  - facteur: 'savoir qu’il y a un modèle, et lequel : le modèle présent ou la référence déclarée qui le remplace (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée, à confirmer (choix de relecture (2026-11-24))'
     lien_perceptible: la qualité comparée, déclarée dans chaque assertion, qui se voit sur les deux termes
   - facteur: un canon de proportions, s’il est déclaré comme référence
-    lien_perceptible: les proportions vues des parties homologues de la reproduction
+    lien_perceptible: un gabarit, un dessin ou un schéma coté, montré comme un terme visible dans la même présentation que l’objet, et les proportions vues des parties homologues
   note: 'la dimension comparée : déclarée dans chaque assertion (une qualité de patron P1 : netteté du bord, forme de volume, taille, teinte, clarté, texture…), comme pour le contraste perceptif'
 note_base: 'Semi-formel. La base est la qualité comparée, nommée dans chaque assertion : l’écart se lit sur elle, partie par partie. S’y ajoute un facteur qui ne se voit pas : savoir qu’il y a un modèle,
-  et lequel. Ce savoir est rattaché à ce qu’on voit, car la qualité comparée se voit sur les deux termes. Un canon de proportions déclaré comme référence reste un savoir, non un modèle qu’on voit. Strate
-  semi-formelle sans type de base au type : la condition A9 se lit comme pour le contraste général (spécification, §9.7 B).'
+  et lequel. Ce savoir est rattaché à ce qu’on voit, car la qualité comparée se voit sur les deux termes. Un canon de proportions déclaré comme référence n’est admis que s’il est montré comme un terme visible dans la même présentation que l’objet, par un gabarit, un dessin ou un schéma coté que l’observateur voit ; un canon seulement énoncé, sans terme visible, rend le type sans objet, comme un modèle absent. Strate
+  semi-formelle sans type de base au type : comme pour le contraste général, la condition de base (atteindre une qualité formelle) se vérifie sur la qualité comparée, déclarée dans chaque assertion (spécification, §9.7 B).'
 facettes:
 - organisation
 définition: 'Écart perçu entre une reproduction et son modèle (le modèle présent, ou une référence déclarée qui le remplace : photographie, numérisation 3D, gabarit), partie par partie, sur une qualité
@@ -136,12 +135,11 @@ ancrage:
   note_ancrage_en: the difference is read between two terms seen side by side or one after the other, part by part; the back-and-forth of the gaze takes time, but that time is only the time of observation
   empreinte: cbf54b1f
 porteur: 'deux termes : la reproduction (rôle `reproduction`, qui couvre aussi la reprise et la citation, choix de relecture (2026-11-26)) et le modèle (rôle `modèle`), modèle présent ou référence déclarée ; les parties homologues comparées sont désignées dans l’assertion, et les parties sans homologue y sont listées'
-note_porteur: 'Les deux rôles ne s’échangent pas : on regarde en quoi la reproduction s’écarte du modèle. Le modèle est soit présent, soit remplacé par une référence déclarée (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée à partir du passage « applicable » du ticket, à confirmer (choix de relecture (2026-11-24)) ; l’assertion dit laquelle, et la comparaison porte alors sur cette référence, non sur l’objet d’origine. Les parties homologues (la nervure de la copie et celle de la feuille) sont nommées avant de regarder. Choix de relecture (2026-11-26) : un gabarit vaut référence d’un objet particulier (le gabarit de cet objet), jamais d’une forme géométrique idéale ; les écarts à une forme idéale (une sphère cabossée, un cercle presque parfait) relèvent de la courbure, de l’irrégularité locale ou de la tolérance des fiches de forme. Le modèle est une instance particulière déclarée (quelle épreuve d’une estampe, quel exemplaire), dans son état actuel, daté ; un état restitué (le temple entier, le vernis supposé d’origine) n’est pas un modèle présent : c’est une référence déclarée, et l’épisode qui s’y rapporte est douteux ; un modèle seulement supposé rend l’épisode douteux. Une partie sans homologue (un cadre peint, un animal ajouté) reste hors de la comparaison : l’assertion la liste, et elle ne compte pas comme écart sur la qualité comparée. Le type s’applique quelle que soit la relation historique (copie, reprise, citation), pourvu qu’un modèle soit déclaré ; une œuvre qui a plusieurs modèles reçoit une assertion par modèle ; cette relation n’est pas une valeur du type, et le rôle `reproduction` couvre aussi la reprise et la citation. Comme pour les formes, la comparaison porte sur la partie désignée, au niveau que déclare l’assertion (la main entière ou chaque doigt ; voir l’emboîtement des parties, `ppp:partNesting`) (choix de relecture (2026-11-26)). Choix de relecture (2026-11-27) : une partie qui occupe la place d’une partie du modèle, avec le même rôle dans l’ensemble (la fleur de l’étang, l’animal du premier plan), en est l’homologue, même si elle est d’une autre sorte ; seule une partie ajoutée ou manquante, sans place correspondante de l’autre côté, est sans homologue. Choix de relecture (2026-11-29) : une partie homologue où la qualité comparée ne se lit pas (un parasol fait de fil, sans surface où lire la teinte) est nommée à part ; elle ne compte ni comme écart ni comme partie sans homologue. En nature façonnée (un jardin reproduit), le modèle vivant n’a pas d’état actuel durable : on ne le voit que par une photographie, référence déclarée, et l’épisode reste toujours douteux. Choix de relecture (2026-11-29) : cette règle ne s’étend pas à la reproduction vivante d’un modèle stable (un topiaire d’après un tableau) : la reproduction se juge dans son état à la date de la photographie, comme tout objet. Un plan jamais bâti peut servir de modèle : on compare ce que le dessin donne à voir, au niveau déclaré ; les signes codés (épaisseur et double trait, inscriptions) restent hors comparaison, et l’assertion dit que le modèle est un plan. Un exemplaire déclaré modèle par convention (l’original face à sa réédition, le prototype face à l’objet de série) est admis, et son usure entre dans l’écart ; la convention vaut dans deux cas : deux tirages d’une même matrice ou forme matérielle (cliché, bois gravé, moule, coin) ; ou un objet fait pour reprendre un exemplaire antérieur, ou le dessin que cet exemplaire éprouvait, quand cette relation est documentée (la réédition face à l’original, la série face au prototype). Une source commune vivante (un clone, une greffe), ou un même dessin partagé par deux pièces dont aucune ne reprend l’autre (deux vases d’une paire assortie), donne un contraste, non un écart au modèle.'
+note_porteur: 'Les deux rôles ne s’échangent pas : on regarde en quoi la reproduction s’écarte du modèle. Le modèle est soit présent, soit remplacé par une référence déclarée (photographie, numérisation 3D, gabarit) ; le moulage est une extension proposée, à confirmer (choix de relecture (2026-11-24)) ; l’assertion dit laquelle, et la comparaison porte alors sur cette référence, non sur l’objet d’origine. Les parties homologues (la nervure de la copie et celle de la feuille) sont nommées avant de regarder. Choix de relecture (2026-11-26) : un gabarit vaut référence d’un objet particulier (le gabarit de cet objet), jamais d’une forme géométrique idéale ; les écarts à une forme idéale (une sphère cabossée, un cercle presque parfait) relèvent de la courbure, de l’irrégularité locale ou de la tolérance des fiches de forme. Le modèle est une instance particulière déclarée (quelle épreuve d’une estampe, quel exemplaire), dans son état actuel, daté ; un état restitué (le temple entier, le vernis supposé d’origine) n’est pas un modèle présent : c’est une référence déclarée, et l’épisode qui s’y rapporte est douteux ; un modèle seulement supposé rend l’épisode douteux. Une partie sans homologue (un cadre peint, un animal ajouté) reste hors de la comparaison : l’assertion la liste, et elle ne compte pas comme écart sur la qualité comparée. Le type s’applique quelle que soit la relation historique (copie, reprise, citation), pourvu qu’un modèle soit déclaré ; une œuvre qui a plusieurs modèles reçoit une assertion par modèle ; cette relation n’est pas une valeur du type, et le rôle `reproduction` couvre aussi la reprise et la citation. Comme pour les formes, la comparaison porte sur la partie désignée, au niveau que déclare l’assertion (la main entière ou chaque doigt ; voir l’emboîtement des parties) (choix de relecture (2026-11-26)). Choix de relecture (2026-11-27) : une partie qui occupe la place d’une partie du modèle, avec le même rôle dans l’ensemble (la fleur de l’étang, l’animal du premier plan), en est l’homologue, même si elle est d’une autre sorte ; seule une partie ajoutée ou manquante, sans place correspondante de l’autre côté, est sans homologue. Choix de relecture (2026-11-29) : une partie homologue où la qualité comparée ne se lit pas (un parasol fait de fil, sans surface où lire la teinte) est nommée à part ; elle ne compte ni comme écart ni comme partie sans homologue. En nature façonnée (un jardin reproduit), le modèle vivant n’a pas d’état actuel durable : on ne le voit que par une photographie, référence déclarée, et l’épisode reste toujours douteux. Choix de relecture (2026-11-29) : cette règle ne s’étend pas à la reproduction vivante d’un modèle stable (un topiaire d’après un tableau) : la reproduction se juge dans son état à la date de la photographie, comme tout objet. Un plan jamais bâti peut servir de modèle : on compare ce que le dessin donne à voir, au niveau déclaré ; les signes codés (épaisseur et double trait, inscriptions) restent hors comparaison, et l’assertion dit que le modèle est un plan. Un exemplaire déclaré modèle par convention (l’original face à sa réédition, le prototype face à l’objet de série) est admis, et son usure entre dans l’écart ; la convention vaut dans deux cas : deux tirages d’une même matrice ou forme matérielle (cliché, bois gravé, moule, coin) ; ou un objet fait pour reprendre un exemplaire antérieur, ou le dessin que cet exemplaire éprouvait, quand cette relation est documentée (la réédition face à l’original, la série face au prototype). Une source commune vivante (un clone, une greffe), ou un même dessin partagé par deux pièces dont aucune ne reprend l’autre (deux vases d’une paire assortie), donne un contraste, non un écart au modèle.'
 arité: 2
 dimension_comparee: null
-dimension_comparee_regle: 'toute assertion de ce type déclare ppp:comparedDimension (un type P1), les parties homologues comparées et le niveau où elles sont désignées ; les parties sans homologue sont listées hors comparaison (choix de relecture (2026-11-26))'
-condition_NA: ni modèle présent ni référence déclarée ; ou parties homologues qu’on ne peut désigner. Une image mentale ou un souvenir n’est jamais un terme ; un canon de proportions déclaré n’est pas un
-  modèle mais un facteur non perceptif.
+dimension_comparee_regle: 'toute assertion de ce type déclare ppp:comparedDimension (un type P1), une seule qualité comparée, les parties homologues comparées et le niveau où elles sont désignées ; les parties sans homologue sont listées hors comparaison (choix de relecture (2026-11-26)). Un écart d’ensemble sur plusieurs qualités n’est pas une valeur de la fiche : il se dit comme un ensemble d’assertions, une par qualité, sans valeur résumée (choix de relecture (2026-11-30))'
+condition_NA: ni modèle présent ni référence déclarée ; ou parties homologues qu’on ne peut désigner. Une image mentale ou un souvenir n’est jamais un terme ; un canon de proportions déclaré comme référence n’est admis que s’il est montré comme un terme visible dans la même présentation que l’objet, par un gabarit, un dessin ou un schéma coté que l’observateur voit ; un canon seulement énoncé, sans terme visible, rend le type sans objet, comme un modèle absent.
 espace_valeurs:
   echelle: ordinale
   sens_croissant: de `noVisibleDeviation` (rang 1) vers `markedDeviation` (rang 4), l’écart perçu entre les parties homologues de la reproduction et du modèle augmente
@@ -173,7 +171,7 @@ espace_valeurs:
     exemplaires: []
 note_echelle: 'Les régions disent combien l’écart se voit, jamais s’il est un défaut ou un choix : une copie fidèle et une caricature voulue se décrivent avec les mêmes mots. L’écart se lit à l’intérieur des catégories de la qualité comparée, non en pas d’une catégorie à l’autre : deux teintes rangées dans la même catégorie peuvent montrer un écart évident (choix de relecture (2026-11-26)). Une qualité trop grossière pour l’écart visé (deux termes qui tombent toujours dans la même catégorie, quelles que soient leurs différences) rend l’absence d’écart triviale : l’assertion est alors douteuse (choix de relecture (2026-11-27)).'
 identite: 'Un rapport entre deux termes aux rôles distincts, pas une qualité de l’œuvre seule. Ce n’est pas un contraste : on compare des parties homologues (la nervure avec la nervure), et l’on n’échange
-  pas les rôles. Ce n’est pas la symétrie, qui fait correspondre les parties d’une seule configuration. Ce n’est pas un jugement de réussite.'
+  pas les rôles. Ce n’est pas la symétrie, qui fait correspondre les parties d’une seule configuration. Ce n’est pas un jugement de réussite. Chaque assertion porte sur une seule qualité comparée ; un écart d’ensemble se dit comme un ensemble d’assertions, une par qualité, sans valeur résumée.'
 relations:
 - type: confusableWith
   cible: ppp:perceptualContrast
@@ -202,8 +200,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur la source
   verifie_le: '2026-11-24'
-  verifie_sur: 'texte lu sur Perseus (trad. Shorey) le 2026-11-24 : la peinture vise l’imitation de l’apparence, non de la réalité ; le peintre ne saisit qu’une petite partie de l’objet ; statut repris
-    de la suggestion de type n° 7'
+  verifie_sur: 'texte lu sur Perseus (trad. Shorey) le 2026-11-24 : la peinture vise l’imitation de l’apparence, non de la réalité ; le peintre ne saisit qu’une petite partie de l’objet ; statut repris de la proposition de type à l’origine de cette fiche'
   reprend: la peinture comme imitation rapportée à un modèle, d’où deux termes
   ne_reprend_pas: la condamnation de l’imitation et la théorie des Formes
 - id: aristote_poetique
@@ -212,8 +209,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur la source
   verifie_le: '2026-11-24'
-  verifie_sur: 'texte lu sur Perseus (trad. Fyfe) le 2026-11-24 : si l’on n’a jamais vu l’original, le plaisir ne vient pas de l’imitation mais de l’exécution ou de la couleur ; statut repris de la suggestion
-    de type n° 7'
+  verifie_sur: 'texte lu sur Perseus (trad. Fyfe) le 2026-11-24 : si l’on n’a jamais vu l’original, le plaisir ne vient pas de l’imitation mais de l’exécution ou de la couleur ; statut repris de la proposition de type à l’origine de cette fiche'
   reprend: 'sans modèle connu, pas de comparaison : la condition de non-application'
   ne_reprend_pas: le plaisir pris à l’imitation et la théorie de la tragédie
 - id: nanay2016
@@ -222,7 +218,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur la source
   verifie_le: '2026-11-21'
-  verifie_sur: statut repris tel quel de la suggestion de type n° 7 (chapitre 3 lu le 2026-11-21) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24 (accès refusé),
+  verifie_sur: statut repris tel quel de la proposition de type à l’origine de cette fiche (chapitre 3 lu le 2026-11-21) ; métadonnées Crossref revues le 2026-11-24 ; page de l’éditeur inaccessible le 2026-11-24 (accès refusé),
     non relue
   reprend: 'la distinction entre la surface de l’image, ce qu’elle donne à voir et l’objet représenté : l’objet absent n’est pas perçu'
   ne_reprend_pas: la théorie de l’attention esthétique dans son ensemble
@@ -232,7 +228,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-11-24'
-  verifie_sur: 'métadonnées Crossref (2026-11-24) ; thèse rapportée par des sources secondaires (statut repris de la suggestion de type n° 7) : la ressemblance est symétrique, la représentation ne l’est
+  verifie_sur: 'métadonnées Crossref (2026-11-24) ; thèse rapportée par des sources secondaires (statut repris de la proposition de type à l’origine de cette fiche) : la ressemblance est symétrique, la représentation ne l’est
     pas ; ouvrage non lu'
   reprend: l’asymétrie entre ce qui représente et ce qui est représenté
   ne_reprend_pas: la théorie de la dénotation et le refus de la ressemblance comme fondement
@@ -329,8 +325,7 @@ etat_de_l_art: 'Platon (République X, 598b) [[platon_republique]] fait de la pe
   de l’image, ce qu’elle donne à voir et l’objet représenté, qui n’est pas perçu : d’où la règle du modèle présent ou d’une référence déclarée. Goodman (1976) [[goodman1976]], d’après des sources secondaires,
   oppose la ressemblance, symétrique, à la représentation, qui ne l’est pas ; Tversky (1977) [[tversky1977]] montre que les jugements de ressemblance ne sont pas symétriques : d’où deux rôles distincts.
   Les mesures d’écart entre deux formes ou deux images sont géométriques ou colorimétriques (rubrique « mesure ») ; des métriques perceptives existent pour des maillages modifiés et leur référence (Corsini
-  et al. 2013) [[corsini2013]]. Aucune source trouvée ne propose une échelle perçue de l’écart d’une œuvre à son modèle (recherches du 2026-11-21 et du 2026-11-24 : Crossref, OpenAlex, arXiv). Détail :
-  docs/bibliographie-par-type.md#groupe-contrastes.'
+  et al. 2013) [[corsini2013]]. Aucune source trouvée ne propose une échelle perçue de l’écart d’une œuvre à son modèle (recherches du 2026-11-21 et du 2026-11-24 : Crossref, OpenAlex, arXiv).'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-contrastes
 axiomes:
 - conceptuel: Tout écart au modèle particulier médie exactement deux termes aux rôles distincts.
@@ -338,7 +333,7 @@ axiomes:
 - conceptuel: Les 4 régions sont deux à deux disjointes et totalement ordonnées par rang.
   validation: Les 4 ppp:Region de l’échelle ont des ppp:rank distincts, de 1 à 4 ; une assertion a au plus un ppp:inRegion.
 - conceptuel: Tout écart au modèle particulier porte sur une qualité déterminée.
-  validation: Toute assertion de type ppp:deviationFromModel déclare au moins une ppp:comparedDimension, qui est un ppp:QualityType.
+  validation: Toute assertion de type ppp:deviationFromModel déclare exactement une ppp:comparedDimension, qui est un ppp:QualityType.
 nanay: Oui — passer de « je vois une feuille sculptée » à « je vois, partie par partie, en quoi elle s’écarte de la feuille posée à côté » change la description ; sans le modèle sous les yeux, ou sa référence,
   il n’y a rien à décrire.
 transfert: 'objet conçu oui (copie, moulage, pièce faite d’après un modèle) | tableau oui (portrait devant son modèle ou sa photographie) | cuisine à éprouver (dressage d’après une photographie de référence) | high-tech oui (pièce comparée à sa maquette) | objet du quotidien à éprouver (réédition, prototype et série : un exemplaire est déclaré modèle par convention ; l’usure de l’exemplaire entre dans l’écart) — à éprouver ; les domaines ne sont pas disjoints (un boîtier d’ordinateur est à la fois un objet du quotidien et un objet high-tech)'
@@ -365,7 +360,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2, CQ8a, CQ8b
 statut: candidat
-statut_note: 'en préparation (2026-11-29) : fiche rédigée d’après une suggestion de type recevable, sans exemplaire, avec 15 épisodes proposés « à réaliser » (pour la vue, ils ne tiennent pas lieu d’exemplaires) ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-11-30) : fiche rédigée, relue en langage courant, encore sans exemplaire réellement observé ; quinze épisodes sont proposés « à réaliser » (pour la vue, ils ne tiennent pas lieu d’exemplaires). La fiche attend deux exemplaires réellement observés, puis relus : le « marqué » principal (épisode 16 : le tabouret des années 1920 et sa réédition, comparés sur la clarté) et l’« aucun écart visible » des deux épreuves du même timbre (épisode 14, et sa contre-épreuve, l’épisode 15).'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -871,53 +866,20 @@ episodes_a_realiser:
   texte_fr: 'La grande femme debout du tableau de Seurat et la figure taillée qui la reproduit à Columbus : sur la clarté de la jupe, écart léger (prédiction incertaine, à éprouver).'
   texte_en: 'The tall standing woman in Seurat’s painting and the clipped figure that reproduces her in Columbus: on the lightness of the skirt, slight deviation (uncertain prediction, to be tested).'
 manques:
-- 'exemplaires : aucun ; 15 épisodes proposés « à réaliser » (episodes_a_realiser) : 4 le 2026-11-26, sur trois paires reproduction et modèle photographiées séparément (tableau, estampe, pastel) ; 3 le 2026-11-27, sur deux paires (deux impressions d’une même gravure sur bois, sur la même feuille et la même photo ; le moulage d’un bas-relief et son original, sur deux photos montées côte à côte) ; 6 le 2026-11-27, sur quatre paires (deux épreuves d’un même timbre sur une seule numérisation ; un tabouret et sa réédition, sur la même photo ; un boîtier d’ordinateur prototype et le boîtier de série, sur la même photo ; deux nymphéas, d’un jardin et du jardin qui le reproduit, sur deux photos séparées) ; 2 le 2026-11-29, sur une paire (un tableau et le jardin de topiaires qui le reproduit, sur deux photos séparées) ; licences relevées par l’API de Commons ; régions couvertes : aucun écart visible (3 épisodes, dont 1 sans doute), écart léger (2, douteux), écart évident (6, dont 1 sans doute), écart marqué (4, dont 1 sans doute) ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire'
+- 'exemplaires : aucun réellement observé ; la fiche attend deux exemplaires réellement observés, puis relus : le « marqué » principal (épisode 16 : le tabouret des années 1920 et sa réédition, comparés sur la clarté) et l’« aucun écart visible » des deux épreuves du même timbre (épisode 14 ; sa contre-épreuve, l’épisode 15, reste douteuse). Quinze épisodes proposés « à réaliser » (episodes_a_realiser) : 4 le 2026-11-26, sur trois paires reproduction et modèle photographiées séparément (tableau, estampe, pastel) ; 3 le 2026-11-27, sur deux paires (deux impressions d’une même gravure sur bois, sur la même feuille et la même photo ; le moulage d’un bas-relief et son original, sur deux photos montées côte à côte) ; 6 le 2026-11-27, sur quatre paires (deux épreuves d’un même timbre sur une seule numérisation ; un tabouret et sa réédition, sur la même photo ; un boîtier d’ordinateur prototype et le boîtier de série, sur la même photo ; deux nymphéas, d’un jardin et du jardin qui le reproduit, sur deux photos séparées) ; 2 le 2026-11-29, sur une paire (un tableau et le jardin de topiaires qui le reproduit, sur deux photos séparées) ; licences relevées par l’API de Commons ; régions couvertes : aucun écart visible (3 épisodes, dont 1 sans doute), écart léger (2, douteux), écart évident (6, dont 1 sans doute), écart marqué (4, dont 1 sans doute) ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire'
 - '« aucun écart visible » : deux candidats sur des paires photographiées ensemble : deux épreuves d’un même timbre, dans la même colonne d’un bloc de quatre, sur une seule numérisation, comparées sur la teinte de l’encre lue à l’intérieur de « rouge » (sans doute, rang principal ; la même paire en diagonale, où le papier n’a pas la même clarté, en fait la contre-épreuve, douteuse) ; deux impressions d’une même gravure sur bois, sur la même feuille, comparées sur la netteté du bord des traits (douteux, rang variante) ; deux termes photographiés séparément montrent toujours un écart ; restent à trouver d’autres paires photographiées ensemble, du même point et sous la même lumière (deux frappes d’un même coin, deux fontes d’un même bronze, un moulage à côté de son original dans la même vitrine, une copie d’atelier accrochée près de l’original) ; autres pistes : une feuille et sa copie sculptée ou usinée, un portrait et la photographie qui a servi de référence'
 - 'domaines : objet du quotidien couvert par trois épisodes (un tabouret et sa réédition, sur la clarté et le brillant ; un boîtier d’ordinateur prototype et le boîtier de série, sur la clarté) ; nature façonnée par trois épisodes, tous douteux (un nymphéa d’un jardin reproduit face à un nymphéa du jardin modèle ; la teinte et la clarté de figures d’un jardin de topiaires face aux figures du tableau qu’il reproduit) ; hors fiche, recherchés le 2026-11-27 : une contrefaçon documentée (cartes mémoire), qui se distingue surtout par son tracé et son texte ; la vue d’ensemble d’un étang reproduit, où les parties ne se désignent pas ; un descendant greffé d’un arbre célèbre, sans partie commune visible ; des clones greffés d’un même arbre, sans paire connue (une source commune vivante donne d’ailleurs un contraste, non un écart au modèle) ; un topiaire face à un modèle documenté trouvé le 2026-11-29 (le jardin de topiaires de Columbus, d’après le tableau de Seurat, épisodes 20 et 21) ; aucun bonsaï ni aucune pierre de lettré face à un modèle documenté trouvé'
 - 'aucun type ne dit le tracé d’une figure (la forme de son contour), distinct de la netteté du bord ; les comparaisons de tracé restent hors fiche en attendant (choix de relecture (2026-11-26)) ; cas mis de côté : cinq épisodes proposés le 2026-11-26 et, le 2026-11-27, une aile de pendentif en cire et sa fonte en argent, posées côte à côte ; la question reste ouverte, à instruire avec un état de l’art et les échelles de mesure existantes ; comparaison de la forme plane d’une partie (écart de contour), à réexaminer avec l’état de l’art du tracé (choix de relecture (2026-11-29)) ; cas d’essai, laissé hors fiche : une plate-bande du jardin des simples du plan de Saint-Gall (Cod. Sang. 1092, numérisation lue) face à sa reprise à Campus Galli (photo du 2017-04-28 lue ; Wikipédia en allemand, texte source lu le 2026-11-29 : jardin de 2013, provisoire, environ 8 × 8,6 m, seize plates-bandes ; guide de visite 2026, PDF lu ; deux articles de la chronique de 2014 cités par Wikipédia, non lus) ; aucune source lue ne dit que la forme des plates-bandes suit le plan ; aucun état de l’art du tracé lu à ce jour'
 - 'niveau de découpe des parties homologues (la main entière ou doigt par doigt) : comme pour les formes, la comparaison porte sur la partie désignée, au niveau déclaré (voir l’emboîtement des parties) (choix de relecture (2026-11-26)) ; l’écart peut changer de région selon ce niveau, à éprouver'
-- 'une ou plusieurs qualités comparées par assertion : la fiche en demande au moins une ; l’épreuve d’accord se mène une qualité à la fois ; un écart d’ensemble sur plusieurs qualités reste à décider'
-- 'canon de proportions déclaré comme référence : facteur non perceptif ; comment le montrer comme terme visible (gabarit, dessin) reste à préciser'
+- 'une ou plusieurs qualités comparées par assertion : chaque assertion porte sur une seule qualité comparée ; un écart d’ensemble se dit comme un ensemble d’assertions, une par qualité, sans valeur résumée ; tranché le 2026-11-30, révisable, à éprouver'
+- 'canon de proportions déclaré comme référence : admis seulement s’il est montré comme un terme visible dans la même présentation que l’objet (gabarit, dessin ou schéma coté) ; un canon seulement énoncé rend le type sans objet ; tranché le 2026-11-30, révisable, à éprouver'
 - 'toucher : non traité (une copie peut se comparer à son modèle à la main) ; modalité vision seule pour l’instant'
 - 'repères des régions « léger » et « évident » : à éprouver ; la distance est déclarée, les repères ne changent pas'
 - 'label : « écart perçu au modèle », label court « écart au modèle » (choix de relecture (2026-11-24))'
 - 'une relation générale de correspondance entre parties homologues (évoquée dans la position du 2026-11-21) n’est pas proposée'
 - 'relations avec le contraste perceptif, la symétrie, la courbure et l’irrégularité locale : déclarées de ce côté seulement, ces quatre fiches étant publiques ; les deux dernières ajoutées le 2026-11-26 (choix de relecture (2026-11-26))'
 bloque_par: []
-a_relire:
-- label_fr
-- label_en
-- label_court
-- strate
-- base_dependance
-- note_base
-- définition
-- question_attentionnelle
-- contre_exemple
-- grandeur_physique_homonyme
-- mesure
-- modalites
-- mode_de_presentation
-- conditions_critiques
-- note_conditions
-- ancrage
-- porteur
-- note_porteur
-- dimension_comparee_regle
-- condition_NA
-- espace_valeurs
-- note_echelle
-- identite
-- relations
-- references
-- etat_de_l_art
-- axiomes
-- nanay
-- transfert
-- enonces_testables
-- statut_note
-- episodes_a_realiser
-- manques
+a_relire: []
 remarque:
 - '2026-11-24 : fiche candidate rédigée d’après la suggestion de type n° 7 (position arrêtée et décision du 2026-11-21) ; en préparation, non publique ; tous les champs à relire ; gabarit anglais complet
   préparé'
@@ -937,7 +899,12 @@ remarque:
 - '2026-11-27 : proposition d’épisodes sur l’objet du quotidien et la nature façonnée, validée et corrigée en relecture : épisodes 14 (aucun écart visible, sans doute, rang principal, teinte de deux épreuves d’un même timbre lue à l’intérieur de « rouge »), 15 (sa contre-épreuve en diagonale, douteuse), 16 (clarté d’un tabouret et de sa réédition, écart marqué, sans doute, rang principal), 17 (brillant, même paire, écart évident, douteux, rang variante), 18 (clarté d’un boîtier d’ordinateur prototype et de série, écart évident, douteux) et 19 (teinte de deux nymphéas, d’un jardin et du jardin qui le reproduit, écart marqué, douteux) ajoutés ; quatre cas non conformes laissés hors fiche (manques) ; note_conditions : une seule image ne garantit pas une même lumière ; note_porteur : homologie par la place et le rôle (exemple « un animal remplacé par un autre » devenu « un animal ajouté »), modèle vivant toujours douteux, modèle par convention limité à une matrice ou une forme matérielle ; transfert : objet du quotidien à éprouver, domaines non disjoints ; épisode 13 : protocole d’écran ajouté ; statut_note et manques mis à jour ; choix de relecture (2026-11-27)'
 - '2026-11-27 : corrections de relecture : note_porteur : le modèle par convention vaut pour deux tirages d’une même matrice ou forme matérielle, ou pour un objet fait pour reprendre un exemplaire antérieur, ou le dessin qu’il éprouvait, quand la relation est documentée ; un même dessin partagé par deux pièces dont aucune ne reprend l’autre donne un contraste ; une partie manquante, comme une partie ajoutée, est sans homologue ; source_de_la_fiche : la suggestion de type est nommée sans nom de fichier ; choix de relecture (2026-11-27)'
 - '2026-11-29 : proposition d’épisodes sur la nature façonnée, validée et corrigée en relecture : épisodes 20 (teinte d’une figure du tableau de Seurat et de la figure taillée qui la reproduit au jardin de topiaires de Columbus, écart marqué, douteux, rang variante) et 21 (clarté, même paire, écart léger, douteux, rang variante, lié à 20) ajoutés ; une plate-bande du plan de Saint-Gall face à sa reprise à Campus Galli laissée hors fiche (forme plane d’une partie, donc tracé ; manques) ; note_porteur : reproduction vivante jugée dans son état à la date de la photo, plan jamais bâti admis comme modèle, partie homologue où la qualité ne se lit pas nommée à part ; note_conditions : point de vue déclaré par la reproduction ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
+- '2026-11-30 : relecture explicative en langage courant ; a_relire vidé ; formulations internes retirées de note_base, note_porteur, base_dependance, etat_de_l_art et des mentions de vérification des références ; statut_note et manques : deux exemplaires réellement observés attendus (épisodes 14 et 16) ; deux questions laissées à reconfirmer (canon de proportions, écart d’ensemble sur plusieurs qualités) ; choix de relecture (2026-11-30)'
+- '2026-11-30 : règles du canon de proportions et de l’écart d’ensemble tranchées à titre révisable ; a_reconfirmer vidé ; choix de relecture (2026-11-30)'
 relecture_explicative:
-  date: null
-  champs: []
+  date: '2026-11-30'
+  champs:
+  - 'label_fr, label_en, label_court, strate, définition, question_attentionnelle, contre_exemple, grandeur_physique_homonyme, mesure, modalites, mode_de_presentation, conditions_critiques, note_conditions, ancrage, porteur, dimension_comparee_regle, condition_NA, espace_valeurs, note_echelle, identite, relations, axiomes, nanay, transfert, enonces_testables, episodes_a_realiser : relus en langage courant le 2026-11-30, validés tels quels (choix de relecture (2026-11-30)) ; neutralité axiologique vérifiée (les régions disent combien l’écart se voit, jamais s’il est un défaut ou un choix) ; critère de Nanay vérifié (sans le modèle sous les yeux, ou sa référence, il n’y a rien à décrire) ; règles de la fiche relues en clair (reproduction vivante jugée à la date de la photographie, point de vue déclaré non respecté = douteux, plan jamais bâti admis comme modèle, partie homologue où la qualité ne se lit pas nommée à part)'
+  - 'base_dependance, note_base, note_porteur, references, etat_de_l_art, statut_note, manques : relus et corrigés en langage courant le 2026-11-30 (choix de relecture (2026-11-30)) ; formulations internes retirées des textes relus (condition de base, ticket, identifiant d’emboîtement des parties, renvoi de fichier, numéro de proposition de type) ; statut_note et manques : la fiche reste en préparation et attend deux exemplaires réellement observés, puis relus (le « marqué » principal, épisode 16, et l’« aucun écart visible » des deux épreuves du même timbre, épisode 14)'
+  - 'condition_NA, note_base, base_dependance, dimension_comparee_regle, identite, axiomes, manques : règles du canon de proportions et de l’écart d’ensemble tranchées à titre révisable le 2026-11-30 (choix de relecture (2026-11-30)) ; un canon n’est admis que montré comme un terme visible dans la même présentation que l’objet (gabarit, dessin ou schéma coté) ; un canon seulement énoncé rend le type sans objet ; chaque assertion porte sur une seule qualité comparée, un écart d’ensemble se dit comme un ensemble d’assertions, sans valeur résumée'
   a_reconfirmer: []

@@ -115,7 +115,7 @@ references:
   reprend: 'rien : l’estimation de l’épaisseur des contours sur une image, citée comme mesure associée indirecte dans la rubrique « mesure »'
   ne_reprend_pas: 'l’échelle de flou estimée comme borne de région ; l’algorithme de détection des bords'
 etat_de_l_art: 'La netteté d’un bord est étudiée en psychophysique, la mesure de ce que l’on perçoit : Mather et Smith (2002) [[mather_smith2002]] mesurent à quel point on distingue deux degrés de flou,
-  et montrent que cette distinction est grossière. En vision par ordinateur, Elder et Zucker (1998) [[elder_zucker1998]] estiment le flou d’un bord sur une image. Aucune source trouvée ne fixe des régions perçues de netteté ; l’échelle retenue (netteté seule, trois régions) est une décision du projet (T7, série 48). Détail : docs/bibliographie-par-type.md#groupe-forme.'
+  et montrent que cette distinction est grossière. En vision par ordinateur, Elder et Zucker (1998) [[elder_zucker1998]] estiment le flou d’un bord sur une image. Aucune source trouvée ne fixe des régions perçues de netteté ; l’échelle retenue (netteté seule, trois régions) est une décision de l’éditeur du projet le 2026-10-14. Détail : docs/bibliographie-par-type.md#groupe-forme.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.

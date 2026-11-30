@@ -115,7 +115,7 @@ references:
   reprend: 'rien : L*, le chroma et l’angle de teinte y sont des corrélats approchés, calculés ; cités dans la rubrique « mesure »'
   ne_reprend_pas: l’espace CIELAB et ses formules ; aucune région ne s’en déduit
 etat_de_l_art: 'Halberda, Sires et Feigenson (2006) [[halberda2006]] montrent que l’on regroupe des points par couleur et que l’on dénombre environ trois de ces ensembles d’un coup d’œil. Aucune source
-  trouvée ne propose une qualité perçue du nombre de teintes d’une zone, ni des degrés. Les teintes comptées sont les catégories de la teinte (T6). Détail : docs/bibliographie-par-type.md#groupe-couleur.'
+  trouvée ne propose une qualité perçue du nombre de teintes d’une zone, ni des degrés. Les teintes comptées sont les catégories de la teinte (six teintes, décision de l’éditeur du projet le 2026-10-11). Détail : docs/bibliographie-par-type.md#groupe-couleur.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-couleur
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.

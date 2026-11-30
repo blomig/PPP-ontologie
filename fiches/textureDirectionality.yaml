@@ -159,7 +159,7 @@ references:
   reprend: 'rien : les symboles et noms des paramètres surfaciques, cités dans la rubrique « mesure »'
   ne_reprend_pas: les valeurs des paramètres comme bornes de régions ; les procédés d’interférométrie
 etat_de_l_art: 'La direction commune des reliefs est l''une des six dimensions de Tamura, Mori et Yamawaki (1978) [[tamura1978]], mesurée sur une image (*directionality*). Liu et Picard (1996) [[liu_picard1996]]
-  en font l''une des trois composantes d''un modèle d''image (périodicité, direction, caractère aléatoire). Aucune source trouvée ne limite l''orientation aux reliefs, comme le fait PPP (T26). Détail :
+  en font l''une des trois composantes d''un modèle d''image (périodicité, direction, caractère aléatoire). Aucune source trouvée ne limite l''orientation aux reliefs, comme le fait PPP (position de l’équipe, révisable). Détail :
   docs/bibliographie-par-type.md#groupe-texture.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-texture
 axiomes:

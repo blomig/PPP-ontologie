@@ -118,7 +118,7 @@ references:
   reprend: le flou comme indice grossier de l'ordre en profondeur
   ne_reprend_pas: les seuils mesurés
 etat_de_l_art: 'La perception de l’espace et de la profondeur est étudiée notamment par Gibson (1950) [[gibson1950]] ; Cutting et Vishton (1995) [[cutting_vishton1995]] traitent de la perception de l’agencement
-  et des distances. Mather et Smith (2002) [[mather_smith2002]] montrent que le flou n’est qu’un indice grossier de l’ordre en profondeur. PPP ne nomme pas les indices (ce qui, dans une image ou une scène, permet de voir la profondeur) : il qualifie l’étagement vu ; la strate retenue (formel) est une décision du projet, à vérifier par l’épreuve E3 (T25, série 48). Détail : docs/bibliographie-par-type.md#groupe-etagement.'
+  et des distances. Mather et Smith (2002) [[mather_smith2002]] montrent que le flou n’est qu’un indice grossier de l’ordre en profondeur. PPP ne nomme pas les indices (ce qui, dans une image ou une scène, permet de voir la profondeur) : il qualifie l’étagement vu ; la strate retenue (formel) est une décision du projet, à vérifier par l’épreuve E3 (décision de l’éditeur du projet le 2026-10-14). Détail : docs/bibliographie-par-type.md#groupe-etagement.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-etagement
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -144,7 +144,7 @@ enonces_testables:
   epreuve: null
 - id: E3
   nature: structure
-  enonce: deux scènes jugées indiscernables en netteté des bords et en tailles perçues peuvent différer en étagement en plans ; si elles ne le peuvent jamais, le type n’est pas formel et une base est à déclarer (T25)
+  enonce: deux scènes jugées indiscernables en netteté des bords et en tailles perçues peuvent différer en étagement en plans ; si elles ne le peuvent jamais, le type n’est pas formel et une base est à déclarer
   statut_epistemique: non éprouvé
   epreuve: null
 - id: E5
