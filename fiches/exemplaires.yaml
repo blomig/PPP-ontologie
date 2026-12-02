@@ -1504,6 +1504,64 @@ objets:
       mention_requise: "« Hand with rice grain », Erfanebrahimsait, Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)"
       usage: image_reproduite
       motif_usage: "CC BY-SA 4.0 (API Commons, 2026-10-19), licence nommée"
+  - id: app:npm-2005-2004-205-washington-2c-bloc
+    description: bloc de quatre épreuves du timbre de 2 cents à l’effigie de Washington, 1890, encre carmin, sans dentelure, avec l’inscription de l’imprimeur dans la marge gauche ; National Postal Museum
+      (Smithsonian Institution), objet 2005.2004.205.1-4, 5,08 × 5,72 cm (notice lue par l’API ouverte de la Smithsonian le 2026-11-30 ; la page web de la notice renvoie une vérification d’accès, non lue)
+      ; la description de la notice dit « 1-cent stamps », alors que son titre, son numéro de catalogue philatélique (220, le 2 cents carmin), sa matière (encre carmin) et l’image disent 2 cents
+    page_objet: https://postalmuseum.si.edu/object/npm_2005.2004.205.1-4
+    image: https://commons.wikimedia.org/wiki/File:2c_Washington_proof_imprint_block_of_four_1890.jpg
+    licence_affichee: CC0
+    auteur_image: 'National Postal Museum (numérisation du musée) ; auteur de l’objet : l’imprimeur (notice), graveur non nommé'
+    regime: objet conçu (épreuves d’impression sur papier)
+    parties:
+    - '#timbre-haut-gauche'
+    - '#timbre-bas-gauche'
+    - '#timbre-haut-droite'
+    - '#timbre-bas-droite'
+    - '#inscription-de-marge'
+    droits: CC0, National Postal Museum, image reproduite
+    credit:
+      auteur: National Postal Museum, Smithsonian Institution (numérisation du musée)
+      licence: CC0
+      source: Wikimedia Commons ; même fichier, octet pour octet (SHA-1 d2729887db49b152d3c55ab595898d92d6bb0dff), que le média NPM-2005_2004_205 de la notice du musée, CC0 selon l’API ouverte de la Smithsonian
+      url: https://commons.wikimedia.org/wiki/File:2c_Washington_proof_imprint_block_of_four_1890.jpg
+      url_telechargement: https://upload.wikimedia.org/wikipedia/commons/e/ef/2c_Washington_proof_imprint_block_of_four_1890.jpg
+      fichier: npm-2005-2004-205-washington-2c-bloc.jpg
+      date_verification: '2026-11-30'
+      mention_requise: 'aucune exigée par la licence ; mention d’usage proposée : « 2c Washington proof imprint block of four 1890 », National Postal Museum, Smithsonian Institution (Wikimedia Commons, CC0)'
+      usage: image_reproduite
+      motif_usage: licence relevée par l’API de Commons le 2026-11-30 (LicenseShortName « CC0 ») et par l’API ouverte de la Smithsonian (usage « CC0 » pour la notice et le média) ; pas un avis juridique
+  - id: app:commons-tabouret-original-et-reedition
+    description: 'deux tabourets en tôle peinte, photographiés ensemble à l’intérieur le 03.01.2026 (date déclarée) : à droite, un original des années 1920, usé ; à gauche, une réplique de 2020 (description
+      de l’auteur de la photo, page Commons) ; la réplique reprend le modèle de série, non cet exemplaire'
+    page_objet: null
+    image: https://commons.wikimedia.org/wiki/File:Original_Multipl%E2%80%99s_stool_(right)_from_the_1920s_and_a_replica_from_2020_(left).jpeg
+    licence_affichee: Public domain
+    auteur_image: 'Mishimishimishi (Own work, page Commons) ; dessin du tabouret : non vérifié'
+    regime: objet conçu (mobilier en tôle peinte)
+    parties:
+    - '#original'
+    - '#original-assise'
+    - '#original-ceinture'
+    - '#original-pieds'
+    - '#reedition'
+    - '#reedition-assise'
+    - '#reedition-ceinture'
+    - '#reedition-pieds'
+    droits: Public domain (PD-self), Mishimishimishi, image reproduite ; la licence couvre la photo, pas le dessin du tabouret, dont la protection éventuelle n’a pas été vérifiée
+    credit:
+      auteur: Mishimishimishi
+      licence: Public domain
+      source: Wikimedia Commons
+      url: https://commons.wikimedia.org/wiki/File:Original_Multipl%E2%80%99s_stool_(right)_from_the_1920s_and_a_replica_from_2020_(left).jpeg
+      url_telechargement: https://upload.wikimedia.org/wikipedia/commons/b/bc/Original_Multipl%E2%80%99s_stool_%28right%29_from_the_1920s_and_a_replica_from_2020_%28left%29.jpeg
+      fichier: commons-tabouret-original-et-reedition.jpeg
+      date_verification: '2026-11-30'
+      mention_requise: 'aucune exigée par la licence ; mention d’usage proposée : photo de Mishimishimishi (Wikimedia Commons, domaine public), titre du fichier dans l’URL'
+      usage: image_reproduite
+      motif_usage: licence relevée par l’API de Commons le 2026-11-30 (LicenseShortName « Public domain ») ; image hébergée sur Commons avec licence et balise indiquées (critère arrêté le 2026-10-11) ; pas
+        un avis juridique
+
 episodes:
   - id: ppp-e:pilote-01
     target: app:met-2011-201
@@ -2093,6 +2151,40 @@ episodes:
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
+
+  - id: ppp-e:pilote-85
+    target: app:npm-2005-2004-205-washington-2c-bloc
+    observedUnder:
+      presentation: screen
+      lumiere: diffuse
+      distance: near
+      angle: frontal
+      duree: exam
+    note_distance: 'lumière, angle et distance estimés sur l’image (2026-11-30) : numérisation à plat d’un bloc de 5 × 6 cm, de face ; lumière `diffuse` estimée, non dite par la notice : papier nu de clarté
+      médiane L* 90,2, 89,2, 87,3, 88,4, 88,4 et 89,8 sur les six bandes de marge et de gouttière mesurées (centiles 5-95 de 82,7 à 94,8), et L* 86,7 et 87,1 autour des deux timbres comparés, sans dégradé
+      marqué, sans ombre ni relief rasant'
+    note: réalise l’épisode 14 de la fiche de l’écart perçu au modèle ; image entière, occupant la largeur de l’écran, sans agrandir ni se rapprocher ; durée non chronométrée (le protocole dit 60 s au plus)
+      ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; les deux timbres de droite masqués par un cache gris neutre ; l’inscription de la marge n’est pas regardée
+    usesModality:
+    - vision
+    observer: l’équipe (un seul observateur ; aucun accord déclaré)
+    date: '2026-11-30'
+  - id: ppp-e:pilote-86
+    target: app:commons-tabouret-original-et-reedition
+    observedUnder:
+      presentation: screen
+      lumiere: directional
+      distance: near
+      angle: oblique
+      duree: exam
+    note_distance: 'lumière, angle et distance estimés sur l’image (2026-11-30) : deux tabourets à environ un mètre de l’appareil, vus de trois quarts et d’au-dessus ; une lampe chaude, ombres portées sur
+      le parquet'
+    note: réalise l’épisode 16 de la fiche de l’écart perçu au modèle ; image entière, occupant la largeur de l’écran, sans agrandir ni se rapprocher ; durée non chronométrée (le protocole dit 60 s au plus)
+      ; la facette `distance` décrit la prise de vue, non la place devant l’écran
+    usesModality:
+    - vision
+    observer: l’équipe (un seul observateur ; aucun accord déclaré)
+    date: '2026-11-30'
 
 assertions:
   - id: ppp-a:pilote-0101
@@ -3562,6 +3654,50 @@ assertions:
     ontologyVersion: "2.8"
     doute: oui
     note: "brun nettement plus sombre qu’un gris moyen, sans être noir (reflets exclus) ; à titre indicatif, la clarté mesurée sur les pixels est d’environ 28 sur 100 (L*). Discutable : une torréfaction plus poussée tirerait vers « très sombre », et le bol blanc voisin peut faire paraître les grains plus sombres."
+  - id: ppp-a:pilote-3101
+    about:
+    - relatum: app:npm-2005-2004-205-washington-2c-bloc#timbre-haut-gauche
+      role: modèle
+    - relatum: app:npm-2005-2004-205-washington-2c-bloc#timbre-bas-gauche
+      role: reproduction
+    assertedType: ppp:deviationFromModel
+    comparedDimension: ppp:hue
+    cardStatus: applicable et pertinent
+    inRegion: ppp:deviationFromModel/noVisibleDeviation
+    inEpisode: ppp-e:pilote-85
+    modality: vision
+    source: numérisation du musée citée (Wikimedia Commons, même fichier que le média de la notice) ; lumière, angle et distance estimés sur l’image
+    ontologyVersion: '2.8'
+    doute: oui
+    note: 'observation sans le protocole d’écran ni chronométrage, par un observateur qui connaissait la prédiction ; deux tirages d’une même planche ; le timbre du haut est déclaré modèle par convention
+      (le cliché d’impression n’est pas le modèle) ; même numérisation et même colonne : même point de vue, même lumière, et le papier autour des deux timbres a la même clarté (L* 86,7 et 87,1) ; parties
+      homologues, au niveau du timbre puis de ses grandes zones d’encre : fond plein de l’ovale, cadre et écoinçons, chiffres « 2 », bandeau du bas ; hors comparaison : les deux timbres de droite, l’inscription
+      de la marge (sans homologue), le papier des marges ; vu partie par partie, le même carmin, sans rien qui tire vers l’orange ou le violet : aucun écart de teinte, lu à l’intérieur de la catégorie « rouge
+      » ; mesures associées, pas une valeur de région : encre (médiane) h 25,3° et 24,9°, ΔE00 0,32 ; le timbre en diagonale du modèle mesure un écart plus grand (ΔE00 2,84), si bien que l’absence d’écart
+      n’est pas vide ; il connaissait aussi les mesures'
+  - id: ppp-a:pilote-3102
+    about:
+    - relatum: app:commons-tabouret-original-et-reedition#original
+      role: modèle
+    - relatum: app:commons-tabouret-original-et-reedition#reedition
+      role: reproduction
+    assertedType: ppp:deviationFromModel
+    comparedDimension: ppp:lightness
+    cardStatus: applicable et pertinent
+    inRegion: ppp:deviationFromModel/markedDeviation
+    inEpisode: ppp-e:pilote-86
+    modality: vision
+    source: photo citée (Wikimedia Commons ; lumière, angle et distance estimés sur l’image)
+    ontologyVersion: '2.8'
+    doute: oui
+    note: 'observation sans le protocole d’écran ni chronométrage, par un observateur qui connaissait la prédiction ; la réplique reprend le modèle de série, non cet exemplaire : l’original photographié est
+      déclaré modèle par convention, dans son état usé ; parties homologues, au niveau de la pièce : l’assise (plateau, trous exclus), la ceinture, les pieds visibles ; hors comparaison : les trous et leur
+      disposition, le bord de l’assise (ondulé dans l’original, à pans droits dans la réplique : tracé), les pieds cachés, le sol et ses reflets ; vu partie par partie : la réplique est très claire (crème),
+      l’original très sombre, presque noir, sur l’assise, la ceinture et les pieds ; l’allure d’ensemble change (un tabouret clair, un tabouret sombre), les parties se correspondant encore : écart marqué
+      ; mesures associées, pas une valeur de région, profil Display P3 du fichier honoré : médiane L* de l’assise 87,2 contre 27,1, de la ceinture 50,6 contre 17,0, des pieds avant 52,9 contre 2,3 ; aucune
+      plage neutre commune aux deux termes ; le parquet, à la même profondeur, mesure 39,5 à gauche, 32,7 entre les deux et 36,8 à droite : la lumière varie de moins de 7 points de clarté, quand les parties
+      homologues diffèrent de plus de 30 ; la région ne dit pas si la couleur de la réplique est un choix de catalogue ou l’effet de l’usure de l’original ; il connaissait aussi les mesures'
+
 # Champs communs à toutes les assertions ci-dessus (sauf valeur propre à une assertion, comme withdrawn de 0201) :
 commun:
   assertedBy: l’équipe (proposition, à valider par la relecture explicative)

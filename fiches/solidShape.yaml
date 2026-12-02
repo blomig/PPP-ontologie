@@ -15,9 +15,8 @@ strate: formel
 base_dependance:
   types: []
   facteurs_non_perceptuels: []
-note_base: 'Formel, sans base (décidé le 2026-11-23, choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme (un pied de table, une poignée, l’objet entier s’il est d’un
-  seul tenant), comme elle désigne la zone dont on nomme la teinte ; on n’attribue pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de
-  formes (`ppp:elementaryShapeCount`), qui se fonde sur elle. Si l’épreuve montrait que nommer la forme suppose de découper d’abord l’objet, le type deviendrait semi-formel.'
+note_base: 'Formel, sans base (choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme (un pied de table, une poignée, l’objet entier s’il est d’un
+  seul tenant), comme elle désigne la zone dont on nomme la teinte ; on n’attribue pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de formes, qui se fonde sur elle. Si l’épreuve montrait que nommer la forme suppose de découper d’abord l’objet, le type deviendrait semi-formel.'
 facettes:
 - forme
 définition: 'Celle des formes simples d’une liste fermée à laquelle ressemble une pièce vue ou touchée en volume, à la tolérance déclarée : sphère, ellipsoïde, cylindre, cône, cube, pavé, prisme, pyramide,
@@ -54,7 +53,7 @@ note_conditions: 'à la vue, l’angle est critique : la valeur se juge sur la f
   un prisme à nombreux côtés se confond avec un cylindre. Au toucher, l’angle et la distance sont sans objet ; la valeur au toucher est à éprouver à part. Un volume se juge sur l’objet présent, ou sur au
   moins deux vues déclarées ; sur une seule photographie, l’épisode est douteux, car la sphère et l’ellipsoïde, le prisme et la pyramide ne s’y séparent pas sûrement (choix de relecture (2026-11-24)). Au
   toucher, un objet courant décrit, sans photographie publique, peut porter un épisode.'
-note_tolerance: 'partition (décidée le 2026-11-23, choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un cube n’est pas aussi un pavé, comme un carré n’est pas aussi un rectangle ;
+note_tolerance: 'partition (choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un cube n’est pas aussi un pavé, comme un carré n’est pas aussi un rectangle ;
   une pièce est « cube » quand l’écart entre ses arêtes est inférieur à la tolérance déclarée, « pavé » sinon ; de même « sphère » et « ellipsoïde » ; « cylindre » et « cylindre à axe courbe » se séparent
   par l’écart de l’axe à la droite, frontière à éprouver. La tolérance est une valeur unique, commune à tous les observateurs, déclarée dans le protocole avant l’épreuve d’accord ; elle est nettement plus
   large que le seuil de discrimination de l’œil, et ne se confond pas avec lui ; aucune valeur n’est proposée ici. Une pièce faite à la main se juge sur sa forme, non sur son image de biais. Un pied qui
@@ -67,7 +66,7 @@ ancrage:
   empreinte: '4482b9cc'
 porteur: une pièce en volume désignée par l’assertion (une partie d’un objet, ou l’objet entier s’il est d’un seul tenant) ; une seule pièce par assertion
 arité: 1
-condition_NA: 'porteur sans volume perceptible (une forme sur une surface, un trait), dont la forme relève de la forme plane (`ppp:planarShape`) ; la dimension se déclare à chaque assertion ; sur une photo,
+condition_NA: 'porteur sans volume perceptible (une forme sur une surface, un trait), dont la forme relève de la forme plane ; la dimension se déclare à chaque assertion ; sur une photo,
   le porteur est l’objet photographié, pas l’image.'
 espace_valeurs:
   echelle: nominale
@@ -90,7 +89,7 @@ espace_valeurs:
   - cle: ellipsoid
     label_fr: ellipsoïde
     label_en: ellipsoid
-    repere: un volume rond et lisse, allongé ou aplati, sans pointe ni arête (une olive, un galet ovale bien lisse)
+    repere: un volume rond et lisse, allongé ou aplati, sans pointe ni arête (une olive, un galet ovale bien lisse) ; un ovoïde dont les deux bouts diffèrent nettement n’est pas un ellipsoïde ; un œuf à peine plus large d’un bout le reste si l’écart est sous la tolérance déclarée
     exemplaires: []
   - cle: cylinder
     label_fr: cylindre
@@ -132,7 +131,7 @@ espace_valeurs:
     label_en: no simple shape on the list
     repere: un volume qu’aucune autre valeur ne dit (un galet irrégulier, un drapé, une sculpture d’un seul tenant, un octaèdre, un abat-jour en tronc de cône, un tronc de cône (un cône coupé en haut))
     exemplaires: []
-note_categories: 'Liste fermée de neuf volumes, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie
+note_categories: 'Liste fermée de neuf volumes, plus « aucune forme simple de la liste » (choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie
   unique. Euclide [[euclide_elements]] définit la sphère, le cône et le cylindre comme solides de révolution, ainsi que le cube, le prisme et la pyramide ; la ressource éduscol du ministère de l’Éducation
   nationale [[eduscol2018]] liste cube et pavé droit comme deux solides distincts, avec la boule, le prisme droit, la pyramide, le cylindre et le cône de révolution ; un manuel en accès libre, OpenStax
   [[openstax_calculus3]], donne l’ellipsoïde parmi les surfaces quadriques, la sphère en étant le cas à trois axes égaux ; les cylindres généralisés d’Agin et Binford [[agin_binford1973]] donnent le cylindre
@@ -143,9 +142,9 @@ note_categories: 'Liste fermée de neuf volumes, plus « aucune forme simple de 
   comme un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le cube reste un pavé particulier en géométrie
   : la fiche le dit, la liste ne le code pas. Un percement ou un creux compte comme une forme de plus dans le nombre de formes (règle de description, non de topologie) et ne change pas la valeur de la pièce
   percée ; l’anneau est un cylindre à axe courbe refermé, une seule forme. Règles de description (choix de relecture (2026-11-24)) : la pointe sépare le cône du tronc de cône, ce que la courbure ne dit
-  pas. Les reliefs et les marques de surface (gravures, points creusés, inscriptions) ne changent pas la valeur : la forme se juge sur la pièce ; le nombre de formes, lui, compte les creux qui se voient
+  pas. Un ovoïde dont les deux bouts diffèrent nettement n’est pas un ellipsoïde : il va dans « aucune forme simple de la liste », comme un ovoïde plan n’est pas une ellipse (choix de relecture (2026-12-02)) ; un œuf à peine plus large d’un bout reste un ellipsoïde si l’écart est sous la tolérance déclarée, la même que pour la sphère et l’ellipsoïde. Tant que la tolérance n’a pas de valeur, l’épisode qui s’y rapporte reste douteux. Les reliefs et les marques de surface (gravures, points creusés, inscriptions) ne changent pas la valeur : la forme se juge sur la pièce ; le nombre de formes, lui, compte les creux qui se voient
   un à un. Une pièce mince d’épaisseur visible (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change
-  pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes
+  pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties) ; « aucune » pour l’objet entier et des formes
   de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de
   la liste » que si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte
   dépend du découpage.'
@@ -246,7 +245,7 @@ etat_de_l_art: 'Il n’existe pas une typologie unique des volumes simples, mais
   les ellipsoïdes, dans les surfaces quadriques (texte lu). Agin et Binford [[agin_binford1973]] décrivent les objets par des cylindres généralisés, un axe et une section (texte lu). Biederman [[biederman1987]]
   engendre ses volumes simples par quatre attributs (texte lu sur une copie non officielle). Johnson [[johnson1966]] recense des polyèdres à faces régulières, catalogue qui ne sert pas à décrire des objets
   courants (extrait lu). Il n’existe pas d’échelle de mesure de la forme d’un volume ; la mesure est l’accord entre observateurs, et les seuils de Regan et Hamstra [[regan_hamstra1992]], mesurés sur des
-  figures planes, ne donnent qu’un ordre de grandeur de la tolérance (résumé lu). Détail : docs/bibliographie-par-type.md#groupe-forme.'
+  figures planes, ne donnent qu’un ordre de grandeur de la tolérance (résumé lu).'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -274,7 +273,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-30) : fiche rédigée, sans exemplaire, avec 27 épisodes proposés « à réaliser » (23 à la vue, 4 au toucher) ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-12-02) : fiche rédigée, relue en langage courant, encore sans exemplaire réellement observé ; vingt-sept épisodes sont proposés « à réaliser » (vingt-trois à la vue, quatre au toucher ; pour la vue, ils ne tiennent pas lieu d’exemplaires)'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -1162,7 +1161,7 @@ episodes_a_realiser:
   texte_fr: 'Une bouée couronne sur le lac Siskiyou, vue sur deux photos du même matin : un cylindre à axe courbe refermé, un anneau (prédiction, à éprouver).'
   texte_en: 'A ring lifebuoy on Lake Siskiyou, seen in two photographs of the same morning: a closed curved-axis cylinder, a ring (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 27 épisodes proposés « à réaliser » (episodes_a_realiser) : 23 à la vue, sur des photos dont la licence a été relevée par une API (11 le 2026-11-24, tous douteux faute d’une seconde vue ; 9 le 2026-11-29, sous deux vues déclarées ou plus, dont 4 sans doute ; 3 le 2026-11-30, sous deux vues déclarées, dont 1 sans doute) ; 4 au toucher le 2026-11-24, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, cinq valeurs ont un épisode sans doute (cylindre, prisme, pyramide, cylindre à axe courbe, aucune forme de la liste), d’où des paires non voisines sans doute, comme le cylindre et la pyramide'
+- 'exemplaires (aucun) ; 27 épisodes proposés « à réaliser » : 23 à la vue, sur des photos dont la licence a été relevée par une API (11 le 2026-11-24, tous douteux faute d’une seconde vue ; 9 le 2026-11-29, sous deux vues déclarées ou plus, dont 4 sans doute ; 3 le 2026-11-30, sous deux vues déclarées, dont 1 sans doute) ; 4 au toucher le 2026-11-24, sur des objets courants décrits (une bille, un dé à jouer, un crayon rond, un cornet de glace) ; au toucher, un épisode à réaliser peut tenir lieu d’exemplaire, pas à la vue ; deux valeurs non voisines sans doute : au toucher, sphère et cube ; à la vue, cinq valeurs ont un épisode sans doute (cylindre, prisme, pyramide, cylindre à axe courbe, aucune forme de la liste), d’où des paires non voisines sans doute, comme le cylindre et la pyramide'
 - 'toucher : aucun objet public n’est disponible au toucher ; les épisodes au toucher portent sur des objets courants décrits, sans photographie publique (choix de relecture (2026-11-24)) ; le toucher s’éprouve
   à part, et ses réponses ne s’ajoutent pas à celles de la vue'
 - 'vues : deux vues déclarées ou plus trouvées le 2026-11-29 pour le cylindre, le prisme, la pyramide, la sphère, le pavé et « aucune forme de la liste » (épisodes 16 à 24), et le 2026-11-30 pour l’ellipsoïde, le cône et le cylindre à axe courbe (épisodes 25 à 27) ; pour le cube, un objet public photographié sous au moins deux vues déclarées, ou un objet à voir en présence, reste à trouver'
@@ -1171,7 +1170,7 @@ manques:
 - 'le format des objets n’a pas encore de champ pour plusieurs vues ; une seconde vue se range aujourd’hui dans le crédit'
 - 'aucune mesure n’a été retenue pour le cône ni pour la bouée'
 - 'les dés anciens restent douteux, cube ou pavé, tant que la tolérance n’a pas de valeur : le dé en alliage de l’épisode 06, rangé en cube (environ 18 % d’écart entre arêtes d’après la page Commons ; fiche de découverte non lue), et le dé en os de l’épisode 21, rangé en pavé (environ 23 %) ; un dé ancien n’est pas toujours un cube : le repère du cube cite donc un dé à jouer moderne, et non plus un morceau de sucre (choix de relecture (2026-11-29))'
-- 'ovoïde (un œuf, à peine plus large d’un bout) : ellipsoïde ou « aucune », non tranché ; la règle de l’ovoïde plan (« aucune ») n’est pas étendue au volume'
+- 'ovoïde : la règle de la forme plane s’étend au volume, avec la même tolérance (choix de relecture (2026-12-02)) : un ovoïde dont les deux bouts diffèrent nettement va dans « aucune forme simple de la liste » ; un œuf à peine plus large d’un bout reste un ellipsoïde si l’écart est sous la tolérance ; il reste à fixer la tolérance ; tant qu’elle n’a pas de valeur, l’épisode 25 reste douteux'
 - 'tolérance numérique (cube et pavé, sphère et ellipsoïde ; flexion de l’axe entre cylindre et cylindre à axe courbe) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée'
 - 'tolérance du cube et du pavé (écart entre les arêtes) : à fixer dans le protocole d’accord d’après un état de l’art ; aucune valeur dans la fiche (choix de relecture (2026-11-29)) ; d’ici là, les épisodes de tolérance (les dés anciens) restent douteux ; sources repérées, sur des figures planes : S. Appelle, 1972, « Perception and discrimination as a function of stimulus orientation: the “oblique effect” in man and animals », Psychological Bulletin 78(4), 266-278, doi:10.1037/h0033117 (références vérifiées ; pas de résumé sur PubMed ; lecture d’un extrait du texte non vérifiée : performances meilleures pour les orientations horizontale et verticale qu’obliques, sans seuil chiffré retenu) ; D. Regan et S. J. Hamstra, 1992, « Shape discrimination and the judgement of perfect symmetry: dissociation of shape from size », Vision Research 32(10), 1845-1864, doi:10.1016/0042-6989(92)90046-L (résumé lu : erreur de 0,4 à 0,7 % pour juger un carré parfait ; seuil de discrimination du rapport des côtés de 1,6 % au mieux, pour une référence carrée ou ronde, plus élevé quand la référence s’en éloigne, en laboratoire ; article non lu) ; aucune source sur les volumes repérée ; ces chiffres de laboratoire ne valent pas tolérance (les épisodes se jugent à l’écran, sans comparaison directe) ; ils ne sont donnés que pour l’état de l’art'
 - 'ce que la liste ne couvre pas, dit franchement : les formes libres et organiques (un galet irrégulier, un drapé, un nuage), les surfaces gauches générales (surfaces sculptées), le tore comme valeur à
@@ -1187,39 +1186,15 @@ manques:
 - 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (emboîtement, courbure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés
   ; la relation avec le nombre de formes et celle avec la forme plane sont écrites des deux côtés, avec la même note'
 bloque_par: []
-a_relire:
-- label_fr
-- label_en
-- strate
-- note_base
-- définition
-- question_attentionnelle
-- contre_exemple
-- mesure
-- modalites
-- mode_de_presentation
-- conditions_critiques
-- note_conditions
-- note_tolerance
-- ancrage
-- porteur
-- condition_NA
-- espace_valeurs
-- note_categories
-- identite
-- relations
-- references
-- etat_de_l_art
-- nanay
-- transfert
-- enonces_testables
-- statut_note
-- episodes_a_realiser
-- manques
+a_relire: []
 relecture_explicative:
-  date: null
-  champs: []
-  a_reconfirmer: []
+  date: '2026-12-02'
+  champs:
+  - 'label_fr, label_en, strate, définition, question_attentionnelle, contre_exemple, mesure, modalites, mode_de_presentation, conditions_critiques, ancrage, porteur, identite, nanay, transfert, enonces_testables, references : relus en langage courant le 2026-12-02, validés tels quels (choix de relecture (2026-12-02))'
+  - 'note_base, note_conditions, note_tolerance, condition_NA, note_categories, relations, etat_de_l_art, statut_note, episodes_a_realiser, manques : relus et corrigés en langage courant le 2026-12-02 (choix de relecture (2026-12-02)) ; formulations internes retirées des textes relus (identifiants de types, nom de champ, chemin de fichier de la bibliographie) ; la mention « choix de relecture (date) » est conservée, règle d’attribution ; statut_note : la fiche reste en préparation et attend des exemplaires réellement observés ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire'
+  - 'note_categories, espace_valeurs (repère de l’ellipsoïde), manques : règle de l’ovoïde tranchée le 2026-12-02 (choix de relecture (2026-12-02)) ; la règle de la forme plane s’étend au volume, avec la même tolérance : un ovoïde dont les deux bouts diffèrent nettement va dans « aucune forme simple de la liste » ; un œuf à peine plus large d’un bout reste un ellipsoïde si l’écart est sous la tolérance ; tant que la tolérance n’a pas de valeur, l’épisode 25 reste douteux ; la question de l’ovoïde sort de a_reconfirmer, qui reçoit la question de publication : des épisodes proposés au toucher, pas encore observés, suffisent-ils à publier la fiche, à trancher en même temps pour le nombre de formes'
+  a_reconfirmer:
+  - 'Publication : des épisodes proposés au toucher, pas encore observés, suffisent-ils à publier la fiche ? La question sera tranchée en même temps pour le nombre de formes ; d’ici là, la fiche reste en préparation.'
 remarque:
 - '2026-11-30 : proposition d’épisodes du 2026-11-30, validée et corrigée en relecture : épisodes 25, 26 et 27 ajoutés, au rang principal, sous deux vues déclarées (œuf de verre, cône funéraire, bouée du lac Siskiyou) ; 25 et 26 douteux, 27 sans doute, lié à l’épisode 10 (même objet) ; rangs revus : 02 second de l’ellipsoïde, 04 variante du cône (15 reste le second), 10 variante de l’anneau ; repère du cône : pointe éventuellement émoussée ; 04 et 26 restent douteux pour la tolérance ; régime « à portée de main » pour les épisodes 25 et 26 ; l’épisode 27, comme l’épisode 10, n’est pas à portée de main ; statut_note et manques mis à jour ; choix de relecture (2026-11-30)'
 - '2026-11-29 : proposition d’épisodes du 2026-11-29, validée et corrigée en relecture : épisodes 16 à 24 ajoutés, sur des objets photographiés sous deux vues déclarées ou plus (16, 17, 18 et 24 sans doute ; 19 à 23 douteux) ; rangs revus sans doublon : 16 principal du cylindre (03 en variante), 17 principal du prisme (08 en second), 18 principal de la pyramide (09, même objet, en second), 24 principal de « aucune forme de la liste » (11, même objet, en variante) ; protocole d’écran des épisodes 01 à 11 aligné sur celui des épisodes neufs (écran d’au moins 50 cm de diagonale, vu à environ 50 à 70 cm, sans zoomer ni se rapprocher, 60 s au plus) ; repère du cube : « un dé à jouer moderne », le morceau de sucre retiré ; tolérance du cube et du pavé : pas de valeur dans la fiche, sources repérées (manques) ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
