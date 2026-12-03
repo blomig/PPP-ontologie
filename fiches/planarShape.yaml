@@ -16,8 +16,8 @@ strate: formel
 base_dependance:
   types: []
   facteurs_non_perceptuels: []
-note_base: 'Formel, sans base (décidé le 2026-11-23, choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme, comme elle désigne la zone dont on nomme la teinte ; on n’attribue
-  pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de formes (`ppp:elementaryShapeCount`), qui se fonde sur elle. Si l’épreuve montrait
+note_base: 'Formel, sans base (choix de relecture (2026-11-23)) : l’assertion désigne la pièce dont on nomme la forme, comme elle désigne la zone dont on nomme la teinte ; on n’attribue
+  pas d’abord un autre type. Découper un objet en pièces n’est pas l’affaire de cette fiche : c’est celle du nombre de formes, qui se fonde sur elle. Si l’épreuve montrait
   que nommer la forme suppose de découper d’abord l’objet, le type deviendrait semi-formel.'
 facettes:
 - forme
@@ -50,7 +50,7 @@ conditions_critiques:
 - angle
 - distance
 note_conditions: 'l’angle est critique : la valeur se juge sur la forme de la pièce elle-même, non sur son image sous un angle (un disque vu de biais se projette en ellipse, un carré en losange ou en trapèze) ; une vue de face ou plusieurs vues permettent de juger la pièce ; quand l’angle de vue n’est pas connu, l’assertion reste non tranchée. La distance est critique : de loin, un polygone à nombreux côtés se confond avec un disque, et un trait épais avec une bande ; la tolérance est déclarée dans le protocole. L’orientation de la pièce ne compte pas : un carré posé sur une pointe reste un carré. Les traits résistent à l’angle : une droite reste droite et une courbe reste courbe en projection, sauf vue par la tranche. On nomme la forme de la partie visible de la pièce ; si la forme de la pièce ne se voit pas (recouverte, coupée par le cadre), la valeur est non applicable pour cette pièce : la forme complétée n’est jamais nommée. Quand des pièces s’emboîtent (une forme peinte sur une toile carrée, un carré dans un carré), l’assertion nomme la pièce jugée ; le titre d’une œuvre qui nomme une forme n’est pas montré. Pour un quadrilatère, la vue de face compte particulièrement : l’image d’un rectangle vu de biais est un trapèze, celle d’un carré un losange ou un trapèze ; si une vue de biais est plausible et qu’aucune pièce de forme connue, dans la même image, ne contrôle la vue (une plaquette rectangulaire, un carré), l’épisode est douteux (choix de relecture (2026-11-26)).'
-note_tolerance: 'partition (décidée le 2026-11-23, choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un carré n’est pas aussi un rectangle ; une pièce est « carré » quand l’écart
+note_tolerance: 'partition (choix de relecture (2026-11-23)) : chaque pièce reçoit une seule valeur, un carré n’est pas aussi un rectangle ; une pièce est « carré » quand l’écart
   de son rapport d’aspect à 1 est inférieur à la tolérance déclarée, « rectangle » sinon ; de même « disque » et « ellipse » ; un trait est « trait » quand sa largeur est négligeable devant sa longueur
   à la tolérance déclarée. La tolérance est une valeur unique, commune à tous les observateurs, déclarée dans le protocole avant l’épreuve d’accord ; elle est nettement plus large que le seuil de discrimination
   de l’œil, et ne se confond pas avec lui (sinon presque aucun objet réel ne serait « carré ») ; aucune valeur n’est proposée ici. Une pièce faite à la main, un peu irrégulière, se juge elle aussi sur sa
@@ -65,7 +65,7 @@ ancrage:
   empreinte: 'f4514891'
 porteur: une pièce plane désignée par l’assertion (une forme peinte, imprimée, découpée ou en aplat sur une surface) ; une seule pièce par assertion
 arité: 1
-condition_NA: 'porteur en volume, dont la forme relève de la forme de volume (`ppp:solidShape`) ; la dimension se déclare à chaque assertion ; sur une photo, le porteur est la pièce photographiée, pas l’image.
+condition_NA: 'porteur en volume, dont la forme relève de la forme de volume ; la dimension se déclare à chaque assertion ; sur une photo, le porteur est la pièce photographiée, pas l’image.
   Pièce dont la forme ne se voit pas (recouverte, coupée par le cadre) : non applicable pour cette pièce ; la forme complétée n’est jamais nommée (choix de relecture (2026-11-24)).'
 espace_valeurs:
   echelle: nominale
@@ -134,7 +134,7 @@ espace_valeurs:
     label_en: no simple shape on the list
     repere: une forme qu’aucune autre valeur ne dit (une goutte, une tache, une silhouette de feuille, une étoile, un ovale à pointes)
     exemplaires: []
-note_categories: 'Liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste » (décidée le 2026-11-23, choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie unique. Euclide [[euclide_elements]] définit le cercle, classe les figures à côtés droits par leur nombre de côtés (trois, quatre, plus de quatre) et sépare carré, « oblong » (rectangle), losange et autres quadrilatères. L’ellipse vient des coniques ; un manuel en accès libre, OpenStax [[openstax_calculus3]], la donne comme trace des surfaces quadriques. Les sept formes planes de Biederman [[biederman1987]] (carré, cercle, rectangle, triangle, ellipse, trapèze, goutte) sont toutes couvertes, sauf la goutte, rangée dans « aucune ». Familles infinies regroupées : tous les polygones à cinq côtés ou plus forment une seule valeur ; la coupe à cinq est un choix, aucune source lue ne fixant de seuil perceptif sur le nombre de côtés. Les sous-types de triangles (équilatéral, isocèle, rectangle…) ne sont pas distingués. Les traits ne sont pas des figures au sens d’Euclide : ils sont gardés comme porteurs à une dimension. Partition, comme chez Euclide et dans l’usage que décrit De Villiers [[devilliers1994]] : chaque pièce reçoit une seule valeur (un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le carré reste un rectangle particulier en géométrie : la fiche le dit, la liste ne le code pas. Voisinages déclarés : disque et ellipse, carré et rectangle, triangle et autre quadrilatère (un trapèze dont la petite base tend vers un point se lit comme un triangle à pointe coupée ; choix de relecture (2026-11-26)), autre quadrilatère et polygone à cinq côtés ou plus, polygone à nombreux côtés et disque, trait droit et trait courbe. Règles de description (choix de relecture (2026-11-24)) : un disque est une surface pleine bornée par un cercle ; un cercle seulement tracé (un ensō, un cercle dessiné) est un trait courbe. L’orientation ne change pas la valeur : un carré posé sur une pointe reste un carré ; le mot « losange » pour ce carré est une lecture courante, non une valeur, et seul un losange qui n’est pas un carré est un autre quadrilatère. « Autre quadrilatère » ne couvre que les quadrilatères convexes : un quadrilatère concave (une pointe de flèche à quatre côtés) va dans « aucune forme simple de la liste » (choix de relecture (2026-11-26)). Les coins arrondis relèvent de la même tolérance pour toutes les formes à côtés droits, carré et rectangle compris. Un ovale à pointes ou un ovoïde plan (plus large d’un bout) n’est pas une ellipse : il va dans « aucune forme simple de la liste », à éprouver. Un trait fait de segments droits et de courbes se découpe en pièces, chacune nommée, comme pour le nombre de formes. Les reliefs et les marques de surface (craquelures, gravures, lettres peintes) ne changent pas la valeur. Une pièce mince d’épaisseur visible (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du découpage.'
+note_categories: 'Liste fermée de neuf formes planes et traits, plus « aucune forme simple de la liste » (choix de relecture (2026-11-23)) : une sélection dans des typologies établies, non une typologie unique. Euclide [[euclide_elements]] définit le cercle, classe les figures à côtés droits par leur nombre de côtés (trois, quatre, plus de quatre) et sépare carré, « oblong » (rectangle), losange et autres quadrilatères. L’ellipse vient des coniques ; un manuel en accès libre, OpenStax [[openstax_calculus3]], la donne comme trace des surfaces quadriques. Les sept formes planes de Biederman [[biederman1987]] (carré, cercle, rectangle, triangle, ellipse, trapèze, goutte) sont toutes couvertes, sauf la goutte, rangée dans « aucune ». Familles infinies regroupées : tous les polygones à cinq côtés ou plus forment une seule valeur ; la coupe à cinq est un choix, aucune source lue ne fixant de seuil perceptif sur le nombre de côtés. Les sous-types de triangles (équilatéral, isocèle, rectangle…) ne sont pas distingués. Les traits ne sont pas des figures au sens d’Euclide : ils sont gardés comme porteurs à une dimension. Partition, comme chez Euclide et dans l’usage que décrit De Villiers [[devilliers1994]] : chaque pièce reçoit une seule valeur (un carré n’est pas aussi un rectangle) ; les valeurs ne se recouvrent pas, la frontière entre voisins étant la tolérance déclarée (note de tolérance) ; le carré reste un rectangle particulier en géométrie : la fiche le dit, la liste ne le code pas. Voisinages déclarés : disque et ellipse, carré et rectangle, triangle et autre quadrilatère (un trapèze dont la petite base tend vers un point se lit comme un triangle à pointe coupée ; choix de relecture (2026-11-26)), autre quadrilatère et polygone à cinq côtés ou plus, polygone à nombreux côtés et disque, trait droit et trait courbe. Règles de description (choix de relecture (2026-11-24)) : un disque est une surface pleine bornée par un cercle ; un cercle seulement tracé (un ensō, un cercle dessiné) est un trait courbe. L’orientation ne change pas la valeur : un carré posé sur une pointe reste un carré ; le mot « losange » pour ce carré est une lecture courante, non une valeur, et seul un losange qui n’est pas un carré est un autre quadrilatère. « Autre quadrilatère » ne couvre que les quadrilatères convexes : un quadrilatère concave (une pointe de flèche à quatre côtés) va dans « aucune forme simple de la liste » (choix de relecture (2026-11-26)). Les coins arrondis relèvent de la même tolérance pour toutes les formes à côtés droits, carré et rectangle compris. Un ovale à pointes ou un ovoïde plan (plus large d’un bout) n’est pas une ellipse : il va dans « aucune forme simple de la liste », à éprouver. Un trait fait de segments droits et de courbes se découpe en pièces, chacune nommée, comme pour le nombre de formes. Les reliefs et les marques de surface (craquelures, gravures, lettres peintes) ne changent pas la valeur. Une pièce mince d’épaisseur visible (un plateau, une assise) se nomme en plan (disque) ou en volume (cylindre court) selon la dimension que déclare l’assertion ; le nombre de formes n’en change pas. La valeur de forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties) ; « aucune » pour l’objet entier et des formes de la liste pour ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du découpage.'
 identite: Nom de la forme simple d’une pièce plane, pas le nombre de pièces (nombre de formes), pas la forme d’un volume (forme de volume), pas la découpure d’une silhouette (découpure), pas le degré de
   courbure d’un tronçon (courbure), pas la netteté du bord, pas la taille (taille perçue).
 relations:
@@ -222,7 +222,7 @@ etat_de_l_art: 'Il n’existe pas une typologie unique des formes simples, mais 
   (chaque figure n’y reçoit qu’une classe) (texte lu). L’ellipse vient des coniques, dont le traité ancien d’Apollonius n’a pas été lu ; le manuel OpenStax [[openstax_calculus3]] la donne comme trace des
   surfaces quadriques (texte lu). Biederman [[biederman1987]] ajoute à ses volumes sept formes planes (texte lu sur une copie non officielle). Regan et Hamstra [[regan_hamstra1992]] mesurent la finesse
   de l’œil près du carré et du cercle parfaits (résumé lu). Aucune source lue ne fixe de seuil perceptif sur le nombre de côtés : la saisie immédiate d’un petit nombre, qu’étudient Mandler et Shebo [[mandler_shebo1982]],
-  porte sur des collections d’éléments (résumé liminaire lu). Il n’existe pas d’échelle de mesure de la forme d’une pièce ; la mesure est l’accord entre observateurs. Détail : docs/bibliographie-par-type.md#groupe-forme.'
+  porte sur des collections d’éléments (résumé liminaire lu). Il n’existe pas d’échelle de mesure de la forme d’une pièce ; la mesure est l’accord entre observateurs. '
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -251,7 +251,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-11-29) : fiche rédigée, sans exemplaire, avec 21 épisodes proposés « à réaliser » ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-12-02) : fiche rédigée, relue en langage courant, encore sans exemplaire réellement observé ; vingt-sept épisodes sont proposés « à réaliser », tous à la vue ; un épisode à la vue ne tient pas lieu d’exemplaire ; la fiche attend au moins un exemplaire relu, réellement observé'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -263,7 +263,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-01
   realisation: a_realiser
   region_attendue: disc
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: 'un mât de signalisation sur une route communale à Aix-les-Bains (description de la page Commons) : de haut en bas, un panneau rond « 30 », un panonceau rectangulaire « RAPPEL », un panneau triangulaire
     de danger « ! », un panonceau rectangulaire « SORTIE DE VEHICULES » ; vus à peu près de face ; photographie de Mathis Bqt, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg),
     licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -300,7 +300,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-02
   realisation: a_realiser
   region_attendue: disc
-  rang_exemplaire: second
+  rang_exemplaire: variante
   objet: 'vue de salle : trois tableaux carrés de Malevitch accrochés côte à côte (« GRM » dans le titre du fichier, sigle usuel du Musée russe d’État, Saint-Pétersbourg ; lieu non lu ailleurs), un carré
     noir, un disque noir, une croix noire, chacun sur fond blanc, dans un cadre blanc ; photo prise de face ; la page ne donne ni dates ni numéros d’inventaire ; notice du musée non lue ; photographie de
     shakko, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le
@@ -457,7 +457,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-06
   realisation: a_realiser
   region_attendue: square
-  rang_exemplaire: second
+  rang_exemplaire: variante
   objet: 'deux panneaux sur la D903, Haute-Savoie (description de la page Commons) : en haut, le panneau de route prioritaire, une plaque carrée posée sur une pointe, blanche, avec un carré jaune plus petit
     posé lui aussi sur une pointe ; en dessous, une plaque ronde barrée ; vus à peu près de face, un peu d’en bas ; photographie de Marc Mongenet, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:D903_panneaux_AB6_B31_zoom.jpg),
     licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -496,7 +496,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-07
   realisation: a_realiser
   region_attendue: rectangle
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: 'un mât de signalisation sur une route communale à Aix-les-Bains (description de la page Commons) : de haut en bas, un panneau rond « 30 », un panonceau rectangulaire « RAPPEL », un panneau triangulaire
     de danger « ! », un panonceau rectangulaire « SORTIE DE VEHICULES » ; vus à peu près de face ; photographie de Mathis Bqt, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Panneaux_de_signalisation_-_B14,_A14_et_M9z.jpg),
     licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -641,7 +641,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-11
   realisation: a_realiser
   region_attendue: polygonFiveOrMoreSides
-  rang_exemplaire: principal
+  rang_exemplaire: second
   objet: 'panneau d’arrêt à Luang Prabang, Laos (description de la page Commons) : plaque à huit côtés droits, liseré blanc, fond rouge, mot en écriture lao, quatre rivets ; vue de face, cadrée serrée ;
     photographie de CEphoto, Uwe Aranas, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Luang-Prabang_Laos_Stop-Sign-01.jpg), licence CC BY-SA 3.0 ; licence relevée par l’API de Commons
     le 2026-11-24 (lecture des règles, pas un avis juridique)'
@@ -676,7 +676,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-12
   realisation: a_realiser
   region_attendue: polygonFiveOrMoreSides
-  rang_exemplaire: second
+  rang_exemplaire: variante
   objet: sol de carreaux blancs à six côtés, joints sombres, dans des toilettes (description de la page Commons) ; vue d’au-dessus, à peu près de face ; lieu non identifié au-delà de la page ; photographie
     d’Epolk, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hexagonal_floor_tiles.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le 2026-11-24 (lecture des règles, pas
     un avis juridique)
@@ -818,7 +818,7 @@ episodes_a_realiser:
 - id: ppp-a:ep-planarShape-16
   realisation: a_realiser
   region_attendue: noListedShape
-  rang_exemplaire: principal
+  rang_exemplaire: variante
   objet: 'vue de salle : trois tableaux carrés de Malevitch accrochés côte à côte (« GRM » dans le titre du fichier, sigle usuel du Musée russe d’État, Saint-Pétersbourg ; lieu non lu ailleurs), un carré
     noir, un disque noir, une croix noire, chacun sur fond blanc, dans un cadre blanc ; photo prise de face ; la page ne donne ni dates ni numéros d’inventaire ; notice du musée non lue ; photographie de
     shakko, sur Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Malevich%27s_black_suprematist_paintings_(GRM)_by_shakko_01.jpg), licence CC BY-SA 4.0 ; licence relevée par l’API de Commons le
@@ -1019,8 +1019,161 @@ episodes_a_realiser:
   note_en: 'another ensō, a larger and sharper image than that of episode 15 (499 × 295 px); same value, same reading doubt; licence credit: none (public domain according to the API); courtesy credit: Bankei Yōtaku, Wikimedia Commons'
   texte_fr: 'Un ensō attribué à Bankei : un trait courbe (prédiction incertaine, à éprouver).'
   texte_en: 'An ensō attributed to Bankei: a curved stroke (uncertain prediction, to be tested).'
+- id: ppp-a:ep-planarShape-22
+  realisation: a_realiser
+  region_attendue: disc
+  rang_exemplaire: principal
+  objet: 'assiette en céramique à glaçure lustrée, IXe siècle, attribuée probablement à Bassora, Irak (notice de l’API : « probably Basra », « Iraq »), diamètre du bord 40,6 cm, hauteur 3,2 cm, Metropolitan Museum of Art, New York, n° 1976.309 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/452821) ; une photographie du musée, l’assiette vue de face, par-dessus ; https://images.metmuseum.org/CRDImages/is/original/DP122930.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'earthenware plate with luster glaze, 9th century, attributed probably to Basra, Iraq (API record: “probably Basra”, “Iraq”), rim diameter 40.6 cm, height 3.2 cm, Metropolitan Museum of Art, New York, no. 1976.309 (record read through the museum API: https://www.metmuseum.org/art/collection/search/452821); one museum photograph, the plate seen face on, from above; https://images.metmuseum.org/CRDImages/is/original/DP122930.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est l’assiette entière, bord compris (pas le décor intérieur, pas les petits cercles peints)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole plate, rim included (not the inner decoration, not the small painted circles)
+  consigne: Regardez seulement l’assiette entière, bord compris, sans le décor peint. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole plate, rim included, without the painted decoration. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face, par-dessus ; une seule photographie, suffisante pour une pièce plane vue de face ; la photographie est un carré que l’assiette remplit presque, le contour est un cercle ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen face on, from above; a single photograph, enough for a planar piece seen face on; the photograph is a square that the plate almost fills, the outline is a circle; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: non
+  note: 'lève le doute d’angle de l’épisode 01 (un panneau rond « à peu près de face ») : ici la vue est de face, par-dessus, comme le repère (« une assiette vue de face ») ; la pièce a une légère profondeur (3,2 cm pour 40,6 cm de diamètre) : on juge le contour en plan, dimension déclarée en plan ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'removes the angle doubt of episode 01 (a round sign “more or less face on”): here the view is face on, from above, as in the reference (“a plate seen face on”); the piece has a slight depth (3.2 cm for a diameter of 40.6 cm): the outline is judged in the plane, declared dimension in the plane; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Une assiette du IXe siècle du Metropolitan Museum of Art (1976.309), vue de face : un disque (prédiction, à éprouver).'
+  texte_en: 'A 9th-century plate at the Metropolitan Museum of Art (1976.309), seen face on: a disc (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-23
+  realisation: a_realiser
+  region_attendue: square
+  rang_exemplaire: second
+  objet: 'carreau de terre cuite, Chelsea, Massachusetts, vers 1882-1884, Metropolitan Museum of Art, New York, n° 1977.373.7 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/8528) ; deux photographies du musée : la face glaçurée, à motif de chevrons, puis le dos, estampé du nom de l’atelier et du numéro d’inventaire à l’encre ; https://images.metmuseum.org/CRDImages/ad/original/DP252054.jpg (vue 1, la face) ; https://images.metmuseum.org/CRDImages/ad/original/DP252063.jpg (vue 2, le dos) ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'earthenware tile, Chelsea, Massachusetts, about 1882-1884, Metropolitan Museum of Art, New York, no. 1977.373.7 (record read through the museum API: https://www.metmuseum.org/art/collection/search/8528); two museum photographs: the glazed face, with a chevron pattern, then the back, stamped with the workshop’s name and the inventory number in ink; https://images.metmuseum.org/CRDImages/ad/original/DP252054.jpg (view 1, the face); https://images.metmuseum.org/CRDImages/ad/original/DP252063.jpg (view 2, the back); CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: monter les deux vues côte à côte, à la même hauteur, dans l’ordre cité ; ne rien recadrer ; le porteur est le carreau entier, jugé sur la face (vue 1) ; le dos sert à l’identification
+  preparation_en: mount the two views side by side, at the same height, in the order cited; no cropping; the bearer is the whole tile, judged on the face (view 1); the back is for identification
+  consigne: Regardez seulement le carreau entier, sur la face glaçurée, sans le motif en relief. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole tile, on the glazed face, without the relief pattern. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproductions à plat, vue de face ; deux vues du même carreau (face et dos) ; les bords opposés de la face paraissent parallèles, ce qui montre la vue de face ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproductions, seen face on; two views of the same tile (face and back); the opposite edges of the face appear parallel, which shows the front view; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: oui
+  motif_doute: 'contradiction entre la notice (15,6 × 7,9 cm, un rectangle) et les deux photographies (un carreau carré) ; le bandeau de l’épisode 24, du même atelier, a des dimensions voisines (15,4 × 5,4 cm) : la notice ou la photographie peut porter sur un autre exemplaire'
+  motif_doute_en: 'a contradiction between the record (15.6 × 7.9 cm, a rectangle) and the two photographs (a square tile); the border tile of episode 24, from the same workshop, has neighbouring dimensions (15.4 × 5.4 cm): the record or the photograph may belong to another specimen'
+  note: 'lève le doute d’angle de l’épisode 05 (un aplat presque carré, notice de musée non lue) : ici la vue est de face, les bords opposés paraissent parallèles ; les deux photographies, face et dos, montrent un carreau carré ; la notice donne 15,6 × 7,9 cm, ce qui serait un rectangle ; le bandeau de l’épisode 24, du même atelier, a des dimensions voisines (15,4 × 5,4 cm) : la notice ou la photographie peut porter sur un autre exemplaire. Recherche du 2026-12-02 : aucune vue avec échelle dans les deux photographies de 1977.373.7, ni dans celles des numéros d’accession liés 1977.373.1 à .16 ; le champ structuré « measurements » de l’API répète Height 15,6, Width 7,9, sans autre mesure ; Wikidata (Q116341738) n’a pas de dimensions ; le dos photographié porte le numéro d’inventaire 1977.373.7 à l’encre, ce qui lie les vues à ce numéro. Les notices 1977.373.1 à .8 portent toutes les mêmes dimensions 15,6 × 7,9 cm, et leurs photographies sont toutes carrées ; les notices 1977.373.9 et .10 portent 10,8 × 10,8 cm (un carré), et leurs photographies sont rectangulaires : deux formats de notice semblent avoir été attribués à l’envers des photographies ; la contradiction n’est pas levée, et elle vaut pour tout ce bloc de notices. Forme une paire avec l’épisode 24 : un bandeau rectangulaire du même atelier (objets distincts). Mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'removes the angle doubt of episode 05 (an almost square field, museum record not read): here the view is face on, the opposite edges appear parallel; both photographs, face and back, show a square tile; the record gives 15.6 × 7.9 cm, which would be a rectangle; the border tile of episode 24, from the same workshop, has neighbouring dimensions (15.4 × 5.4 cm): the record or the photograph may belong to another specimen. Search of 2026-12-02: no view with a scale in the two photographs of 1977.373.7, nor in those of the related accession numbers 1977.373.1 to .16; the API’s structured “measurements” field repeats Height 15.6, Width 7.9, with no other measurement; Wikidata (Q116341738) has no dimensions; the photographed back bears the inventory number 1977.373.7 in ink, which ties the views to this number. The records for 1977.373.1 to .8 all give the same dimensions 15.6 × 7.9 cm, and their photographs are all square; the records for 1977.373.9 and .10 give 10.8 × 10.8 cm (a square), and their photographs are rectangular: two record formats appear to have been assigned the wrong way round relative to the photographs; the contradiction is not removed, and it holds for this whole block of records. It forms a pair with episode 24: a rectangular border tile from the same workshop (distinct objects). Licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un carreau de Chelsea (Massachusetts) du Metropolitan Museum of Art (1977.373.7), vu de face : un carré (prédiction, à éprouver).'
+  texte_en: 'A Chelsea, Massachusetts tile at the Metropolitan Museum of Art (1977.373.7), seen face on: a square (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-24
+  realisation: a_realiser
+  region_attendue: rectangle
+  rang_exemplaire: principal
+  objet: 'carreau de bandeau en terre cuite, Chelsea, Massachusetts, 1881, 15,4 × 5,4 × 1 cm (notice), Metropolitan Museum of Art, New York, n° 1971.182.9 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/578) ; une photographie du musée, le carreau vu de face ; https://images.metmuseum.org/CRDImages/ad/original/196990.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'border tile of earthenware, Chelsea, Massachusetts, 1881, 15.4 × 5.4 × 1 cm (record), Metropolitan Museum of Art, New York, no. 1971.182.9 (record read through the museum API: https://www.metmuseum.org/art/collection/search/578); one museum photograph, the tile seen face on; https://images.metmuseum.org/CRDImages/ad/original/196990.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le carreau entier, y compris la bande moulurée du haut (pas le motif d’osier en relief)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole tile, including the moulded upper band (not the wicker pattern in relief)
+  consigne: Regardez seulement le carreau entier, bande du haut comprise, sans le motif en relief. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole tile, upper band included, without the relief pattern. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face ; une seule photographie ; les bords opposés paraissent parallèles, ce qui montre la vue de face ; photographie en noir et blanc ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen face on; a single photograph; the opposite edges appear parallel, which shows the front view; black and white photograph; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: non
+  note: 'forme une paire avec l’épisode 23 : un carreau carré du même atelier, à Chelsea, deux ans plus tard ; les dimensions de la notice (15,4 × 5,4 cm) font un rectangle franc, rapport d’environ 2,85, hors du voisinage du carré ; lève le doute d’angle de l’épisode 07 (un panonceau sur le même mât que l’épisode 01, « à peu près de face ») ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'forms a pair with episode 23: a square tile from the same workshop, in Chelsea, two years later; the record’s dimensions (15.4 × 5.4 cm) make a clear rectangle, a ratio of about 2.85, outside the neighbourhood of the square; removes the angle doubt of episode 07 (a small sign on the same post as episode 01, “more or less face on”); licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un carreau de bandeau de Chelsea (Massachusetts) du Metropolitan Museum of Art (1971.182.9), vu de face : un rectangle (prédiction, à éprouver).'
+  texte_en: 'A Chelsea, Massachusetts border tile at the Metropolitan Museum of Art (1971.182.9), seen face on: a rectangle (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-25
+  realisation: a_realiser
+  region_attendue: polygonFiveOrMoreSides
+  rang_exemplaire: principal
+  objet: 'carreau hexagonal à décor floral, vers 1535, attribué à Iznik, Turquie (notice de l’API : « Iznik », « Turkey »), 24,6 × 28,3 cm, épaisseur 2,1 cm, Metropolitan Museum of Art, New York, n° 40.181.11 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/450368) ; une photographie du musée, le carreau vu de face ; https://images.metmuseum.org/CRDImages/is/original/sf40-181-11.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'hexagonal tile with a floral design, about 1535, attributed to Iznik, Turkey (API record: “Iznik”, “Turkey”), 24.6 × 28.3 cm, 2.1 cm thick, Metropolitan Museum of Art, New York, no. 40.181.11 (record read through the museum API: https://www.metmuseum.org/art/collection/search/450368); one museum photograph, the tile seen face on; https://images.metmuseum.org/CRDImages/is/original/sf40-181-11.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le carreau entier, bord compris (pas le décor floral)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole tile, edge included (not the floral decoration)
+  consigne: Regardez seulement le carreau entier, bord compris, sans le décor peint. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole tile, edge included, without the painted decoration. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face ; une seule photographie ; les côtés opposés paraissent parallèles, ce qui montre la vue de face ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen face on; a single photograph; the opposite sides appear parallel, which shows the front view; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: non
+  note: 'lève le doute d’identification de l’épisode 12 (carreaux hexagonaux d’un sol, lieu non identifié) : ici le carreau est inventorié, la notice lue par l’API ; le repère de la région cite « un carreau hexagonal » ; les dimensions de la notice (28,3 cm sur 24,6 cm) donnent un rapport d’environ 1,15, celui d’un hexagone régulier (pointe à pointe sur plat à plat : 2/√3, soit environ 1,155) ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'removes the identification doubt of episode 12 (hexagonal floor tiles, place not identified): here the tile is inventoried, the record read through the API; the region’s reference cites “a hexagonal tile”; the record’s dimensions (28.3 cm by 24.6 cm) give a ratio of about 1.15, that of a regular hexagon (point-to-point over flat-to-flat: 2/√3, about 1.155); licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un carreau hexagonal d’Iznik du Metropolitan Museum of Art (40.181.11), vu de face : un polygone à six côtés (prédiction, à éprouver).'
+  texte_en: 'A hexagonal Iznik tile at the Metropolitan Museum of Art (40.181.11), seen face on: a six-sided polygon (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-26
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: principal
+  objet: 'carreau en étoile à huit pointes, à feuillage et inscription, daté 663 de l’hégire (1264-1265), fait probablement à Kashan, Iran (notice de l’API : « probably Kashan », « Iran »), 20,3 × 20,3 cm, Metropolitan Museum of Art, New York, n° 41.165.28 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/450444) ; une photographie du musée, le carreau vu de face ; https://images.metmuseum.org/CRDImages/is/original/DP247853.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'eight-pointed star tile with foliage and inscription, dated 663 AH (1264-1265), made probably in Kashan, Iran (API record: “probably Kashan”, “Iran”), 20.3 × 20.3 cm, Metropolitan Museum of Art, New York, no. 41.165.28 (record read through the museum API: https://www.metmuseum.org/art/collection/search/450444); one museum photograph, the tile seen face on; https://images.metmuseum.org/CRDImages/is/original/DP247853.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le carreau entier, pointes comprises (pas le décor ni l’inscription)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole tile, points included (not the decoration or the inscription)
+  consigne: Regardez seulement le carreau entier, pointes comprises, sans le décor ni l’inscription. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole tile, points included, without the decoration or the inscription. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face ; une seule photographie ; les pointes opposées s’alignent, ce qui montre la vue de face ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen face on; a single photograph; the opposite points line up, which shows the front view; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: non
+  note: 'le repère de « aucune forme simple de la liste » cite « une étoile » ; lève le doute d’identification de l’épisode 16 (une croix noire en salle, notice du musée non lue) : ici le carreau est inventorié, la notice lue par l’API, datée ; une étoile n’est pas un polygone de la liste (ce n’est pas une figure convexe à côtés droits d’un seul tenant simple) ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'the reference for “no simple shape on the list” cites “a star”; removes the identification doubt of episode 16 (a black cross in a gallery, museum record not read): here the tile is inventoried, the record read through the API, dated; a star is not a polygon on the list (it is not a single simple convex straight-sided figure); licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un carreau en étoile à huit pointes, probablement de Kashan, du Metropolitan Museum of Art (41.165.28), vu de face : aucune forme simple de la liste, une étoile (prédiction, à éprouver).'
+  texte_en: 'An eight-pointed star tile, probably from Kashan, at the Metropolitan Museum of Art (41.165.28), seen face on: no simple shape on the list, a star (prediction, to be tested).'
+- id: ppp-a:ep-planarShape-27
+  realisation: a_realiser
+  region_attendue: noListedShape
+  rang_exemplaire: second
+  objet: 'carreau en croix, seconde moitié du XIIIe ou début du XIVe siècle, fait en Iran (notice de l’API : « Iran »), haut de 21,3 cm, épais de 1,6 cm, Metropolitan Museum of Art, New York, n° 1975.30 (notice lue par l’API du musée : https://www.metmuseum.org/art/collection/search/452705) ; une photographie du musée, le carreau vu de face, isolé ; https://images.metmuseum.org/CRDImages/is/original/DP120825.jpg ; CC0 selon l’API ouverte du Met (« isPublicDomain » vrai), relevé le 2026-12-02 (lecture des règles, pas un avis juridique)'
+  objet_en: 'cross-shaped tile, second half of the 13th or early 14th century, made in Iran (API record: “Iran”), 21.3 cm high, 1.6 cm thick, Metropolitan Museum of Art, New York, no. 1975.30 (record read through the museum API: https://www.metmuseum.org/art/collection/search/452705); one museum photograph, the tile seen face on, on its own; https://images.metmuseum.org/CRDImages/is/original/DP120825.jpg; CC0 according to the Met open API (“isPublicDomain” true), read on 2026-12-02 (a reading of the rules, not legal advice)'
+  preparation: afficher l’image citée, en plein écran ; ne rien recadrer ; le porteur est le carreau entier, branches comprises (pas le décor doré)
+  preparation_en: display the cited image full screen; no cropping; the bearer is the whole tile, arms included (not the gilt decoration)
+  consigne: Regardez seulement le carreau entier, branches comprises, sans le décor. On juge la forme en plan, comme une forme sur une surface. Jugez la forme de la pièce elle-même, pas son image sous l’angle de la photo, ni sa taille, ni sa couleur, ni ce qui est peint ou gravé dessus. Cette forme plane est-elle un disque, une ellipse, un carré, un rectangle, un triangle, un autre quadrilatère, un polygone à cinq côtés ou plus, un trait droit, un trait courbe, ou aucune de ces formes ? Donnez une seule réponse.
+  consigne_en: Look only at the whole tile, arms included, without the decoration. The shape is judged in the plane, as a shape on a surface. Judge the shape of the piece itself, not its image at the angle of the photograph, nor its size, its colour or what is painted or engraved on it. Is this planar shape a disc, an ellipse, a square, a rectangle, a triangle, another quadrilateral, a polygon with five or more sides, a straight stroke, a curved stroke, or none of these shapes? Give a single answer.
+  conditions:
+    presentation: screen
+    lumiere: unknown
+    distance: near
+    angle: frontal
+    duree: exam
+    yeux: ouverts
+    yeux_en: open
+    note: 'reproduction à plat, vue de face ; une seule photographie ; les branches opposées s’alignent, ce qui montre la vue de face ; image(s) entière(s) occupant la largeur d’un écran d’au moins 50 cm de diagonale, vue à environ 50 à 70 cm, sans zoomer ni se rapprocher ; 60 s au plus ; la facette `distance` décrit la prise de vue, non la place devant l’écran ; dimension déclarée : en plan'
+    note_en: 'flat reproduction, seen face on; a single photograph; the opposite arms line up, which shows the front view; whole image(s) filling the width of a screen of at least 50 cm diagonal, viewed from about 50 to 70 cm, without zooming in or moving closer; 60 s at most; the `distance` facet describes the photograph, not the viewer’s place in front of the screen; declared dimension: in the plane'
+  doute: non
+  note: 'le repère de « aucune forme simple de la liste » cite aussi « une croix » ; même valeur que l’épisode 26 (une étoile), autre objet, d’où le rang second ; les bouts des branches sont en pointe, ce n’est pas une croix à branches rectangulaires, mais c’est bien une croix, hors de la liste ; mention de la licence : aucune (CC0 selon l’API du Met)'
+  note_en: 'the reference for “no simple shape on the list” also cites “a cross”; the same value as episode 26 (a star), another object, hence the second rank; the ends of the arms are pointed, it is not a cross with rectangular arms, but it is a cross, off the list; licence credit: none (CC0 according to the Met API)'
+  texte_fr: 'Un carreau en croix d’Iran du Metropolitan Museum of Art (1975.30), vu de face : aucune forme simple de la liste, une croix (prédiction, à éprouver).'
+  texte_en: 'A cross-shaped tile from Iran at the Metropolitan Museum of Art (1975.30), seen face on: no simple shape on the list, a cross (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; 21 épisodes proposés « à réaliser » (17 le 2026-11-24, 2 le 2026-11-26, 2 le 2026-11-29 ; episodes_a_realiser), sur des photos de Wikimedia Commons, licences relevées par l’API ; chaque valeur a au moins un épisode ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; trois paires de valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe, autre quadrilatère et aucune (la plaque en trapèze du signal ferroviaire, la croix noire)'
+- 'exemplaires (aucun) ; 27 épisodes proposés « à réaliser » (17 le 2026-11-24, 2 le 2026-11-26, 2 le 2026-11-29, 6 le 2026-12-02), sur des photos de Wikimedia Commons et du Metropolitan Museum of Art, licences relevées par l’API ; chaque valeur a au moins un épisode ; un épisode à la vue ne tient jamais lieu d’exemplaire (choix de relecture (2026-12-02)) : la fiche, qui ne se perçoit que par la vue, ne se publie qu’avec au moins un exemplaire relu, réellement observé ; trois paires de valeurs non voisines sans doute : carré et aucune (le carré noir, la croix noire), triangle et trait courbe, autre quadrilatère et aucune (la plaque en trapèze du signal ferroviaire, la croix noire)'
+- 'ellipse de face, triangle plus net, traits de face : aucun nouvel épisode plus net, de face et identifiable n’a été retenu (choix de relecture (2026-12-02)) ; l’ellipse et le triangle restent ceux déjà proposés ; les traits des épisodes 13 et 14 restent vus de biais'
 - '« autre quadrilatère » : manque levé (choix de relecture (2026-11-26)) : deux épisodes nets, sans doute, un trapèze (la plaque du signal ferroviaire) et un parallélogramme (une pièce de tangram en aluminium), la vue de face étant contrôlée dans chaque image par une pièce de forme connue ; la fenêtre à peine trapézoïdale et le quadrilatère presque carré restent comme épisodes de tolérance'
 - 'tolérance numérique (carré et rectangle, disque et ellipse, trait et aplat, coins arrondis) : à déclarer dans le protocole avant l’épreuve d’accord ; aucune valeur proposée ; les épisodes de la fenêtre et du quadrilatère presque carré en dépendent'
 - 'tolérance d’angle et de rapport des côtés : à fixer dans le protocole d’accord d’après un état de l’art (en degrés pour les angles, en pourcentage pour les côtés) ; aucune valeur dans la fiche (choix de relecture (2026-11-29)) ; d’ici là, les épisodes de tolérance restent douteux ; sources repérées : S. Appelle, 1972, « Perception and discrimination as a function of stimulus orientation: the “oblique effect” in man and animals », Psychological Bulletin 78(4), 266-278, doi:10.1037/h0033117 (références vérifiées ; pas de résumé sur PubMed ; lecture d’un extrait du texte non vérifiée : performances meilleures pour les orientations horizontale et verticale qu’obliques, sans seuil chiffré retenu) ; D. Regan et S. J. Hamstra, 1992, « Shape discrimination and the judgement of perfect symmetry: dissociation of shape from size », Vision Research 32(10), 1845-1864, doi:10.1016/0042-6989(92)90046-L (résumé lu : erreur de 0,4 à 0,7 % pour juger un carré parfait ; seuil de discrimination du rapport des côtés de 1,6 % au mieux, pour une référence carrée ou ronde, plus élevé quand la référence s’en éloigne, en laboratoire ; article non lu) ; seuils de discrimination d’orientation chiffrés et échelles de forme plane : non lus, à chercher ; ces chiffres de laboratoire ne valent pas tolérance (les épisodes se jugent à l’écran, sans comparaison directe) ; ils ne sont donnés que pour l’état de l’art'
@@ -1036,40 +1189,15 @@ manques:
 - 'toucher : les formes en relief (une pièce découpée qu’on palpe) ne sont pas traitées ; modalité vision seule'
 - 'relations : chaque relation symétrique est écrite sur cette fiche ; les fiches publiques visées (courbure, découpure, taille perçue) ne sont pas modifiées, le site affichant la relation des deux côtés ; la relation avec le nombre de formes et celle avec la forme de volume sont écrites des deux côtés, avec la même note'
 bloque_par: []
-a_relire:
-- label_fr
-- label_en
-- strate
-- note_base
-- définition
-- question_attentionnelle
-- contre_exemple
-- mesure
-- modalites
-- mode_de_presentation
-- conditions_critiques
-- note_conditions
-- note_tolerance
-- ancrage
-- porteur
-- condition_NA
-- espace_valeurs
-- note_categories
-- identite
-- relations
-- references
-- etat_de_l_art
-- nanay
-- transfert
-- enonces_testables
-- statut_note
-- note_tolerance
-- episodes_a_realiser
-- manques
+a_relire: []
 relecture_explicative:
-  date: null
-  champs: []
+  date: '2026-12-02'
+  champs:
+  - 'label_fr, label_en, strate, définition, question_attentionnelle, contre_exemple, mesure, modalites, mode_de_presentation, conditions_critiques, note_conditions, ancrage, porteur, identite, nanay, transfert, enonces_testables, references : relus en langage courant le 2026-12-02, validés tels quels (choix de relecture (2026-12-02))'
+  - 'note_base, note_tolerance, condition_NA, note_categories, relations, etat_de_l_art, statut_note, episodes_a_realiser, manques : relus et corrigés en langage courant le 2026-12-02 (choix de relecture (2026-12-02)) ; formulations internes retirées des textes relus (identifiants de types, nom de champ, chemin de fichier de la bibliographie) ; la mention « choix de relecture (date) » est conservée, règle d’attribution ; seuls les doublons « décidé le (date), choix de relecture (date) » sont raccourcis ; manques : la règle des épisodes à réaliser est celle du 2026-12-02 (un épisode à la vue ne compte jamais pour le palier) ; statut_note : la fiche reste en préparation et attend un exemplaire relu, réellement observé'
+  - 'espace_valeurs (labels et repères des dix régions), relations : relus et validés tels quels'
   a_reconfirmer: []
+  remarque: relecture en langage courant faite le 2026-12-02 (choix de relecture (2026-12-02)) ; rien n’est en attente ; la fiche reste non publiable faute d’exemplaire réellement observé
 remarque:
 - '2026-11-29 : proposition d’épisodes du 2026-11-29, validée et corrigée en relecture : épisodes 20 (le quadrilatère rouge de Malevitch photographié en salle, dans son cadre, pièce témoin de la vue de face ; autre quadrilatère, douteux, rang variante, lié à 10) et 21 (un autre ensō ; trait courbe, douteux, rang variante) ajoutés ; protocole d’écran des épisodes 01 à 19 aligné sur celui des épisodes neufs (écran d’au moins 50 cm de diagonale, vu à environ 50 à 70 cm, sans zoomer ni se rapprocher, 60 s au plus) ; tolérance d’angle et de rapport des côtés : pas de valeur dans la fiche, sources repérées (manques) ; statut_note et manques mis à jour ; choix de relecture (2026-11-29)'
 - '2026-11-26 : version corrigée de la proposition d’épisodes, validée en relecture : épisode 20 (tangram magnétique) retiré, non intégré ; notes de 18 et 19 : angles et rapports = mesures associées faites
@@ -1083,3 +1211,4 @@ remarque:
   (épisode 04 rangé dans aucune) ; partie visible, sinon NA (consigne de l’épisode 04 sans complétion) ; trait mixte découpé (épisode 17 ramené au bec, trait droit) ; traits et angle (note_conditions) ;
   porteurs emboîtés nommés (note_conditions) ; titres non montrés (note_conditions) ; niveau du porteur, phrase commune aux trois fiches de forme ; un dernier point renvoyé aux manques ; a_relire complété
   (note_tolerance, episodes_a_realiser, manques)'
+- '2026-12-02 : relecture explicative en langage courant ; note_base, note_tolerance, condition_NA, note_categories, etat_de_l_art, manques corrigés (identifiants de types, nom de champ et chemin de fichier retirés ; doublons « décidé le (date), choix de relecture (date) » raccourcis ; règle des épisodes à réaliser alignée) ; statut_note mis à jour ; a_relire vidé ; la fiche reste en préparation, sans exemplaire réellement observé ; choix de relecture (2026-12-02)'

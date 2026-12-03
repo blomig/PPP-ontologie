@@ -21,10 +21,9 @@ base_dependance:
   - ppp:solidShape
   - ppp:curvature
   facteurs_non_perceptuels: []
-note_base: 'Base décidée le 2026-11-23 (choix de relecture (2026-11-23)) : la forme de chaque pièce, plane (`ppp:planarShape`) ou de volume (`ppp:solidShape`) selon la dimension que déclare l’assertion,
-  et la courbure (`ppp:curvature`). Le découpage en pièces suit les frontières que la vision place aux creux de la courbure (ses minima négatifs), selon Hoffman et Richards (1984) [[hoffman_richards1984]]
+note_base: 'Base (choix de relecture (2026-11-23)) : la forme de chaque pièce, plane (la forme plane) ou de volume (la forme de volume) selon la dimension que déclare l’assertion, et la courbure. Le découpage en pièces suit les frontières que la vision place aux creux de la courbure (ses minima négatifs), selon Hoffman et Richards (1984) [[hoffman_richards1984]]
   ; la courbure de la fiche est un degré (droit, légèrement courbe, très courbe), non ce relevé de frontières : l’épreuve dira si la base suffit (deux objets pareils sur la base doivent avoir le même nombre
-  de formes). La netteté du bord (`ppp:contour`) est retirée : elle dit si le bord est franc ou flou, non la forme. La liste des formes simples étant fermée, elle n’est plus un facteur non perceptuel.'
+  de formes). La netteté du bord est retirée : elle dit si le bord est franc ou flou, non la forme. La liste des formes simples étant fermée, elle n’est plus un facteur non perceptuel.'
 facettes:
 - forme
 définition: 'Nombre de formes simples de la liste fermée (en plan : disque, carré, triangle… ; en volume : cube, sphère, cylindre, cône, pavé…) qu’il faudrait assembler, ou retirer, pour décrire cet
@@ -108,7 +107,7 @@ relations:
 - type: confusableWith
   cible: ppp:partNesting
   note: '« des formes et des sous-formes » mêle deux idées ; l’emboîtement compte des niveaux, ce type compte à plat les pièces les plus petites de la description, quel que soit leur niveau. La valeur de
-    forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties, `ppp:partNesting`) ; « aucune » pour l’objet entier et des formes de la liste pour
+    forme se dit du porteur que déclare l’assertion, l’objet entier ou une de ses parties (voir l’emboîtement des parties) ; « aucune » pour l’objet entier et des formes de la liste pour
     ses parties ne se contredisent pas, le niveau étant déclaré. Le nombre de formes se compte sur les pièces terminales du découpage : une pièce n’y compte pour « aucune forme simple de la liste » que
     si on ne peut plus la découper. Ainsi la croix, « aucune » comme objet entier, se découpe en bras pour le compte ; la Vénus de Willendorf reste « aucune » comme objet entier, et son compte dépend du
     découpage.'
@@ -186,7 +185,7 @@ etat_de_l_art: 'Biederman (1987) [[biederman1987]] décrit la reconnaissance des
   dénombrer, saisir d’un coup un petit nombre et estimer une quantité sans compter : Kaufman et al. (1949) [[kaufman1949]] définissent la « numérosité » comme ce qu’on discrimine d’une collection sans la
   compter ; Mandler et Shebo (1982) [[mandler_shebo1982]] étudient la saisie immédiate d’un petit nombre (résumé liminaire lu) ; Dehaene (1992) [[dehaene1992]] en fait la revue. Ces travaux portent sur des
   collections d’éléments séparés, pas sur les volumes qui composent un objet. Aucune source trouvée (recherche du 2026-10-11 sur Crossref, OpenAlex et PubMed) ne fixe des régions perçues du nombre de formes
-  simples nécessaires. Détail : docs/bibliographie-par-type.md#groupe-forme.'
+  simples nécessaires. '
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-forme
 ontoClean:
   rigidite: +R
@@ -226,6 +225,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2, CQ8a
 statut: candidat
+statut_note: 'en préparation (2026-12-02) : fiche rédigée, relue en langage courant, encore sans exemplaire réellement observé ; onze épisodes sont proposés « à réaliser » (sept à la vue, quatre au toucher) ; un épisode à la vue ne tient pas lieu d’exemplaire ; des épisodes proposés au toucher, seuls, ne publient pas un type aussi visible ; une séance d’observation chronométrée est préparée'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -581,10 +581,9 @@ episodes_a_realiser:
   texte_fr: 'Une bague-sceau égyptienne en argent, massive : quelques formes, deux (prédiction, à éprouver).'
   texte_en: 'A massive Egyptian silver signet ring: a few shapes, two (prediction, to be tested).'
 manques:
-- 'exemplaires (aucun) ; onze épisodes proposés « à réaliser » (episodes_a_realiser) : sept en vue (trois le 2026-11-23, sur des photos de Wikimedia Commons sous licence vérifiée (CC BY-SA 4.0) ; quatre le 2026-11-30, sous deux vues déclarées, licences relevées par l’API), quatre au toucher, sur des objets décrits ; un par région au moins ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire (cela ne vaut que pour le toucher et l’odorat) ; rien ne compte tant que la fiche n’est pas relue (questions tranchées le 2026-11-23)'
+- 'exemplaires (aucun) ; onze épisodes proposés « à réaliser » : sept en vue (trois le 2026-11-23, sur des photos de Wikimedia Commons sous licence vérifiée (CC BY-SA 4.0) ; quatre le 2026-11-30, sous deux vues déclarées, licences relevées par l’API), quatre au toucher, sur des objets décrits ; un par région au moins ; pour la vue, un épisode à réaliser ne tient pas lieu d’exemplaire ; au toucher, un épisode à réaliser peut compléter les régions couvertes, mais seulement à côté d’un exemplaire relu, réellement observé (choix de relecture (2026-12-02)) ; les quatre épisodes au toucher, seuls, ne publient donc pas un type aussi visible ; une séance d’observation chronométrée est préparée, et ses résultats seront intégrés plus tard (questions tranchées le 2026-11-23)'
 - '« quelques formes » : un épisode en vue proposé le 2026-11-23, une petite table tripode à plateau à peu près rond (quatre formes, au milieu de la région ; notice du musée non lue) ; trois variantes en vue le 2026-11-30 (épisodes 09 à 11) ; au toucher, un seul épisode, douteux (le bouton à quatre trous, cinq formes, au seuil) ; la table à quatre pieds du repère donne cinq formes et tombe sur le même seuil'
-- Les questions étant tranchées (2026-11-23), les épisodes de vue 01, 02 et 07 devront devenir des exemplaires cités dans fiches/exemplaires.yaml ; un épisode à réaliser ne tient lieu d’exemplaire que pour
-  le toucher et l’odorat (choix de relecture (2026-11-11))
+- Les questions étant tranchées (2026-11-23), les épisodes de vue 01, 02 et 07 devront devenir des exemplaires cités dans le registre des exemplaires, observés puis relus ; un épisode à réaliser ne tient lieu d’exemplaire que pour le toucher, l’odorat et l’ouïe, et, pour un type aussi visible, seulement à côté d’un exemplaire relu, réellement observé (choix de relecture (2026-11-11), précisé par choix de relecture (2026-12-02))
 - 'épisodes à réaliser : tous en volume ; les consignes des épisodes 01 à 06 citent encore des exemples (cube, sphère, cylindre…) plutôt que la liste entière, et ne déclarent pas la dimension ; celles des épisodes 07 à 11 citent la liste fermée et demandent le nombre compté et les formes employées ; aucun épisode en plan (choix de relecture (2026-11-23))'
 - 'dimension plane : repères et épisodes en plan à écrire ; modalités à revoir pour le plan (la vue surtout)'
 - 'base à éprouver : deux objets pareils sur les formes de leurs pièces et sur la courbure ont-ils le même nombre de formes ? La courbure de la fiche est un degré, non le relevé des frontières de Hoffman
@@ -599,55 +598,21 @@ manques:
 - 'épreuve d’accord proposée le 2026-11-23, non faite : huit objets publics couvrant les quatre régions, avec consigne, liste des formes, tolérance et seuil d’accord à fixer avant ; une seule annotation
   existe, ce n’est pas un résultat d’accord'
 - seuils numériques entre régions et tolérance numérique de l’épreuve
-- cq_couvertes
+- 'questions auxquelles l’ontologie doit savoir répondre (questions de compétence ; par exemple : où se situe cet objet sur l’échelle d’une qualité ?), liste à confirmer'
+
 - 'anneau (une forme) contre disque percé (deux), « selon l’épaisseur » : aucun seuil n’est écrit ; la paire des épisodes 08 et 09 sert à l’éprouver : elle donne deux points (bande de 6,7 % contre 36 % du diamètre), sans trancher les cas intermédiaires'
-- 'les paires d’objets distincts (épisodes 08 à 11) sont décrites dans la note ; un champ propre aux paires, distinct de lie_a (réservé au même objet), reste une question ouverte'
+- 'les paires d’objets distincts (épisodes 08 à 11) sont décrites dans la note ; un champ propre aux paires, distinct du lien entre deux épisodes d’un même objet, reste une question ouverte'
 bloque_par: []
 relecture_explicative:
-  date: '2026-10-11'
+  date: '2026-12-02'
   champs:
-  - label_fr
-  - label_en
-  - label_court
-  - définition
-  - question_attentionnelle
-  - contre_exemple
-  - grandeur_physique_homonyme
-  - note_conditions
-  - note_tolerance
-  - condition_NA
-  - espace_valeurs.regions (labels et repères)
-  - identite
-  - relations.note
-  - references
-  - etat_de_l_art
-  - nanay
-  - transfert
-  - enonces_testables
-  - note_base
-  - 'harmonisation mécanique des énoncés affichés (série 69, 2026-10-17)'
+  - 'label_fr, label_en, label_court, définition, question_attentionnelle, contre_exemple, mesure, modalites, mode_de_presentation, conditions_critiques, note_tolerance, ancrage, porteur, condition_NA, identite, nanay, transfert, enonces_testables, references : relus en langage courant le 2026-12-02, validés tels quels (choix de relecture (2026-12-02))'
+  - 'note_base, relations, etat_de_l_art, statut_note, episodes_a_realiser, manques : relus et corrigés en langage courant le 2026-12-02 (choix de relecture (2026-12-02)) ; formulations internes retirées des textes relus (identifiants de types, noms de champs, chemin de fichier) ; la mention « choix de relecture (date) » est conservée, règle d’attribution ; manques : la règle des épisodes à réaliser est celle du 2026-12-02 (pour la vue, un épisode ne tient pas lieu d’exemplaire ; au toucher, un épisode ne complète les régions qu’à côté d’un exemplaire relu, réellement observé) ; statut_note : la fiche reste en préparation et attend des exemplaires réellement observés, une séance d’observation chronométrée étant préparée'
+  - 'espace_valeurs (labels et repères des quatre régions), relations : relus et validés tels quels ; les quatre labels anglais des régions sont remplis dans le gabarit anglais'
+  - 'note_base, manques : corrigés le 2026-12-03 (choix de relecture (2026-12-02)) ; dans note_base, le doublon « décidée le 2026-11-23, choix de relecture (2026-11-23) » est raccourci en « choix de relecture (2026-11-23) » ; le treizième item de manques dit en langage courant les questions auxquelles l’ontologie doit savoir répondre (questions de compétence), liste à confirmer'
   a_reconfirmer: []
-  remarque: champs validés par la relecture explicative à 5330e2d (série 15), enonces_testables à 255e824 (série 16, E3 validé) et note_base à 10ffab0 (série 17), formulations des séries 12 et 14 comprises
-    (voir `remarque` de la fiche) ; plus rien à relire
-a_relire:
-- mesure
-- episodes_a_realiser
-- base_dependance
-- note_base
-- définition
-- question_attentionnelle
-- note_tolerance
-- ancrage
-- note_conditions
-- condition_NA
-- espace_valeurs.regions (repère de beyondCount)
-- identite
-- relations
-- references
-- etat_de_l_art
-- transfert
-- enonces_testables
-- manques
+  remarque: relecture en langage courant faite le 2026-12-02 (choix de relecture (2026-12-02)) ; rien n’est en attente ; la fiche reste non publiable faute d’exemplaire réellement observé
+a_relire: []
 remarque:
 - '2026-10-11 : references modifiées (biederman1987.reprend ; hoffman_richards1984 : reprend « rien que le titre » ; kaufman1949.ne_reprend_pas)'
 - '2026-10-11 (corrections de la relecture explicative) : label_court, définition, contre_exemple, note_conditions, condition_NA, espace_valeurs.regions.oneShape.repere, relations.note (ppp:perceivedSize),
@@ -678,3 +643,5 @@ remarque:
 - '2026-11-24 : relations.note (ppp:partNesting) complétée par la phrase commune aux trois fiches de forme sur le niveau du porteur (même phrase dans planarShape et solidShape ; choix de relecture (2026-11-24))'
 - '2026-11-30 : proposition d’épisodes du 2026-11-30, validée et corrigée en relecture : épisodes 08 à 11 ajoutés, en variante, en paires décrites dans la note (boucle et disque bi, bagues) ; 08 et 09 douteux (épaisseur lue dans la notice), 10 sans doute, 11 douteux ; dimension « en volume » conservée ; consigne : un perçage traversant compte, un relief de surface ne compte pas ; manques mis à jour ; choix de relecture (2026-11-30)'
 - '2026-11-30 : la définition, validée le 2026-10-11, a été amendée le 2026-11-30 : désormais seul un perçage traversant, visible un à un, compte ; le relief de surface ne compte pas, signes gravés compris ; aucun épisode déjà présent ne change de compte ni de région ; choix de relecture (2026-11-30)'
+- '2026-12-02 : relecture explicative en langage courant ; note_base, relations, etat_de_l_art, manques corrigés (identifiants de types, noms de champs et chemin de fichier retirés ; règle des épisodes à réaliser alignée) ; statut_note ajouté ; a_relire vidé ; la fiche reste en préparation, sans exemplaire réellement observé ; choix de relecture (2026-12-02)'
+- '2026-12-03 : note_base, doublon d’attribution retiré (« Base (choix de relecture (2026-11-23)) ») ; treizième item de manques dit en langage courant (questions auxquelles l’ontologie doit savoir répondre) ; choix de relecture (2026-12-02)'

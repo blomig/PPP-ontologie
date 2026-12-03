@@ -169,6 +169,12 @@ def objet_de(a):
     return part.split('#')[0]
 
 # --- X17, série 90 : substituts d'exemplaires par sens (décisions de l'éditeur du projet du 2026-11-02 et choix de relecture) -----------------
+# Choix de relecture (2026-12-02) : seuls les épisodes à réaliser dont la modalité propre est le
+# toucher, l'odorat ou l'ouïe (à défaut d'enregistrement) tiennent lieu d'exemplaire ; un épisode
+# à l'écran ou à la vue ne compte jamais pour le palier. Pour un type qui se perçoit aussi par
+# la vue, ces substituts ne s'ajoutent aux régions que s'il existe au moins un exemplaire relu,
+# réellement observé, dans exemplaires.yaml ; des substituts seuls ne publient jamais un type
+# visible, parce qu'une photo sous licence peut y servir d'exemplaire. Les repères du goût ne changent pas.
 SENS_EPISODES = ('toucher', 'odorat', 'audition')   # audition : à défaut d'enregistrement relu (l'union région par région revient à « à défaut »)
 MENTION_A_REALISER = 'exemples à réaliser : épisodes proposés, pas encore observés'
 MENTION_REPERES_GOUT = 'repères de région : solutions à goûter, pas des exemplaires d’aliments'
@@ -177,8 +183,46 @@ def region_attendue(e):
     """Région prédite d'un épisode à réaliser (`region_attendue` ; `region` accepté, forme du commit 42e5c50)."""
     return e.get('region_attendue', e.get('region'))
 
+def modalite_episode(e):
+    """Modalité propre d'un épisode à réaliser : 'toucher', 'odorat' ou 'audition', sinon None.
+    Champ explicite s'il est présent (`modality`, `usesModality`, `modalite`) ; sinon les conditions
+    de l'épisode. Un épisode à l'écran ou à la vue rend None : il ne compte pas pour le palier
+    (choix de relecture (2026-12-02))."""
+    for key in ('modality', 'usesModality', 'modalite'):
+        v = e.get(key)
+        if v:
+            vals = [str(x) for x in (v if isinstance(v, list) else [v]) if x]
+            if 'ouie' in vals or 'ouïe' in vals:
+                return 'audition'
+            sens_ep = [x for x in vals if x in SENS_EPISODES]
+            if len(sens_ep) == 1:
+                return sens_ep[0]
+            if 'vision' in vals or 'vue' in vals:
+                return None
+            return sens_ep[0] if sens_ep else None
+    cond = e.get('conditions') or {}
+    pres = str(cond.get('presentation') or '')
+    if pres in PRESENTATIONS_IMAGE:
+        return None
+    if pres == 'recording':
+        return 'audition'
+    # goût : pas un substitut d'épisode (les repères de région restent)
+    if any(cond.get(k) for k in ('temperature_bouchee', 'avant', 'moment')):
+        return None
+    if cond.get('exposition') or cond.get('nez') or cond.get('air'):
+        return 'odorat'
+    if cond.get('geste') or cond.get('temperature_objet'):
+        return 'toucher'
+    if pres in ('inHand', 'tableTop') and 'fermés' in str(cond.get('yeux') or ''):
+        return 'toucher'
+    if cond.get('production') or cond.get('bruit_de_fond'):
+        return 'audition'
+    return None
+
 def episodes_a_realiser(d, sans_discutables=False):
-    """Épisodes proposés « à réaliser » de la fiche (toucher, odorat ; ouïe à défaut), comptés seulement si la fiche est relue (c)."""
+    """Épisodes proposés « à réaliser » dont la modalité propre est le toucher, l'odorat
+    ou l'ouïe (à défaut d'enregistrement). Un épisode à l'écran ou à la vue est exclu
+    (choix de relecture (2026-12-02)). Comptés seulement si la fiche est relue (c)."""
     if not set(d.get('modalites') or []) & set(SENS_EPISODES):
         return []
     cles = {r['cle'] for r in (d.get('espace_valeurs') or {}).get('regions') or []}
@@ -186,10 +230,21 @@ def episodes_a_realiser(d, sans_discutables=False):
     for e in d.get('episodes_a_realiser') or []:
         if e.get('realisation') != 'a_realiser' or region_attendue(e) not in cles or not e.get('objet'):
             continue
+        if modalite_episode(e) not in SENS_EPISODES:
+            continue
         if sans_discutables and discutable(e):
             continue
         out.append(e)
     return out
+
+def regions_episodes_substituts(d, ex, sans_discutables=False):
+    """Régions couvertes par des épisodes à réaliser qui tiennent lieu d'exemplaire.
+    Pour un type aussi visible, ensemble vide s'il n'existe pas au moins un exemplaire
+    relu, réellement observé (choix de relecture (2026-12-02)). Les repères du goût
+    ne passent pas par cette fonction."""
+    if 'vision' in (d.get('modalites') or []) and not exemplaires(d, ex, relues_seulement=True):
+        return set()
+    return {region_attendue(e) for e in episodes_a_realiser(d, sans_discutables=sans_discutables)}
 
 def preparation_complete(d, r):
     """Goût : repère de région dont la préparation est déclarée (substance, concentration, solvant, température) et sourcée
@@ -231,7 +286,9 @@ def palier(d, ex):
         raisons.append('référence non vérifiée')
     # (f) exemplaires : seuls comptent les exemplaires relus en relecture explicative (c)
     ill2, cles = regions_illustrees(d, ex, relues_seulement=True)
-    sub2 = {region_attendue(e) for e in episodes_a_realiser(d)} | set(reperes_gout(d))   # série 90 : substituts (X17)
+    # substituts : épisodes filtrés sur leur modalité propre ; pour un type aussi visible,
+    # seulement à côté d'un exemplaire relu réellement observé. Les repères du goût ne changent pas.
+    sub2 = regions_episodes_substituts(d, ex) | set(reperes_gout(d))   # série 90, précisée le 2026-12-02
     ill2 = [c for c in cles if c in set(ill2) | sub2]
     if not ill2:
         n_tous = len(exemplaires(d, ex))
@@ -242,7 +299,7 @@ def palier(d, ex):
     # palier 1 : exemplaires relus que leur auteur n'a pas marqués comme discutables, dans deux régions non voisines ; une image reproduite, sinon mention
     forts = exemplaires(d, ex, relues_seulement=True, sans_discutables=True)
     vrais1 = {a['inRegion'].split('/')[-1] for a in forts}
-    sub1 = {region_attendue(e) for e in episodes_a_realiser(d, sans_discutables=True)} | set(reperes_gout(d, sans_discutables=True))
+    sub1 = regions_episodes_substituts(d, ex, sans_discutables=True) | set(reperes_gout(d, sans_discutables=True))
     ill1 = [c for c in cles if c in vrais1 | sub1]
     substitut = (MENTION_REPERES_GOUT if reperes_gout(d) else MENTION_A_REALISER) if (set(ill2) - {a['inRegion'].split('/')[-1] for a in exemplaires(d, ex, relues_seulement=True)}) else None
     if ecart_montre(d, ill1):
