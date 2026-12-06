@@ -1,12 +1,14 @@
 # Fiche de type PPP — ppp:flavourDominance — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
-# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# 2026-10-20 : fiche créée en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût ».
+# 2026-12-04 : relecture explicative faite (champs relus et points à reconfirmer : relecture_explicative) ; a_relire vide. Fiche publiée le 2026-12-04 (série 152 bis).
+# 2026-12-04 : corrections de relecture ; a_reconfirmer vidé ; fiche publiée.
 id: ppp:flavourDominance
 label_fr: composante dominante
 label_en: dominant component
 labels_alternatifs: []
 labels_alternatifs_en: []
-note_label_alternatif: '« Équilibre », « équilibré », « harmonieux », « bien équilibré » ou « déséquilibré », employés en dégustation, jugent plutôt qu’ils ne décrivent : ils disent si l’ensemble est bon ou mauvais, alors que la fiche décrit seulement quelle composante l’emporte. Ces mots ne sont donc ni des labels alternatifs ni des régions, parce qu’aucun label, aucune région ni aucune définition ne doit qualifier en bien ou en mal (règle de neutralité de la spécification) ; ils vont au lexique d’atelier, tenu hors des fiches de type, qui relie les mots du travail aux ids et renvoie « équilibré » au type, jamais à la région « aucune dominante perçue ».'
+note_label_alternatif: '« Équilibre », « équilibré », « harmonieux », « bien équilibré » ou « déséquilibré », employés en dégustation, jugent plutôt qu’ils ne décrivent : ils disent si l’ensemble est bon ou mauvais, alors que la fiche décrit seulement quelle composante l’emporte. Ces mots ne sont donc ni des labels alternatifs ni des régions, parce qu’aucun label, aucune région ni aucune définition ne doit qualifier en bien ou en mal (règle de neutralité de la spécification) ; ils vont au lexique d’atelier, tenu hors des fiches de type, qui relie les mots du travail aux types et renvoie « équilibré » au type, jamais à la région « aucune dominante perçue ».'
 patron: P1
 sorte: qualité
 sous_sorte: —
@@ -17,12 +19,12 @@ base_dependance:
   - ppp:oralPungency
   - ppp:astringency
   facteurs_non_perceptuels: []
-note_base: 'Base proposée (strate semi-formel, à vérifier ; proposition « Goût ») : la composante dominante se lit sur des composantes perçues. Les valeurs nominales (`sweet`, `sour`…) ne renvoient pas à des types : ce sont des valeurs de l’espace de valeurs (choix de relecture, 2026-10-20), et le sucré et l’acide, en réserve, ne bloquent pas la fiche. Seuls des ids définis sont cités (règle de la spécification : tout id cité par une fiche est défini) : l’amer, le piquant en bouche et l’astringence, tous trois formels (règle des strates : la base d’un type semi-formel compte au moins un type formel). Le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
+note_base: 'Base proposée (type semi-formel, à vérifier) : la composante dominante se lit sur des composantes perçues. Les valeurs de l’échelle (le sucré, l’acide…) ne renvoient pas à des types : ce sont des régions de l’échelle (choix de relecture (2026-10-20)), et le sucré et l’acide, en réserve, ne bloquent pas la fiche. Seuls des types définis sont cités (règle de la spécification : tout type cité par une fiche est défini) : l’amer, le piquant en bouche et l’astringence, tous trois formels (règle des strates : la base d’un type semi-formel compte au moins un type formel). Le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont encore en réserve, pas encore définis comme types : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
 facettes:
 - gout
-définition: 'La composante perçue comme la plus forte parmi les composantes principales de la portion en bouche (sucré, acide, amer, salé, umami, astringence, piquant ou chaleur de l’alcool, arôme en bouche),
+définition: 'La composante perçue comme la plus forte parmi les composantes principales de la portion en bouche (sucré, acide, amer, salé, umami, astringence, piquant ou chaleur de l’alcool, fraîcheur (sensation de froid en bouche, comme la menthe), arôme en bouche),
   ou aucune si aucune ne l’emporte : laquelle l’emporte, pas de combien.'
-question_attentionnelle: 'Laquelle des composantes se fait sentir le plus fort : le sucré, l’acide, l’amer, le salé, l’umami, l’astringence, le piquant ou la chaleur, l’arôme ? Ou aucune ne l’emporte-t-elle
+question_attentionnelle: 'Laquelle des composantes se fait sentir le plus fort : le sucré, l’acide, l’amer, le salé, l’umami, l’astringence, le piquant ou la chaleur, la fraîcheur (sensation de froid en bouche), l’arôme ? Ou aucune ne l’emporte-t-elle
   ?'
 contre_exemple: 'On juge la composante perçue comme la plus forte, pas celle qu’on attend de la composition : l’acide peut cacher le sucré. Ce n’est pas la composante qui attire l’attention à un moment
   donné, qui n’est pas forcément la plus forte. « Aucune dominante » n’est pas « bon » : « ce vin a l’acide pour composante dominante, et c’est un défaut » doit pouvoir se dire comme « …et c’est une qualité
@@ -44,11 +46,11 @@ mesure:
     - iso2173
     - iso750
     proximite: indirecte
-    ecart: 'deux composantes seulement (sucré et acide), sur la composition et non sur la perception ; les interactions entre saveurs changent la force perçue de chacune ; ni amer, ni astringence, ni chaleur,
+    ecart: 'deux composantes seulement (sucré et acide), sur la composition et non sur la perception ; les interactions entre saveurs changent la force perçue de chacune ; ni amer, ni astringence, ni chaleur, ni fraîcheur (sensation de froid en bouche),
       ni arôme ; aucune source lue ne relie ce rapport à la composante perçue comme la plus forte (non vérifié) ; les limites des deux normes s’ajoutent (ISO 2173 : résultat approché quand d’autres substances
       sont dissoutes ; ISO 750 : sans valeur avec du dioxyde de soufre, méthode à indicateur non applicable aux vins)'
     conditions: celles d’ISO 2173 et d’ISO 750
-    statut_lecture: extrait d’index (ISO 2173) ; extraits (ISO 750)
+    statut_lecture: 'pages de l’ISO relues le 2026-12-04 (ISO 2173, ISO 750) ; textes non lus'
   non_retenues:
   - nom: gLMS et estimation de grandeur
     references:
@@ -66,7 +68,7 @@ mesure:
     - astm_e1909
     - pineau2009
     raison: 'jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord'
-    statut_lecture: extrait d’index (page de l’ASTM) ; résumé (Pineau et al., 2009)
+    statut_lecture: 'page de l’ASTM relue le 2026-12-04 ; résumé et passages de l’introduction (Pineau et al., 2009)'
 modalites:
 - bouche
 mode_de_presentation: échantillon
@@ -89,7 +91,7 @@ ancrage:
   motif_doute: 'la dominance peut changer au cours de la dégustation ; si on la juge à un seul moment, le temps est le cadre du jugement plutôt que sa matière'
   motif_doute_en: 'dominance can change during tasting; if it is judged at a single moment, time is the frame of the judgement rather than its matter'
 porteur: la portion en bouche (la gorgée ou la bouchée) d’un produit identifié, voie rétronasale (de l’arrière de la bouche vers le nez) comprise
-note_porteur: 'porteur commun au nombre de composantes distinguées, à l’intensité (goût) et à la composante dominante (choix de relecture, 2026-10-20 ; proposition « Goût ») : la portion en bouche, et non le produit identifié, parce que ces jugements portent sur ce qui est en bouche à un moment donné et changent pendant la dégustation [[pineau2009]]. L’objet du registre reste le produit identifié ; la portion en est la partie jugée (règle des parties d’un objet, dans la spécification).'
+note_porteur: 'porteur commun au nombre de composantes distinguées, à l’intensité (goût) et à la composante dominante (choix de relecture du 2026-10-20) : la portion en bouche, et non le produit identifié, parce que ces jugements portent sur ce qui est en bouche à un moment donné et changent pendant la dégustation [[pineau2009]]. L’objet du registre reste le produit identifié ; la portion en est la partie jugée (règle des parties d’un objet, dans la spécification).'
 arité: 1
 condition_NA: 'objet non destiné à la bouche (un cuir, un bois verni, un métal : ce n’est ni sûr ni reproductible) ; produit qu’on ne goûte pas (photo, description) : une photo ne compte jamais'
 espace_valeurs:
@@ -195,10 +197,10 @@ espace_valeurs:
   - cle: astringent
     label_fr: l’astringence
     label_en: astringency
-    repere: une solution d’alun à 1 g/l dans l’eau neutre, goûtée seule, vers 20 °C (Lee et Lawless, 1991)
+    repere: 'une solution d’alun (dodécahydraté de qualité alimentaire) à 1 g/l dans l’eau neutre, goûtée seule, vers 20 °C (Lee et Lawless, 1991)'
     preparation:
-      substance: 'alun (forme non précisée par la source : à déclarer à la préparation)'
-      substance_en: 'alum (form not stated by the source: to be declared when prepared)'
+      substance: 'alun : sulfate d’aluminium et de potassium dodécahydraté de qualité alimentaire (E 522), AlK(SO4)2·12H2O ; forme retenue par la fiche de l’astringence (choix de relecture (2026-11-20)) ; Lee et Lawless ne la précisent pas'
+      substance_en: 'alum: potassium aluminium sulfate dodecahydrate, food grade (E 522), AlK(SO4)2·12H2O; form retained by the astringency entry (review choice (2026-11-20)); Lee and Lawless do not state it'
       concentration: 1 g/l
       concentration_en: 1 g/l
       solvant: eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1)
@@ -211,26 +213,31 @@ espace_valeurs:
       - lee_lawless1991
       - iso3972
       doute: non
-      note: 'forme de l’alun à déclarer ; goûté seul, l’astringent domine quelle que soit la forme'
-      note_en: 'form of the alum to be declared; tasted alone, astringency dominates whatever the form'
+      note: 'solution de qualité alimentaire, goûtée puis recrachée, jamais avalée ; consignes de sécurité de la séance : spec §9.7 H, règle 13 (h) ; goûté seul, matériau de référence relativement peu amer et peu acide, mais nettement asséchant (Lee et Lawless, 1991)'
+      note_en: 'food-grade solution, tasted then spat out, never swallowed; safety instructions for the session: spec §9.7 H, rule 13 (h); tasted alone, a reference material relatively low in bitterness and sourness, but distinctly drying (Lee and Lawless, 1991)'
     exemplaires: []
   - cle: pungent
     label_fr: le piquant ou la chaleur
     label_en: pungency or heat
     repere: aucun repère public sûr (pas de capsaïcine pure)
     exemplaires: []
+  - cle: cooling
+    label_fr: la fraîcheur (sensation de froid en bouche)
+    label_en: coolness (a cold sensation in the mouth)
+    repere: 'aucun repère calé ; aucune source lue ; à trouver avant l’épreuve ; la fraîcheur de la menthe reste quand on pince le nez, ce qui la sépare de l’arôme (conséquence tirée du canal du trijumeau, non testée ici)'
+    exemplaires: []
   - cle: aroma
     label_fr: l’arôme en bouche
     label_en: aroma in the mouth
-    repere: ce qui disparaît quand on pince le nez
+    repere: 'ce qui disparaît quand on pince le nez ; ce qui reste nez pincé, comme la fraîcheur de la menthe, n’est pas l’arôme'
     exemplaires: []
   - cle: noneDominant
     label_fr: aucune dominante perçue
     label_en: no dominant component perceived
-    repere: aucune composante ne l’emporte sur les autres
+    repere: 'aucune composante ne l’emporte sur les autres ; candidat à caler, en texte seulement : un mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l dans l’eau neutre, vers 20 °C (cran 5 de deux échelles d’un jury de l’Université du Minnesota ; épisode « à réaliser » 14) ; deux solutions de force égale séparément ne disent rien de leur mélange, où l’une peut l’emporter ; aucune source lue ne teste cette dominante ; aucun repère n’est calé par une dégustation'
     exemplaires: []
-note_echelle: 'une seule dimension, nominale (choix de relecture, 2026-10-20 ; un type par dimension, décidé le 2026-10-14) : la composante perçue comme la plus forte, ou aucune. La dominance est ici la force relative perçue, pas la dominance de la TDS, qui est attentionnelle (Pineau et al., 2009 [[pineau2009]], dont la définition complète est connue par Visalli et Galmarini, 2024 [[visalli2024]]). Le degré de dominance (légère ; nette ; forte) n’est pas retenu : il part en réserve, comme type distinct éventuel, sans id. Aucun voisinage n’est déclaré entre les valeurs. Les repères sont des solutions goûtées seules pour reconnaître chaque composante, pas des exemplaires ; la liste des valeurs doit être fixée avant l’épreuve d’accord et contenir l’arôme (Clark et Lawless, 1994 [[clark_lawless1994]]). Choix de relecture (2026-11-02), suivant la décision du 2026-11-02 sur les repères de région (solutions d’ISO 3972, alun à 1 g/l) : les repères des cinq saveurs sont les solutions du tableau 3 d’ISO 3972:2011 [[iso3972]], goûtées seules ; celui de l’astringence, l’alun à 1 g/l (Lee et Lawless, 1991 [[lee_lawless1991]]), forme à déclarer. Le piquant reste à caler ; l’arôme et « aucune » n’ont pas de solution.'
-identite: 'Laquelle des composantes l’emporte, pas une force d’ensemble (intensité (goût)) ni la force d’une qualité prise à part (l’amer, le piquant…) ; pas un rapport de composition (le rapport °Brix / acidité n’en est pas une définition) ; pas l’agrément. Ce n’est pas non plus la dominance de la TDS (dominance temporelle des sensations) : la fiche dit quelle composante l’emporte dans ce qu’on a en bouche, alors que la TDS relève quelle sensation retient l’attention à chaque instant ; ce qui retient l’attention est tenu hors du périmètre de la première version de la spécification. Les valeurs ne renvoient pas à des types : le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont encore en réserve. Ancien nom : `flavourBalance`, remplacé par un nom qui décrit ce qu’on note (laquelle des composantes l’emporte) plutôt que par un mot qui porte un jugement.'
+note_echelle: 'une seule dimension, nominale (choix de relecture (2026-10-20) ; un type par dimension, décidé le 2026-10-14) : la composante perçue comme la plus forte, ou aucune. La dominance est ici la force relative perçue, pas la dominance attentionnelle de la TDS : la définition la plus utilisée y est l’attribut qui attire l’attention (la perception la plus marquante à un instant donné), pas forcément le plus intense (Pineau et al., 2009 [[pineau2009]], dans la formulation rapportée par Visalli et Galmarini, 2024 [[visalli2024]]). Le degré de dominance (légère ; nette ; forte) n’est pas retenu : il part en réserve, comme type distinct éventuel, pas encore défini. Aucun voisinage n’est déclaré entre les valeurs, faute d’épreuve d’accord : l’échelle est nominale. L’amer et l’astringence se confondent dans le vin rouge (voir « À ne pas confondre ») ; l’épreuve dira si ces deux valeurs doivent être déclarées voisines. Les repères sont des solutions goûtées seules pour reconnaître chaque composante, pas des exemplaires ; la liste des valeurs doit être fixée avant l’épreuve d’accord et contenir l’arôme (Clark et Lawless, 1994 [[clark_lawless1994]]). Choix de relecture (2026-11-02) sur les repères de région (solutions d’ISO 3972, alun à 1 g/l) : les repères des cinq saveurs sont les solutions du tableau 3 d’ISO 3972:2011 [[iso3972]], goûtées seules ; celui de l’astringence, l’alun dodécahydraté de qualité alimentaire à 1 g/l (Lee et Lawless, 1991 [[lee_lawless1991]] ; forme retenue par la fiche de l’astringence). Le piquant reste à caler (la capsaïcine pure n’est pas proposée) ; la fraîcheur, l’arôme et « aucune » n’ont pas de solution calée. Fraîcheur (choix de relecture (2026-12-06)) : la fraîcheur de la menthe est une sensation de froid en bouche, du trijumeau qui n’est ni le piquant ni l’arôme ; elle reste quand on pince le nez (conséquence tirée du canal, non testée ici) ; elle devient une valeur de l’échelle, sans repère, et sans type défini (la fraîcheur en bouche est en réserve). Candidat pour « aucune dominante » (choix de relecture (2026-12-06)), en texte seulement : un mélange de saccharose et d’acide citrique de même cran 5 des échelles de l’Université du Minnesota [[umn_universal_tastes]] ; critère écrit avant toute séance : retenu si les deux tiers au moins des observateurs répondent « aucune » ; sinon, aucun repère n’est fixé ; l’effectif est annoncé avant la séance, le mélange est servi à l’aveugle avec une eau neutre.'
+identite: 'Laquelle des composantes l’emporte, pas une force d’ensemble (intensité (goût)) ni la force d’une qualité prise à part (l’amer, le piquant…) ; pas un rapport de composition (le rapport °Brix / acidité n’en est pas une définition) ; pas l’agrément. Ce n’est pas non plus la dominance de la TDS (dominance temporelle des sensations) : la fiche dit quelle composante l’emporte dans ce qu’on a en bouche, alors que la TDS relève quelle sensation retient l’attention à chaque instant, et que plusieurs définitions de l’attribut dominant coexistent dans la littérature ; ce qui retient l’attention est tenu hors du périmètre du premier cycle de l’ontologie. Les valeurs ne renvoient pas à des types : le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont encore en réserve. Le mot « équilibre » est écarté, parce qu’il porte un jugement (voir la note sur les labels alternatifs) ; le nom retenu décrit ce qu’on note : laquelle des composantes l’emporte.'
 relations:
 - type: confusableWith
   cible: ppp:flavourIntensity
@@ -257,7 +264,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction, conclusion) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction, conclusion) (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'renforcement, additivité ou suppression selon l’intensité : la force de chaque composante change dans le mélange, d’où la lecture de la dominante comme profil perçu'
   ne_reprend_pas: le détail des interactions binaires
 - id: zamora2006
@@ -265,9 +272,9 @@ references:
   doi_ou_url: https://doi.org/10.1111/j.1745-459X.2006.00085.x
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: dans le vin blanc, l’acide tartrique supprime le sucré du fructose plus que l’inverse
+  verifie_le: '2026-12-04'
+  verifie_sur: 'résumé (page de l’éditeur) et conclusion du texte déposé en accès libre par l’université, relus le 2026-12-04 ; neuf juges entraînés, fructose et acide tartrique dans l’eau, l’éthanol et le vin blanc ; le reste du texte n’est pas lu (statut repris de la bibliographie par type, groupe Goût)'
+  reprend: 'dans des mélanges de fructose et d’acide tartrique (eau, éthanol, vin blanc), l’acide tartrique supprime le sucré du fructose plus que l’inverse, et l’acide ressort davantage que le sucré'
   ne_reprend_pas: les autres milieux étudiés
 - id: fontoin2008
   citation: Fontoin, H., Saucier, C., Teissedre, P.-L. & Glories, Y. (2008). Effect of pH, ethanol and acidity on astringency and bitterness of grape seed tannin oligomers in model wine solution. Food Quality
@@ -276,7 +283,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’éthanol et le pH changent l’astringence et l’amertume
   ne_reprend_pas: les valeurs mesurées
 - id: nolden_hayes2015
@@ -285,17 +292,17 @@ references:
   doi_ou_url: https://doi.org/10.1007/s12078-015-9196-5
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: à faible degré, l’éthanol est surtout amer, à fort degré surtout brûlant
+  verifie_le: '2026-12-04'
+  verifie_sur: 'résumé (PubMed et page de l’éditeur) relu le 2026-12-04 : cent participants, éthanol dans l’eau à 4, 8, 16, 32 et 48 %, quatre qualités notées (sucré, amer, sécheresse, brûlure) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)'
+  reprend: 'dans l’eau, l’éthanol est surtout amer à 8 et 16 %, surtout brûlant à 32 et 48 %, d’après les notes moyennes des quatre qualités'
   ne_reprend_pas: le lien avec la fréquence de consommation
 - id: peynaud2022
   citation: Peynaud, É. & Blouin, J. (2022). Le goût du vin (1re éd. Bordas, 1980). Dunod. ISBN 978-2-10-085002-0
   doi_ou_url: null
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: 'extraits : préfaces et sommaire de l’extrait de l’éditeur (ISBN 978-2-10-085002-0) ; chapitre sur les équilibres des saveurs non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_le: '2026-12-04'
+  verifie_sur: 'extrait de l’éditeur relu le 2026-12-04 : préfaces, sommaire et début du chapitre sur la dégustation ; le sommaire place « Interférences et équilibres des saveurs » à la page 69, « Les équilibres des saveurs des vins blancs » à la page 73 et « … des vins rouges » à la page 76 ; l’extrait s’arrête avant ces pages : chapitre non lu, définition de l’équilibre non vérifiée ; l’extrait porte l’ISBN papier 978-2-10-081137-3, et le numéro cité (978-2-10-085002-0) est celui de la version numérique, d’après le libraire (statut repris de la bibliographie par type, groupe Goût)'
   reprend: un chapitre consacré aux « Interférences et équilibres des saveurs » ; la préface rappelle « l’importance majeure de l’équilibre entre les saveurs sucrées et les saveurs acides et tanniques des
     vins »
   ne_reprend_pas: 'la définition de l’équilibre du chapitre (non lu : non vérifié)'
@@ -305,7 +312,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la liste des réponses offertes change ce qu’on note (effet de « halo-dumping ») : la liste des valeurs est fixée avant l’épreuve d’accord et contient l’arôme'
   ne_reprend_pas: les détails du protocole temps-intensité
 - id: lim_johnson2011
@@ -314,7 +321,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: une odeur peut se faire passer pour du sucré (facette `nez`)
   ne_reprend_pas: les mécanismes proposés
 - id: talavera2005
@@ -323,7 +330,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (travail chez la souris) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (travail chez la souris) (statut repris de la bibliographie par type, groupe Goût)
   reprend: le sucré varie avec la température (facette `temperature_bouchee`)
   ne_reprend_pas: le mécanisme chez la souris
 - id: green1993astr
@@ -332,7 +339,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’astringence s’accumule d’une gorgée à l’autre (facette `avant`)
   ne_reprend_pas: le mécanisme détaillé
 - id: goodstein2014
@@ -341,7 +348,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de la bibliographie par type, groupe Goût)
   reprend: les notes n’ont ni la même durée ni le même pic d’intensité dans la finale (facette `moment`)
   ne_reprend_pas: les résultats temps-intensité comme mesure
 - id: visalli2024
@@ -350,18 +357,17 @@ references:
   doi_ou_url: https://doi.org/10.1111/1541-4337.13294
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: métadonnées Crossref (conformes) ; extrait d’index pour la phrase citée, connue par la relecture ; texte non lu (page de l’éditeur fermée, dépôt HAL derrière une page anti-robot) (statut
-    repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: 'source secondaire pour la définition complète de la dominance de la TDS : l’attribut qui attire l’attention, pas forcément le plus intense'
+  verifie_le: '2026-12-04'
+  verifie_sur: 'métadonnées Crossref (conformes) ; résumé (PubMed) et extraits de la page de l’éditeur relus le 2026-12-04, dont le passage sur la dominance : « la définition la plus utilisée de l’attribut dominant » est celle de Pineau et al. (2009), l’attribut qui attire l’attention (la perception la plus marquante à un instant donné), pas forcément le plus intense, et plusieurs définitions existent dans la littérature (Hutchings et al., 2022 ; Varela et al., 2018) ; reste du texte non lu (statut repris de la bibliographie par type, groupe Goût)'
+  reprend: 'source secondaire pour la définition la plus utilisée de la dominance dans la TDS : l’attribut qui attire l’attention, pas forcément le plus intense ; signale que plusieurs définitions coexistent'
   ne_reprend_pas: le reste de la revue (non lue)
 - id: iso2173
   citation: ISO 2173:2003. Fruit and vegetable products — Determination of soluble solids — Refractometric method. ISO.
   doi_ou_url: https://www.iso.org/standard/35851.html
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: extrait d’index (page de l’ISO ; confirmée en 2022) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_le: '2026-12-04'
+  verifie_sur: 'page de l’ISO relue le 2026-12-04 : édition 2 de 2003, confirmée en 2022, donc en vigueur ; domaine et résumé lus ; texte non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: le °Brix, l’un des deux termes du rapport, mesure associée indirecte
   ne_reprend_pas: la température de mesure de l’édition 2003 (non vérifiée)
 - id: iso750
@@ -369,8 +375,8 @@ references:
   doi_ou_url: https://www.iso.org/standard/22569.html
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (domaine, principe, expression des résultats) ; confirmée en 2022 (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_le: '2026-12-04'
+  verifie_sur: 'page de l’ISO relue le 2026-12-04 : édition 2 de 1998, confirmée en 2022, donc en vigueur ; extraits de l’aperçu public (domaine, principe, expression des résultats) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: l’acidité titrable, l’autre terme du rapport, et ses limites
   ne_reprend_pas: toute borne de région
 - id: green1993lms
@@ -379,7 +385,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la LMS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: les étiquettes et leurs positions
 - id: green1996lms
@@ -389,7 +395,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la comparaison de la LMS et de l’estimation de grandeur (non retenues comme mesure)
   ne_reprend_pas: les résultats détaillés
 - id: medel2009
@@ -399,7 +405,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de la bibliographie par type, groupe Goût)
   reprend: un questionnaire de complexité perçue, non retenu comme mesure
   ne_reprend_pas: le contenu (non lu)
 - id: astm_e1909
@@ -407,8 +413,8 @@ references:
   doi_ou_url: https://doi.org/10.1520/E1909-24
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_le: '2026-12-04'
+  verifie_sur: 'page de l’ASTM relue le 2026-12-04 : domaine (1.1 à 1.3) et utilité (5.1, 5.2) lus ; la méthode suit une seule sensation après une seule prise, et les sensations multiples et les changements de qualité sont hors de son domaine ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -417,8 +423,8 @@ references:
   doi_ou_url: https://doi.org/10.1016/j.foodqual.2009.04.005
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_le: '2026-12-04'
+  verifie_sur: 'résumé (ScienceDirect, Europe PMC) et passages de l’introduction relus le 2026-12-04 : le dégustateur doit se demander quelle est la perception dominante, définie comme « la perception la plus marquante à un instant donné » ; la précision « pas forcément la plus intense » est rapportée par Visalli et Galmarini (2024) ; texte non lu en entier (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 - id: iso3972
@@ -426,8 +432,8 @@ references:
   doi_ou_url: https://www.iso.org/standard/50110.html
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-11-02'
-  verifie_sur: 'extraits : aperçu public de l’édition 2011 diffusé par iTeh Standards (https://standards.iteh.ai/catalog/standards/sist/9d3b5579-aea7-40d6-9216-d4825f5a0a83/iso-3972-2011 ; l’aperçu de iso.org ne montre que les points 1 à 3) : points 5.1, 7.2, 8.1, tableaux 1, 2 et 3, relus le 2026-11-02 ; norme confirmée le 2023-09-21 ; Cor 1:2012 non lu ; texte complet non lu'
+  verifie_le: '2026-12-04'
+  verifie_sur: 'extraits : aperçu public de l’édition 2011 diffusé par iTeh Standards (https://standards.iteh.ai/catalog/standards/sist/9d3b5579-aea7-40d6-9216-d4825f5a0a83/iso-3972-2011 ; l’aperçu de iso.org ne montre que les points 1 à 3) : points 5.1, 7.2, 8.1, tableaux 1, 2 et 3, relus le 2026-11-02 ; norme confirmée le 2023-09-21 (page de l’ISO relue le 2026-12-04 : édition 3 de 2011, toujours en vigueur) ; Cor 1:2012 non lu ; texte complet non lu'
   reprend: l’eau neutre (5.1) ; les solutions du tableau 3 (saccharose 5,76 g/l, acide citrique 0,28 g/l, caféine 0,195 g/l, chlorure de sodium 1,19 g/l, glutamate monosodique 0,29 g/l), goûtées seules vers 20 °C (7.2 d), comme repères pour reconnaître chaque composante
   ne_reprend_pas: 'l’usage de la norme pour vérifier des dégustateurs (contraste : elle mesure la sensibilité des sujets) ; les seuils comme mesure de la dominance'
 - id: lee_lawless1991
@@ -439,12 +445,16 @@ references:
   verifie_sur: 'résumé (OpenAlex) relu le 2026-11-02 : « using 1 g/l alum as a reference material, since it is relatively low in perceived bitterness and sourness, but produces pronounced drying, roughing, puckery/drawing sensations » ; la forme de l’alun et le solvant ne sont pas précisés ; texte non lu'
   reprend: l’alun à 1 g/l comme matériau de référence de l’astringence, goûté seul
   ne_reprend_pas: les courbes temps-intensité comme mesure
-etat_de_l_art: 'Peynaud et Blouin (2022) [[peynaud2022]] consacrent un chapitre aux « Interférences et équilibres des saveurs », dont la définition du mot « équilibre » n’est pas lue (non vérifié). Dans un mélange,
-  les saveurs se renforcent, s’additionnent ou se suppriment selon l’intensité (Keast et Breslin, 2003 [[keast_breslin2003]]) ; dans le vin blanc, l’acide supprime le sucré plus que l’inverse (Zamora et
-  al., 2006 [[zamora2006]]) ; l’éthanol et le pH changent l’astringence et l’amertume (Fontoin et al., 2008 [[fontoin2008]]) ; à faible degré, l’éthanol est surtout amer, à fort degré surtout brûlant (Nolden
-  et Hayes, 2015 [[nolden_hayes2015]]). La TDS définit l’attribut dominant comme celui qui attire l’attention, pas forcément le plus intense (Pineau et al., 2009 [[pineau2009]], cité par Visalli et Galmarini,
-  2024 [[visalli2024]]) : cette dominance attentionnelle n’est pas la force relative perçue retenue ici. La liste des réponses offertes change ce qu’on note (Clark et Lawless, 1994 [[clark_lawless1994]]).
-  Le rapport °Brix / acidité (ISO 2173:2003 [[iso2173]] ; ISO 750:1998 [[iso750]]) porte sur la composition. Aucune source lue ne teste l’accord sur une dominante en bouche. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+- id: umn_universal_tastes
+  citation: 'Karalus (Murray), M., Pontet, C. & Vickers, Z. (sans date). Universal taste intensity scales (poster). University of Minnesota, Department of Food Science and Nutrition.'
+  doi_ou_url: https://conservancy.umn.edu/server/api/core/bitstreams/23d82993-918c-47f0-a397-edf3818d932f/content
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte du poster lu en entier le 2026-12-06 sur le dépôt institutionnel de l’université ; poster non publié dans une revue ; échelles de 0 à 20 pour les cinq saveurs, construites pour qu’un même chiffre représente la même force d’une saveur à l’autre ; 32 participants ; égalité de force vérifiée par comparaisons par paires (seuil de 0,05, proportion supposée de discriminateurs de 0,25) ; le tableau donne des pourcentages et des g/l qui ne se correspondent pas (par exemple saccharose du cran 4 : 2,109 % et 33,470 g/l) et une valeur de sel plus basse au cran 9 qu’au cran 8 : seules les valeurs en g/l sont reprises, celles que reprennent Wang et al. (2016) ; aucune validation publiée de ces échelles n’est lue'
+  reprend: 'les concentrations en g/l des crans 5 des échelles de l’acide citrique et du saccharose (0,839 et 51,025 g/l), comme candidat de mélange pour « aucune dominante »'
+  ne_reprend_pas: 'les pourcentages du tableau (qui ne correspondent pas aux g/l) ; l’égalité de force des saveurs comme acquise ; tout repère calé'
+etat_de_l_art: 'Peynaud et Blouin (2022) [[peynaud2022]] consacrent un chapitre aux « Interférences et équilibres des saveurs » (page 69 d’après le sommaire), dont la définition du mot « équilibre » n’est pas lue (non vérifié). Dans un mélange, les saveurs se renforcent, s’additionnent ou se suppriment selon l’intensité (Keast et Breslin, 2003 [[keast_breslin2003]]) ; dans des mélanges de fructose et d’acide tartrique (eau, éthanol, vin blanc), l’acide supprime le sucré plus que l’inverse et ressort davantage (Zamora et al., 2006 [[zamora2006]]) ; l’éthanol et le pH changent l’astringence et l’amertume (Fontoin et al., 2008 [[fontoin2008]]) ; dans l’eau, l’éthanol est surtout amer à 8 et 16 %, surtout brûlant à 32 et 48 % (la « dominante » y est, d’après les notes moyennes du résumé, la qualité la mieux notée parmi quatre : Nolden et Hayes, 2015 [[nolden_hayes2015]]). Dans la TDS, la définition la plus utilisée de l’attribut dominant est celui qui attire l’attention, pas forcément le plus intense (Pineau et al., 2009 [[pineau2009]], rapporté par Visalli et Galmarini, 2024 [[visalli2024]], qui notent que plusieurs définitions coexistent) : cette dominance attentionnelle n’est pas la force relative perçue retenue ici. La liste des réponses offertes change ce qu’on note (Clark et Lawless, 1994 [[clark_lawless1994]]). Le rapport °Brix / acidité (ISO 2173:2003 [[iso2173]] ; ISO 750:1998 [[iso750]]) porte sur la composition. Aucune source lue ne teste l’accord sur une dominante en bouche.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -466,7 +476,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-10-20) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
+statut_note: 'fiche relue en langage courant (relecture explicative, 2026-12-04) ; pas d’exemplaire : six repères de région (le sucré, l’acide, l’amer, le salé, l’umami, l’astringence : solutions à goûter seules, dont l’alun dodécahydraté de qualité alimentaire à 1 g/l) ; quatre régions sans repère (le piquant ou la chaleur, la fraîcheur (sensation de froid en bouche), l’arôme en bouche, aucune dominante, dont un candidat en texte seulement) ; base incomplète (six composantes en réserve)'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -475,43 +485,50 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
   (2026-10-19, décision 1) ; contenu repris de la proposition « Goût » (docs/famille-gout-proposition.md (document de travail, non publié), sections 2, 5, 6 et 7) ; le reste (porteur, crans, repères, facettes
   critiques, classement des mesures, rédaction) : choix de relecture (2026-10-19 et 2026-10-20) ; fiche créée le 2026-10-20'
 manques:
-- 'exemplaires : aucun. Décidé le 2026-10-19 : pas d’exemplaire pour le goût dans la première version, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
-- 'épreuve d’accord à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût ») ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche)'
-- 'définition de l’équilibre chez Peynaud (chapitre non lu) : non vérifiée'
+- 'exemplaires : aucun. Décidé le 2026-10-19 : pas d’exemplaire pour le goût dans le premier cycle, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
+- 'épreuve d’accord à faire : portions du même lot, au même moment, repères de région goûtés avant de juger ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche)'
+- 'définition de l’équilibre chez Peynaud : le chapitre (page 69 d’après le sommaire) n’est pas lu, l’extrait de l’éditeur relu le 2026-12-04 s’arrêtant avant : non vérifiée'
 - 'aucune source ne teste l’accord sur une dominante en bouche ; liste des valeurs offertes à fixer avant l’épreuve d’accord'
-- 'repère du piquant : aucun repère public sûr (à caler, comme le demande la règle des paliers de publication, choix du 2026-11-02) ; forme de l’alun à déclarer (choix du 2026-11-02)'
-- 'degré de dominance (légère ; nette ; forte) : en réserve, sans id'
-- 'base incomplète : le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont en réserve, sans id ; la fiche ne cite que des ids définis (règle de la spécification : tout id cité par une fiche est défini)'
+- 'repères non calés : le piquant ou la chaleur (aucun repère public sûr, à caler comme le demande la règle des paliers de publication ; choix de relecture (2026-11-02)) ; la fraîcheur (aucune source lue) ; l’arôme en bouche (pas de solution à goûter) ; « aucune dominante » (un candidat en texte seulement, épisode « à réaliser » 14, non goûté)'
+- 'degré de dominance (légère ; nette ; forte) : en réserve, pas encore défini comme type'
+- 'base incomplète : le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont en réserve, pas encore définis comme types ; la fiche ne cite que des types définis (règle de la spécification : tout type cité par une fiche est défini)'
+- 'voisinage entre l’amer et l’astringence : aucun voisinage n’est déclaré, faute d’épreuve d’accord ; les deux se confondent en partie dans le vin rouge, et l’épreuve dira s’il faut les déclarer voisines (voir la note de l’échelle)'
+- 'dominance de la TDS : plusieurs définitions de l’attribut dominant coexistent dans la littérature, et la fiche ne contraste que la plus utilisée (voir l’identité du type)'
+- 'fraîcheur de la menthe : valeur ajoutée à l’échelle (choix de relecture (2026-12-06)) sans repère ni source lue ; que la fraîcheur reste quand on pince le nez est une conséquence tirée du canal du trijumeau, non testée ; le type de la fraîcheur en bouche est en réserve'
+- 'capsaïcine : la région du piquant ou de la chaleur n’a aucun repère ; la capsaïcine pure n’est pas proposée (substance de laboratoire, non alimentaire), et aucun épisode « à réaliser » n’en porte (choix de relecture (2026-12-06))'
+episodes_a_realiser:
+- id: ppp-a:ep-flavourDominance-14
+  realisation: a_realiser
+  region_attendue: noneDominant
+  objet: 'mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'mixture of sucrose at 51.03 g/l and citric acid at 0.839 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose et acide citrique de qualité alimentaire, chacun pesé au centième de gramme et dissous dans le même litre, aux concentrations finales indiquées ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose and citric acid, each weighed to the hundredth of a gram and dissolved in the same litre, at the final concentrations stated; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites laquelle des composantes se fait sentir le plus fort (le sucré, l’acide, l’amer, le salé, l’umami, l’astringence, le piquant ou la chaleur, la fraîcheur (sensation de froid en bouche), l’arôme), ou si aucune ne l’emporte.'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say which component is felt most strongly (sweet, sour, bitter, salty, umami, astringency, pungency or heat, coolness, aroma), or whether none prevails.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), mélange de saccharose et d’acide citrique, saccharose seul à 51,03 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), mixture of sucrose and citric acid, sucrose alone at 51.03 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'de force égale séparément (échelles de l’Université du Minnesota, cran 5), pas forcément en mélange : l’acide peut l’emporter, ou le sucré ; l’égalité de force entre échelles de saveurs n’est pas garantie (aucune source lue ne la teste ici)'
+  motif_doute_en: 'equal in strength separately (University of Minnesota scales, step 5), not necessarily in a mixture: sourness may prevail, or sweetness; equal strength between taste scales is not guaranteed (no source read tests it here)'
+  note: 'candidat pour « aucune dominante perçue », sans réglage de la recette par le préparateur (les doses viennent d’une source : poster du Minnesota, cran 5)'
+  note_en: 'candidate for “no dominant component perceived”, without the preparer adjusting the recipe (the doses come from a source: Minnesota poster, step 5)'
+  texte_fr: 'Un mélange de sucré et d’acide de force égale : aucune dominante perçue (prédiction, à éprouver).'
+  texte_en: 'A mixture of sweet and sour of equal strength: no dominant component perceived (prediction, to be tested).'
 bloque_par: []
-a_relire:
-- label_fr
-- label_en
-- labels_alternatifs
-- labels_alternatifs_en
-- note_label_alternatif
-- strate
-- note_base
-- définition
-- question_attentionnelle
-- contre_exemple
-- grandeur_physique_homonyme
-- mesure
-- mode_de_presentation
-- conditions_critiques
-- note_conditions
-- porteur
-- note_porteur
-- condition_NA
-- espace_valeurs
-- note_echelle
-- identite
-- relations
-- references
-- etat_de_l_art
-- nanay
-- transfert
-- enonces_testables
-- statut_note
+a_relire: []
 remarque:
 - '2026-10-20 (choix de relecture, corrections de relecture) : note_base : la définition exclut la texture de la bouchée ; glose de « rétronasale » à la première occurrence ; à relire'
 - '2026-10-20 (choix de relecture, retouches de relecture) : identite : ce qui attire l’attention nommé comme notion mise en attente (A12) ; référence Peynaud et Blouin (2022) : ISBN déplacé dans la citation,
@@ -521,7 +538,22 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : repères des cinq saveurs et de l’astringence
   calés (ISO 3972 et Lee et Lawless 1991 ajoutées aux références) ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
+- '2026-12-04 (choix de relecture) : relecture explicative des vingt-huit champs de a_relire, sans lecteur humain ; note_base, identite, note_echelle, etat_de_l_art, statut_note et manques réécrits en langage courant (identifiants de valeurs, ancien nom de code, mention de la proposition et chemin de bibliographie retirés) ; références relues sur leurs pages le 2026-12-04 (Pineau, Visalli, Zamora, Nolden, Peynaud, ISO 3972, 2173 et 750, ASTM E1909) ; a_relire vidé ; quatre points laissés à reconfirmer ; traduction anglaise mise à jour pour les cinq textes changés ; manques non traduits'
+- '2026-12-04 (choix de relecture) : corrections de relecture de la relecture explicative : attribution de note_porteur sans mention de la proposition ; « ids » devenu « types » ; « première version » devenu « premier cycle » ; alun aligné sur la fiche de l’astringence (repère, préparation, note d’échelle, item des manques retiré) ; voisinage dit sans être déclaré ; « sans lecteur humain » retiré des textes affichés (la relecture du 2026-12-04 s’est faite sans lecteur humain ; ses corrections ont été relues) ; a_reconfirmer vidé ; fiche publiée (42 fiches publiques)'
+- '2026-12-06 (choix de relecture) : région nominale « la fraîcheur » ajoutée (sans repère, sans type défini) ; définition, question, repère de l’arôme, note_base, identite, note_echelle, statut_note et manques mis à jour ; repère de « aucune dominante » : candidat en texte seulement (mélange de cran 5, épisode « à réaliser » 14, non goûté) ; capsaïcine non proposée ; une référence ajoutée (échelles de l’Université du Minnesota) ; aucun bloc de préparation ajouté'
+- '2026-12-06 (choix de relecture, série 154 bis) : libellé et définition de « la fraîcheur » précisés comme sensation de froid en bouche ; rubrique mesure traduite en anglais (synthese, méthode, non retenues) ; l’égalité de force entre échelles de saveurs, dans le motif de l’épisode 14, n’est pas garantie (aucune source lue ne la teste ici)'
 relecture_explicative:
-  date: null
-  champs: []
+  date: '2026-12-04'
+  champs:
+  - 'label_fr, label_en, labels_alternatifs, labels_alternatifs_en, note_label_alternatif, strate : relus sans changement ; « équilibre » reste écarté comme mot qui juge (choix de relecture (2026-12-04))'
+  - 'note_base : relue en langage courant ; noms de valeurs, « id » et mention de la proposition retirés ; la base reste incomplète (choix de relecture (2026-12-04))'
+  - 'définition, question_attentionnelle, contre_exemple, nanay, transfert : relus sans changement (choix de relecture (2026-12-04))'
+  - 'grandeur_physique_homonyme, mesure : relus ; état de la mesure inchangé (rapport °Brix / acidité, mesure indirecte) ; pages des deux normes ISO et de l’ASTM relues (choix de relecture (2026-12-04))'
+  - 'mode_de_presentation, conditions_critiques, note_conditions, porteur, note_porteur, condition_NA : relus sans changement ; les noms de conditions entre accents graves sont gardés comme dans les fiches de l’amer et de l’astringence (choix de relecture (2026-12-04))'
+  - 'espace_valeurs, note_echelle : relus ; échelle nominale à neuf régions sans voisinage ; six repères calés, trois non calés ; dominance de la TDS décrite par sa définition la plus utilisée (choix de relecture (2026-12-04))'
+  - 'identite : relue ; ancien nom de code retiré, remplacé par la raison d’écarter « équilibre » ; plusieurs définitions de la dominance dans la TDS signalées (choix de relecture (2026-12-04))'
+  - 'relations, enonces_testables : relus sans changement (choix de relecture (2026-12-04))'
+  - 'references, etat_de_l_art : sources relues sur leurs pages le 2026-12-04 (Pineau, Visalli, Zamora, Nolden, Peynaud, ISO 3972, ISO 2173, ISO 750, ASTM E1909) ; Peynaud : chapitre non lu ; chemin du fichier de bibliographie retiré de l’état de l’art (choix de relecture (2026-12-04))'
+  - 'statut_note, manques : réécrits ; relecture faite sans lecteur humain (choix de relecture (2026-12-04))'
+  - 'définition, question_attentionnelle, identite, note_base, note_echelle, espace_valeurs (région « la fraîcheur » : dixième région, sans repère ; repères de l’arôme et de « aucune dominante »), statut_note, manques, references, episodes_a_realiser : ajoutés ou précisés le 2026-12-06 et relus au moment de l’écriture, sans lecteur humain ; la fiche garde six repères calés ; la région « la fraîcheur » s’ajoute sans repère (choix de relecture (2026-12-06))'
   a_reconfirmer: []

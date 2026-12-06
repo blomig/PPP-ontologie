@@ -131,7 +131,7 @@ espace_valeurs:
     label_fr: net
     label_en: distinct
     rang: 3
-    repere: 'une solution de caféine à 0,27 g/l dans l’eau neutre, vers 20 °C (ISO 3972, tableau 2 : dilution D1, la plus forte de la série) ; cran provisoire, à confirmer avant E1'
+    repere: 'une solution de caféine à 0,27 g/l dans l’eau neutre, vers 20 °C (ISO 3972, tableau 2 : dilution D1, la plus forte de la série) ; cran provisoire, à confirmer avant E1 ; sur l’échelle d’un lexique du café et sur celle d’un jury de l’Université du Minnesota, cette solution est à moins d’un point de la solution à 0,195 g/l (interpolation de la fiche entre les valeurs publiées) ; candidats à caler pour « net », en texte seulement : 0,50 g/l (jugé le plus plausible : facteur 2,6 depuis 0,195 g/l, puis 2,4 jusqu’à 1,22 g/l ; notée 6,5 sur 15 dans le lexique du café, « % » lu comme g/100 ml ; épisode « à réaliser » 10) et 0,35 g/l, en contrôle bas (5,0 sur 15 ; épisode « à réaliser » 09) ; la règle de la note d’échelle choisit, non l’ordre de cette liste ; aucun n’est calé par une dégustation'
     preparation:
       substance: caféine
       substance_en: caffeine
@@ -146,18 +146,18 @@ espace_valeurs:
       source:
       - iso3972
       doute: oui
-      motif_doute: '0,27 g/l (D1) n’est qu’à un facteur 1,4 de 0,195 g/l ; la norme en fait des dilutions d’une série de seuils, pas des crans distincts'
-      motif_doute_en: '0.27 g/l (D1) is only a factor of 1.4 from 0.195 g/l; the standard makes them dilutions of a threshold series, not distinct steps'
+      motif_doute: '0,27 g/l (D1) n’est qu’à un facteur 1,4 de 0,195 g/l ; la norme en fait des dilutions d’une série de seuils, pas des crans distincts ; sur l’échelle d’un lexique du café et sur celle de l’Université du Minnesota, l’écart entre les deux solutions est de moins d’un point (interpolation de la fiche entre les valeurs publiées ; « % » du lexique lu comme grammes pour 100 ml)'
+      motif_doute_en: '0.27 g/l (D1) is only a factor of 1.4 from 0.195 g/l; the standard makes them dilutions of a threshold series, not distinct steps; on the scale of a coffee lexicon and on that of the University of Minnesota, the gap between the two solutions is less than one point (interpolation by the entry between the published values; “%” of the lexicon read as grams per 100 ml)'
     exemplaires: []
   - cle: strong
     label_fr: fort
     label_en: strong
     rang: 4
-    repere: 'à caler : aucune solution d’ISO 3972 plus forte que 0,27 g/l n’est à goûter (la solution mère du tableau 1, 0,54 g/l, sert à préparer les dilutions) ; repère à choisir avant l’épreuve'
+    repere: 'à caler : aucune solution d’ISO 3972 plus forte que 0,27 g/l n’est à goûter (la solution mère du tableau 1, 0,54 g/l, sert à préparer les dilutions) ; candidats à caler, en texte seulement : caféine à 1,22 g/l, puis à 2,21 g/l (crans 7 et 10 d’échelles d’un jury de l’Université du Minnesota, solutions « moyenne » et « forte » de Wang et al., 2016 ; épisodes « à réaliser » 11 et 12) ; aucune source lue ne place une concentration à ce cran ; aucun n’est calé par une dégustation'
     exemplaires: []
 note_echelle: 'quatre régions, mêmes clés que l’intensité de l’odeur. Les repères sont des solutions de référence, pas des exemplaires, et aucune marque n’est citée (décidé le 2026-10-19). Les crans sont
   calés sur les solutions d’ISO 3972:2011 [[iso3972]], lues dans l’aperçu public (décidé le 2026-11-02) : eau neutre (aucun) ; caféine à 0,195 g/l, seuil d’identification du tableau 3 (à peine perceptible)
-  ; caféine à 0,27 g/l, dilution D1 du tableau 2 (net, provisoire : l’écart avec le cran précédent n’est que d’un facteur 1,4). Le cran « fort » reste à caler. Chaque préparation est déclarée avec sa région.'
+  ; caféine à 0,27 g/l, dilution D1 du tableau 2 (net, provisoire : l’écart avec le cran précédent n’est que d’un facteur 1,4). Le cran « fort » reste à caler. Chaque préparation est déclarée avec sa région. Candidats à caler pour « net » et « fort » (choix de relecture (2026-12-06)), en texte seulement, sans bloc de préparation ni dégustation : pour « net », la caféine à 0,50 g/l (jugée la plus plausible) et à 0,35 g/l en contrôle bas (0,035 et 0,05 % dans un lexique du café [[wcr_lexicon2017]], lus comme 0,35 et 0,50 g/l : interprétation) ; pour « fort », 1,22 puis 2,21 g/l (crans 7 et 10 des échelles de l’Université du Minnesota [[umn_universal_tastes]], solutions « moyenne » et « forte » de Wang et al. (2016) [[wang2016]]). Ces échelles viennent de jurys, l’une d’un poster seulement, dont le tableau a des incohérences : aucune ne place ces solutions aux crans de la fiche. Critères écrits avant toute séance : « net » serait la plus faible des concentrations candidates (0,27, 0,35, 0,50 g/l) que les deux tiers au moins des observateurs jugent « nette » à ce cran exactement (et non « à peine » ou « forte ») et que les essais de l’épreuve par paires distinguent de la solution à 0,195 g/l au seuil ci-dessous ; « fort » serait la plus faible des candidates (1,22 et 2,21 g/l) que les deux tiers au moins jugent « forte » et que tous jugent au moins « nette » ; si aucune concentration ne remplit ces conditions, aucun repère n’est fixé pour ce cran. Épreuve par paires : choix forcé « laquelle est la plus amère ? », chaque candidat étant apparié à la solution à 0,195 g/l (0,27, 0,35 et 0,50 g/l) et la paire 0,27/0,50 g/l s’y ajoutant ; ordre et position tirés au sort, gobelets codés ; un observateur fait au plus trois essais par séance, et tous les essais d’une même paire sont comptés ensemble. Seuil unilatéral de 5 % (loi binomiale) sur le nombre de bonnes réponses : 12 essais, 10 bonnes réponses ; 18 essais, 13 ; 24 essais, 17 ; 36 essais, 24. Dans le bloc des solutions faibles, l’ordre des prises est tiré au sort pour chaque observateur, avec une eau neutre et un doublon servis à l’aveugle : un ordre croissant annoncé pousserait à noter chaque prise un cran plus haut. Les quatre crans sont gardés : un repère mal placé ne montre pas qu’un cran n’existe pas ; en cas d’échec, on recale le cran ou l’on n’en fixe aucun, sans fusionner avant l’épreuve d’accord E1. La décision se prend sur le dépouillement, selon ces critères et sur le nombre d’observateurs annoncé à l’avance ; une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
 identite: 'La force de la saveur amère, perçue sur la langue ; pas l’astringence (un toucher : la bouche qui sèche ou râpe), pas l’odeur en bouche (arôme en bouche, en réserve), pas le piquant (piquant
   en bouche), pas l’agrément.'
 relations:
@@ -177,7 +177,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (travail surtout mené chez la souris) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (travail surtout mené chez la souris) (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’amer est l’une des cinq saveurs de base, détectée par des cellules et des récepteurs distincts
   ne_reprend_pas: le détail des récepteurs ; le travail chez la souris
 - id: iso3972
@@ -198,7 +198,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: le test du nez pincé, qui sépare une saveur d’une odeur rétronasale (de l’arrière de la bouche vers le nez) (facette `nez`)
   ne_reprend_pas: le cas du métallique
 - id: erickson2008
@@ -207,7 +207,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; commentaires publiés avec l’article non lus (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; commentaires publiés avec l’article non lus (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la notion de saveur de base est discutée : chaque saveur est ici un type à une dimension, pas une coordonnée de toute saveur'
   ne_reprend_pas: la thèse générale et les commentaires (non lus)
 - id: bartoshuk1994
@@ -216,7 +216,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'l’amer varie beaucoup d’une personne à l’autre (PROP) : un désaccord peut venir des observateurs'
   ne_reprend_pas: les données anatomiques et les effets du sexe
 - id: bartoshuk2000
@@ -225,7 +225,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: comparer les intensités vécues par deux personnes est un problème de méthode
   ne_reprend_pas: les méthodes proposées
 - id: nolden_hayes2015
@@ -235,7 +235,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: à faible degré (8 et 16 %), l’éthanol est surtout amer
   ne_reprend_pas: le lien avec la fréquence de consommation
 - id: fontoin2008
@@ -245,7 +245,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’éthanol et le pH changent l’amertume et l’astringence des tanins
   ne_reprend_pas: les valeurs mesurées
 - id: green1993lms
@@ -254,7 +254,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’échelle de grandeur à étiquettes (LMS), un jugement de jury, non retenue comme mesure
   ne_reprend_pas: les étiquettes et leurs positions
 - id: green1996lms
@@ -264,7 +264,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la comparaison de la LMS et de l’estimation de grandeur (non retenues comme mesure)
   ne_reprend_pas: les résultats détaillés
 - id: bartoshuk2004
@@ -273,7 +273,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: les échelles à étiquettes classiques ne se comparent pas d’un groupe à l’autre ; l’appariement à un repère non gustatif le permet
   ne_reprend_pas: la gLMS comme mesure associée
 - id: ebc_9_8
@@ -297,6 +297,33 @@ references:
     de la méthode non lu'
   reprend: 'la même méthode internationale, côté ASBC : principe de la mesure et limites dites par l’éditeur'
   ne_reprend_pas: toute borne de région
+- id: wcr_lexicon2017
+  citation: 'World Coffee Research (2017). Sensory Lexicon, version 2.0 (« Unabridged Definition and References », deuxième édition). World Coffee Research.'
+  doi_ou_url: https://worldcoffeeresearch.org/resources/sensory-lexicon
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'document PDF téléchargé le 2026-12-06 depuis la page officielle de World Coffee Research, lu en partie : présentation de l’échelle de 0 à 15 (0 « aucun », 2 « à peine détectable », 4 « identifiable, mais peu intense », 6 « légèrement intense », 8 « modérément intense », 10 « intense », 12 « très intense », 15 « extrêmement intense »), saveurs de base (sucré, amer) et rubrique « thickness » ; le reste du document n’est pas lu ; le « % » des solutions de référence n’est défini dans aucun passage lu (lu ici comme grammes pour 100 ml : interprétation) ; le même document appelle « solution à 60 % » 60 g dans 1 litre : le sens de « % » n’est pas sûr ; lecture g/100 ml retenue comme plus plausible, parce qu’en g/l la caféine à 0,035 % vaudrait 0,035 g/l, sous le seuil de 0,195 g/l de l’ISO ; jury entraîné, contexte du café ; statut « vérifiée sur la source » pour ces passages seulement'
+  reprend: 'l’échelle de 0 à 15 : la caféine à 0,01 ; 0,02 ; 0,035 et 0,05 % (lus comme 0,1 ; 0,2 ; 0,35 et 0,5 g/l) y est notée 2,0 ; 3,5 ; 5,0 et 6,5, par un jury entraîné dans le contexte du café ; sert à situer 0,35 et 0,50 g/l'
+  ne_reprend_pas: 'les références du lexique propres au café ; la définition du « % » (non lue) ; toute correspondance avec les crans de la fiche'
+- id: umn_universal_tastes
+  citation: 'Karalus (Murray), M., Pontet, C. & Vickers, Z. (sans date). Universal taste intensity scales (poster). University of Minnesota, Department of Food Science and Nutrition.'
+  doi_ou_url: https://conservancy.umn.edu/server/api/core/bitstreams/23d82993-918c-47f0-a397-edf3818d932f/content
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte du poster lu en entier le 2026-12-06 sur le dépôt institutionnel de l’université ; poster non publié dans une revue ; échelles de 0 à 20 pour les cinq saveurs, construites pour qu’un même chiffre représente la même force d’une saveur à l’autre ; 32 participants ; égalité de force vérifiée par comparaisons par paires (seuil de 0,05, proportion supposée de discriminateurs de 0,25) ; le tableau donne des pourcentages et des g/l qui ne se correspondent pas (par exemple saccharose du cran 4 : 2,109 % et 33,470 g/l) et une valeur de sel plus basse au cran 9 qu’au cran 8 : seules les valeurs en g/l sont reprises, celles que reprennent Wang et al. (2016) ; aucune validation publiée de ces échelles n’est lue'
+  reprend: 'les concentrations en g/l des crans de la caféine : 0,193 g/l (cran 2), 0,557 (4), 1,216 (7) et 2,205 (10), comme candidats à caler et pour situer 0,195 et 0,27 g/l'
+  ne_reprend_pas: 'les pourcentages du tableau (qui ne correspondent pas aux g/l) ; l’égalité de force des saveurs comme acquise ; tout repère calé'
+- id: wang2016
+  citation: 'Wang, Q. J., Wang, S. & Spence, C. (2016). “Turn up the taste”: assessing the role of taste intensity and emotion in mediating crossmodal correspondences between basic tastes and pitch. Chemical Senses, 41(4), 345–356.'
+  doi_ou_url: https://doi.org/10.1093/chemse/bjw007
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte en libre accès (PMC4840871) lu le 2026-12-06 en partie : méthode, tableau 1 (concentrations en g/l des solutions faible, moyenne et forte des cinq saveurs), résultats des expériences 1 et 2 ; discussion non lue ; les auteurs citent l’échelle du Minnesota comme données non publiées ; statut « vérifiée sur la source » pour ces points seulement'
+  reprend: 'le tableau 1 : la caféine à 0,56 g/l (faible), 1,22 g/l (moyenne) et 2,21 g/l (forte), tirée de l’échelle du Minnesota'
+  ne_reprend_pas: 'l’étude elle-même (correspondances entre goûts et hauteurs de son) ; les noms « faible », « moyenne » et « forte », qui ne sont pas ceux des crans de la fiche'
 etat_de_l_art: 'Chez les mammifères, des cellules distinctes, chacune avec ses récepteurs, détectent les cinq saveurs de base, dont l’amer (Chandrashekar et al., 2006 [[chandrashekar2006]] ; travail surtout
   mené chez la souris), mais la notion même de saveur de base est discutée (Erickson, 2008 [[erickson2008]]) : l’amer est ici un type à une dimension, pas une coordonnée de toute saveur (résumés lus). L’amer
   varie beaucoup d’une personne à l’autre (Bartoshuk et al., 1994 [[bartoshuk1994]]), et comparer les intensités vécues par deux personnes est un problème de méthode (Bartoshuk, 2000 [[bartoshuk2000]])
@@ -304,7 +331,7 @@ etat_de_l_art: 'Chez les mammifères, des cellules distinctes, chacune avec ses 
   et al., 2008 [[fontoin2008]]), et à faible degré l’éthanol est surtout amer (Nolden et Hayes, 2015 [[nolden_hayes2015]]) (résumés lus). Pour situer l’amer, il existe des solutions de caféine normalisées,
   prises ici comme repères de région (ISO 3972:2011 [[iso3972]], aperçu public lu), des échelles de jugement d’un jury sans référence physique (Green et al., 1993 [[green1993lms]] ; Green et al., 1996 [[green1996lms]]
   ; Bartoshuk et al., 2004 [[bartoshuk2004]] ; résumés lus), et les unités d’amertume de la bière, qui dosent surtout des composés du houblon (EBC 9.8 [[ebc_9_8]] ; ASBC Beer-23A [[asbc_beer_23a]] ; notices
-  de l’éditeur seulement). Aucune source lue ne teste l’accord entre observateurs sur des crans d’amer à repères égaux. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+  de l’éditeur seulement). Aucune source lue ne teste l’accord entre observateurs sur des crans d’amer à repères égaux. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -329,7 +356,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'fiche relue en langage courant (relecture explicative, 2026-11-15) ; pas d’exemplaire : quatre repères de région, trois solutions préparées (dont une provisoire) et un repère à caler'
+statut_note: 'fiche relue en langage courant (relecture explicative, 2026-11-15) ; pas d’exemplaire : quatre repères de région, trois solutions préparées (dont une provisoire) et un repère à caler ; candidats à caler pour « net » (0,50 et 0,35 g/l ; la règle de la note d’échelle choisit, non l’ordre) et « fort » (1,22 puis 2,21 g/l), en texte seulement, aucun goûté'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -343,7 +370,129 @@ manques:
   identifiés, sans marque citée), jamais des objets privés'
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger'
 - 'repère du cran « fort » à caler (aucune solution d’ISO 3972 plus forte que 0,27 g/l n’est à goûter) ; cran « net » provisoire (0,27 g/l, à un facteur 1,4 du cran « à peine perceptible », marqué `doute:
-  oui`), à confirmer avant E1 (choix de relecture (2026-11-02))'
+  oui`), à confirmer avant E1 (choix de relecture (2026-11-02)) ; candidats à caler, en texte seulement (choix de relecture (2026-12-06)) : « net » à 0,50 et 0,35 g/l (la règle de la note d’échelle choisit, non l’ordre), « fort » à 1,22 puis 2,21 g/l ; quatre épisodes « à réaliser » (09 à 12), non réalisés, qui ne sont pas des exemplaires ; aucune source lue ne place ces solutions aux crans de la fiche'
+- 'discernabilité de « à peine » et « net » : à éprouver par une épreuve par paires (seuil écrit avant la séance), non par le seul jugement par crans (choix de relecture (2026-12-06)) ; les pourcentages du lexique du café ne sont pas définis dans les passages lus (lus comme grammes pour 100 ml) ; le même document appelle « solution à 60 % » 60 g dans 1 litre : le sens de « % » n’est pas sûr ; lecture g/100 ml retenue comme plus plausible, parce qu’en g/l la caféine passerait sous le seuil ISO'
+episodes_a_realiser:
+- id: ppp-a:ep-bitterness-09
+  realisation: a_realiser
+  region_attendue: distinct
+  objet: 'solution de caféine à 0,35 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'caffeine solution at 0.35 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire, dissoute dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine, dissolved in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites si c’est amer : pas du tout, à peine, nettement, ou fortement ? Ne jugez ni l’acide ni ce qui assèche la bouche.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say whether it is bitter: not at all, faintly, distinctly, or strongly? Judge neither sourness nor what dries the mouth.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'bloc bas dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), caféine à 0,195, 0,27, 0,35 et 0,50 g/l, et un doublon à l’aveugle (retirer l’eau ou le doublon si les prises passent six) ; le bloc ne suit pas l’ordre croissant, pour que l’ordre annoncé ne fabrique pas d’écart ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; une seule séance avec caféine par observateur et par jour, pas de séance après 16 h ; consommation habituelle de café notée ; observateurs qui ne s’estiment pas sensibles à la caféine ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'low block in an order drawn at random for each observer: neutral water (blind), caffeine at 0.195, 0.27, 0.35 and 0.50 g/l, and a blind duplicate (drop the water or the duplicate if the samples exceed six); the block does not follow ascending order, so that an announced order does not create a difference; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; only one session with caffeine per observer per day, no session after 4 p.m.; usual coffee consumption noted; observers who do not consider themselves sensitive to caffeine; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: '0,35 g/l est à moins d’un point de 0,27 g/l sur l’échelle du café comme sur celle du Minnesota : l’écart avec le cran « net » déjà en place peut ne pas se discerner ; « % » lu comme grammes pour 100 ml (interprétation) ; jurys entraînés ; aucune source ne place cette solution au cran « net » de la fiche'
+  motif_doute_en: '0.35 g/l is less than one point from 0.27 g/l on both the coffee scale and the Minnesota scale: the difference from the “distinct” step already in place may not be discernible; “%” read as grams per 100 ml (interpretation); trained panels; no source places this solution at the “distinct” step of the entry'
+  note: 'candidat de contrôle bas pour le cran « net » (le premier candidat est 0,50 g/l) ; source : lexique sensoriel du café (World Coffee Research, 2017) : 0,035 % de caféine noté 5,0 sur une échelle de 0 à 15'
+  note_en: 'low control candidate for the “distinct” step (the first candidate is 0.50 g/l); source: coffee sensory lexicon (World Coffee Research, 2017): 0.035 % caffeine rated 5.0 on a scale of 0 to 15'
+  texte_fr: 'Une solution de caféine à 0,35 g/l, nez pincé : amer net (prédiction, à éprouver ; peut ne pas se distinguer de 0,27 g/l).'
+  texte_en: 'A 0.35 g/l caffeine solution, nose clipped: distinctly bitter (prediction, to be tested; it may not be told apart from 0.27 g/l).'
+- id: ppp-a:ep-bitterness-10
+  realisation: a_realiser
+  region_attendue: distinct
+  objet: 'solution de caféine à 0,50 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'caffeine solution at 0.50 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire, dissoute dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine, dissolved in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites si c’est amer : pas du tout, à peine, nettement, ou fortement ? Ne jugez ni l’acide ni ce qui assèche la bouche.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say whether it is bitter: not at all, faintly, distinctly, or strongly? Judge neither sourness nor what dries the mouth.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'bloc bas dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), caféine à 0,195, 0,27, 0,35 et 0,50 g/l, et un doublon à l’aveugle (retirer l’eau ou le doublon si les prises passent six) ; le bloc ne suit pas l’ordre croissant, pour que l’ordre annoncé ne fabrique pas d’écart ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; une seule séance avec caféine par observateur et par jour, pas de séance après 16 h ; consommation habituelle de café notée ; observateurs qui ne s’estiment pas sensibles à la caféine ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'low block in an order drawn at random for each observer: neutral water (blind), caffeine at 0.195, 0.27, 0.35 and 0.50 g/l, and a blind duplicate (drop the water or the duplicate if the samples exceed six); the block does not follow ascending order, so that an announced order does not create a difference; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; only one session with caffeine per observer per day, no session after 4 p.m.; usual coffee consumption noted; observers who do not consider themselves sensitive to caffeine; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'peut être jugée « forte » par des observateurs non entraînés ; « % » lu comme grammes pour 100 ml (interprétation) ; aucune source ne place cette solution au cran « net » de la fiche'
+  motif_doute_en: 'may be judged “strong” by untrained observers; “%” read as grams per 100 ml (interpretation); no source places this solution at the “distinct” step of the entry'
+  note: 'premier candidat pour le cran « net » (environ 2,6 fois la solution à 0,195 g/l) ; source : même lexique : 0,05 % de caféine noté 6,5 sur 15'
+  note_en: 'first candidate for the “distinct” step (about 2.6 times the 0.195 g/l solution); source: same lexicon: 0.05 % caffeine rated 6.5 on 15'
+  texte_fr: 'Une solution de caféine à 0,50 g/l, nez pincé : amer net (prédiction, à éprouver).'
+  texte_en: 'A 0.50 g/l caffeine solution, nose clipped: distinctly bitter (prediction, to be tested).'
+- id: ppp-a:ep-bitterness-11
+  realisation: a_realiser
+  region_attendue: strong
+  objet: 'solution de caféine à 1,22 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'caffeine solution at 1.22 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire, dissoute dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine, dissolved in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites si c’est amer : pas du tout, à peine, nettement, ou fortement ? Ne jugez ni l’acide ni ce qui assèche la bouche.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say whether it is bitter: not at all, faintly, distinctly, or strongly? Judge neither sourness nor what dries the mouth.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'séance à part, après le bloc bas : eau neutre (à l’aveugle), puis 1,22 g/l, puis 2,21 g/l en dernier, ordre croissant parce que l’amer fort s’accumule ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s (2 min après 1,22 g/l) au moins entre deux prises ; une seule séance avec caféine par observateur et par jour, pas de séance après 16 h ; consommation habituelle de café notée ; observateurs qui ne s’estiment pas sensibles à la caféine ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'separate session, after the low block: neutral water (blind), then 1.22 g/l, then 2.21 g/l last, ascending order because strong bitterness builds up; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s (2 min after 1.22 g/l) between two samples; only one session with caffeine per observer per day, no session after 4 p.m.; usual coffee consumption noted; observers who do not consider themselves sensitive to caffeine; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'échelle publiée sous forme de poster seulement, dont le tableau a des incohérences ; la solution « moyenne » d’une source n’est pas le cran « fort » de la fiche ; sert de candidat bas pour « fort » et de contrôle entre « net » et « fort »'
+  motif_doute_en: 'scale published only as a poster, whose table has inconsistencies; the “medium” solution of one source is not the “strong” step of the entry; serves as the low candidate for “strong” and as a control between “distinct” and “strong”'
+  note: 'candidat pour le cran « fort », le plus bas ; source : cran 7 des échelles de saveurs de l’Université du Minnesota (1,216 g/l), solution « moyenne » de Wang et al. (2016)'
+  note_en: 'candidate for the “strong” step, the lowest; source: step 7 of the University of Minnesota taste scales (1.216 g/l), “medium” solution of Wang et al. (2016)'
+  texte_fr: 'Une solution de caféine à 1,22 g/l, nez pincé : amer fort (prédiction, à éprouver ; peut n’être jugée que nette).'
+  texte_en: 'A 1.22 g/l caffeine solution, nose clipped: strongly bitter (prediction, to be tested; it may be judged only distinct).'
+- id: ppp-a:ep-bitterness-12
+  realisation: a_realiser
+  region_attendue: strong
+  objet: 'solution de caféine à 2,21 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'caffeine solution at 2.21 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire, dissoute dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine, dissolved in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites si c’est amer : pas du tout, à peine, nettement, ou fortement ? Ne jugez ni l’acide ni ce qui assèche la bouche.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say whether it is bitter: not at all, faintly, distinctly, or strongly? Judge neither sourness nor what dries the mouth.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'séance à part, après le bloc bas : eau neutre (à l’aveugle), puis 1,22 g/l, puis 2,21 g/l en dernier, ordre croissant parce que l’amer fort s’accumule ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s (2 min après 1,22 g/l) au moins entre deux prises ; une seule séance avec caféine par observateur et par jour, pas de séance après 16 h ; consommation habituelle de café notée ; observateurs qui ne s’estiment pas sensibles à la caféine ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'separate session, after the low block: neutral water (blind), then 1.22 g/l, then 2.21 g/l last, ascending order because strong bitterness builds up; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s (2 min after 1.22 g/l) between two samples; only one session with caffeine per observer per day, no session after 4 p.m.; usual coffee consumption noted; observers who do not consider themselves sensitive to caffeine; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'échelle publiée sous forme de poster seulement, dont le tableau a des incohérences ; « forte » chez Wang et al. n’est pas forcément « fort » dans la fiche'
+  motif_doute_en: 'scale published only as a poster, whose table has inconsistencies; “strong” in Wang et al. is not necessarily “strong” in the entry'
+  note: 'candidat pour le cran « fort », le plus haut ; source : cran 10 des échelles de l’Université du Minnesota (2,205 g/l), solution « forte » de Wang et al. (2016) ; une seule prise forte par séance'
+  note_en: 'candidate for the “strong” step, the highest; source: step 10 of the University of Minnesota scales (2.205 g/l), “strong” solution of Wang et al. (2016); only one strong sample per session'
+  texte_fr: 'Une solution de caféine à 2,21 g/l, nez pincé : amer fort (prédiction, à éprouver).'
+  texte_en: 'A 2.21 g/l caffeine solution, nose clipped: strongly bitter (prediction, to be tested).'
 bloque_par: []
 a_relire: []
 remarque:
@@ -351,6 +500,8 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : repères calés sur ISO 3972 (aperçu public relu
   le 2026-11-02), champ `preparation` ajouté ; « fort » à caler ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
+- '2026-12-06 (choix de relecture) : repères « net » et « fort » : candidats à caler en texte seulement (0,50 puis 0,35 g/l ; 1,22 puis 2,21 g/l) ; cran « net » (0,27 g/l) gardé avec un motif de doute renforcé ; note_echelle : critères de calage et épreuve par paires écrits avant toute séance ; statut_note, manques mis à jour ; trois références ajoutées (lexique du café, échelles de l’Université du Minnesota, Wang et al.) ; quatre épisodes « à réaliser » (09 à 12) ; aucun bloc de préparation ajouté, aucun repère calé de plus'
+- '2026-12-06 (choix de relecture, série 154 bis) : épreuve par paires : chaque candidat (0,27, 0,35 et 0,50 g/l) est apparié à 0,195 g/l, plus la paire 0,27/0,50 ; un observateur fait au plus trois essais par séance, les essais d’une même paire sont comptés ensemble ; pour « net », 0,50 g/l est jugé le plus plausible et 0,35 g/l reste en contrôle bas (la règle de la note d’échelle choisit, non l’ordre de la liste) ; le « % » du lexique du café est lu en g/100 ml, le même document appelant « solution à 60 % » 60 g dans 1 litre ; l’une des échelles vient d’un poster seulement, dont le tableau a des incohérences'
 relecture_explicative:
   date: '2026-11-15'
   champs:
@@ -361,4 +512,5 @@ relecture_explicative:
     par une copie tierce, est retiré ; raisons des mesures non retenues en mots simples ; une phrase de la synthèse dit pourquoi les échelles de jury et ISO 3972 ne sont pas des mesures associées), references
     (statuts de lecture des deux méthodes de la bière : notice de l’éditeur seulement ; ISO 3972 relue sur la page de l’ISO), etat_de_l_art (cinq phrases, avec le statut de lecture de chaque source), note_porteur,
     note_echelle (renvois internes et mentions de rôle remplacés par les dates de décision), statut_note, manques : corrigés le 2026-11-15 (choix de relecture (2026-11-15))'
+  - 'espace_valeurs (repères « net » et « fort » : candidats en texte seulement), note_echelle (critères de calage, épreuve par paires), statut_note, manques, references, episodes_a_realiser : ajoutés ou précisés le 2026-12-06 et relus au moment de l’écriture, sans lecteur humain ; la fiche garde trois repères calés (aucun, à peine perceptible, net : ce dernier douteux) et un repère à caler (choix de relecture (2026-12-06))'
   a_reconfirmer: []

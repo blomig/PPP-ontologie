@@ -106,7 +106,7 @@ espace_valeurs:
     label_fr: un peu épais
     label_en: slightly thick
     rang: 2
-    repere: un lait entier, un jus de fruit avec pulpe
+    repere: 'un lait entier, un jus de fruit avec pulpe ; candidat de second rang, à caler en texte seulement (aucun n’est goûté) : une solution de saccharose à 50 g/l dans l’eau neutre, vers 20 °C (rubrique « thickness » d’un lexique du café : 2,0 sur 15, au niveau de « à peine détectable » ; solution très sucrée ; une réponse « pas distinguée de l’eau » est admise ; épisode « à réaliser » 09)'
     exemplaires: []
   - cle: thick
     label_fr: épais
@@ -118,12 +118,10 @@ espace_valeurs:
     label_fr: très épais
     label_en: very thick
     rang: 4
-    repere: un miel, une purée lisse
+    repere: 'un miel, à la température déclarée'
     exemplaires: []
-note_echelle: quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de viscosité (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]), dont les aliments
-  de référence n’ont pas été lus. Les repères sont des produits courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19) ; ils se goûtent à la même température.
-identite: La résistance de la portion entre la langue et le palais, à la première mise en bouche ; pas l’onctueux (un terme composite, en réserve, qui n’entrerait que décomposé), pas le lisse ni la glisse
-  (des pistes notées), pas la dureté au premier coup de dent (dureté en bouche), pas l’astringence (un état de la bouche), pas le collant (en lot suivant).
+note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de viscosité (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]), dont les aliments de référence n’ont pas été lus. Les repères sont des produits courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19) ; ils se goûtent à la même température. Frontière avec la dureté en bouche (choix de relecture (2026-12-06)) : un seul geste porte les repères d’un type. L’épaisseur garde les liquides, qu’on fait passer entre la langue et le palais ; la purée, qui était aussi repère de la dureté en bouche, sort de cette liste ; la dureté en bouche garde le semi-solide, par le premier point de l’échelle de Szczesniak [[szczesniak1986]], où la dureté s’applique aux semi-solides (entre la langue et le palais) et la viscosité aux liquides qu’on aspire d’une cuillère (tableau 3). Candidat de second rang : la solution de saccharose à 50 g/l, notée 2,0 sur 15 à la rubrique « thickness » d’un lexique du café [[wcr_lexicon2017]] (« % » lu comme grammes pour 100 ml : interprétation), au niveau de « à peine détectable », par un jury entraîné dans le contexte du café ; elle est très sucrée, et juger nez pincé n’ôte pas le sucré. Critère écrit avant toute séance : elle ne serait retenue que si les deux tiers au moins des observateurs la jugent « un peu épaisse » ou plus, et moins du tiers « pas distinguée de l’eau » ; sinon, aucun repère de ce type n’est pris. Le cran « très épais » n’a pas de second produit ; l’échelle de viscosité de 1963, dont les références sont des liquides, est à lire avant l’épreuve d’accord E1. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
+identite: 'La résistance de la portion entre la langue et le palais, à la première mise en bouche ; pas l’onctueux (un terme composite, en réserve, qui n’entrerait que décomposé), pas le lisse ni la glisse (des pistes notées), pas la dureté au premier coup de dent (dureté en bouche), pas l’astringence (un état de la bouche), pas le collant (en lot suivant). Pour un semi-solide (purée, crème), les deux gestes se recouvrent : Szczesniak (1986) classe sa dureté comme une compression entre la langue et le palais, comme l’épaisseur d’un liquide qu’on fait passer entre la langue et le palais. La frontière est donc un choix de relecture (2026-12-06), à éprouver à l’épreuve d’accord E1 : les liquides vont à l’épaisseur, le premier point du tableau 5 de Szczesniak à la dureté ; aucun repère n’est partagé entre les deux types.'
 relations: []
 ontoClean:
   rigidite: +R
@@ -138,7 +136,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’épaisseur est l’un des trois attributs auxquels se réduisent dix attributs des liquides, liée à la force visqueuse entre la langue et le palais
   ne_reprend_pas: le lisse et la glisse
 - id: iso11036
@@ -147,7 +145,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (3.1, 6.1, 6.2.1, tableau 1, 6.2.3.2, 6.2.3.3, 6.2.4.1) ; 6.4 et annexe A non lues (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits : aperçu public (3.1, 6.1, 6.2.1, tableau 1, 6.2.3.2, 6.2.3.3, 6.2.4.1) ; 6.4 et annexe A non lues (statut repris de la bibliographie par type, groupe Goût)'
   reprend: 'tableau 1 : la viscosité, force pour tirer un liquide d’une cuillère sur la langue ; 6.1 : l’ordre d’apparition'
   ne_reprend_pas: les échelles de produits de référence (non lues)
 - id: shama_sherman1973
@@ -156,7 +154,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: le stimulus de la viscosité jugée en bouche va de 0,1 à 1 000 s⁻¹ selon l’aliment
   ne_reprend_pas: les méthodes orales détaillées
 - id: van_vliet2002
@@ -165,7 +163,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: extraits (passage sur Wood, 1968, dont la monographie n’est connue que par cette source secondaire ; à relire sur le texte) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: extraits (passage sur Wood, 1968, dont la monographie n’est connue que par cette source secondaire ; à relire sur le texte) (statut repris de la bibliographie par type, groupe Goût)
   reprend: le passage sur Wood (1968), qui associe l’épaisseur perçue à une vitesse de cisaillement choisie (source secondaire)
   ne_reprend_pas: le reste de l’article ; la monographie de Wood (non consultée)
 - id: engelen2003
@@ -175,7 +173,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (produits à 10, 22 et 35 °C) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (produits à 10, 22 et 35 °C) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’épaisseur perçue baisse quand le produit est plus chaud (facette `temperature_bouchee`)
   ne_reprend_pas: les autres attributs étudiés
 - id: stokes2013
@@ -184,7 +182,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la rhéologie ne saisit que le début de la bouchée, ni la salive ni le passage en couche mince
   ne_reprend_pas: la tribologie
 - id: hutchings1988
@@ -193,7 +191,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la texture est un suivi dynamique de la bouchée : d’où la facette `moment`'
   ne_reprend_pas: les trois axes du modèle
 - id: kilcast_clegg2002
@@ -202,7 +200,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'l’onctuosité est un attribut complexe : elle n’est pas l’épaisseur'
   ne_reprend_pas: les mesures de structure
 - id: szczesniak_brandt_friedman1963
@@ -212,7 +210,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’échelle standard de viscosité, faite d’aliments de référence (repères, pas mesure)
   ne_reprend_pas: les aliments de l’échelle (non lus)
 - id: nishinari2013
@@ -221,7 +219,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la mise en garde contre l’usage de la TPA pour les liquides
   ne_reprend_pas: les définitions des paramètres
 - id: astm_e1909
@@ -230,7 +228,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -240,7 +238,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 - id: lenfant2009
@@ -249,15 +247,33 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la trajectoire de texture vue par la TDS : un jugement de jury, sans référence physique'
   ne_reprend_pas: les résultats sur les céréales
+- id: wcr_lexicon2017
+  citation: 'World Coffee Research (2017). Sensory Lexicon, version 2.0 (« Unabridged Definition and References », deuxième édition). World Coffee Research.'
+  doi_ou_url: https://worldcoffeeresearch.org/resources/sensory-lexicon
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'document PDF téléchargé le 2026-12-06 depuis la page officielle de World Coffee Research, lu en partie : présentation de l’échelle de 0 à 15 (0 « aucun », 2 « à peine détectable », 4 « identifiable, mais peu intense », 6 « légèrement intense », 8 « modérément intense », 10 « intense », 12 « très intense », 15 « extrêmement intense »), saveurs de base (sucré, amer) et rubrique « thickness » ; le reste du document n’est pas lu ; le « % » des solutions de référence n’est défini dans aucun passage lu (lu ici comme grammes pour 100 ml : interprétation) ; jury entraîné, contexte du café ; statut « vérifiée sur la source » pour ces passages seulement'
+  reprend: 'la rubrique « thickness » : une solution de saccharose à 5 % notée 2,0 sur 15 (lu comme 50 g/l), comme candidat de second rang du cran « un peu épais »'
+  ne_reprend_pas: 'les références du lexique propres au café ; la définition du « % » (non lue) ; toute correspondance avec les crans de la fiche'
+- id: szczesniak1986
+  citation: 'Szczesniak, A. S. (1986). Sensory texture evaluation methodology. Proceedings of the 39th Reciprocal Meat Conference (American Meat Science Association), 86–96.'
+  doi_ou_url: https://meatscience.org/docs/default-source/publications-resources/rmc/1986/sensory-texture-evaluation-methodology.pdf
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte lu le 2026-12-06 sur le fichier public de l’association (copie de travail) en partie : tableaux 3 (définitions des paramètres mécaniques) et 5 (échelle standard originale de dureté, reprise de Szczesniak, Brandt et Friedman, 1963), relus sur l’image de la page, et la discussion, où l’autrice dit avoir évité les produits naturels comme les pommes, la viande ou les bananes, trop variables, comme points d’ancrage ; le reste du texte n’est pas lu ; pages de l’article (86–96) d’après une notice secondaire ; statut « vérifiée sur la source » pour ces points seulement'
+  reprend: 'le tableau 3 : la dureté pour les solides et les semi-solides (entre la langue et le palais), la viscosité pour les liquides aspirés d’une cuillère ; sert à la frontière avec la dureté en bouche'
+  ne_reprend_pas: 'l’échelle de dureté de la source (elle va à la fiche de la dureté en bouche) ; la révision de Muñoz (1986), non lue'
 etat_de_l_art: 'Kokini et al. (1977) [[kokini1977]] réduisent dix attributs des liquides à trois, dont l’épaisseur, liée à la force visqueuse entre la langue et le palais ; ISO 11036:2020 [[iso11036]] définit
   la viscosité par la force pour tirer un liquide d’une cuillère sur la langue. Le stimulus de la viscosité jugée en bouche va de 0,1 à 1 000 s⁻¹ selon l’aliment (Shama et Sherman, 1973 [[shama_sherman1973]])
   ; Wood (1968), connu par van Vliet (2002) [[van_vliet2002]], associe l’épaisseur perçue à une vitesse de cisaillement choisie. L’épaisseur perçue baisse quand le produit est plus chaud (Engelen et al.,
   2003 [[engelen2003]]), et la rhéologie ne saisit ni la salive ni le passage en couche mince (Stokes et al., 2013 [[stokes2013]]). L’onctuosité est un attribut complexe, distinct (Kilcast et Clegg, 2002
   [[kilcast_clegg2002]]). Une échelle standard de viscosité, faite d’aliments de référence, existe (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]) ; la TPA est déconseillée pour
-  les liquides (Nishinari et al., 2013 [[nishinari2013]]). Aucune source lue ne teste l’accord entre observateurs non entraînés sur des crans d’épaisseur. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+  les liquides (Nishinari et al., 2013 [[nishinari2013]]). Aucune source lue ne teste l’accord entre observateurs non entraînés sur des crans d’épaisseur. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -295,6 +311,38 @@ manques:
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2)'
 - quatre crans et repères provisoires (choix de relecture (2026-10-20)), à caler avant E1 sur les échelles standard du profil de texture (aliments non lus) ; passage sur Wood (1968) à relire sur le texte de van Vliet (2002)
 - 'repères « à caler » (X17, 2026-11-02) : tous ; repères alimentaires, hors de la décision (qui ne vise que des solutions) ; X17 non satisfait'
+- 'repère « très épais » sans second produit : « une purée lisse » est retirée (frontière avec la dureté en bouche, choix de relecture (2026-12-06)) ; l’échelle de viscosité de 1963, dont les références sont des liquides, n’est pas lue ; la solution de saccharose à 50 g/l est un candidat de second rang pour « un peu épais », en texte seulement (épisode « à réaliser » 09, non réalisé, qui n’est pas un exemplaire)'
+episodes_a_realiser:
+- id: ppp-a:ep-oralThickness-09
+  realisation: a_realiser
+  region_attendue: slightlyThick
+  objet: 'solution de saccharose à 50 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 50 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, et faites-la passer entre la langue et le palais ; jugez pendant cette première mise en bouche, avant de recracher. Quelle résistance oppose-t-elle ? Aucune, un peu, nettement, ou beaucoup ? Ne jugez pas le sucré. Vous pouvez répondre « pas distinguée de l’eau ».'
+  consigne_en: 'Take the sip, nose clipped, and pass it between the tongue and the palate; judge during this first contact, before spitting. What resistance does it offer? None, a little, distinctly, or a lot? Do not judge the sweetness. You may answer “not told apart from water”.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: firstContact
+    yeux: ouverts
+    yeux_en: open
+    note: 'comparée à l’eau neutre servie à l’aveugle juste avant ; ordre tiré au sort ; gorgée d’environ 15 ml, passée entre la langue et le palais ; jugement pendant cette première mise en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'compared with neutral water served blind just before; order drawn at random; sip of about 15 ml, passed between the tongue and the palate; judgement during this first contact, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'la solution est nettement sucrée et le sucré peut être pris pour de l’épaisseur ; le lexique du café la note 2,0 sur 15 seulement, au niveau de « à peine détectable » ; jury entraîné, contexte du café ; « pas distinguée de l’eau » est une réponse admise ; « % » lu comme grammes pour 100 ml (interprétation)'
+  motif_doute_en: 'the solution is distinctly sweet and sweetness may be taken for thickness; the coffee lexicon rates it only 2.0 on 15, at the level of “barely detectable”; trained panel, coffee context; “not told apart from water” is an admitted answer; “%” read as grams per 100 ml (interpretation)'
+  note: 'candidat de second rang pour le cran « un peu épais » ; source : lexique sensoriel du café (World Coffee Research, 2017), rubrique « thickness » : solution de saccharose à 5 % notée 2,0 sur 15'
+  note_en: 'second-rank candidate for the “slightly thick” step; source: coffee sensory lexicon (World Coffee Research, 2017), “thickness” entry: 5 % sucrose solution rated 2.0 on 15'
+  texte_fr: 'Une solution de saccharose à 50 g/l, nez pincé : un peu épaisse (prédiction, à éprouver ; peut ne pas être distinguée de l’eau).'
+  texte_en: 'A 50 g/l sucrose solution, nose clipped: slightly thick (prediction, to be tested; it may not be told apart from water).'
 bloque_par: []
 a_relire:
 - label_fr
@@ -333,6 +381,8 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : repères alimentaires, hors
   de la décision (qui ne vise que des solutions) ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
+- '2026-12-06 (choix de relecture) : « une purée lisse » retirée du repère « très épais » (un geste, un seul porteur de repère) ; phrase de frontière avec la dureté en bouche dans identite et note_echelle ; solution de saccharose à 50 g/l candidate de second rang pour « un peu épais », en texte seulement, avec critère écrit avant toute séance ; manques, références (lexique du café, Szczesniak 1986) et un épisode « à réaliser » (09) ajoutés ; aucun bloc de préparation ; fiche toujours à relire'
+- '2026-12-06 (choix de relecture, série 154 bis) : phrase de frontière avec la dureté réécrite (les gestes se recouvrent chez Szczesniak ; la frontière est un choix de relecture à éprouver à E1)'
 relecture_explicative:
   date: null
   champs: []

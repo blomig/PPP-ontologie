@@ -20,10 +20,7 @@ base_dependance:
   - ppp:oralPungency
   - ppp:astringency
   facteurs_non_perceptuels: []
-note_base: 'Base proposée (strate semi-formel, à vérifier ; proposition « Goût », 2.8) : la force du mélange perçu comme un tout (une qualité d’ensemble), dont la base est la liste des composantes en bouche
-  (réponse proposée à A9 ; choix de relecture, 2026-10-20). La proximité avec ce qui attire l’attention (notion réservée hors du premier cycle, spec §9.9) reste à éprouver par E1. L’intensité perceptive commune à tous les sens (notion mise en attente, spec §9.9) n’est pas rouverte ; si elle est reprise,
-  ce type en deviendra la spécialisation pour le goût (piste de ceinture). Seuls des ids définis sont cités (A12) : l’amer, le piquant en bouche et l’astringence, tous trois formels (A9). Le sucré, l’acide,
-  le salé, l’umami et l’arôme en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
+note_base: 'Base proposée (strate semi-formel, à vérifier ; proposition « Goût », 2.8) : la force du mélange perçu comme un tout (une qualité d’ensemble), dont la base est la liste des composantes en bouche (réponse proposée à A9 ; choix de relecture, 2026-10-20). La proximité avec ce qui attire l’attention (notion réservée hors du premier cycle, spec §9.9) reste à éprouver par E1. L’intensité perceptive commune à tous les sens (notion mise en attente, spec §9.9) n’est pas rouverte ; si elle est reprise, ce type en deviendra la spécialisation pour le goût (piste de ceinture). Seuls des ids définis sont cités (A12) : l’amer, le piquant en bouche et l’astringence, tous trois formels (A9). Le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
 facettes:
 - gout
 définition: 'La force globale de ce qui est perçu dans la portion en bouche, toutes qualités confondues (saveurs, arômes par voie rétronasale (de l’arrière de la bouche vers le nez), sensations du trijumeau
@@ -102,22 +99,21 @@ espace_valeurs:
     label_fr: à peine perceptible
     label_en: faint
     rang: 2
-    repere: aucun repère fixé (aucune solution d’ISO 3972 ne vaut pour l’ensemble ; à choisir avant l’épreuve)
+    repere: 'aucun repère calé ; candidat à caler, en texte seulement : saccharose à 5,76 g/l dans l’eau neutre, vers 20 °C (ISO 3972, tableau 3 : seuil de reconnaissance d’un jury entraîné ; des observateurs non entraînés peuvent ne rien percevoir ; épisode « à réaliser » 08) ; une solution à une seule saveur sert ici de repère de force d’ensemble : choix à éprouver'
     exemplaires: []
   - cle: distinct
     label_fr: nette
     label_en: distinct
     rang: 3
-    repere: aucun repère fixé (à choisir avant l’épreuve)
+    repere: 'aucun repère calé ; candidats à caler, en texte seulement : saccharose à 33,47 g/l (cran 4 d’échelles d’un jury de l’Université du Minnesota, solution « faible » de Wang et al., 2016 ; épisode « à réaliser » 09), puis à 51,03 g/l en second (cran 5 ; épisode « à réaliser » 12) ; aucune source lue ne place ces solutions au cran « nette » de la fiche'
     exemplaires: []
   - cle: strong
     label_fr: forte
     label_en: strong
     rang: 4
-    repere: aucun repère fixé (à choisir avant l’épreuve)
+    repere: 'aucun repère calé ; candidat à caler, en texte seulement : saccharose à 138,80 g/l (cran 10 des échelles de l’Université du Minnesota, solution « forte » de Wang et al. ; épisode « à réaliser » 10) ; contrôle de séance, qui n’est pas un repère : caféine à 2,21 g/l, du même cran 10 (épisode « à réaliser » 11), pour voir si deux solutions de saveurs différentes, de même cran, sont jugées d’intensité d’ensemble égale'
     exemplaires: []
-note_echelle: 'ordinal, sur le modèle de l’amer, du piquant en bouche, de l’astringence, de la dureté en bouche et de l’épaisseur en bouche ; clés reprises de `odourIntensity` et de `bitterness` (proposition « Goût », 2.8.2). Le repère de région reste à choisir : aucune solution
-  d’ISO 3972 ne vaut pour l’ensemble.'
+note_echelle: 'ordinal, sur le modèle de l’amer, du piquant en bouche, de l’astringence, de la dureté en bouche et de l’épaisseur en bouche ; clés reprises de `odourIntensity` et de `bitterness` (proposition « Goût », 2.8.2). Le repère de région reste à choisir : aucune solution d’ISO 3972 ne vaut pour l’ensemble. Candidats à caler (choix de relecture (2026-12-06)), en texte seulement, sans bloc de préparation ni dégustation : saccharose à 5,76 g/l pour « à peine » ; à 33,47 puis 51,03 g/l pour « nette » ; à 138,80 g/l pour « forte » (concentrations en g/l des crans 4, 5 et 10 des échelles de l’Université du Minnesota [[umn_universal_tastes]], solutions de Wang et al. (2016) [[wang2016]] ; 5,76 g/l : seuil de reconnaissance de l’ISO 3972 [[iso3972]]). Une solution à une seule saveur juge l’intensité de cette saveur : elle ne montre pas que l’ensemble d’un produit complexe se juge de même. Critères écrits avant toute séance : un candidat serait retenu pour un cran si les deux tiers au moins des observateurs le jugent à ce cran exactement (et non à un cran voisin) ; pour « à peine », au plus un observateur sur trois répond « rien de perçu » ; pour « nette » et « forte », la solution la plus faible qui remplit la condition est retenue ; sinon, aucun repère n’est fixé pour ce cran. La caféine à 2,21 g/l (même cran 10 des échelles du Minnesota) sert de contrôle de séance, sans être un repère : elle dit seulement si deux solutions de même cran et de saveurs différentes sont jugées d’intensité d’ensemble égale ; l’égalité de force d’une saveur à l’autre n’est pas garantie (aucune source lue ne la teste ici). Les quatre crans sont gardés ; la décision se prend sur le dépouillement, selon ces critères et sur le nombre d’observateurs annoncé à l’avance ; une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
 identite: 'La force de l’ensemble de ce qui est perçu en bouche, et non l’intensité propre d’une qualité, qui reste une dimension de l’amer, du piquant en bouche, de l’astringence, de la dureté en bouche et de l’épaisseur en bouche (leurs régions) ; pas la somme des intensités ;
   pas le nombre de composantes ; pas l’agrément. Rapprochement avec l’intensité de l’odeur (`ppp:odourIntensity`, famille Odorat : l’odeur au nez, par voie orthonasale), sans relation. Ce n’est pas l’intensité
   perceptive commune à tous les sens (notion mise en attente, spec §9.9).'
@@ -147,7 +143,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction, conclusion) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction, conclusion) (statut repris de la bibliographie par type, groupe Goût)
   reprend: dans un mélange, l’intensité d’ensemble est en général inférieure à la somme des intensités séparées (suppression de mélange)
   ne_reprend_pas: le détail des interactions binaires
 - id: lawless2004
@@ -156,7 +152,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'le test du nez pincé : la part rétronasale disparaît (facette `nez`)'
   ne_reprend_pas: le cas du métallique
 - id: talavera2005
@@ -165,7 +161,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (travail chez la souris) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (travail chez la souris) (statut repris de la bibliographie par type, groupe Goût)
   reprend: le sucré augmente avec la chaleur entre 15 et 35 °C (facette `temperature_bouchee`)
   ne_reprend_pas: le mécanisme chez la souris
 - id: engelen2003
@@ -175,7 +171,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (produits à 10, 22 et 35 °C) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (produits à 10, 22 et 35 °C) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’intensité des saveurs monte quand le produit est plus chaud (crème dessert et mayonnaise, à 10, 22 et 35 °C ; résumé)
   ne_reprend_pas: les attributs de texture, dont l’épaisseur (texture exclue des composantes)
 - id: green1993astr
@@ -184,7 +180,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’astringence s’accumule d’une gorgée à l’autre (facette `avant`)
   ne_reprend_pas: le mécanisme détaillé
 - id: prescott2000
@@ -193,7 +189,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’irritation par l’éthanol diminue quand on répète les prises (facette `avant`)
   ne_reprend_pas: les comparaisons selon le PROP
 - id: meillon2010
@@ -203,7 +199,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction) ; texte non lu en entier (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction) ; texte non lu en entier (statut repris de la bibliographie par type, groupe Goût)
   reprend: la complexité jugée va avec la force
   ne_reprend_pas: le lien avec la préférence
 - id: bartoshuk2000
@@ -212,7 +208,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’intensité se compare mal d’une personne à l’autre
   ne_reprend_pas: les méthodes proposées
 - id: rousselin2023
@@ -221,7 +217,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: description de l’éditeur et sommaire (leçon 45, « la méthode CIEL ») ; contenu de la leçon par source secondaire (compte rendu, vinquebec.com, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: description de l’éditeur et sommaire (leçon 45, « la méthode CIEL ») ; contenu de la leçon par source secondaire (compte rendu, vinquebec.com, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la grille comme méthode d’évaluation de la qualité, et le mot « puissance » (label d’atelier)
   ne_reprend_pas: le score de la grille
 - id: wset2016
@@ -230,7 +226,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur la source
   verifie_le: '2026-10-20'
-  verifie_sur: lu en entier (grille et lexique) ; les quatre critères de qualité par source secondaire (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: lu en entier (grille et lexique) ; les quatre critères de qualité par source secondaire (statut repris de la bibliographie par type, groupe Goût)
   reprend: des crans d’intensité descriptifs, séparés du jugement de qualité
   ne_reprend_pas: les crans de jury comme mesure ; les critères de qualité
 - id: green1993lms
@@ -239,7 +235,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la LMS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: les étiquettes et leurs positions
 - id: green1996lms
@@ -249,7 +245,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la comparaison de la LMS et de l’estimation de grandeur (non retenues comme mesure)
   ne_reprend_pas: les résultats détaillés
 - id: medel2009
@@ -259,7 +255,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de la bibliographie par type, groupe Goût)
   reprend: un questionnaire de complexité perçue, non retenu comme mesure
   ne_reprend_pas: le contenu (non lu)
 - id: astm_e1909
@@ -268,7 +264,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -278,10 +274,46 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
-etat_de_l_art: 'Dans un mélange, l’intensité d’ensemble est en général inférieure à la somme des intensités séparées (Keast et Breslin, 2003 [[keast_breslin2003]]). Une grille de dégustation lue sépare des crans d’intensité descriptifs du jugement de qualité (WSET, 2016 [[wset2016]]), alors que la grille CIEL, présentée comme méthode d’évaluation de la qualité, parle de « puissance » (Rousselin, 2023 [[rousselin2023]], par source secondaire). L’intensité se compare mal d’une personne à l’autre (Bartoshuk, 2000 [[bartoshuk2000]]) ; les échelles d’intensité (échelle de grandeur à étiquettes [[green1993lms]] [[green1996lms]] ; estimation de grandeur, sans source lue ici) sont des jugements de jury, sans série de référence physique. La force perçue dépend du nez (Lawless et al., 2004 [[lawless2004]]), de la température (Talavera et al., 2005 [[talavera2005]] ; Engelen et al., 2003 [[engelen2003]]) et de ce qui précède (accumulation de l’astringence [[green1993astr]] ; Prescott et Swain-Campbell, 2000 [[prescott2000]]). La complexité jugée va avec la force (Meillon et al., 2010 [[meillon2010]]). L’intensité perceptive commune à tous les sens reste en attente (spec §9.9). Aucune source lue ne teste l’accord sur une intensité globale de flaveur. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+- id: umn_universal_tastes
+  citation: 'Karalus (Murray), M., Pontet, C. & Vickers, Z. (sans date). Universal taste intensity scales (poster). University of Minnesota, Department of Food Science and Nutrition.'
+  doi_ou_url: https://conservancy.umn.edu/server/api/core/bitstreams/23d82993-918c-47f0-a397-edf3818d932f/content
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte du poster lu en entier le 2026-12-06 sur le dépôt institutionnel de l’université ; poster non publié dans une revue ; échelles de 0 à 20 pour les cinq saveurs, construites pour qu’un même chiffre représente la même force d’une saveur à l’autre ; 32 participants ; égalité de force vérifiée par comparaisons par paires (seuil de 0,05, proportion supposée de discriminateurs de 0,25) ; le tableau donne des pourcentages et des g/l qui ne se correspondent pas (par exemple saccharose du cran 4 : 2,109 % et 33,470 g/l) et une valeur de sel plus basse au cran 9 qu’au cran 8 : seules les valeurs en g/l sont reprises, celles que reprennent Wang et al. (2016) ; aucune validation publiée de ces échelles n’est lue'
+  reprend: 'les concentrations en g/l des crans du saccharose (33,47 g/l au cran 4, 51,03 au cran 5, 138,80 au cran 10) et de la caféine (2,21 g/l au cran 10), comme candidats à caler'
+  ne_reprend_pas: 'les pourcentages du tableau (qui ne correspondent pas aux g/l) ; l’égalité de force des saveurs comme acquise ; tout repère calé'
+- id: wang2016
+  citation: 'Wang, Q. J., Wang, S. & Spence, C. (2016). “Turn up the taste”: assessing the role of taste intensity and emotion in mediating crossmodal correspondences between basic tastes and pitch. Chemical Senses, 41(4), 345–356.'
+  doi_ou_url: https://doi.org/10.1093/chemse/bjw007
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte en libre accès (PMC4840871) lu le 2026-12-06 en partie : méthode, tableau 1 (concentrations en g/l des solutions faible, moyenne et forte des cinq saveurs), résultats des expériences 1 et 2 ; discussion non lue ; les auteurs citent l’échelle du Minnesota comme données non publiées ; statut « vérifiée sur la source » pour ces points seulement'
+  reprend: 'le tableau 1 : saccharose à 33,47 g/l (faible) et à 138,80 g/l (forte), caféine à 2,21 g/l (forte), tirés de l’échelle du Minnesota'
+  ne_reprend_pas: 'l’étude elle-même (correspondances entre goûts et hauteurs de son) ; les noms « faible », « moyenne » et « forte », qui ne sont pas ceux des crans de la fiche'
+- id: wcr_lexicon2017
+  citation: 'World Coffee Research (2017). Sensory Lexicon, version 2.0 (« Unabridged Definition and References », deuxième édition). World Coffee Research.'
+  doi_ou_url: https://worldcoffeeresearch.org/resources/sensory-lexicon
+  role: contraste
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'document PDF téléchargé le 2026-12-06 depuis la page officielle de World Coffee Research, lu en partie : présentation de l’échelle de 0 à 15 (0 « aucun », 2 « à peine détectable », 4 « identifiable, mais peu intense », 6 « légèrement intense », 8 « modérément intense », 10 « intense », 12 « très intense », 15 « extrêmement intense »), saveurs de base (sucré, amer) et rubrique « thickness » ; le reste du document n’est pas lu ; le « % » des solutions de référence n’est défini dans aucun passage lu (lu ici comme grammes pour 100 ml : interprétation) ; jury entraîné, contexte du café ; statut « vérifiée sur la source » pour ces passages seulement'
+  reprend: 'les valeurs de l’échelle de 0 à 15 du café pour le saccharose (10 g/l à 1,0 sur 15, sous « à peine détectable » : « % » lu comme grammes pour 100 ml, interprétation), qui avertissent qu’une solution faible peut donner « rien de perçu »'
+  ne_reprend_pas: 'les références du lexique propres au café ; la définition du « % » (non lue) ; toute correspondance avec les crans de la fiche'
+- id: iso3972
+  citation: ISO 3972:2011. Sensory analysis — Methodology — Method of investigating sensitivity of taste (3e éd.), et Cor 1:2012. ISO.
+  doi_ou_url: https://www.iso.org/standard/50110.html
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-11-02'
+  verifie_sur: 'extraits : aperçu public de l’édition 2011 diffusé par iTeh Standards (https://standards.iteh.ai/catalog/standards/sist/9d3b5579-aea7-40d6-9216-d4825f5a0a83/iso-3972-2011 ; l’aperçu de iso.org ne montre que les points 1 à 3) : points 5.1, 7.2, 8.1, tableaux 1, 2 et 3, relus le 2026-11-02 ; page de l’ISO relue le 2026-12-06 (édition 3, 2011-10 ; confirmée le 2023-09-21 ; corrigendum 1:2012 publié) ; tableaux non rouverts le 2026-12-06 ; Cor 1:2012 non lu ; texte complet non lu'
+  reprend: 'la solution de saccharose à 5,76 g/l du tableau 3, dans l’eau neutre (5.1), vers 20 °C (7.2 d), comme candidat à caler du cran « à peine » (texte seulement)'
+  ne_reprend_pas: 'les mélanges (la norme ne donne que des solutions simples) ; l’usage de la norme pour vérifier des dégustateurs ; un repère de la force d’ensemble, que la norme ne fixe pas'
+etat_de_l_art: 'Dans un mélange, l’intensité d’ensemble est en général inférieure à la somme des intensités séparées (Keast et Breslin, 2003 [[keast_breslin2003]]). Une grille de dégustation lue sépare des crans d’intensité descriptifs du jugement de qualité (WSET, 2016 [[wset2016]]), alors que la grille CIEL, présentée comme méthode d’évaluation de la qualité, parle de « puissance » (Rousselin, 2023 [[rousselin2023]], par source secondaire). L’intensité se compare mal d’une personne à l’autre (Bartoshuk, 2000 [[bartoshuk2000]]) ; les échelles d’intensité (échelle de grandeur à étiquettes [[green1993lms]] [[green1996lms]] ; estimation de grandeur, sans source lue ici) sont des jugements de jury, sans série de référence physique. La force perçue dépend du nez (Lawless et al., 2004 [[lawless2004]]), de la température (Talavera et al., 2005 [[talavera2005]] ; Engelen et al., 2003 [[engelen2003]]) et de ce qui précède (accumulation de l’astringence [[green1993astr]] ; Prescott et Swain-Campbell, 2000 [[prescott2000]]). La complexité jugée va avec la force (Meillon et al., 2010 [[meillon2010]]). L’intensité perceptive commune à tous les sens reste en attente (spec §9.9). Aucune source lue ne teste l’accord sur une intensité globale de flaveur. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -317,10 +349,162 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
 manques:
 - 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire dans le premier cycle pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2) ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche) ; cette fiche est l’une des quatre tirées de la grille CIEL'
-- repère de région à choisir (aucune solution d’ISO 3972 ne vaut pour l’ensemble)
+- 'repère de région à choisir (aucune solution d’ISO 3972 ne vaut pour l’ensemble) ; candidats à caler, en texte seulement (choix de relecture (2026-12-06)) : saccharose à 5,76 g/l (« à peine »), 33,47 puis 51,03 g/l (« nette »), 138,80 g/l (« forte »), avec la caféine à 2,21 g/l en contrôle de séance ; cinq épisodes « à réaliser » (08 à 12), non réalisés, qui ne sont pas des exemplaires'
 - aucune source lue ne teste l’accord sur une intensité globale de flaveur
-- 'base incomplète : le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont en réserve, sans id ; la fiche ne cite que des ids définis (A12)'
+- 'base incomplète : le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont en réserve, sans id ; la fiche ne cite que des ids définis (A12)'
 - 'repères « à caler » (X17, 2026-11-02) : tous ; aucune solution d’ISO 3972 ne vaut pour l’ensemble ; l’eau seule ne compte pas comme repère calé ; X17 non satisfait'
+- 'une solution à une seule saveur dit l’intensité de cette saveur, non celle d’un ensemble ; l’épreuve d’accord E1 sur des produits composés reste à faire ; le contrôle par la caféine peut échouer (l’égalité de force d’une saveur à l’autre n’est pas garantie (aucune source lue ne la teste ici))'
+episodes_a_realiser:
+- id: ppp-a:ep-flavourIntensity-08
+  realisation: a_realiser
+  region_attendue: faint
+  objet: 'solution de saccharose à 5,76 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 5.76 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites avec quelle force se fait sentir l’ensemble, toutes qualités confondues : rien de perçu, à peine, nettement, ou fortement ?'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say how strongly the whole is felt, all qualities taken together: nothing perceived, faintly, distinctly, or strongly?'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose à 5,76, 33,47, 51,03 et 138,80 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose at 5.76, 33.47, 51.03 and 138.80 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'des observateurs non entraînés peuvent ne rien percevoir (« rien de perçu » est le cran voisin) ; sur l’échelle du café, 10 g/l de saccharose valent 1,0 sur 15, sous « à peine détectable » (« % » lu comme grammes pour 100 ml : interprétation)'
+  motif_doute_en: 'untrained observers may perceive nothing (“nothing perceived” is the neighbouring step); on the coffee scale, 10 g/l of sucrose is worth 1.0 on 15, below “barely detectable” (“%” read as grams per 100 ml: interpretation)'
+  note: 'candidat à caler : une solution à une seule composante sert de repère de force d’ensemble ; source : ISO 3972:2011, tableau 3 (seuil de reconnaissance pour un jury entraîné)'
+  note_en: 'candidate to be calibrated: a single-component solution serves as a reference for overall strength; source: ISO 3972:2011, table 3 (recognition threshold for a trained panel)'
+  texte_fr: 'Une solution de saccharose à 5,76 g/l : intensité à peine perceptible (prédiction, à éprouver ; peut donner « rien de perçu »).'
+  texte_en: 'A 5.76 g/l sucrose solution: faintly perceptible strength (prediction, to be tested; it may give “nothing perceived”).'
+- id: ppp-a:ep-flavourIntensity-09
+  realisation: a_realiser
+  region_attendue: distinct
+  objet: 'solution de saccharose à 33,47 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 33.47 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites avec quelle force se fait sentir l’ensemble, toutes qualités confondues : rien de perçu, à peine, nettement, ou fortement ?'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say how strongly the whole is felt, all qualities taken together: nothing perceived, faintly, distinctly, or strongly?'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose à 5,76, 33,47, 51,03 et 138,80 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose at 5.76, 33.47, 51.03 and 138.80 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'solution « faible » chez Wang et al. (2016), « net » ici : le nom d’une source ne se transpose pas ; poster seulement, non publié dans une revue'
+  motif_doute_en: '“weak” solution in Wang et al. (2016), “distinct” here: a source’s name does not transfer; poster only, not published in a journal'
+  note: 'candidat principal pour le cran « net » ; source : cran 4 des échelles de l’Université du Minnesota (33,470 g/l), solution « faible » de Wang et al. (2016), tableau 1'
+  note_en: 'main candidate for the “distinct” step; source: step 4 of the University of Minnesota scales (33.470 g/l), “weak” solution of Wang et al. (2016), table 1'
+  texte_fr: 'Une solution de saccharose à 33,47 g/l : intensité nette (prédiction, à éprouver).'
+  texte_en: 'A 33.47 g/l sucrose solution: distinct strength (prediction, to be tested).'
+- id: ppp-a:ep-flavourIntensity-10
+  realisation: a_realiser
+  region_attendue: strong
+  objet: 'solution de saccharose à 138,80 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 138.80 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites avec quelle force se fait sentir l’ensemble, toutes qualités confondues : rien de perçu, à peine, nettement, ou fortement ?'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say how strongly the whole is felt, all qualities taken together: nothing perceived, faintly, distinctly, or strongly?'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose à 5,76, 33,47, 51,03 et 138,80 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose at 5.76, 33.47, 51.03 and 138.80 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'solution « forte » chez Wang et al. (2016), « fort » ici : le nom d’une source ne se transpose pas ; poster seulement'
+  motif_doute_en: '“strong” solution in Wang et al. (2016), “strong” here: a source’s name does not transfer; poster only'
+  note: 'candidat pour le cran « fort » ; source : cran 10 des échelles de l’Université du Minnesota (138,803 g/l), solution « forte » de Wang et al. (2016), tableau 1'
+  note_en: 'candidate for the “strong” step; source: step 10 of the University of Minnesota scales (138.803 g/l), “strong” solution of Wang et al. (2016), table 1'
+  texte_fr: 'Une solution de saccharose à 138,80 g/l : intensité forte (prédiction, à éprouver).'
+  texte_en: 'A 138.80 g/l sucrose solution: strong strength (prediction, to be tested).'
+- id: ppp-a:ep-flavourIntensity-11
+  realisation: a_realiser
+  region_attendue: strong
+  objet: 'solution de caféine à 2,21 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'caffeine solution at 2.21 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire, dissoute dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine, dissolved in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites avec quelle force se fait sentir l’ensemble, toutes qualités confondues : rien de perçu, à peine, nettement, ou fortement ?'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say how strongly the whole is felt, all qualities taken together: nothing perceived, faintly, distinctly, or strongly?'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'séance avec caféine, à part de la série de saccharose : eau neutre (à l’aveugle), puis caféine à 2,21 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; une seule séance avec caféine par observateur et par jour, pas de séance après 16 h ; consommation habituelle de café notée ; observateurs qui ne s’estiment pas sensibles à la caféine ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'session with caffeine, separate from the sucrose series: neutral water (blind), then caffeine at 2.21 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; only one session with caffeine per observer per day, no session after 4 p.m.; usual coffee consumption noted; observers who do not consider themselves sensitive to caffeine; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'sert à éprouver que l’on juge l’ensemble et non une saveur ; l’égalité de force entre échelles de saveurs n’est pas garantie (aucune source lue ne la teste ici), et ce contrôle peut échouer'
+  motif_doute_en: 'serves to test that one judges the whole and not one taste; equal strength between taste scales is not guaranteed (no source read tests it here), and this control may fail'
+  note: 'contrôle de séance, pas un repère : même cran 10 que le saccharose à 138,80 g/l, donc de force présumée égale ; ne s’inscrit dans aucun repère de région'
+  note_en: 'session control, not a reference point: same step 10 as sucrose at 138.80 g/l, hence presumed equal in strength; entered in no region reference point'
+  texte_fr: 'Une solution de caféine à 2,21 g/l : intensité forte, comme le saccharose à 138,80 g/l (prédiction, à éprouver).'
+  texte_en: 'A 2.21 g/l caffeine solution: strong strength, like sucrose at 138.80 g/l (prediction, to be tested).'
+- id: ppp-a:ep-flavourIntensity-12
+  realisation: a_realiser
+  region_attendue: distinct
+  objet: 'solution de saccharose à 51,03 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 51.03 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez libre, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites avec quelle force se fait sentir l’ensemble, toutes qualités confondues : rien de perçu, à peine, nettement, ou fortement ?'
+  consigne_en: 'Take the sip, nose free, move it around the whole mouth; after 5 s, before spitting, say how strongly the whole is felt, all qualities taken together: nothing perceived, faintly, distinctly, or strongly?'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: open
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose à 5,76, 33,47, 51,03 et 138,80 g/l ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 30 s au moins entre deux prises ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose at 5.76, 33.47, 51.03 and 138.80 g/l; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 30 s between two samples; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'cran 5 : valeur du poster seulement (Wang et al. ne donnent pas ce cran) ; les pourcentages et les g/l du tableau du poster ne se correspondent pas'
+  motif_doute_en: 'step 5: poster value only (Wang et al. do not give this step); the percentages and g/l of the poster table do not match'
+  note: 'second candidat pour le cran « net », au même niveau que les mélanges du nombre de composantes distinguées ; source : cran 5 des échelles de l’Université du Minnesota (51,025 g/l)'
+  note_en: 'second candidate for the “distinct” step, at the same level as the mixtures of the number of distinguished components; source: step 5 of the University of Minnesota scales (51.025 g/l)'
+  texte_fr: 'Une solution de saccharose à 51,03 g/l : intensité nette (prédiction, à éprouver).'
+  texte_en: 'A 51.03 g/l sucrose solution: distinct strength (prediction, to be tested).'
 bloque_par: []
 a_relire:
 - label_fr
@@ -363,6 +547,8 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : aucune solution d’ISO 3972
   ne vaut pour l’ensemble ; l’eau seule ne compte pas comme repère calé ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
+- '2026-12-06 (choix de relecture) : repères de région « à peine », « nette » et « forte » : candidats à caler en texte seulement (saccharose à 5,76 ; 33,47 puis 51,03 ; 138,80 g/l), contrôle de séance par la caféine à 2,21 g/l ; note_echelle : critères de calage écrits avant toute séance ; note_base : la fraîcheur en bouche ajoutée aux notions en réserve ; manques mis à jour ; trois références ajoutées ; cinq épisodes « à réaliser » (08 à 12) ; aucun bloc de préparation ajouté, aucun repère calé ; fiche toujours à relire'
+- '2026-12-06 (choix de relecture, série 154 bis) : « l’égalité de force d’une saveur à l’autre n’est pas garantie (aucune source lue ne la teste ici) », dans la note d’échelle et le motif de l’épisode 11'
 relecture_explicative:
   date: null
   champs: []

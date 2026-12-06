@@ -114,7 +114,7 @@ espace_valeurs:
     label_fr: nette
     label_en: distinct
     rang: 3
-    repere: 'une solution d’alun (dodécahydraté de qualité alimentaire, forme retenue pour la préparation) à 1 g/l dans l’eau neutre, vers 20 °C : matériau de référence peu amer et peu acide mais nettement asséchant (Lee et Lawless, 1991) ; cran gardé mais douteux : les sources lues ne confirment pas son niveau ; une échelle de jury publiée, de 0 à 15, note cette concentration 5, au tiers de l’échelle (Kim et al., 2018), ce qui ne dit pas « forte »'
+    repere: 'une solution d’alun (dodécahydraté de qualité alimentaire, forme retenue pour la préparation) à 1 g/l dans l’eau neutre, vers 20 °C : matériau de référence relativement peu amer et peu acide, mais nettement asséchant (Lee et Lawless, 1991) ; cran gardé mais douteux : les sources lues ne confirment pas son niveau ; une échelle de jury publiée, de 0 à 15, note cette concentration 5, au tiers de l’échelle (Kim et al., 2018), ce qui ne dit pas « forte »'
     preparation:
       substance: 'alun : sulfate d’aluminium et de potassium dodécahydraté de qualité alimentaire (E 522), AlK(SO4)2·12H2O, 474,38 g/mol ; forme retenue pour la préparation (choix de protocole, choix de relecture (2026-11-20)) ; la même forme est déclarée par Breslin et al. (1993) pour leur alun (résumé relu le 2026-11-27), non par Lee et Lawless'
       substance_en: 'alum: food-grade aluminium potassium sulphate dodecahydrate (E 522), AlK(SO4)2·12H2O, 474.38 g/mol; form retained for the preparation (protocol choice, review choice (2026-11-20)); the same form is declared by Breslin et al. (1993) for their alum (abstract re-read on 2026-11-27), not by Lee and Lawless'
@@ -162,7 +162,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-11-27'
-  verifie_sur: 'résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout) ; résumé relu le 2026-11-27 (OpenAlex) : l’alun y est nommé « Aluminum potassium sulphate [AlK(SO4)2 12H2O—‘alum’] », à 10 g/l, soit 21,1 mM : la source déclare donc la forme dodécahydratée pour son alun (la relecture du 2026-11-20 l’avait manqué) ; des rinçages qui lubrifient (eau, eau sucrée, salive artificielle, huile de maïs, salive du sujet) baissent l’astringence, à des degrés divers'
+  verifie_sur: 'résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût) ; résumé relu le 2026-11-27 (OpenAlex) : l’alun y est nommé « Aluminum potassium sulphate [AlK(SO4)2 12H2O—‘alum’] », à 10 g/l, soit 21,1 mM : la source déclare donc la forme dodécahydratée pour son alun (la relecture du 2026-11-20 l’avait manqué) ; des rinçages qui lubrifient (eau, eau sucrée, salive artificielle, huile de maïs, salive du sujet) baissent l’astringence, à des degrés divers'
   reprend: 'l’astringence se sent entre la gencive et la lèvre, sans papilles, et diminue quand on lubrifie la bouche : c’est surtout un toucher ; la forme dodécahydratée de l’alun, déclarée pour leur solution ; un rinçage qui lubrifie baisse l’astringence (protocole commun d’observation en bouche)'
   ne_reprend_pas: les protocoles détaillés
 - id: green1993astr
@@ -171,7 +171,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-11-27'
-  verifie_sur: 'résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout) ; résumé relu le 2026-11-27 (PubMed) : sécheresse et râpeux, « although subtle at first, can grow in magnitude over repeated exposures »'
+  verifie_sur: 'résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût) ; résumé relu le 2026-11-27 (PubMed) : sécheresse et râpeux, « although subtle at first, can grow in magnitude over repeated exposures »'
   reprend: l’astringence vient d’une hausse du frottement (les protéines de la salive précipitent) et s’accumule d’une gorgée à l’autre
   ne_reprend_pas: le mécanisme détaillé
 - id: lee_lawless1991
@@ -225,7 +225,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-11-27'
-  verifie_sur: 'résumé relu le 2026-11-27 (OpenAlex) : revue de la littérature, « new methods for describing and measuring astringency » comprises ; texte non lu (les mesures physiques qu’il cite ne sont pas lues) (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'résumé relu le 2026-11-27 (OpenAlex) : revue de la littérature, « new methods for describing and measuring astringency » comprises ; texte non lu (les mesures physiques qu’il cite ne sont pas lues) (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la revue des mécanismes et de la perception de l’astringence, méthodes de mesure comprises
   ne_reprend_pas: les mesures physiques qu’elle cite (non lues)
 - id: wang2024astr
@@ -244,7 +244,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’éthanol et le pH changent l’astringence et l’amertume des tanins dans un vin modèle
   ne_reprend_pas: les valeurs mesurées
 - id: iso14502_1
@@ -253,7 +253,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (domaine, principe, réactifs) ; confirmée en 2025 (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits : aperçu public (domaine, principe, réactifs) ; confirmée en 2025 (statut repris de la bibliographie par type, groupe Goût)'
   reprend: les polyphénols totaux du thé, mesure associée indirecte
   ne_reprend_pas: toute borne de région
 - id: astm_e1909
@@ -262,7 +262,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -272,7 +272,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 - id: iso3972

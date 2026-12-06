@@ -110,32 +110,28 @@ espace_valeurs:
     label_fr: très peu de force
     label_en: very little force
     rang: 1
-    repere: la bouchée s’écrase entre la langue et le palais, sans les dents (une purée, un flan)
+    repere: 'à caler, en texte seulement (aucun n’est goûté) : un fromage frais à tartiner, vers 7 à 13 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 1 de l’échelle de dureté de Szczesniak, 1986)'
     exemplaires: []
   - cle: littleForce
     label_fr: peu de force
     label_en: little force
     rang: 2
-    repere: la dent entre sans effort (une banane mûre, la mie d’un pain frais)
+    repere: 'à caler, en texte seulement (aucun n’est goûté) : une saucisse de Francfort du commerce, déjà cuite, de grande taille, non réchauffée, sans peau, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 3) ; contrôle : un blanc d’œuf dur cuit 5 min, à température ambiante, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 2)'
     exemplaires: []
   - cle: clearForce
     label_fr: une force nette
     label_en: noticeable force
     rang: 3
-    repere: la dent rencontre une résistance nette avant d’entrer (une pomme crue, un fromage à pâte pressée)
+    repere: 'à caler, en texte seulement (aucun n’est goûté) : un fromage fondu jaune en tranche, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 4) ; contrôle : une très grosse olive verte farcie, vers 10 à 18 °C, entière (point 5)'
     exemplaires: []
   - cle: muchForce
     label_fr: beaucoup de force
     label_en: a lot of force
     rang: 4
-    repere: il faut serrer fort pour entamer la bouchée (une carotte crue, une amande, un bonbon dur)
+    repere: 'à caler, en texte seulement (aucun n’est goûté) : une carotte crue fraîche, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)), à température ambiante (point 7) ; contrôle : une cacahuète entière, à température ambiante (point 6)'
     exemplaires: []
-note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de dureté [[szczesniak_brandt_friedman1963]] [[munoz1986]], dont les aliments de référence n’ont pas été lus.
-  Les repères sont des aliments courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19). Un aliment naturel varie d’un lot à l’autre : le repère est goûté le jour de
-  l’épreuve.'
-identite: 'La force pour enfoncer la bouchée au premier coup de dent ; pas la mâche ni la cohésion (des paramètres secondaires ou à revoir), pas le croustillant (en lot suivant : une rupture sonore), pas
-  l’épaisseur d’un liquide (épaisseur en bouche), pas l’astringence (un état de la bouche). Rapprochement avec la dureté au toucher (`ppp:hardnessToTouch`, famille Toucher), sans relation : l’instrument
-  diffère (les dents et la mâchoire, pas le bout du doigt), l’aliment est détruit pendant qu’on le juge, et le son passe par les os ; un test de transfert (Q13, option c) pourra revoir cette séparation.'
+note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de dureté [[szczesniak_brandt_friedman1963]] [[munoz1986]], dont les aliments de référence sont lus dans le tableau 5 de la version de 1986 [[szczesniak1986]] (le texte de 1963 n’est pas lu). Les repères sont des aliments courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19). Un aliment naturel varie d’un lot à l’autre : le repère est goûté le jour de l’épreuve. Repères réécrits sur le tableau 5 de cette échelle (choix de relecture (2026-12-06)), à caler, en texte seulement : les neuf points (1 fromage frais à tartiner, 2 blanc d’œuf dur, 3 saucisse de Francfort de grande taille, 4 fromage fondu jaune, 5 olive farcie très grosse, 6 cacahuète, 7 carotte crue fraîche, 8 et 9 des sucreries dures) sont regroupés en quatre crans (1 ; 2 et 3 ; 4 et 5 ; 6 et 7), avec un principal par cran, choisi pour la reproductibilité (un produit transformé quand il y en a un), et l’autre point en contrôle ; les points 8 et 9 sont écartés (ils engagent les dents et les appareils dentaires). Ce regroupement est un choix de la fiche, que la source ne fait pas : il est douteux. « Saucisse non réchauffée » traduit « uncooked » de la source, lu comme un produit de charcuterie cuit servi sans être réchauffé (interprétation) : ce n’est pas une viande crue. La source dit avoir évité les produits naturels, « comme les pommes, la viande ou les bananes », trop variables pour servir de points d’ancrage : la banane mûre et la pomme crue sont retirées, comme la mie de pain frais, le fromage à pâte pressée, l’amande, le bonbon dur, le flan et la purée, qui ne sont pas sur l’échelle ; elle garde pourtant des produits naturels (la carotte, le blanc d’œuf, la cacahuète). Allergènes à déclarer avant toute séance : lait (fromages, selon la saucisse), œuf, arachide, et selon la saucisse ou l’olive farcie, soja, gluten, fruits à coque. Critères écrits avant toute séance : un candidat serait retenu pour un cran si les deux tiers au moins des observateurs le jugent à ce cran exactement (et non à un cran voisin) ; si le principal ne remplit pas la condition et que le contrôle la remplit, le contrôle le remplace ; sinon, aucun repère n’est fixé pour ce cran. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
+identite: 'La force pour enfoncer la bouchée au premier coup de dent ; pas la mâche ni la cohésion (des paramètres secondaires ou à revoir), pas le croustillant (en lot suivant : une rupture sonore), pas l’épaisseur d’un liquide (épaisseur en bouche), pas l’astringence (un état de la bouche). Rapprochement avec la dureté au toucher (`ppp:hardnessToTouch`, famille Toucher), sans relation : l’instrument diffère (les dents et la mâchoire, pas le bout du doigt), l’aliment est détruit pendant qu’on le juge, et le son passe par les os ; un test de transfert (Q13, option c) pourra revoir cette séparation. Pour un semi-solide (purée, crème), les deux gestes se recouvrent : Szczesniak (1986) classe sa dureté comme une compression entre la langue et le palais, comme l’épaisseur d’un liquide qu’on fait passer entre la langue et le palais. La frontière est donc un choix de relecture (2026-12-06), à éprouver à l’épreuve d’accord E1 : les liquides vont à l’épaisseur, le premier point du tableau 5 de Szczesniak à la dureté ; aucun repère n’est partagé entre les deux types.'
 relations: []
 ontoClean:
   rigidite: +R
@@ -150,7 +146,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la dureté est une caractéristique mécanique primaire de la texture ; la mâche et le gommeux sont secondaires
   ne_reprend_pas: la classification entière
 - id: iso11036
@@ -159,7 +155,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (3.1, 6.1, 6.2.1, tableau 1, 6.2.3.2, 6.2.3.3, 6.2.4.1) ; 6.4 et annexe A non lues (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits : aperçu public (3.1, 6.1, 6.2.1, tableau 1, 6.2.3.2, 6.2.3.3, 6.2.4.1) ; 6.4 et annexe A non lues (statut repris de la bibliographie par type, groupe Goût)'
   reprend: 'tableau 1 : la dureté est la force pour une déformation donnée, sous les molaires pour un solide, entre la langue et le palais pour un semi-solide ; 6.1 : l’ordre d’apparition (premier contact,
     première mise en bouche, mastication, résidu)'
   ne_reprend_pas: les échelles de produits de référence (6.4, annexe A, non lues)
@@ -169,7 +165,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’ordre d’apparition des caractéristiques, de la première bouchée à la mastication complète (facette `moment`)
   ne_reprend_pas: la méthode de jury elle-même
 - id: hutchings1988
@@ -178,7 +174,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la texture est un suivi dynamique des changements de la bouchée : d’où la facette `moment`'
   ne_reprend_pas: les trois axes du modèle
 - id: brown1994
@@ -188,7 +184,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; métadonnées revérifiées sur Crossref le 2026-10-19 (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; métadonnées revérifiées sur Crossref le 2026-10-19 (statut repris de la bibliographie par type, groupe Goût)
   reprend: chacun mâche à sa façon, ce qui change la perception de la texture
   ne_reprend_pas: les profils de mastication détaillés
 - id: kohyama2002
@@ -197,7 +193,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; métadonnées revérifiées sur Crossref le 2026-10-19 (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; métadonnées revérifiées sur Crossref le 2026-10-19 (statut repris de la bibliographie par type, groupe Goût)
   reprend: la mastication change avec l’âge
   ne_reprend_pas: les mesures d’électromyographie
 - id: duizer2001
@@ -206,7 +202,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'le son de la rupture passe par les os : une raison de ne pas transposer la dureté au toucher'
   ne_reprend_pas: l’acoustique du croustillant
 - id: friedman1963
@@ -215,7 +211,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: le texturomètre, dont la mesure est corrélée au jugement d’un jury entraîné
   ne_reprend_pas: l’instrument lui-même
 - id: meullenet1998
@@ -224,8 +220,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'résumé (OpenAlex) : 21 aliments ; dureté r = 0,76, 0,96 après logarithme ; pas de corrélation significative pour la cohésion et la mâche dans les données brutes ; texte non lu (statut repris
-    de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'résumé (OpenAlex) : 21 aliments ; dureté r = 0,76, 0,96 après logarithme ; pas de corrélation significative pour la cohésion et la mâche dans les données brutes ; texte non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: sur 21 aliments, la TPA suit le jury pour la dureté (r = 0,76, 0,96 après logarithme), pas pour la cohésion ni, dans les données brutes, pour la mâche
   ne_reprend_pas: les autres attributs
 - id: rosenthal2010
@@ -234,7 +229,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: les paramètres de la TPA dépendent du réglage
   ne_reprend_pas: les recommandations détaillées
 - id: peleg2019
@@ -243,7 +238,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: les paramètres de la TPA dépendent de la taille de l’échantillon et des conditions d’essai, et ne sont pas des propriétés du matériau
   ne_reprend_pas: l’adhésivité
 - id: stokes2013
@@ -252,7 +247,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TPA et la rhéologie ne saisissent que le début de la bouchée, sans salive
   ne_reprend_pas: la tribologie
 - id: szczesniak_brandt_friedman1963
@@ -262,16 +257,16 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'l’échelle standard de dureté : chaque point est un aliment, choisi pour sa disponibilité, sa familiarité et la constance de sa texture (repères, pas mesure)'
-  ne_reprend_pas: les aliments de l’échelle (non lus)
+  ne_reprend_pas: les aliments de l’échelle de 1963 (non lus dans ce texte ; ceux de la version de 1986 sont lus chez Szczesniak (1986))
 - id: munoz1986
   citation: Muñoz, A. M. (1986). Development and application of texture reference scales. Journal of Sensory Studies, 1(1), 55–83.
   doi_ou_url: https://doi.org/10.1111/j.1745-459X.1986.tb00159.x
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la révision des échelles : des produits de référence remplacés parce qu’ils n’étaient plus disponibles'
   ne_reprend_pas: les nouvelles échelles
 - id: astm_e1909
@@ -280,7 +275,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -290,7 +285,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 - id: lenfant2009
@@ -299,16 +294,25 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la trajectoire de texture vue par la TDS : un jugement de jury, sans référence physique'
   ne_reprend_pas: les résultats sur les céréales
+- id: szczesniak1986
+  citation: 'Szczesniak, A. S. (1986). Sensory texture evaluation methodology. Proceedings of the 39th Reciprocal Meat Conference (American Meat Science Association), 86–96.'
+  doi_ou_url: https://meatscience.org/docs/default-source/publications-resources/rmc/1986/sensory-texture-evaluation-methodology.pdf
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte lu le 2026-12-06 sur le fichier public de l’association (copie de travail) en partie : tableaux 3 (définitions des paramètres mécaniques) et 5 (échelle standard originale de dureté, reprise de Szczesniak, Brandt et Friedman, 1963), relus sur l’image de la page, et la discussion, où l’autrice dit avoir évité les produits naturels comme les pommes, la viande ou les bananes, trop variables, comme points d’ancrage ; le reste du texte n’est pas lu ; pages de l’article (86–96) d’après une notice secondaire ; statut « vérifiée sur la source » pour ces points seulement'
+  reprend: 'le tableau 5 : l’échelle de dureté en neuf points (aliments, tailles et températures de service) ; le tableau 3 : la dureté comme force pour comprimer la nourriture entre les molaires (solides) ou entre la langue et le palais (semi-solides) ; la phrase sur les produits naturels trop variables'
+  ne_reprend_pas: 'le détail de l’échelle de viscosité ; la révision de Muñoz (1986), non lue ; tout aliment comme repère calé'
 etat_de_l_art: 'Le profil de texture de Brandt et al. (1963) [[brandt1963]] décrit les caractéristiques dans leur ordre d’apparition, de la première bouchée à la mastication complète. La dureté y est une
   caractéristique mécanique primaire (Szczesniak, 1963 [[szczesniak1963]]), avec une échelle standard faite d’aliments de référence (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]
   ; Muñoz, 1986 [[munoz1986]]). ISO 11036:2020 [[iso11036]] la définit comme la force pour une déformation donnée, sous les molaires pour un solide, entre la langue et le palais pour un semi-solide. La
   texture est un suivi dynamique de la bouchée (Hutchings et Lillford, 1988 [[hutchings1988]]), et chacun mâche à sa façon (Brown et al., 1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). L’instrument
   (Friedman et al., 1963 [[friedman1963]]) suit le jury pour la dureté sur 21 aliments, mais pas pour la cohésion (Meullenet et al., 1998 [[meullenet1998]]) ; sa valeur dépend du réglage (Rosenthal, 2010
   [[rosenthal2010]] ; Peleg, 2019 [[peleg2019]]) et ne saisit ni la salive ni la mastication réelle (Stokes et al., 2013 [[stokes2013]]). Le son de la rupture passe par les os (Duizer, 2001 [[duizer2001]]).
-  Aucune source lue ne teste l’accord entre observateurs sur des crans de dureté en bouche sans jury entraîné. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+  Aucune source lue ne teste l’accord entre observateurs sur des crans de dureté en bouche sans jury entraîné. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -344,9 +348,10 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
 manques:
 - 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire dans le premier cycle pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2)'
-- quatre crans et repères provisoires (choix de relecture (2026-10-20)), à caler avant E1 sur les échelles standard du profil de texture (aliments non lus)
+- 'quatre crans provisoires (choix de relecture (2026-10-20)), à caler avant E1 ; repères alimentaires réécrits sur le tableau 5 de Szczesniak (1986) (choix de relecture (2026-12-06)), en texte seulement, aucun goûté ; regroupement des neuf points en quatre crans douteux (choix de la fiche, non sourcé) ; échelle originale de 1963 et révision de Muñoz (1986) non lues ; la source définit la dureté par la compression entre les molaires, la fiche par le premier coup de dent : écart douteux ; allergènes à déclarer'
 - définitions détaillées des paramètres de la TPA (Bourne, 1978) à vérifier sur le texte
 - 'repères « à caler » (X17, 2026-11-02) : tous ; repères alimentaires, hors de la décision (qui ne vise que des solutions) ; X17 non satisfait'
+- 'aucune fiche de préparation n’est décidée pour des aliments : la décision du 2026-11-02 ne vise que des solutions ; ni bloc de préparation ni épisode ne sont ajoutés (choix de relecture (2026-12-06))'
 bloque_par: []
 a_relire:
 - label_fr
@@ -387,6 +392,8 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : repères alimentaires, hors
   de la décision (qui ne vise que des solutions) ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
+- '2026-12-06 (choix de relecture) : repères des quatre crans réécrits sur le tableau 5 de Szczesniak (1986), sans marque, avec taille et température, en texte seulement (banane mûre, pomme crue, mie de pain, fromage à pâte pressée, amande, bonbon dur, flan et purée retirés) ; « saucisse non réchauffée » et non « crue » ; allergènes à déclarer ; phrase de frontière avec l’épaisseur dans identite ; note_echelle, manques, références mis à jour ; aucun bloc de préparation ; fiche toujours à relire'
+- '2026-12-06 (choix de relecture, série 154 bis) : phrase de frontière avec l’épaisseur réécrite (les gestes se recouvrent chez Szczesniak ; la frontière est un choix de relecture à éprouver à E1) ; morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée) ; saucisse de Francfort du commerce, déjà cuite ; Szczesniak (1986) nommé en clair dans ne_reprend_pas'
 relecture_explicative:
   date: null
   champs: []

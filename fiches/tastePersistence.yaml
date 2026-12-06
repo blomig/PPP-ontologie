@@ -5,15 +5,11 @@ id: ppp:tastePersistence
 label_fr: longueur
 label_en: length
 labels_alternatifs:
-- caudalie
 - persistance en bouche
-- persistance aromatique intense
 labels_alternatifs_en:
 - finish
 - lingering taste
-note_label_alternatif: '« caudalie » est un jargon d’atelier, marqué comme tel : c’est une unité (1 caudalie = 1 seconde de persistance, selon le Grand dictionnaire terminologique [[oqlf_caudalie]]) ; une
-  forme plus ancienne, « codalie », est attestée en 1963 par source secondaire [[slate2010]]. « Persistance en bouche » est l’ancien label ; « persistance aromatique intense » vient du Grand dictionnaire
-  terminologique (extraits). EN : finish, lingering taste (ancien label). « Belle longueur », « court » au sens de défaut : lexique d’atelier (§9.7 K).'
+note_label_alternatif: '« Caudalie » n’est pas un nom de la qualité mais une unité (1 caudalie = 1 seconde de persistance, d’après le Grand dictionnaire terminologique [[oqlf_caudalie]]) ; une forme plus ancienne, « codalie », est attestée en 1963 par source secondaire [[slate2010]]. « Persistance aromatique intense » est, dans le même dictionnaire [[oqlf_caudalie]], la grandeur que la caudalie mesure ; elle ne vise que l’arôme, alors que le type couvre aussi la saveur (l’Académie française rattache la caudalie à la persistance gustative [[academie_caudalie]]). Ni l’un ni l’autre n’est donc un label alternatif : ils vont au lexique d’atelier (§9.7 K), avec « belle longueur » et « court » au sens de défaut (choix de relecture (2026-12-06)). « Persistance en bouche » est l’ancien label ; EN : finish, lingering taste (ancien label).'
 patron: P1
 sorte: qualité
 sous_sorte: —
@@ -25,9 +21,8 @@ note_base: 'strate formel, à vérifier (proposition « Goût », 2.8.4) : on ju
 facettes:
 - gout
 définition: 'La durée pendant laquelle quelque chose de la portion, saveur ou arôme, reste perçu après avoir avalé ou recraché, jusqu’à la dernière trace perçue : une durée, en secondes, pas ce qu’on sent.'
-question_attentionnelle: Après avoir avalé ou recraché, combien de secondes quelque chose de la portion reste-t-il perçu ?
-contre_exemple: 'On n’arrête pas le chronomètre à la première baisse, mais à la dernière trace. Sa propre salive, ou un arrière-goût d’une gorgée précédente, ne comptent pas. L’astringence qui reste n’est
-  pas une trace qui s’éteint : c’est un état de la bouche qui s’accumule. « Reste longtemps » ne juge pas : « ce vin reste longtemps, et c’est un défaut » se dit comme « …et c’est une qualité ».'
+question_attentionnelle: 'Après avoir avalé ou recraché, combien de secondes une saveur ou un arôme de la portion reste-t-il perçu ?'
+contre_exemple: 'On n’arrête pas le chronomètre à la première baisse, mais à la dernière trace. Sa propre salive, ou un arrière-goût d’une gorgée précédente, ne comptent pas. L’astringence qui reste n’est pas une trace qui s’éteint : c’est un état de la bouche qui s’accumule. « Reste longtemps » ne juge pas : « ce vin reste longtemps, et c’est un défaut » se dit comme « …et c’est une qualité ». La brûlure du piment et la fraîcheur de la menthe qui restent, comme l’astringence, sont des états de la bouche qui durent et s’accumulent : ils ne se chronomètrent pas ici (choix de relecture (2026-12-06)).'
 mesure:
   etat: aucune_methode_robuste
   synthese: 'Aucune méthode robuste n’est connue (recherche du 2026-10-20). Le chronométrage en secondes (caudalies) est l’unité native de l’espace de valeurs, pas une mesure associée : le chronomètre est
@@ -77,7 +72,7 @@ condition_NA: 'objet non destiné à la bouche (un cuir, un bois verni, un méta
 espace_valeurs:
   echelle: ratio
   sens_croissant: de `vanishes` (rang 1) vers `long` (rang 3), la dernière trace perçue dure de plus en plus longtemps
-  numerique: 'oui (unité : la seconde)'
+  numerique: 'oui (unité : la seconde ; en atelier, la caudalie vaut une seconde)'
   regions:
   - cle: vanishes
     label_fr: disparaît aussitôt
@@ -97,11 +92,8 @@ espace_valeurs:
     rang: 3
     repere: une trace reste longtemps après la gorgée ; sans borne chiffrée
     exemplaires: []
-note_echelle: 'une seule dimension, la durée de la dernière trace perçue, en secondes (échelle `ratio`, valeur numérique) ; les trois régions sont une lecture de cette durée, reprises de la réserve, sans
-  bornes en secondes avant E1 (choix de relecture, 2026-10-20, proposition « Goût », 2.8.4, choix 5). Un seul type, mixte : on ne sépare persistance de l’arôme et persistance des saveurs que si E1 échoue
-  ; les sources d’atelier comptent surtout l’arôme, d’autres la persistance « gustative » (Académie française [[academie_caudalie]]) : le type ne tranche pas entre elles.'
-identite: 'Une durée, pas ce qu’on sent : jugée à la phase `residual` (après avoir avalé ou recraché), mais ce n’est pas cette phase : la phase dit quand on juge, la longueur combien de temps dure la trace (choix de relecture (2026-10-20)) ; pas l’astringence (un état de la bouche qui s’accumule) ; pas l’arôme en bouche (en réserve : le caractère de ce qui reste n’est pas sa durée) ; pas l’intensité.
-  Rapprochement avec la persistance de l’odeur (en réserve dans la famille Odorat : l’odeur à l’air, sans prise en bouche), sans relation : homonyme de domaine.'
+note_echelle: 'une seule dimension, la durée de la dernière trace perçue, en secondes (échelle `ratio`, valeur numérique) ; les trois régions sont une lecture de cette durée, reprises de la réserve, sans bornes en secondes avant E1 (choix de relecture, 2026-10-20, proposition « Goût », 2.8.4, choix 5). Un seul type, mixte : on ne sépare persistance de l’arôme et persistance des saveurs que si E1 échoue ; les sources d’atelier comptent surtout l’arôme, d’autres la persistance « gustative » (Académie française [[academie_caudalie]]) : le type ne tranche pas entre elles. Exclusion écrite (choix de relecture (2026-12-06)) : la brûlure et la fraîcheur qui restent ne sont pas chronométrées par ce type : comme l’astringence, ce sont des états de la bouche qui durent et s’accumulent, une brûlure peut durer longtemps et dépend de l’habitude de l’observateur, et chronométrer une trace piquante imposerait du piquant aux séances ; révisable à l’épreuve d’accord E1.'
+identite: 'Une durée, pas ce qu’on sent : jugée à la phase `residual` (après avoir avalé ou recraché), mais ce n’est pas cette phase : la phase dit quand on juge, la longueur combien de temps dure la trace (choix de relecture (2026-10-20)) ; pas l’astringence (un état de la bouche qui s’accumule) ; pas l’arôme en bouche (en réserve : le caractère de ce qui reste n’est pas sa durée) ; pas l’intensité. Rapprochement avec la persistance de l’odeur (en réserve dans la famille Odorat : l’odeur à l’air, sans prise en bouche), sans relation : homonyme de domaine. La brûlure du piment et la fraîcheur de la menthe qui restent, comme l’astringence, sont des états de la bouche qui durent et s’accumulent : ils ne se chronomètrent pas ici (choix de relecture (2026-12-06)).'
 relations:
 - type: confusableWith
   cible: ppp:astringency
@@ -122,7 +114,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé ; définition de Jackson (2002) par source secondaire (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; définition de Jackson (2002) par source secondaire (statut repris de la bibliographie par type, groupe Goût)
   reprend: la finale, « the tastes and aromas that linger after swallowing wine » ; plus d’éthanol allonge la finale de certaines notes
   ne_reprend_pas: les résultats temps-intensité comme mesure
 - id: jackson2002
@@ -131,7 +123,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: métadonnées (notices de bibliothèques, ISBN 0-12-379076-X) ; définition de la finale par source secondaire (Baker et Ross, 2014) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: métadonnées (notices de bibliothèques, ISBN 0-12-379076-X) ; définition de la finale par source secondaire (Baker et Ross, 2014) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la définition de la finale, connue par source secondaire (Baker et Ross, 2014)
   ne_reprend_pas: le texte (non lu)
 - id: goodstein2014
@@ -140,7 +132,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la finale varie selon la note : la note qui dure le plus fixe la longueur'
   ne_reprend_pas: les résultats temps-intensité comme mesure
 - id: esteban2016
@@ -150,7 +142,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (trois sujets, vin aromatisé) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (trois sujets, vin aromatisé) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: après avoir recraché, 6 à 43 % des odorants ajoutés restent fixés en bouche (piste de mesure indirecte, à évaluer)
   ne_reprend_pas: le dosage comme mesure de la perception
 - id: oqlf_caudalie
@@ -159,7 +151,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: 'extraits (fiche lue ; auteur indiqué : INAO, 1972, source non consultée) (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits (fiche lue ; auteur indiqué : INAO, 1972, source non consultée) (statut repris de la bibliographie par type, groupe Goût)'
   reprend: « 1 cdl = 1 seconde de persistance » ; « persistance aromatique intense » (label alternatif)
   ne_reprend_pas: la source de 1972 (non consultée)
 - id: slate2010
@@ -168,7 +160,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: source secondaire (article lu) ; le bulletin de l’INAO de 1963 qu’il cite n’est pas consulté (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: source secondaire (article lu) ; le bulletin de l’INAO de 1963 qu’il cite n’est pas consulté (statut repris de la bibliographie par type, groupe Goût)
   reprend: un emploi plus ancien, « codalie », dans un bulletin de l’INAO de 1963 (par source secondaire)
   ne_reprend_pas: le bulletin (non consulté) ; l’invention de l’unité par Peynaud (non vérifiée)
 - id: academie_caudalie
@@ -177,7 +169,7 @@ references:
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: extrait d’index ; article non lu en entier (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: extrait d’index ; article non lu en entier (statut repris de la bibliographie par type, groupe Goût)
   reprend: la caudalie mesure une persistance « gustative », en désaccord avec « aromatique »
   ne_reprend_pas: l’article entier
 - id: astm_e1909
@@ -186,7 +178,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
@@ -196,7 +188,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 etat_de_l_art: 'La finale (*wine finish*) est définie comme « the tastes and aromas that linger after swallowing wine » (Baker et Ross, 2014 [[baker_ross2014]], d’après Jackson, 2002 [[jackson2002]], par
@@ -204,7 +196,7 @@ etat_de_l_art: 'La finale (*wine finish*) est définie comme « the tastes and a
   en bouche (Esteban-Fernández et al., 2016 [[esteban2016]]). La caudalie vaut une seconde de persistance (Grand dictionnaire terminologique [[oqlf_caudalie]]) ; une forme « codalie » est attestée en 1963
   par source secondaire [[slate2010]] ; l’invention de l’unité par Peynaud n’est pas vérifiée ; persistance « aromatique » ou « gustative » : les sources ne s’accordent pas [[academie_caudalie]]. Le temps-intensité
   (ASTM E1909-24 [[astm_e1909]]) et la TDS (Pineau et al., 2009 [[pineau2009]]) sont des jugements de jury. Aucune source lue ne porte sur la persistance d’une saveur (et non d’un arôme) dans le vin, ni
-  sur l’accord entre personnes sur une durée chronométrée. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+  sur l’accord entre personnes sur une durée chronométrée. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -244,6 +236,7 @@ manques:
 - aucune source lue sur la persistance d’une saveur (et non d’un arôme) dans le vin ; accord entre personnes sur une durée chronométrée non lu
 - 'bornes en secondes des régions de lecture : aucune avant E1'
 - 'repères « à caler » (X17, 2026-11-02) : tous ; les crans se jugent à la durée d’une trace, qu’aucune solution de la norme ne fixe ; X17 non satisfait'
+- 'la persistance de la brûlure ou de la fraîcheur n’est pas un type ; à ouvrir si l’épreuve le demande (choix de relecture (2026-12-06)) ; aucune durée en secondes n’est sourcée : les valeurs en caudalies des pages de vulgarisation ne sont pas reprises'
 bloque_par: []
 a_relire:
 - label_fr
@@ -283,6 +276,7 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : les crans se jugent à la
   durée d’une trace, qu’aucune solution de la norme ne fixe ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
+- '2026-12-06 (choix de relecture) : « caudalie » (une unité) et « persistance aromatique intense » (la grandeur mesurée, aromatique) sortent de labels_alternatifs pour le lexique d’atelier, avec la note ; l’unité est dite dans espace_valeurs ; la brûlure et la fraîcheur qui restent sont exclues par écrit (question, contre-exemple, identité, note_echelle) ; manques mis à jour ; fiche toujours à relire'
 relecture_explicative:
   date: null
   champs: []

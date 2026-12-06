@@ -1,12 +1,13 @@
 # Fiche de type PPP — ppp:flavourComponentCount — format : PPP_FicheType.md (spec v2.8)
 # Champs de travail hors patron : a_relire, relecture_explicative (date, champs relus en langage courant ; a_reconfirmer), manques, source_de_la_fiche, statut_note, note_base, note_porteur, note_echelle, note_label_alternatif, mesure (rubrique proposée le 2026-10-16, docs/proposition-rubrique-mesure.md).
-# 2026-10-20 : fiche en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût » ; aucun champ n’est encore relu.
+# 2026-10-20 : fiche créée en préparation de la famille « Goût (en bouche) », rédigée sans exemplaire à partir de la proposition « Goût ».
+# 2026-12-06 : relecture explicative faite (champs relus et points à reconfirmer : relecture_explicative) ; a_relire vide ; fiche non publiée.
 id: ppp:flavourComponentCount
 label_fr: nombre de composantes distinguées
 label_en: number of distinguished components
 labels_alternatifs: []
 labels_alternatifs_en: []
-note_label_alternatif: '« Complexité », « complexe » ou « riche », employés en dégustation, jugent plutôt qu’ils ne décrivent : le mot y désigne une qualité « désirable » (Parr et al., 2011 [[parr2011]]), alors que la fiche décrit seulement combien de composantes on distingue. Ces mots ne sont donc pas des labels alternatifs, parce qu’aucun label ne doit qualifier en bien ou en mal (règle de neutralité de la spécification) ; ils vont au lexique d’atelier, tenu hors des fiches de type, qui relie les mots du travail aux ids. Homonyme : la complexité globale n’est pas un type, mais une grille d’analyse qui croise plusieurs types ; ce comptage ne la réintroduit pas.'
+note_label_alternatif: '« Complexité », « complexe » ou « riche », employés en dégustation, jugent plutôt qu’ils ne décrivent : le mot y désigne une qualité « désirable » (Parr et al., 2011 [[parr2011]]), alors que la fiche décrit seulement combien de composantes on distingue. Ces mots ne sont donc pas des labels alternatifs, parce qu’aucun label ne doit qualifier en bien ou en mal (règle de neutralité de la spécification) ; ils vont au lexique d’atelier, tenu hors des fiches de type, qui relie les mots du travail aux types. Homonyme : la complexité globale n’est pas un type, mais une grille d’analyse qui croise plusieurs types ; ce comptage ne la réintroduit pas.'
 patron: P1
 sorte: qualité
 sous_sorte: —
@@ -17,7 +18,7 @@ base_dependance:
   - ppp:oralPungency
   - ppp:astringency
   facteurs_non_perceptuels: []
-note_base: 'Base proposée (strate semi-formel, à vérifier ; proposition « Goût ») : on compte des composantes perçues par d’autres types, comme le nombre de formes élémentaires a le contour pour base. Seuls des ids définis sont cités (règle de la spécification : tout id cité par une fiche est défini) : l’amer, le piquant en bouche et l’astringence, tous trois formels (règle des strates : la base d’un type semi-formel compte au moins un type formel). Le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont encore en réserve, sans id : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
+note_base: 'Base proposée (type semi-formel, à vérifier) : on compte des composantes perçues par d’autres types, comme le nombre de formes élémentaires a le contour pour base. Seuls des types définis sont cités (règle de la spécification : tout type cité par une fiche est défini) : l’amer, le piquant en bouche et l’astringence, tous trois formels (règle des strates : la base d’un type semi-formel compte au moins un type formel). Le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont encore en réserve, pas encore définis comme types : ils entreront dans la base quand leurs fiches existeront ; la base déclarée est donc incomplète. Les deux types de texture en bouche (dureté en bouche, épaisseur en bouche) n’y sont pas : la définition exclut la texture de la bouchée (choix de relecture (2026-10-20)).'
 facettes:
 - gout
 définition: 'Le nombre de composantes (saveurs, arômes par voie rétronasale (de l’arrière de la bouche vers le nez), sensations du trijumeau (le nerf qui sent la brûlure du piment, le froid de la menthe,
@@ -44,14 +45,14 @@ mesure:
     ecart: on compte des composés séparés par la colonne, pas des composantes perçues dans le mélange, qui plafonnent vers trois ou quatre ; ni saveurs, ni trijumeau, ni toucher ; pas de mélange en bouche
       ; le résultat dépend de l’extraction et du réglage ; aucune procédure normalisée lue
     conditions: extraction, colonne, méthode de CPG-O et nombre de juges à déclarer
-    statut_lecture: résumé (Delahunty et al., 2006, sur Crossref)
+    statut_lecture: 'résumé relu le 2026-12-06 (Delahunty et al., 2006, sur Crossref) : il décrit trois familles de méthodes sans parler d’un compte de zones odorantes, lecture propre à la fiche ; texte non lu'
   non_retenues:
   - nom: gLMS et estimation de grandeur
     references:
     - green1993lms
     - green1996lms
     raison: 'jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord'
-    statut_lecture: 'résumés (Green et al., 1993 et 1996) ; estimation de grandeur : aucune source lue (Stevens, 1957, retiré le 2026-11-02 : métadonnées seulement)'
+    statut_lecture: 'résumés relus le 2026-12-06 (Green et al., 1993 sur OpenAlex, 1996 sur PubMed) : échelles d’intensité, pas de compte ; estimation de grandeur : aucune source lue (Stevens, 1957, retiré le 2026-11-02 : métadonnées seulement)'
   - nom: échelles de panel et notes sur une échelle de complexité, d’intensité ou d’équilibre, dont le questionnaire de complexité de Medel et al. (2009)
     references:
     - medel2009
@@ -62,12 +63,12 @@ mesure:
     - astm_e1909
     - pineau2009
     raison: 'jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord'
-    statut_lecture: extrait d’index (page de l’ASTM) ; résumé (Pineau et al., 2009)
+    statut_lecture: 'page de l’ASTM relue le 2026-12-06 (domaine 1.1 à 1.3 : une seule sensation à la fois, sensations multiples hors champ) ; résumé et passages de l’introduction (Pineau et al., 2009), non relus le 2026-12-06 (page de l’éditeur fermée)'
   - nom: CPG-O par intensité directe
     references:
     - delahunty2006
     raison: échelle de jugement d’un jury, sans référence physique
-    statut_lecture: résumé
+    statut_lecture: résumé relu le 2026-12-06 (Delahunty et al., 2006) ; texte non lu
   - nom: compte des composés volatils dosés sans olfactométrie
     references:
     - goodstein2014
@@ -80,10 +81,7 @@ mode_de_presentation: échantillon
 conditions_critiques:
 - nez
 - moment
-note_conditions: 'conditions d’observation en bouche (spécification) : `nez` est critique : fermer le nez retire les arômes du compte (Lawless et al., 2004 [[lawless2004]]). `moment` est critique : le compte
-  change pendant la dégustation (Pineau et al., 2009 [[pineau2009]]) ; l’épisode déclare la phase (`chewing` : « pendant la mastication, ou gorgée gardée en bouche »), et l’épreuve d’accord compare à `moment`
-  égal. `temperature_bouchee` et `avant` sont à éprouver. Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle
-  13).'
+note_conditions: 'conditions d’observation en bouche (spécification) : `nez` est critique : avec le nez bouché, la sensation « métallique » du sulfate de fer retombe au niveau de base, probablement parce qu’elle vient d’une odeur perçue par voie rétronasale (Lawless et al., 2004 [[lawless2004]]) ; les arômes sortent donc du compte quand le nez est fermé (conséquence tirée par la fiche, non testée dans cette source). `moment` est critique : ce qui domine en bouche change pendant la dégustation (Pineau et al., 2009 [[pineau2009]]), et le compte peut changer de même (conséquence tirée par la fiche, non testée dans cette source) ; l’épisode déclare la phase (« pendant la mastication, ou gorgée gardée en bouche »), et l’épreuve d’accord compare à `moment` égal. `temperature_bouchee` et `avant` sont à éprouver. Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle 13).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -94,9 +92,9 @@ ancrage:
   motif_doute: 'on peut tenir que les composantes sont présentes ensemble et que seule leur découverte prend du temps, ce qui ne suffit pas à classer en « temps »'
   motif_doute_en: 'one can hold that the components are present together and that only discovering them takes time, which is not enough to classify under “time”'
 porteur: la portion en bouche (la gorgée ou la bouchée) d’un produit identifié, voie rétronasale comprise
-note_porteur: 'porteur commun au nombre de composantes distinguées, à l’intensité (goût) et à la composante dominante (choix de relecture, 2026-10-20 ; proposition « Goût ») : la portion en bouche, et non le produit identifié, parce que ces jugements portent sur ce qui est en bouche à un moment donné et changent pendant la dégustation [[pineau2009]]. L’objet du registre reste le produit identifié ; la portion en est la partie jugée (règle des parties d’un objet, dans la spécification).'
+note_porteur: 'porteur commun au nombre de composantes distinguées, à l’intensité (goût) et à la composante dominante (choix de relecture du 2026-10-20) : la portion en bouche, et non le produit identifié, parce que ces jugements portent sur ce qui est en bouche à un moment donné et changent pendant la dégustation [[pineau2009]]. L’objet du registre reste le produit identifié ; la portion en est la partie jugée (règle des parties d’un objet, dans la spécification).'
 arité: 1
-condition_NA: 'objet non destiné à la bouche (un cuir, un bois verni, un métal : ce n’est ni sûr ni reproductible) ; produit qu’on ne goûte pas (photo, description) : une photo ne compte jamais'
+condition_NA: 'objet non destiné à la bouche (un cuir, un bois verni, un métal : ce n’est ni sûr ni reproductible) ; produit qu’on ne goûte pas (photo, description) : une photo ne compte jamais ; rien de perçu : si, sous le régime déclaré, l’observateur ne distingue aucune composante (une eau neutre, une solution trop faible pour lui), le type ne s’applique pas ; la réponse se note « rien de perçu » et non « zéro composante », et la force nulle se dit par l’intensité (goût), région « rien de perçu » (choix de relecture (2026-12-06))'
 espace_valeurs:
   echelle: ordinale
   sens_croissant: de `one` (rang 1) vers `beyondCount` (rang 4), on distingue de plus en plus de composantes dans la portion
@@ -106,7 +104,7 @@ espace_valeurs:
     label_fr: une composante
     label_en: one component
     rang: 1
-    repere: 'une seule chose se distingue : une solution de saccharose à 5,76 g/l dans l’eau neutre (ISO 3972, tableau 3), vers 20 °C'
+    repere: 'une seule chose se distingue : une solution de saccharose à 5,76 g/l dans l’eau neutre (ISO 3972, tableau 3), vers 20 °C ; repère provisoire et douteux : c’est le seuil de reconnaissance d’un jury entraîné, qu’un observateur non entraîné peut ne pas percevoir ; candidats à caler, plus forts, en texte seulement : une solution de saccharose à 33,47 g/l (cran 4 d’échelles d’un jury de l’Université du Minnesota, solution « faible » de Wang et al., 2016 ; épisode « à réaliser » 09) ou à 51,03 g/l, au même niveau que les mélanges (cran 5 ; épisode « à réaliser » 12), nez pincé ; aucun de ces candidats n’est calé par une dégustation'
     preparation:
       substance: saccharose
       substance_en: sucrose
@@ -120,19 +118,21 @@ espace_valeurs:
       origine_en: ISO 3972:2011, table 3 (D2 + D3)
       source:
       - iso3972
-      doute: non
+      doute: oui
+      motif_doute: 'c’est le seuil de reconnaissance d’un jury entraîné (ISO 3972) : un observateur non entraîné peut ne rien percevoir ; sur l’échelle de 0 à 15 d’un lexique du café, 1,0 % de saccharose (lu comme 10 g/l : interprétation) vaut 1,0, sous « à peine détectable »'
+      motif_doute_en: 'this is the recognition threshold of a trained panel (ISO 3972): an untrained observer may perceive nothing; on the 0 to 15 scale of a coffee lexicon, 1.0 % sucrose (read as 10 g/l: interpretation) is worth 1.0, below “barely detectable”'
     exemplaires: []
   - cle: two
     label_fr: deux composantes
     label_en: two components
     rang: 2
-    repere: 'deux choses se distinguent (une eau sucrée et acide) ; repère à caler : un mélange des solutions du saccharose et de l’acide citrique d’ISO 3972 est proposé, mais ni la norme ni une autre source lue n’en fixe la préparation'
+    repere: 'deux choses se distinguent (une eau sucrée et acide) ; repère à caler : candidat, en texte seulement, un mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l dans l’eau neutre, vers 20 °C (cran 5 de deux échelles d’un jury de l’Université du Minnesota, bâties pour qu’un même cran soit de même force d’une saveur à l’autre ; épisode « à réaliser » 10) ; deux solutions de force égale séparément ne disent rien de leur mélange, où les saveurs peuvent se masquer ; aucune source lue ne teste ce compte ; aucun repère n’est calé par une dégustation'
     exemplaires: []
   - cle: three
     label_fr: trois composantes
     label_en: three components
     rang: 3
-    repere: trois choses se distinguent encore une à une ; repère à choisir avant l’épreuve
+    repere: 'trois choses se distinguent encore une à une ; repère à caler : candidat, en texte seulement, le même mélange avec de la caféine à 0,758 g/l (cran 5 ; épisode « à réaliser » 11) ; même réserve : les saveurs peuvent se masquer, aucune source lue ne teste ce compte ; aucun repère n’est calé par une dégustation'
     exemplaires: []
   - cle: beyondCount
     label_fr: plus de trois, sans pouvoir les compter
@@ -140,8 +140,8 @@ espace_valeurs:
     rang: 4
     repere: on sent qu’il y en a plus, mais on ne peut plus les séparer ni les compter
     exemplaires: []
-note_echelle: 'comptage ordinal à crans bas (proposition « Goût » ; clé `beyondCount` reprise de `elementaryShapeCount`) : on ne distingue guère plus de trois ou quatre composantes dans un mélange, même entraîné (Livermore et Laing, 1996 [[livermore_laing1996]] ; Jinks et Laing, 1999 [[jinks_laing1999a]] [[jinks_laing1999b]] ; Jinks et Laing, 2001 [[jinks_laing2001]] ; limite attribuée à Laing et Francis, 1989 [[laing_francis1989]], par Jinks et Laing, 2001). Au-delà de trois, un cran de plus ne serait pas partagé : le dernier cran dit qu’on ne compte plus. Choix de relecture (2026-11-02), suivant la décision du 2026-11-02 sur les repères de région (solutions d’ISO 3972, alun à 1 g/l) : le cran « une » est calé sur la solution de saccharose à 5,76 g/l d’ISO 3972 [[iso3972]] ; le cran « deux » reste à caler (un mélange n’est pas une solution de la norme) ; ce qui compte comme « composante » est à fixer aussi.'
-identite: 'Un compte de composantes distinguées dans la portion, pas une force ni un caractère : pas l’intensité d’ensemble (intensité (goût)), pas la longueur, pas l’arôme en bouche (en réserve, qui nomme un caractère au lieu de compter). Analogie déclarée, sans relation, avec les types de comptage d’autres sens, le nombre de teintes et le nombre de formes élémentaires : même forme d’espace de valeurs (on compte par petits crans, jusqu’à ce qu’on ne puisse plus tout distinguer d’un coup), autre porteur et autre sens ; réunir ces types d’un sens à l’autre n’est pas décidé avant les épreuves d’accord. Ce n’est pas la complexité globale, qui reste une grille d’analyse et non un type. Ancien nom : `flavourComplexity`, remplacé par un nom qui décrit ce qu’on note (un compte de composantes distinguées) plutôt que par un mot qui porte une valeur.'
+note_echelle: 'comptage ordinal à crans bas (choix de relecture (2026-10-20)) : les études lues portent sur l’identification de composantes que les sujets avaient apprises à reconnaître, non sur un compte ; elles donnent une limite d’environ trois ou quatre composantes dans un mélange d’odeurs, même chez des sujets entraînés (Livermore et Laing, 1996 [[livermore_laing1996]] ; Jinks et Laing, 1999 [[jinks_laing1999a]] [[jinks_laing1999b]] ; Jinks et Laing, 2001 [[jinks_laing2001]] ; limite attribuée à Laing et Francis, 1989 [[laing_francis1989]], par Jinks et Laing, 2001), et de trois saveurs en bouche (Laing et al., 2002 [[laing2002]]). Elles vont dans le sens de crans bas, sans montrer que des observateurs s’accordent sur un compte. Au-delà de trois, un cran de plus ne serait pas partagé : le dernier cran dit qu’on ne compte plus, comme pour le nombre de formes élémentaires. Repères de région (choix de relecture (2026-11-02)) : le cran « une » est calé sur la solution de saccharose à 5,76 g/l d’ISO 3972 [[iso3972]], mais ce repère est douteux (choix de relecture (2026-12-06)) : c’est le seuil de reconnaissance d’un jury entraîné, qu’un observateur non entraîné peut ne pas percevoir ; sur l’échelle de 0 à 15 d’un lexique du café [[wcr_lexicon2017]], 1,0 % de saccharose (lu comme 10 g/l : interprétation) vaut 1,0, sous « à peine détectable ». Les crans « deux » et « trois » restent à caler (un mélange n’est pas une solution de la norme) ; ce qui compte comme « composante » est à fixer aussi. Candidats à caler (choix de relecture (2026-12-06)), en texte seulement, sans bloc de préparation ni dégustation : pour « une », le saccharose à 33,47 g/l (cran 4 des échelles de l’Université du Minnesota [[umn_universal_tastes]], solution « faible » de Wang et al. (2016) [[wang2016]]) ou à 51,03 g/l (cran 5, au même niveau que les mélanges) ; pour « deux » et « trois », des mélanges de force égale au cran 5 (saccharose et acide citrique, puis avec la caféine) ; les valeurs du cran 5 viennent du poster seul, et deux saveurs de force égale séparément ne disent rien de leur mélange, où elles peuvent se masquer. Critères écrits avant toute séance (choix de relecture (2026-12-06)) : le candidat « une » serait retenu si au plus un observateur sur trois répond « rien de perçu » et si les deux tiers au moins répondent « une » ; les candidats « deux » et « trois » seraient retenus si les deux tiers au moins donnent le compte attendu, et non un compte voisin ; sinon, aucun repère n’est fixé pour ce cran. L’effectif est annoncé avant la séance, les candidats sont jugés nez pincé et une eau neutre est servie à l’aveugle ; « rien de perçu » n’est pas un désaccord, mais, trop fréquent, il écarte le repère. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
+identite: 'Un compte de composantes distinguées dans la portion, pas une force ni un caractère : pas l’intensité d’ensemble (intensité (goût)), pas la longueur, pas l’arôme en bouche (en réserve, qui nomme un caractère au lieu de compter). Analogie déclarée, sans relation, avec les types de comptage d’autres sens, le nombre de teintes et le nombre de formes élémentaires : même forme d’espace de valeurs (on compte par petits crans, jusqu’à ce qu’on ne puisse plus tout distinguer d’un coup), autre porteur et autre sens ; réunir ces types d’un sens à l’autre n’est pas décidé avant les épreuves d’accord. Ce n’est pas la complexité globale, qui reste une grille d’analyse et non un type. Le mot « complexité » est écarté du nom, parce qu’il porte une valeur : le nom décrit ce qu’on note, un compte de composantes distinguées.'
 relations:
 - type: confusableWith
   cible: ppp:tastePersistence
@@ -159,74 +159,73 @@ references:
   doi_ou_url: https://doi.org/10.1037/0096-1523.22.2.267
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: on n’identifie guère plus de trois ou quatre composantes dans un mélange d’odeurs, même entraîné (panels et parfumeurs)
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: dans des mélanges de jusqu’à cinq odorants, un panel entraîné de dix femmes et huit parfumeurs et aromaticiens ne discriminent et n’identifient que trois ou quatre composantes ; l’entraînement n’y change rien
   ne_reprend_pas: les protocoles d’entraînement
 - id: jinks_laing1999a
   citation: Jinks, A. & Laing, D. G. (1999). A limit in the processing of components in odour mixtures. Perception, 28(3), 395–404.
   doi_ou_url: https://doi.org/10.1068/p2898
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: avec seize odorants, l’identification tombe au niveau du hasard
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: avec seize odorants, l’identification d’un odorant familier, cherché par attention sélective parmi un, quatre, huit, douze ou seize odorants, tombe au niveau du hasard
   ne_reprend_pas: les détails du protocole
 - id: jinks_laing1999b
   citation: Jinks, A. & Laing, D. G. (1999). Temporal processing reveals a mechanism for limiting the capacity of humans to analyze odor mixtures. Cognitive Brain Research, 8(3), 311–325.
   doi_ou_url: https://doi.org/10.1016/S0926-6410(99)00034-8
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: la mémoire de travail olfactive limiterait l’analyse à « environ trois composantes » (cran « trois »)
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: dans les mélanges à trois odorants, l’ordre de perception des composantes ne se discerne plus ; la mémoire de travail olfactive limiterait l’analyse à « environ trois composantes » (cran « trois »)
   ne_reprend_pas: le mécanisme temporel proposé
 - id: jinks_laing2001
   citation: 'Jinks, A. & Laing, D. G. (2001). The analysis of odor mixtures by humans: evidence for a configurational process. Physiology & Behavior, 72(1–2), 51–63.'
   doi_ou_url: https://doi.org/10.1016/S0031-9384(00)00407-8
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: au-delà de deux odorants, l’identification devient difficile ; un mélange est perçu en partie comme un tout ; la limite de trois à quatre attribuée à Laing et Francis (1989)
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: avec un à quatre odorants, identifier plus de deux odorants pose de sérieuses difficultés, et les scores tombent au hasard dans le mélange à quatre ; les auteurs proposent une hypothèse configurale (le mélange serait perçu comme une configuration, comme un visage) ; la limite de trois à quatre est attribuée à Laing et Francis (1989)
   ne_reprend_pas: l’hypothèse configurale comme théorie
 - id: laing_francis1989
   citation: Laing, D. G. & Francis, G. W. (1989). The capacity of humans to identify odors in mixtures. Physiology & Behavior, 46(5), 809–814.
   doi_ou_url: https://doi.org/10.1016/0031-9384(89)90041-3
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: 'résumé ; la limite de « trois à quatre » composantes n’est pas dans ce résumé : elle lui est attribuée par Jinks et Laing (2001) (source secondaire pour ce chiffre) ; texte non lu (statut
-    repris de docs/bibliographie-par-type.md#groupe-gout)'
-  reprend: dans un mélange de 1 à 5 odeurs courantes, peu de sujets identifient les constituants
+  verifie_le: '2026-12-06'
+  verifie_sur: 'résumé (PubMed) relu le 2026-12-06 ; la limite de « trois à quatre » composantes n’est pas dans ce résumé : elle lui est attribuée par Jinks et Laing (2001) (source secondaire pour ce chiffre) ; texte non lu'
+  reprend: parmi cent vingt-trois sujets, peu identifient les constituants dans des mélanges de un à cinq odorants courants et différents
   ne_reprend_pas: le chiffre « trois à quatre », absent du résumé (source secondaire pour ce chiffre)
 - id: laing2002
   citation: Laing, D. G., Link, C., Jinks, A. & Hutchinson, I. (2002). The limited capacity of humans to identify the components of taste mixtures and taste–odour mixtures. Perception, 31(5), 617–635.
   doi_ou_url: https://doi.org/10.1068/p3205
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: en bouche, trois saveurs au plus sont identifiées
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: en bouche, des sujets entraînés à reconnaître chaque composante seule en identifient trois saveurs au plus, dans des mélanges de saveurs ou de saveurs et d’une odeur ; une seule dans un mélange de cinq saveurs
   ne_reprend_pas: les mélanges saveur-odeur détaillés
 - id: marshall2006
   citation: Marshall, K., Laing, D. G., Jinks, A. & Hutchinson, I. (2006). The capacity of humans to identify components in complex odor–taste mixtures. Chemical Senses, 31(6), 539–545.
   doi_ou_url: https://doi.org/10.1093/chemse/bjj058
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: deux composantes identifiées dans des mélanges de quatre à six odeurs et saveurs
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: 'quarante-trois sujets entraînés à identifier trois odeurs et trois saveurs : deux composantes seulement identifiées dans des mélanges de quatre à six composantes ; les saveurs sont mieux identifiées que les odeurs'
   ne_reprend_pas: les données détaillées
 - id: lawless2004
   citation: Lawless, H. T., Schlake, S., Smythe, J., Lim, J., Yang, H., Chapman, K. & Bolton, B. (2004). Metallic taste and retronasal smell. Chemical Senses, 29(1), 25–33.
   doi_ou_url: https://doi.org/10.1093/chemse/bjh003
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: 'le test du nez pincé : fermer le nez retire les arômes (facette `nez`)'
-  ne_reprend_pas: le cas du métallique
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: 'avec le nez bouché, la sensation « métallique » du sulfate de fer revient au niveau de base : elle viendrait d’une odeur perçue par voie rétronasale ; la fiche en tire que `nez` est critique pour un compte qui inclut les arômes (extension non testée dans cette source)'
+  ne_reprend_pas: les cas du cuivre et du zinc (plus amer, plus astringent) et la discrimination du sulfate de fer
 - id: meillon2010
   citation: Meillon, S., Viala, D., Medel, M., Urbano, C., Guillot, G. & Schlich, P. (2010). Impact of partial alcohol reduction in Syrah wine on perceived complexity and temporality of sensations and link
     with preference. Food Quality and Preference, 21(7), 732–740.
@@ -234,7 +233,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction) ; texte non lu en entier (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction) ; texte non lu en entier (statut repris de la bibliographie par type, groupe Goût)
   reprend: la complexité jugée par des consommateurs va avec la persistance, la force et le nombre d’arômes
   ne_reprend_pas: l’effet de la réduction d’alcool et le lien avec la préférence
 - id: hughson_boakes2002
@@ -243,7 +242,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'l’expertise tient surtout au vocabulaire : piège du compte des mots'
   ne_reprend_pas: les autres résultats
 - id: schlich2015
@@ -252,9 +251,9 @@ references:
   doi_ou_url: https://doi.org/10.1111/ajgw.12129
   role: discute
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: la complexité perçue va avec l’harmonie et l’équilibre plutôt qu’avec la séparabilité
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (OpenAlex) relu le 2026-12-06 ; texte non lu
+  reprend: 'quatre-vingt-sept participants et treize vins de Sauvignon blanc : les résultats cadrent mieux avec une complexité perçue liée à l’harmonie et à l’équilibre du vin qu’à la séparabilité de ses composantes'
   ne_reprend_pas: l’effet de l’expertise de domaine
 - id: parr2011
   citation: 'Parr, W. V., Mouret, M., Blackmore, S., Pelquest-Hunt, T. & Urdapilleta, I. (2011). Representation of complexity in wine: Influence of expertise. Food Quality and Preference, 22(7), 647–660.'
@@ -262,7 +261,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction) (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la complexité est vue en dégustation comme « désirable » : le mot porte une valeur (lexique d’atelier seulement, pas un label)'
   ne_reprend_pas: les représentations selon l’expertise
 - id: goodstein2014
@@ -271,7 +270,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits (introduction, lue le 2026-10-20 sur la page de l’éditeur, dont le chiffre d’Ebeler, 2001, par source secondaire) (statut repris de la bibliographie par type, groupe Goût)
   reprend: dans un vin modèle à quatre composés, l’écart entre les notes vu dans les vins plus simples n’apparaît plus ; l’introduction cite plus de 1 300 composés détectés selon Ebeler (2001), source secondaire
   ne_reprend_pas: les résultats temps-intensité comme mesure
 - id: delahunty2006
@@ -279,18 +278,18 @@ references:
   doi_ou_url: https://doi.org/10.1002/jssc.200500509
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-20'
-  verifie_sur: résumé (Crossref) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: la CPG-O, mesure associée indirecte (fréquence de détection, dilution jusqu’au seuil) ; la variante par intensité directe, non retenue
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (Crossref) relu le 2026-12-06 ; texte non lu
+  reprend: la CPG-O, où des juges servent de détecteur pour les composés odorants d’un extrait ; trois familles de méthodes (fréquence de détection, dilution jusqu’au seuil, intensité directe) ; le résumé ne parle pas d’un compte de zones odorantes, lecture propre à la fiche, mesure associée indirecte ; la variante par intensité directe, non retenue
   ne_reprend_pas: les détails des méthodes
 - id: green1993lms
   citation: Green, B. G., Shaffer, G. S. & Gilmore, M. M. (1993). Derivation and evaluation of a semantic scale of oral sensation magnitude with apparent ratio properties. Chemical Senses, 18(6), 683–702.
   doi_ou_url: https://doi.org/10.1093/chemse/18.6.683
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: la LMS, un jugement de jury, non retenue comme mesure
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (OpenAlex) relu le 2026-12-06 ; texte non lu
+  reprend: la LMS, échelle d’intensité des sensations en bouche (jugement de jury), non retenue comme mesure d’un compte
   ne_reprend_pas: les étiquettes et leurs positions
 - id: green1996lms
   citation: Green, B. G., Dalton, P., Cowart, B., Shaffer, G., Rankin, K. & Higgins, J. (1996). Evaluating the ‘Labeled Magnitude Scale’ for measuring sensations of taste and smell. Chemical Senses, 21(3),
@@ -298,9 +297,9 @@ references:
   doi_ou_url: https://doi.org/10.1093/chemse/21.3.323
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
-  reprend: la comparaison de la LMS et de l’estimation de grandeur (non retenues comme mesure)
+  verifie_le: '2026-12-06'
+  verifie_sur: résumé (PubMed) relu le 2026-12-06 ; texte non lu
+  reprend: la comparaison de la LMS et de l’estimation de grandeur pour le goût et l’odeur (échelles d’intensité, non retenues comme mesure d’un compte)
   ne_reprend_pas: les résultats détaillés
 - id: medel2009
   citation: 'Medel, M., Viala, D., Meillon, S., Urbano, C. & Schlich, P. (2009). A questionnaire for assessing the perceived complexity of wine: Application to the study of the effect of expertise on perception
@@ -309,7 +308,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: métadonnées (liste de références de Meillon et al., 2010, sur Crossref) ; contenu par source secondaire ; pas de DOI (statut repris de la bibliographie par type, groupe Goût)
   reprend: un questionnaire de complexité perçue, non retenu comme mesure
   ne_reprend_pas: le contenu (non lu)
 - id: astm_e1909
@@ -317,9 +316,9 @@ references:
   doi_ou_url: https://doi.org/10.1520/E1909-24
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
-  verifie_le: '2026-10-19'
-  verifie_sur: 'extrait d’index (page de l’ASTM : une seule sensation, suivie après une seule prise) ; texte payant non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
-  reprend: la méthode temps-intensité, un jugement de jury, non retenue comme mesure
+  verifie_le: '2026-12-06'
+  verifie_sur: page de l’ASTM relue le 2026-12-06 (domaine 1.1 à 1.3, utilité 5.1 et 5.2) ; texte payant non lu
+  reprend: la méthode temps-intensité, qui suit une seule sensation à la fois et laisse hors de son champ les sensations multiples, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: le protocole
 - id: pineau2009
   citation: 'Pineau, N., Schlich, P., Cordelle, S. et al. (2009). Temporal Dominance of Sensations: Construction of the TDS curves and comparison with time–intensity. Food Quality and Preference, 20(6),
@@ -328,7 +327,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé et extraits de l’introduction (ScienceDirect) ; définition complète de l’attribut dominant connue par source secondaire (Visalli et Galmarini, 2024) (statut repris de la bibliographie par type, groupe Goût)
   reprend: la TDS, un jugement de jury, non retenue comme mesure
   ne_reprend_pas: la construction des courbes
 - id: iso3972
@@ -337,16 +336,37 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-11-02'
-  verifie_sur: 'extraits : aperçu public de l’édition 2011 diffusé par iTeh Standards (https://standards.iteh.ai/catalog/standards/sist/9d3b5579-aea7-40d6-9216-d4825f5a0a83/iso-3972-2011 ; l’aperçu de iso.org ne montre que les points 1 à 3) : points 5.1, 7.2, 8.1, tableaux 1, 2 et 3, relus le 2026-11-02 ; norme confirmée le 2023-09-21 ; Cor 1:2012 non lu ; texte complet non lu'
+  verifie_sur: 'extraits : aperçu public de l’édition 2011 diffusé par iTeh Standards (https://standards.iteh.ai/catalog/standards/sist/9d3b5579-aea7-40d6-9216-d4825f5a0a83/iso-3972-2011 ; l’aperçu de iso.org ne montre que les points 1 à 3) : points 5.1, 7.2, 8.1, tableaux 1, 2 et 3, relus le 2026-11-02 ; page de l’ISO relue le 2026-12-06 (édition 3, 2011-10 ; confirmée le 2023-09-21 ; corrigendum 1:2012 publié) ; tableaux non rouverts le 2026-12-06 ; Cor 1:2012 non lu ; texte complet non lu'
   reprend: la solution de saccharose à 5,76 g/l du tableau 3, dans l’eau neutre (5.1), vers 20 °C (7.2 d), comme repère du cran « une »
   ne_reprend_pas: les mélanges (la norme ne donne que des solutions simples) ; l’usage de la norme pour vérifier des dégustateurs
-etat_de_l_art: 'On ne distingue guère plus de trois ou quatre composantes dans un mélange d’odeurs, même entraîné (Livermore et Laing, 1996 [[livermore_laing1996]]) ; avec seize odorants, l’identification
-  tombe au hasard, et l’analyse se limiterait à « environ trois composantes » (Jinks et Laing, 1999 [[jinks_laing1999a]] [[jinks_laing1999b]]) ; un mélange est perçu en partie comme un tout (Jinks et Laing,
-  2001 [[jinks_laing2001]], qui attribuent la limite à Laing et Francis, 1989 [[laing_francis1989]]). En bouche, trois saveurs au plus sont identifiées (Laing et al., 2002 [[laing2002]]), et deux composantes
-  dans des mélanges de quatre à six odeurs et saveurs (Marshall et al., 2006 [[marshall2006]]). Ce que des consommateurs appellent « complexité » va avec la persistance, la force et le nombre d’arômes (Meillon et al.,
-  2010 [[meillon2010]]), ou avec ce qu’ils nomment « harmonie » plutôt qu’avec la séparabilité (Schlich et al., 2015 [[schlich2015]]) ; l’expertise tient surtout au vocabulaire (Hughson et Boakes, 2002 [[hughson_boakes2002]]), et le mot « complexité » y désigne une qualité « désirable » (Parr et al., 2011 [[parr2011]]). Dans un vin modèle à quatre composés, l’écart entre les notes s’efface (Goodstein et al., 2014 [[goodstein2014]]). La CPG-O
-  compte des composés, pas des composantes perçues (Delahunty et al., 2006 [[delahunty2006]]). Aucune source lue ne teste l’accord entre observateurs sur un compte de composantes en bouche à crans bas.
-  Détail : docs/bibliographie-par-type.md#groupe-gout.'
+- id: wcr_lexicon2017
+  citation: 'World Coffee Research (2017). Sensory Lexicon, version 2.0 (« Unabridged Definition and References », deuxième édition). World Coffee Research.'
+  doi_ou_url: https://worldcoffeeresearch.org/resources/sensory-lexicon
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'document PDF téléchargé le 2026-12-06 depuis la page officielle de World Coffee Research, lu en partie : présentation de l’échelle de 0 à 15 (0 « aucun », 2 « à peine détectable », 4 « identifiable, mais peu intense », 6 « légèrement intense », 8 « modérément intense », 10 « intense », 12 « très intense », 15 « extrêmement intense »), saveurs de base (sucré, amer) et rubrique « thickness » ; le reste du document n’est pas lu ; le « % » des solutions de référence n’est défini dans aucun passage lu (lu ici comme grammes pour 100 ml : interprétation) ; jury entraîné, contexte du café ; statut « vérifiée sur la source » pour ces passages seulement'
+  reprend: 'l’échelle de 0 à 15 de ce lexique : le saccharose à 1,0 % (lu comme 10 g/l) y est noté 1,0, sous l’étiquette « à peine détectable » (2) ; sert de doute sur le repère du cran « une »'
+  ne_reprend_pas: 'les références du lexique propres au café ; les autres saveurs et textures ; la définition du « % » (non lue)'
+- id: umn_universal_tastes
+  citation: 'Karalus (Murray), M., Pontet, C. & Vickers, Z. (sans date). Universal taste intensity scales (poster). University of Minnesota, Department of Food Science and Nutrition.'
+  doi_ou_url: https://conservancy.umn.edu/server/api/core/bitstreams/23d82993-918c-47f0-a397-edf3818d932f/content
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte du poster lu en entier le 2026-12-06 sur le dépôt institutionnel de l’université ; poster non publié dans une revue ; échelles de 0 à 20 pour les cinq saveurs, construites pour qu’un même chiffre représente la même force d’une saveur à l’autre ; 32 participants ; égalité de force vérifiée par comparaisons par paires (seuil de 0,05, proportion supposée de discriminateurs de 0,25) ; le tableau donne des pourcentages et des g/l qui ne se correspondent pas (par exemple saccharose du cran 4 : 2,109 % et 33,470 g/l) et une valeur de sel plus basse au cran 9 qu’au cran 8 : seules les valeurs en g/l sont reprises, celles que reprennent Wang et al. (2016) ; aucune validation publiée de ces échelles n’est lue'
+  reprend: 'les concentrations en g/l des crans 4 et 5 des échelles de l’acide citrique, de la caféine et du saccharose (33,470 et 51,025 g/l de saccharose ; 0,839 g/l d’acide citrique ; 0,758 g/l de caféine), comme candidats à caler'
+  ne_reprend_pas: 'les pourcentages du tableau (qui ne correspondent pas aux g/l) ; l’égalité de force des saveurs comme acquise (le poster la vérifie par des comparaisons par paires, avec une proportion supposée de discriminateurs de 0,25) ; tout repère calé'
+- id: wang2016
+  citation: 'Wang, Q. J., Wang, S. & Spence, C. (2016). “Turn up the taste”: assessing the role of taste intensity and emotion in mediating crossmodal correspondences between basic tastes and pitch. Chemical Senses, 41(4), 345–356.'
+  doi_ou_url: https://doi.org/10.1093/chemse/bjw007
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-06'
+  verifie_sur: 'texte en libre accès (PMC4840871) lu le 2026-12-06 en partie : méthode, tableau 1 (concentrations en g/l des solutions faible, moyenne et forte des cinq saveurs), résultats des expériences 1 et 2 ; discussion non lue ; les auteurs citent l’échelle du Minnesota comme données non publiées ; statut « vérifiée sur la source » pour ces points seulement'
+  reprend: 'le tableau 1 : les solutions « faible » (33,47 g/l de sucre, 0,63 g/l d’acide citrique, 0,56 g/l de caféine) correspondent aux crans 4 de l’échelle du Minnesota'
+  ne_reprend_pas: 'l’étude elle-même (correspondances entre goûts et hauteurs de son) ; les noms « faible », « moyenne » et « forte », qui ne sont pas ceux des crans de la fiche'
+etat_de_l_art: Dans un mélange d’odeurs, des sujets entraînés, parfumeurs et aromaticiens compris, ne discriminent et n’identifient que trois ou quatre composantes, et l’entraînement n’y change rien (Livermore et Laing, 1996 [[livermore_laing1996]]) ; avec seize odorants, l’identification d’un odorant familier tombe au hasard, et l’analyse se limiterait à « environ trois composantes » (Jinks et Laing, 1999 [[jinks_laing1999a]] [[jinks_laing1999b]]) ; identifier plus de deux odorants devient difficile, et les auteurs proposent une hypothèse configurale (le mélange serait perçu comme une configuration, comme un visage) (Jinks et Laing, 2001 [[jinks_laing2001]], qui attribuent la limite de trois à quatre à Laing et Francis, 1989 [[laing_francis1989]]). En bouche, trois saveurs au plus sont identifiées, dans des mélanges de saveurs ou de saveurs et d’odeur (Laing et al., 2002 [[laing2002]]), et deux composantes dans des mélanges de quatre à six odeurs et saveurs (Marshall et al., 2006 [[marshall2006]]) ; ces études testent l’identification de composantes apprises, pas un compte. Ce que des consommateurs appellent « complexité » va avec la persistance, la force et le nombre d’arômes (Meillon et al., 2010 [[meillon2010]]), et les résultats cadrent mieux avec l’harmonie et l’équilibre qu’avec la séparabilité des composantes (Schlich et al., 2015 [[schlich2015]]) ; l’expertise tient surtout au vocabulaire (Hughson et Boakes, 2002 [[hughson_boakes2002]]), et le mot « complexité » y désigne une qualité « désirable » (Parr et al., 2011 [[parr2011]]). Dans un vin modèle à quatre composés, l’écart entre les notes s’efface (Goodstein et al., 2014 [[goodstein2014]]). La CPG-O fait sentir par des juges les composés séparés par une colonne, non des composantes perçues dans un mélange (lecture de la fiche) (Delahunty et al., 2006 [[delahunty2006]]). Aucune source lue ne teste l’accord entre observateurs sur un compte de composantes en bouche à crans bas.
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -370,7 +390,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-10-20) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-12-06) : fiche relue en langage courant (relecture explicative) ; pas d’exemplaire : un seul repère de région calé sur quatre (« une composante » : solution de saccharose à 5,76 g/l, ISO 3972) ; les repères « deux », « trois » et « plus de trois » ne sont pas calés ; deux points restent à reconfirmer ; cran « une » douteux, candidats des crans « une », « deux » et « trois » à caler en texte seulement (aucun n’est goûté) ; base incomplète (six composantes en réserve)'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -379,49 +399,171 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
   (2026-10-19, décision 1) ; contenu repris de la proposition « Goût » (docs/famille-gout-proposition.md (document de travail, non publié), sections 2, 5, 6 et 7) ; le reste (porteur, crans, repères, facettes
   critiques, classement des mesures, rédaction) : choix de relecture (2026-10-19 et 2026-10-20) ; fiche créée le 2026-10-20'
 manques:
-- 'exemplaires : aucun. Décidé le 2026-10-19 : pas d’exemplaire pour le goût dans la première version, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
-- 'épreuve d’accord à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût ») ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche)'
-- 'ce qui compte comme « composante » est à fixer avant l’épreuve d’accord ; la texture de la bouchée en est exclue (choix de relecture (2026-10-20))'
-- 'aucune source ne teste un compte de composantes en bouche à crans bas par une épreuve d’accord'
-- 'base incomplète : le sucré, l’acide, le salé, l’umami et l’arôme en bouche sont en réserve, sans id ; la fiche ne cite que des ids définis (règle de la spécification : tout id cité par une fiche est défini)'
-- 'repères « à caler » (règle des paliers de publication, choix du 2026-11-02) : crans « deux », « trois » et « au-delà » ; un seul cran calé (« une ») : au mieux « publiable avec exemplaires incomplets » après relecture, « publiable » hors d’atteinte'
+- 'exemplaires : aucun. Décidé le 2026-10-19 : pas d’exemplaire pour le goût dans le premier cycle, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
+- 'épreuve d’accord à faire : portions du même lot, au même moment, repères de région goûtés avant de juger ; elle suit celle des cinq premiers types du goût (amer, piquant en bouche, astringence, dureté en bouche, épaisseur en bouche)'
+- ce qui compte comme « composante » est à fixer avant l’épreuve d’accord ; la texture de la bouchée en est exclue (choix de relecture (2026-10-20))
+- aucune source ne teste un compte de composantes en bouche à crans bas par une épreuve d’accord ; les études lues testent l’identification de composantes apprises
+- 'base incomplète : le sucré, l’acide, le salé, l’umami, l’arôme en bouche et la fraîcheur en bouche sont en réserve, pas encore définis comme types ; la fiche ne cite que des types définis (règle de la spécification : tout type cité par une fiche est défini)'
+- 'repères non calés : les crans « deux » (candidat : un mélange de saccharose et d’acide citrique de force égale au cran 5 d’échelles de jury ; ni la norme ni une autre source lue ne teste ce compte), « trois » (candidat : le même mélange avec de la caféine) et « plus de trois » ; un seul cran calé (« une »), et douteux : la règle des paliers de publication (choix de relecture (2026-11-02)) ne permet pas mieux que « publiable avec exemplaires incomplets »'
+- 'repère du cran « une » : les valeurs d’ISO 3972 (tableau 3) sont lues sur un aperçu public du 2026-11-02 ; texte complet de la norme et corrigendum 1:2012 non lus'
+- 'cran « une » : le repère calé est douteux (seuil de reconnaissance d’un jury entraîné) ; candidats à caler, en texte seulement : saccharose à 33,47 g/l et à 51,03 g/l (épisodes « à réaliser » 09 et 12) ; les quatre épisodes « à réaliser » (09 à 12) ne sont pas réalisés et ne sont pas des exemplaires (choix de relecture (2026-12-06))'
+- 'lier la réponse « rien de perçu » à la région « rien de perçu » de l’intensité, comme pour l’odeur ; différé jusqu’à la relecture de la fiche de l’intensité (goût) (choix de relecture (2026-12-06))'
+- 'la fraîcheur en bouche compte parmi les sensations du trijumeau de la définition, sans être un type défini ; elle rejoint la liste des composantes en réserve de la base (choix de relecture (2026-12-06))'
+episodes_a_realiser:
+- id: ppp-a:ep-flavourComponentCount-09
+  realisation: a_realiser
+  region_attendue: one
+  objet: 'solution de saccharose à 33,47 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 33.47 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites combien de choses différentes vous distinguez : rien du tout, une, deux, trois, ou plus de trois sans pouvoir les compter. Ne cherchez pas à les nommer d’abord : le nom se demande après, sur une autre feuille, et ne sert pas au compte.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say how many different things you distinguish: nothing at all, one, two, three, or more than three without being able to count them. Do not try to name them first: the names are asked afterwards, on another sheet, and are not used for the count.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose seul à 33,47 g/l, saccharose seul à 51,03 g/l, mélange de deux, mélange de trois ; « rien de perçu » est une réponse admise et ne compte pas comme un désaccord ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; la caféine du mélange de trois impose une seule séance avec caféine par observateur et par jour ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose alone at 33.47 g/l, sucrose alone at 51.03 g/l, mixture of two, mixture of three; “nothing perceived” is an admitted answer and does not count as a disagreement; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; the caffeine in the mixture of three means only one session with caffeine per observer per day; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'un observateur peut ne percevoir « rien » ou y distinguer deux choses (sucré et autre) ; poster seulement, non publié dans une revue'
+  motif_doute_en: 'an observer may perceive “nothing” or distinguish two things in it (sweet and something else); poster only, not published in a journal'
+  note: 'candidat pour le cran « une composante », plus fort que le repère actuel (5,76 g/l, seuil d’un jury entraîné) ; source : cran 4 des échelles de l’Université du Minnesota (33,470 g/l), solution « faible » de Wang et al. (2016)'
+  note_en: 'candidate for the “one component” step, stronger than the current reference point (5.76 g/l, a trained panel’s threshold); source: step 4 of the University of Minnesota scales (33.470 g/l), “weak” solution of Wang et al. (2016)'
+  texte_fr: 'Une solution de saccharose à 33,47 g/l, nez pincé : une seule composante (prédiction, à éprouver).'
+  texte_en: 'A 33.47 g/l sucrose solution, nose clipped: a single component (prediction, to be tested).'
+- id: ppp-a:ep-flavourComponentCount-10
+  realisation: a_realiser
+  region_attendue: two
+  objet: 'mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'mixture of sucrose at 51.03 g/l and citric acid at 0.839 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose et acide citrique de qualité alimentaire, chacun pesé au centième de gramme et dissous dans le même litre, aux concentrations finales indiquées ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose and citric acid, each weighed to the hundredth of a gram and dissolved in the same litre, at the final concentrations stated; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites combien de choses différentes vous distinguez : rien du tout, une, deux, trois, ou plus de trois sans pouvoir les compter. Ne cherchez pas à les nommer d’abord : le nom se demande après, sur une autre feuille, et ne sert pas au compte.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say how many different things you distinguish: nothing at all, one, two, three, or more than three without being able to count them. Do not try to name them first: the names are asked afterwards, on another sheet, and are not used for the count.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose seul à 33,47 g/l, saccharose seul à 51,03 g/l, mélange de deux, mélange de trois ; « rien de perçu » est une réponse admise et ne compte pas comme un désaccord ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; la caféine du mélange de trois impose une seule séance avec caféine par observateur et par jour ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose alone at 33.47 g/l, sucrose alone at 51.03 g/l, mixture of two, mixture of three; “nothing perceived” is an admitted answer and does not count as a disagreement; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; the caffeine in the mixture of three means only one session with caffeine per observer per day; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'de force égale séparément (cran 5 de deux échelles du Minnesota), pas forcément en mélange : les saveurs peuvent se masquer et le compte tomber à une ; aucune source lue ne teste ce compte ; l’égalité de force entre échelles de saveurs n’est pas toujours observée'
+  motif_doute_en: 'equal in strength separately (step 5 of two Minnesota scales), not necessarily in a mixture: tastes may mask one another and the count may fall to one; no source read tests this count; equal strength between taste scales is not always observed'
+  note: 'candidat pour le cran « deux composantes » ; les concentrations viennent d’une source (poster du Minnesota, cran 5) et ne sont pas réglées par le préparateur'
+  note_en: 'candidate for the “two components” step; the concentrations come from a source (Minnesota poster, step 5) and are not adjusted by the preparer'
+  texte_fr: 'Un mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l, nez pincé : deux composantes (prédiction, à éprouver).'
+  texte_en: 'A mixture of sucrose at 51.03 g/l and citric acid at 0.839 g/l, nose clipped: two components (prediction, to be tested).'
+- id: ppp-a:ep-flavourComponentCount-11
+  realisation: a_realiser
+  region_attendue: three
+  objet: 'mélange de saccharose à 51,03 g/l, d’acide citrique à 0,839 g/l et de caféine à 0,758 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'mixture of sucrose at 51.03 g/l, citric acid at 0.839 g/l and caffeine at 0.758 g/l in neutral water, at about 20 °C'
+  preparation: 'caféine de qualité alimentaire dissoute d’abord dans l’eau neutre chauffée à 80 °C (ISO 3972, tableau 1, note), puis refroidie, avant d’y dissoudre le saccharose et l’acide citrique de qualité alimentaire ; lot de 1 l, chaque substance pesée au centième de gramme, aux concentrations finales indiquées ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade caffeine dissolved first in neutral water heated to 80 °C (ISO 3972, table 1, note), then cooled, before dissolving the food-grade sucrose and citric acid in it; batch of 1 l, each substance weighed to the hundredth of a gram, at the final concentrations stated; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites combien de choses différentes vous distinguez : rien du tout, une, deux, trois, ou plus de trois sans pouvoir les compter. Ne cherchez pas à les nommer d’abord : le nom se demande après, sur une autre feuille, et ne sert pas au compte.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say how many different things you distinguish: nothing at all, one, two, three, or more than three without being able to count them. Do not try to name them first: the names are asked afterwards, on another sheet, and are not used for the count.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose seul à 33,47 g/l, saccharose seul à 51,03 g/l, mélange de deux, mélange de trois ; « rien de perçu » est une réponse admise et ne compte pas comme un désaccord ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; la caféine du mélange de trois impose une seule séance avec caféine par observateur et par jour ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose alone at 33.47 g/l, sucrose alone at 51.03 g/l, mixture of two, mixture of three; “nothing perceived” is an admitted answer and does not count as a disagreement; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; the caffeine in the mixture of three means only one session with caffeine per observer per day; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'même réserve que pour deux composantes : masquage possible, compte pouvant tomber à deux ; aucune source lue ne teste ce compte'
+  motif_doute_en: 'same caveat as for two components: masking is possible and the count may fall to two; no source read tests this count'
+  note: 'candidat pour le cran « trois composantes » ; concentrations du poster du Minnesota (cran 5), sans réglage par le préparateur ; séance avec caféine : une seule par observateur et par jour'
+  note_en: 'candidate for the “three components” step; concentrations from the Minnesota poster (step 5), without adjustment by the preparer; session with caffeine: only one per observer per day'
+  texte_fr: 'Un mélange de saccharose à 51,03 g/l, d’acide citrique à 0,839 g/l et de caféine à 0,758 g/l, nez pincé : trois composantes (prédiction, à éprouver).'
+  texte_en: 'A mixture of sucrose at 51.03 g/l, citric acid at 0.839 g/l and caffeine at 0.758 g/l, nose clipped: three components (prediction, to be tested).'
+- id: ppp-a:ep-flavourComponentCount-12
+  realisation: a_realiser
+  region_attendue: one
+  objet: 'solution de saccharose à 51,03 g/l dans l’eau neutre, vers 20 °C'
+  objet_en: 'sucrose solution at 51.03 g/l in neutral water, at about 20 °C'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  consigne: 'Prenez la gorgée, nez pincé, faites-la passer dans toute la bouche ; au bout de 5 s, avant de recracher, dites combien de choses différentes vous distinguez : rien du tout, une, deux, trois, ou plus de trois sans pouvoir les compter. Ne cherchez pas à les nommer d’abord : le nom se demande après, sur une autre feuille, et ne sert pas au compte.'
+  consigne_en: 'Take the sip, nose clipped, move it around the whole mouth; after 5 s, before spitting, say how many different things you distinguish: nothing at all, one, two, three, or more than three without being able to count them. Do not try to name them first: the names are asked afterwards, on another sheet, and are not used for the count.'
+  conditions:
+    presentation: unknown
+    lumiere: unknown
+    distance: contact
+    angle: unknown
+    duree: exam
+    nez: pinched
+    temperature_bouchee: ambient
+    avant: afterRinse
+    moment: chewing
+    yeux: ouverts
+    yeux_en: open
+    note: 'série dans un ordre tiré au sort pour chaque observateur : eau neutre (à l’aveugle), saccharose seul à 33,47 g/l, saccharose seul à 51,03 g/l, mélange de deux, mélange de trois ; « rien de perçu » est une réponse admise et ne compte pas comme un désaccord ; gorgée d’environ 15 ml, tenue environ 5 s dans toute la bouche ; jugement au bout de 5 s en bouche, avant de recracher dans un crachoir individuel ; rinçage à l’eau neutre vers 20 °C ; 60 s au moins entre deux prises ; la caféine du mélange de trois impose une seule séance avec caféine par observateur et par jour ; gobelets à code de trois chiffres tirés au sort, servis par une personne qui ne connaît pas les codes, préparateur différent de l’observateur ; ni concentration ni région attendue annoncées aux observateurs ; chacun juge sans voir les jugements des autres ; effectif annoncé avant la séance (six observateurs au moins, neuf si possible) ; dépouillement sans lever les codes, seconde saisie indépendante des fiches de jugement ; réunir les observateurs se demande à l’éditeur du projet (protocole commun d’observation en bouche, règle 13 h) ; six prises au plus par séance ; sécurité : adultes volontaires seulement, en bonne santé, hors mineurs, personnes enceintes ou qui allaitent ; arrêt libre dès une gêne ; solutions de qualité alimentaire, goûtées puis recrachées, jamais avalées ; étiquetées, jamais confondues avec l’eau de boisson'
+    note_en: 'series in an order drawn at random for each observer: neutral water (blind), sucrose alone at 33.47 g/l, sucrose alone at 51.03 g/l, mixture of two, mixture of three; “nothing perceived” is an admitted answer and does not count as a disagreement; sip of about 15 ml, held about 5 s around the whole mouth; judgement after 5 s in the mouth, before spitting into an individual spittoon; rinse with neutral water at about 20 °C; at least 60 s between two samples; the caffeine in the mixture of three means only one session with caffeine per observer per day; cups with a three-digit code drawn at random, served by a person who does not know the codes, preparer different from the observer; neither concentrations nor expected region announced to the observers; each judges without seeing the others’ judgements; number of observers announced before the session (at least six, nine if possible); scoring without breaking the codes, second independent entry of the judgement sheets; gathering the observers is requested from the project editor (common in-mouth observation protocol, rule 13 h); six samples at most per session; safety: adult volunteers only, in good health, not minors, pregnant or breastfeeding people; free to stop at the first discomfort; food-grade solutions, tasted then spat out, never swallowed; labelled, never mixed up with drinking water'
+  doute: oui
+  motif_doute: 'un observateur peut ne percevoir « rien » ou y distinguer deux choses ; cran 5 : valeur du poster seulement ; les pourcentages et les g/l du tableau du poster ne se correspondent pas'
+  motif_doute_en: 'an observer may perceive “nothing” or distinguish two things in it; step 5: poster value only; the percentages and g/l of the poster table do not match'
+  note: 'second candidat pour le cran « une composante », au même niveau de force que les mélanges de deux et de trois composantes, pour que les crans ne diffèrent que par le nombre ; source : cran 5 (51,025 g/l)'
+  note_en: 'second candidate for the “one component” step, at the same strength level as the mixtures of two and three components, so that the steps differ only in number; source: step 5 (51.025 g/l)'
+  texte_fr: 'Une solution de saccharose à 51,03 g/l, nez pincé : une seule composante (prédiction, à éprouver).'
+  texte_en: 'A 51.03 g/l sucrose solution, nose clipped: a single component (prediction, to be tested).'
 bloque_par: []
 a_relire:
-- label_fr
-- label_en
-- labels_alternatifs
-- labels_alternatifs_en
-- note_label_alternatif
-- strate
-- note_base
-- définition
-- question_attentionnelle
-- contre_exemple
-- mesure
-- mode_de_presentation
-- conditions_critiques
-- note_conditions
-- porteur
-- note_porteur
 - condition_NA
 - espace_valeurs
 - note_echelle
-- identite
-- relations
-- references
-- etat_de_l_art
-- nanay
-- transfert
-- enonces_testables
+- note_base
 - statut_note
+- manques
+- references
+- episodes_a_realiser
 remarque:
-- '2026-10-20 (choix de relecture, corrections de relecture) : définition : astringence au lieu du toucher en bouche, texture exclue ; note_base ; manques ; gloses de « trijumeau » et de « rétronasale »
-  à la première occurrence ; à relire'
+- '2026-10-20 (choix de relecture, corrections de relecture) : définition : astringence au lieu du toucher en bouche, texture exclue ; note_base ; manques ; gloses de « trijumeau » et de « rétronasale » à la première occurrence ; à relire'
 - '2026-11-02 (choix de relecture) : Stevens (1957) retiré des références (métadonnées seulement, aucun résumé trouvé le 2026-11-02 ; même choix que le 2026-11-02 pour le poids perçu) ; à relire'
-- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : cran « une » calé (ISO 3972 ajoutée aux références)
-  ; le mélange du cran « deux » reste à caler ; à relire'
+- '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : cran « une » calé (ISO 3972 ajoutée aux références) ; le mélange du cran « deux » reste à caler ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
+- '2026-12-06 (choix de relecture) : relecture explicative des vingt-sept champs de a_relire, sans lecteur humain ; note_label_alternatif, note_base, note_porteur, note_conditions, note_echelle, identite, etat_de_l_art, statut_note et manques réécrits en langage courant (« ids » devenu « types », mention de la proposition, ancien nom de code, code de phase et chemin de bibliographie retirés) ; résumés relus le 2026-12-06 (Livermore et Laing, Jinks et Laing 1999 a et b et 2001, Laing et Francis, Laing et al., Marshall et al., Lawless et al., Schlich et al., Green et al. 1993 et 1996, Delahunty et al.), pages de l’ISO 3972 et de l’ASTM E1909 relues ; a_relire vidé ; deux points laissés à reconfirmer ; traduction anglaise mise à jour pour les huit textes changés ; manques non traduits ; fiche non publiée'
+- '2026-12-06 (choix de relecture) : corrections de relecture de la relecture explicative : note_conditions : Pineau cité pour la dominance temporelle, le changement du compte dit comme conséquence tirée par la fiche ; Lawless : « retombe au niveau de base, probablement » ; note_echelle : date du choix des crans bas ramenée au 2026-10-20, « justifient » devenu « vont dans le sens de » ; état de l’art et comptes rendus : hypothèse configurale de Jinks et Laing 2001 dite comme telle, « lecture de la fiche » ajoutée pour Delahunty, formulation de Laing et Francis 1989 clarifiée ; « onze références » corrigé en « douze » ; traduction anglaise mise à jour ; fiche non publiée'
+- '2026-12-06 (choix de relecture) : condition_NA : « rien de perçu » ajouté (le type ne s’applique pas, la force nulle se dit par l’intensité) ; repère du cran « une » : doute ajouté (seuil de reconnaissance d’un jury entraîné), candidats à 33,47 et 51,03 g/l en texte seulement ; repères « deux » et « trois » : candidats de mélange en texte seulement ; note_echelle : critères écrits avant toute séance ; note_base, statut_note, manques : fraîcheur en bouche ajoutée aux composantes en réserve ; trois références ajoutées (lexique du café, échelles de l’Université du Minnesota, Wang et al.) ; quatre épisodes « à réaliser » (09 à 12) ; aucun bloc de préparation ajouté, aucun repère calé de plus ; à relire'
 relecture_explicative:
-  date: null
-  champs: []
-  a_reconfirmer: []
+  date: '2026-12-06'
+  champs:
+  - 'label_fr, label_en, labels_alternatifs, labels_alternatifs_en, strate : relus sans changement ; « complexité » reste écarté comme mot qui juge (choix de relecture (2026-12-06))'
+  - 'note_label_alternatif : relue ; « ids » devenu « types » (choix de relecture (2026-12-06))'
+  - 'note_base : relue en langage courant ; « ids » devenu « types », mention de la proposition retirée ; la base reste incomplète (choix de relecture (2026-12-06))'
+  - 'définition, question_attentionnelle, contre_exemple, nanay, transfert : relus sans changement (choix de relecture (2026-12-06))'
+  - 'mesure : relue ; état de la mesure inchangé (compte des zones odorantes en CPG-O, mesure indirecte) ; le résumé de Delahunty et al. (2006) ne parle pas d’un compte de zones : c’est une lecture de la fiche, dite dans le statut de lecture ; page de l’ASTM E1909 relue (une seule sensation à la fois, sensations multiples hors champ) ; résumés des deux échelles de Green et al. relus (échelles d’intensité, pas de compte) (choix de relecture (2026-12-06))'
+  - 'mode_de_presentation, conditions_critiques, porteur, condition_NA : relus sans changement ; ancrage dans le temps relu, doute conservé (choix de relecture (2026-12-06))'
+  - 'note_conditions : relue ; le cas de Lawless et al. (2004) est dit tel qu’il est (sulfate de fer, sensation « métallique »), l’extension aux arômes est dite tirée par la fiche ; code de la phase de mastication retiré du texte affiché ; les noms de conditions entre accents graves sont gardés comme dans les autres fiches du goût (choix de relecture (2026-12-06))'
+  - 'note_porteur : relue ; mention de la proposition retirée (choix de relecture (2026-12-06))'
+  - 'espace_valeurs, note_echelle : relus ; échelle ordinale à quatre crans ; un repère calé, trois non calés ; les études sur l’identification de composantes apprises ne sont pas présentées comme des comptes (choix de relecture (2026-12-06))'
+  - 'identite : relue ; ancien nom de code retiré, remplacé par la raison d’écarter « complexité » (choix de relecture (2026-12-06))'
+  - 'relations, enonces_testables : relus sans changement (choix de relecture (2026-12-06))'
+  - 'references, etat_de_l_art : résumés relus le 2026-12-06 pour douze références (PubMed, Crossref, OpenAlex), pages de l’ISO et de l’ASTM relues ; Meillon, Hughson et Boakes, Parr, Goodstein, Pineau et Medel : pages de l’éditeur fermées, statuts d’origine gardés ; textes complets non lus ; comptes rendus des études précisés (sujets entraînés, identification de composantes apprises) ; « Détail » et chemin de bibliographie retirés de l’état de l’art (choix de relecture (2026-12-06))'
+  - 'statut_note, manques : réécrits ; un cran calé sur quatre, deux points à reconfirmer ; relecture faite sans lecteur humain (choix de relecture (2026-12-06))'
+  a_reconfirmer:
+  - 'references, espace_valeurs : valeurs de la solution de saccharose à 5,76 g/l (ISO 3972, tableau 3), lues seulement sur un aperçu public ; à reconfirmer sur le texte de la norme'
+  - 'note_echelle, etat_de_l_art : la limite de « trois à quatre » composantes vient d’études sur l’identification de composantes apprises, et Jinks et Laing (2001) l’attribuent à Laing et Francis (1989), dont le résumé ne la donne pas ; à reconfirmer que ces études suffisent à fonder des crans bas pour un compte'

@@ -566,7 +566,7 @@ def ligne_familles(fiches):
 # après le changement d'image du Carré rouge) ; série 22 : 0601 reconfirmée, `hue` revient.
 # Série 44 quater : publication libérale (X17, décision de l'éditeur du projet du 2026-10-14) ; neuf fiches du groupe A entrent
 # (exemplaires validés par la relecture) ; série 44 quinquies : jointSpacing entre (1603 et 1604 relues) ; textureContrast reste hors de la liste.
-# Lot 3 bis : les douze fiches des lots 1 à 3 entrent (assertions des lots 1, 2 et 3 validées par la relecture).
+# 2026-10-14 : douze fiches entrent (leurs assertions sont validées par la relecture).
 # Série 67 : `localIrregularity` sort de la liste le temps de la relecture explicative de sa portée élargie à la masse (a_relire non vide, X17).
 # Série 67 bis : `localIrregularity` revient dans la liste (portée élargie relue et validée par la relecture explicative, a_relire vide, X17).
 # Série 89 : `textureContrast` entre (statut_note et mesure relus, choix de relecture du 2026-11-02 ; a_relire vide, X17) : 30 fiches.
@@ -582,13 +582,14 @@ def ligne_familles(fiches):
 # Série 111 : `odourCharacter` entre (relecture explicative du 2026-11-14, a_relire vide, épisodes à réaliser, X17 ; choix de relecture (2026-11-14)) : 39 fiches.
 # Série 113 : `bitterness` entre (relecture explicative du 2026-11-15, a_relire vide, repères de région du goût, X17 ; choix de relecture (2026-11-15)) : 40 fiches.
 # Série 144 : `astringency` entre (relecture explicative du 2026-11-30, a_relire vide, repères de région du goût, X17 ; choix de relecture (2026-11-30)) : 41 fiches.
+# Série 152 bis : `flavourDominance` entre (relecture explicative du 2026-12-04 corrigée, a_relire et a_reconfirmer vides, repères de région du goût, X17 ; choix de relecture (2026-12-04)) : 42 fiches.
 FICHES_PUBLIQUES_ATTENDUES = {'hue', 'lightness', 'lightnessContrast', 'perceivedSize', 'perceptualDensity', 'texture',
                               'textureDirectionality', 'distribution', 'hueContrast', 'hueCount', 'hueRange', 'jointLevelOffset',
                               'jointSpacing', 'perceptualContrast', 'saturation', 'scaleContrast', 'surfaceGloss',
                               'contour', 'lightnessRange', 'saturationRange', 'symmetry', 'translucency', 'curvature',
                               'outlineIndentation', 'negativeSpace', 'localIrregularity', 'partNesting', 'subsurfaceDepth', 'perceivedDepth',
                               'textureContrast', 'perceivedWeight', 'pitchClarity', 'perceivedPitch', 'soundAttack', 'soundSharpness', 'soundDecay', 'hardnessToTouch',
-                              'odourIntensity', 'odourCharacter', 'bitterness', 'astringency'}
+                              'odourIntensity', 'odourCharacter', 'bitterness', 'astringency', 'flavourDominance'}
 
 def publiques(paliers):
     return sorted(paliers.get('publiable', []) + paliers.get('publiable avec exemplaires incomplets', []))

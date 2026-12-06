@@ -1,5 +1,5 @@
 # PPP, export SKOS des fiches publiques ; ne pas modifier à la main.
-# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-12-03. Pour citer : CITATION.cff.
+# Licence : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Version 2.8 ; dernier changement de contenu : 2026-12-06. Pour citer : CITATION.cff.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -20,7 +20,7 @@
         "SKOS vocabulary of the published PPP types (public entries), their regions, scales and reading families. The YAML entries of the repository are the source; this export is derived from them."@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:versionInfo "2.8" ;
-    dct:modified "2026-12-03"^^xsd:date ;
+    dct:modified "2026-12-06"^^xsd:date ;
     dct:creator "Lomig Unger" ,
         "Grok Bot" ;
     dct:rightsHolder "Lomig Unger" ;
@@ -32,6 +32,7 @@
         ppp:contour ,
         ppp:curvature ,
         ppp:distribution ,
+        ppp:flavourDominance ,
         ppp:hardnessToTouch ,
         ppp:hue ,
         ppp:hueCount ,
@@ -266,7 +267,8 @@ ppp:astringency
         <https://w3id.org/ppp/astringency/faint> ,
         <https://w3id.org/ppp/astringency/distinct> ,
         <https://w3id.org/ppp/astringency/strong> ;
-    skos:related ppp:bitterness .
+    skos:related ppp:bitterness ,
+        ppp:flavourDominance .
 
 <https://w3id.org/ppp/astringency/mesure/iso14502_1>
     a ppp:AssociatedMeasure ;
@@ -351,8 +353,8 @@ ppp:astringency
         "astringency: distinct"@en ;
     skos:hiddenLabel "nette"@fr ,
         "distinct"@en ;
-    skos:example "une solution d’alun (dodécahydraté de qualité alimentaire, forme retenue pour la préparation) à 1 g/l dans l’eau neutre, vers 20 °C : matériau de référence peu amer et peu acide mais nettement asséchant (Lee et Lawless, 1991) ; cran gardé mais douteux : les sources lues ne confirment pas son niveau ; une échelle de jury publiée, de 0 à 15, note cette concentration 5, au tiers de l’échelle (Kim et al., 2018), ce qui ne dit pas « forte »"@fr ,
-        "an alum solution (food-grade dodecahydrate, form retained for the preparation) at 1 g/l in neutral water, at about 20 °C: reference material low in bitterness and sourness but clearly drying (Lee and Lawless, 1991); step kept but doubtful: the sources read do not confirm its level; a published panel scale from 0 to 15 rates this concentration 5, a third of the way up (Kim et al., 2018), which does not say “strong”"@en ;
+    skos:example "une solution d’alun (dodécahydraté de qualité alimentaire, forme retenue pour la préparation) à 1 g/l dans l’eau neutre, vers 20 °C : matériau de référence relativement peu amer et peu acide, mais nettement asséchant (Lee et Lawless, 1991) ; cran gardé mais douteux : les sources lues ne confirment pas son niveau ; une échelle de jury publiée, de 0 à 15, note cette concentration 5, au tiers de l’échelle (Kim et al., 2018), ce qui ne dit pas « forte »"@fr ,
+        "an alum solution (food-grade dodecahydrate, form retained for the preparation) at 1 g/l in neutral water, at about 20 °C: reference material relatively low in bitterness and sourness, but clearly drying (Lee and Lawless, 1991); step kept but doubtful: the sources read do not confirm its level; a published panel scale from 0 to 15 rates this concentration 5, a third of the way up (Kim et al., 2018), which does not say “strong”"@en ;
     ppp:regionOf ppp:astringency ;
     skos:broader ppp:astringency .
 
@@ -381,11 +383,12 @@ ppp:bitterness
         "In the mouth, is it bitter? Barely, distinctly, or strongly?"@en ,
         "Un vin rouge jeune peut assécher la bouche sans être amer : c’est l’astringence, un toucher, pas une saveur. Une odeur de café brûlé n’est pas l’amer : nez pincé, elle disparaît, l’amer reste. Le sens figuré du mot (« une remarque amère ») ne s’applique pas. « Ce café est nettement amer, et c’est un défaut » se dit comme « …et c’est une qualité » : l’amer est recherché dans le café, le chocolat noir ou l’eau tonique."@fr ,
         "A young red wine can dry the mouth without being bitter: that is astringency, a touch, not a taste. A smell of burnt coffee is not bitterness: with the nose pinched it disappears, the bitterness remains. The figurative sense of the word (“a bitter remark”) does not apply. “This coffee is distinctly bitter, and that is a flaw” is said just as “…and that is a quality”: bitterness is sought in coffee, dark chocolate or tonic water."@en ,
-        "quatre régions, mêmes clés que l’intensité de l’odeur. Les repères sont des solutions de référence, pas des exemplaires, et aucune marque n’est citée (décidé le 2026-10-19). Les crans sont calés sur les solutions d’ISO 3972:2011, lues dans l’aperçu public (décidé le 2026-11-02) : eau neutre (aucun) ; caféine à 0,195 g/l, seuil d’identification du tableau 3 (à peine perceptible) ; caféine à 0,27 g/l, dilution du tableau 2 (net, provisoire : l’écart avec le cran précédent n’est que d’un facteur 1,4). Le cran « fort » reste à caler. Chaque préparation est déclarée avec sa région."@fr ,
-        "four regions, with the same keys as odour intensity. The reference points are reference solutions, not exemplars, and no brand is cited (decided on 2026-10-19). The steps are calibrated on the solutions of ISO 3972:2011, read in the public preview (decided on 2026-11-02): neutral water (none); caffeine at 0.195 g/l, the identification threshold of table 3 (faint); caffeine at 0.27 g/l, dilution of table 2 (distinct, provisional: the gap from the previous step is only a factor of 1.4). The “strong” step remains to be calibrated. Each preparation is declared with its region."@en ;
+        "quatre régions, mêmes clés que l’intensité de l’odeur. Les repères sont des solutions de référence, pas des exemplaires, et aucune marque n’est citée (décidé le 2026-10-19). Les crans sont calés sur les solutions d’ISO 3972:2011, lues dans l’aperçu public (décidé le 2026-11-02) : eau neutre (aucun) ; caféine à 0,195 g/l, seuil d’identification du tableau 3 (à peine perceptible) ; caféine à 0,27 g/l, dilution du tableau 2 (net, provisoire : l’écart avec le cran précédent n’est que d’un facteur 1,4). Le cran « fort » reste à caler. Chaque préparation est déclarée avec sa région. Candidats à caler pour « net » et « fort » (choix de relecture (2026-12-06)), en texte seulement, sans bloc de préparation ni dégustation : pour « net », la caféine à 0,50 g/l (jugée la plus plausible) et à 0,35 g/l en contrôle bas (0,035 et 0,05 % dans un lexique du café, lus comme 0,35 et 0,50 g/l : interprétation) ; pour « fort », 1,22 puis 2,21 g/l (crans 7 et 10 des échelles de l’Université du Minnesota, solutions « moyenne » et « forte » de Wang et al. (2016)). Ces échelles viennent de jurys, l’une d’un poster seulement, dont le tableau a des incohérences : aucune ne place ces solutions aux crans de la fiche. Critères écrits avant toute séance : « net » serait la plus faible des concentrations candidates (0,27, 0,35, 0,50 g/l) que les deux tiers au moins des observateurs jugent « nette » à ce cran exactement (et non « à peine » ou « forte ») et que les essais de l’épreuve par paires distinguent de la solution à 0,195 g/l au seuil ci-dessous ; « fort » serait la plus faible des candidates (1,22 et 2,21 g/l) que les deux tiers au moins jugent « forte » et que tous jugent au moins « nette » ; si aucune concentration ne remplit ces conditions, aucun repère n’est fixé pour ce cran. Épreuve par paires : choix forcé « laquelle est la plus amère ? », chaque candidat étant apparié à la solution à 0,195 g/l (0,27, 0,35 et 0,50 g/l) et la paire 0,27/0,50 g/l s’y ajoutant ; ordre et position tirés au sort, gobelets codés ; un observateur fait au plus trois essais par séance, et tous les essais d’une même paire sont comptés ensemble. Seuil unilatéral de 5 % (loi binomiale) sur le nombre de bonnes réponses : 12 essais, 10 bonnes réponses ; 18 essais, 13 ; 24 essais, 17 ; 36 essais, 24. Dans le bloc des solutions faibles, l’ordre des prises est tiré au sort pour chaque observateur, avec une eau neutre et un doublon servis à l’aveugle : un ordre croissant annoncé pousserait à noter chaque prise un cran plus haut. Les quatre crans sont gardés : un repère mal placé ne montre pas qu’un cran n’existe pas ; en cas d’échec, on recale le cran ou l’on n’en fixe aucun, sans fusionner avant l’épreuve d’accord. La décision se prend sur le dépouillement, selon ces critères et sur le nombre d’observateurs annoncé à l’avance ; une séance de calage suit le protocole commun d’observation en bouche (règle 13, point h)."@fr ,
+        "four regions, with the same keys as odour intensity. The reference points are reference solutions, not exemplars, and no brand is cited (decided on 2026-10-19). The steps are calibrated on the solutions of ISO 3972:2011, read in the public preview (decided on 2026-11-02): neutral water (none); caffeine at 0.195 g/l, the identification threshold of table 3 (faint); caffeine at 0.27 g/l, dilution of table 2 (distinct, provisional: the gap from the previous step is only a factor of 1.4). The “strong” step remains to be calibrated. Each preparation is declared with its region. Candidates to be calibrated for “distinct” and “strong” (review choice (2026-12-06)), in text only, with no preparation block and no tasting: for “distinct”, caffeine at 0.50 g/l (judged the most plausible) and at 0.35 g/l as a low control (0.035 and 0.05 % in a coffee lexicon, read as 0.35 and 0.50 g/l: interpretation); for “strong”, 1.22 then 2.21 g/l (steps 7 and 10 of the University of Minnesota scales, “medium” and “strong” solutions of Wang et al. (2016)). These scales come from panels, one from a poster only, whose table has inconsistencies: none places these solutions at the steps of the entry. Criteria written before any session: “distinct” would be the weakest of the candidate concentrations (0.27, 0.35, 0.50 g/l) that at least two thirds of the observers judge “distinct” at exactly that step (and not “faint” or “strong”) and that the paired-test trials tell apart from the 0.195 g/l solution at the threshold below; “strong” would be the weakest of the candidates (1.22 and 2.21 g/l) that at least two thirds judge “strong” and that all judge at least “distinct”; if no concentration meets these conditions, no reference point is set for that step. Paired test: forced choice “which is more bitter?”, each candidate being paired with the 0.195 g/l solution (0.27, 0.35 and 0.50 g/l), with the 0.27/0.50 g/l pair added; order and position drawn at random, coded cups; an observer makes at most three trials per session, and all trials of the same pair are pooled. One-sided 5 % threshold (binomial law) on the number of correct answers: 12 trials, 10 correct answers; 18 trials, 13; 24 trials, 17; 36 trials, 24. In the block of weak solutions, the order of the samples is drawn at random for each observer, with neutral water and a duplicate served blind: an announced ascending order would push each sample to be rated one step higher. The four steps are kept: a misplaced reference point does not show that a step does not exist; if calibration fails, the step is recalibrated or none is set, without merging before the agreement test. The decision is taken on the scoring, according to these criteria and on the number of observers announced in advance; a calibration session follows the common in-mouth observation protocol (rule 13, point h)."@en ;
     skos:note "candidat ; non éprouvé"@fr ,
         "candidate; untested"@en ;
-    skos:related ppp:astringency ;
+    skos:related ppp:astringency ,
+        ppp:flavourDominance ;
     skos:topConceptOf <https://w3id.org/ppp/> ;
     ppp:measurementState <https://w3id.org/ppp/mesure/etat/methodes> ;
     ppp:measurementSummary "Une mesure associée indirecte existe pour la bière et le moût seulement : les unités d’amertume (méthode internationale commune de l’EBC et de l’ASBC). Elle dose surtout les iso-alpha-acides du houblon, pas l’amer perçu, et ne saisit ni l’observateur, ni la température, ni le nez. Aucune méthode proche n’est connue (recherche du 2026-10-19, reprise le 2026-11-15) : les échelles de jugement d’un jury et la méthode de sensibilité au goût, citées par l’état de l’art, ne sont pas des mesures associées."@fr ,
@@ -475,8 +478,8 @@ ppp:bitterness
         "bitterness: distinct"@en ;
     skos:hiddenLabel "net"@fr ,
         "distinct"@en ;
-    skos:example "une solution de caféine à 0,27 g/l dans l’eau neutre, vers 20 °C (ISO 3972, tableau 2 : dilution, la plus forte de la série) ; cran provisoire, à confirmer avant"@fr ,
-        "a solution of caffeine at 0.27 g/l in neutral water, at about 20 °C (ISO 3972, table 2: dilution, the strongest of the series); provisional step, to be confirmed before"@en ;
+    skos:example "une solution de caféine à 0,27 g/l dans l’eau neutre, vers 20 °C (ISO 3972, tableau 2 : dilution, la plus forte de la série) ; cran provisoire, à confirmer avant ; sur l’échelle d’un lexique du café et sur celle d’un jury de l’Université du Minnesota, cette solution est à moins d’un point de la solution à 0,195 g/l (interpolation de la fiche entre les valeurs publiées) ; candidats à caler pour « net », en texte seulement : 0,50 g/l (jugé le plus plausible : facteur 2,6 depuis 0,195 g/l, puis 2,4 jusqu’à 1,22 g/l ; notée 6,5 sur 15 dans le lexique du café, « % » lu comme g/100 ml ; épisode « à réaliser » 10) et 0,35 g/l, en contrôle bas (5,0 sur 15 ; épisode « à réaliser » 09) ; la règle de la note d’échelle choisit, non l’ordre de cette liste ; aucun n’est calé par une dégustation"@fr ,
+        "a solution of caffeine at 0.27 g/l in neutral water, at about 20 °C (ISO 3972, table 2: dilution, the strongest of the series); provisional step, to be confirmed before ; on the scale of a coffee lexicon and on that of a University of Minnesota panel, this solution is less than one point from the 0.195 g/l solution (interpolation by the entry between the published values); candidates to be calibrated for “distinct”, in text only: 0.50 g/l (judged the most plausible: factor 2.6 from 0.195 g/l, then 2.4 up to 1.22 g/l; rated 6.5 on 15 in the coffee lexicon, “%” read as g/100 ml; “to be carried out” episode 10) and 0.35 g/l, as a low control (5.0 on 15; “to be carried out” episode 09); the rule in the scale note chooses, not the order of this list; none is calibrated by tasting"@en ;
     ppp:regionOf ppp:bitterness ;
     skos:broader ppp:bitterness .
 
@@ -488,8 +491,8 @@ ppp:bitterness
         "bitterness: strong"@en ;
     skos:hiddenLabel "fort"@fr ,
         "strong"@en ;
-    skos:example "à caler : aucune solution d’ISO 3972 plus forte que 0,27 g/l n’est à goûter (la solution mère du tableau 1, 0,54 g/l, sert à préparer les dilutions) ; repère à choisir avant l’épreuve"@fr ,
-        "to be calibrated: no ISO 3972 solution stronger than 0.27 g/l is meant to be tasted (the stock solution of table 1, 0.54 g/l, is used to prepare the dilutions); reference point to be chosen before the test"@en ;
+    skos:example "à caler : aucune solution d’ISO 3972 plus forte que 0,27 g/l n’est à goûter (la solution mère du tableau 1, 0,54 g/l, sert à préparer les dilutions) ; candidats à caler, en texte seulement : caféine à 1,22 g/l, puis à 2,21 g/l (crans 7 et 10 d’échelles d’un jury de l’Université du Minnesota, solutions « moyenne » et « forte » de Wang et al., 2016 ; épisodes « à réaliser » 11 et 12) ; aucune source lue ne place une concentration à ce cran ; aucun n’est calé par une dégustation"@fr ,
+        "to be calibrated: no ISO 3972 solution stronger than 0.27 g/l is meant to be tasted (the stock solution of table 1, 0.54 g/l, is used to prepare the dilutions); candidates to be calibrated, in text only: caffeine at 1.22 g/l, then at 2.21 g/l (steps 7 and 10 of scales from a University of Minnesota panel, “medium” and “strong” solutions of Wang et al., 2016; “to be carried out” episodes 11 and 12); no source read places a concentration at this step; none is calibrated by tasting"@en ;
     ppp:regionOf ppp:bitterness ;
     skos:broader ppp:bitterness .
 
@@ -864,6 +867,235 @@ ppp:symmetry
         "the elements seem equally far from one another"@en ;
     ppp:regionOf ppp:distribution ;
     skos:broader ppp:distribution .
+
+ppp:flavourDominance
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "flavourDominance" ;
+    skos:prefLabel "composante dominante"@fr ,
+        "dominant component"@en ;
+    skos:definition "La composante perçue comme la plus forte parmi les composantes principales de la portion en bouche (sucré, acide, amer, salé, umami, astringence, piquant ou chaleur de l’alcool, fraîcheur (sensation de froid en bouche, comme la menthe), arôme en bouche), ou aucune si aucune ne l’emporte : laquelle l’emporte, pas de combien."@fr ,
+        "The component perceived as the strongest among the main components of the portion in the mouth (sweet, sour, bitter, salty, umami, astringency, pungency or the heat of alcohol, coolness (a cold sensation in the mouth, like mint), in-mouth aroma), or none if none prevails: which one prevails, not by how much."@en ;
+    skos:scopeNote "Laquelle des composantes se fait sentir le plus fort : le sucré, l’acide, l’amer, le salé, l’umami, l’astringence, le piquant ou la chaleur, la fraîcheur (sensation de froid en bouche), l’arôme ? Ou aucune ne l’emporte-t-elle ?"@fr ,
+        "Which component is felt most strongly: sweet, sour, bitter, salty, umami, astringency, pungency or the heat, coolness (a cold sensation in the mouth), aroma? Or does none prevail?"@en ,
+        "On juge la composante perçue comme la plus forte, pas celle qu’on attend de la composition : l’acide peut cacher le sucré. Ce n’est pas la composante qui attire l’attention à un moment donné, qui n’est pas forcément la plus forte. « Aucune dominante » n’est pas « bon » : « ce vin a l’acide pour composante dominante, et c’est un défaut » doit pouvoir se dire comme « …et c’est une qualité » (un vin blanc vif), et « aucune dominante perçue, et c’est un défaut » (un vin plat) aussi."@fr ,
+        "One judges the component perceived as the strongest, not the one expected from the composition: sourness can hide sweetness. It is not the component that draws attention at a given moment, which is not necessarily the strongest. “No dominant” is not “good”: “this wine has sourness as its dominant component, and that is a flaw” must be sayable just as “…and that is a quality” (a crisp white wine), and so must “no dominant perceived, and that is a flaw” (a flat wine)."@en ,
+        "une seule dimension, nominale (choix de relecture (2026-10-20) ; un type par dimension, décidé le 2026-10-14) : la composante perçue comme la plus forte, ou aucune. La dominance est ici la force relative perçue, pas la dominance attentionnelle de la TDS : la définition la plus utilisée y est l’attribut qui attire l’attention (la perception la plus marquante à un instant donné), pas forcément le plus intense (Pineau et al., 2009, dans la formulation rapportée par Visalli et Galmarini, 2024). Le degré de dominance (légère ; nette ; forte) n’est pas retenu : il part en réserve, comme type distinct éventuel, pas encore défini. Aucun voisinage n’est déclaré entre les valeurs, faute d’épreuve d’accord : l’échelle est nominale. L’amer et l’astringence se confondent dans le vin rouge (voir « À ne pas confondre ») ; l’épreuve dira si ces deux valeurs doivent être déclarées voisines. Les repères sont des solutions goûtées seules pour reconnaître chaque composante, pas des exemplaires ; la liste des valeurs doit être fixée avant l’épreuve d’accord et contenir l’arôme (Clark et Lawless, 1994). Choix de relecture (2026-11-02) sur les repères de région (solutions d’ISO 3972, alun à 1 g/l) : les repères des cinq saveurs sont les solutions du tableau 3 d’ISO 3972:2011, goûtées seules ; celui de l’astringence, l’alun dodécahydraté de qualité alimentaire à 1 g/l (Lee et Lawless, 1991 ; forme retenue par la fiche de l’astringence). Le piquant reste à caler (la capsaïcine pure n’est pas proposée) ; la fraîcheur, l’arôme et « aucune » n’ont pas de solution calée. Fraîcheur (choix de relecture (2026-12-06)) : la fraîcheur de la menthe est une sensation de froid en bouche, du trijumeau qui n’est ni le piquant ni l’arôme ; elle reste quand on pince le nez (conséquence tirée du canal, non testée ici) ; elle devient une valeur de l’échelle, sans repère, et sans type défini (la fraîcheur en bouche est en réserve). Candidat pour « aucune dominante » (choix de relecture (2026-12-06)), en texte seulement : un mélange de saccharose et d’acide citrique de même cran 5 des échelles de l’Université du Minnesota ; critère écrit avant toute séance : retenu si les deux tiers au moins des observateurs répondent « aucune » ; sinon, aucun repère n’est fixé ; l’effectif est annoncé avant la séance, le mélange est servi à l’aveugle avec une eau neutre."@fr ,
+        "a single dimension, nominal (review choice (2026-10-20); one type per dimension, decided on 2026-10-14): the component perceived as the strongest, or none. Dominance here is the perceived relative strength, not the attentional dominance of TDS: the most widely used definition there is the attribute that draws attention (the most striking perception at a given moment), not necessarily the most intense (Pineau et al., 2009, as reported by Visalli and Galmarini, 2024). The degree of dominance (slight; clear; strong) is not retained: it goes to the reserve, as a possible distinct type, not yet defined. No neighbourhood is declared between the values, for lack of an agreement test: the scale is nominal. Bitterness and astringency are confused in red wine (see “Not to be confused”); the test will say whether these two values should be declared neighbours. The reference points are solutions tasted alone to recognise each component, not exemplars; the list of values must be fixed before the agreement test and contain aroma (Clark and Lawless, 1994). Review choice (2026-11-02) on region reference points (ISO 3972 solutions, alum at 1 g/l): the reference points of the five tastes are the solutions of table 3 of ISO 3972:2011, tasted alone; that of astringency, food-grade dodecahydrate alum at 1 g/l (Lee and Lawless, 1991; form retained by the astringency entry). Pungency remains to be calibrated (pure capsaicin is not proposed); coolness, aroma and “none” have no calibrated solution. Coolness (review choice (2026-12-06)): the coolness of mint is a cold sensation in the mouth, a trigeminal sensation that is neither pungency nor aroma; it remains when the nose is pinched (a consequence drawn from the channel, not tested here); it becomes a value of the scale, without a reference point and without a defined type (in-mouth coolness is in reserve). Candidate for “no dominant component” (review choice (2026-12-06)), in text only: a mixture of sucrose and citric acid, both at step 5 of the University of Minnesota scales; criterion written before any session: kept if at least two thirds of the observers answer “none”; otherwise no reference point is set; the number of observers is announced before the session, the mixture is served blind with neutral water."@en ;
+    skos:note "candidat ; non éprouvé"@fr ,
+        "candidate; untested"@en ;
+    skos:related ppp:bitterness ,
+        ppp:astringency ;
+    skos:topConceptOf <https://w3id.org/ppp/> ;
+    ppp:measurementState <https://w3id.org/ppp/mesure/etat/methodes> ;
+    ppp:measurementSummary "Une mesure associée indirecte existe : le rapport entre le °Brix (ISO 2173) et l’acidité titrable (ISO 750). Elle ne porte que sur deux composantes (sucré et acide), sur la composition et non sur la perception ; aucune source lue ne la relie à la composante perçue comme la plus forte (non vérifié). Aucune méthode proche n’est connue (recherche du 2026-10-20). Le score de la grille CIEL (de 0 à 4) est hors de la rubrique : c’est un jugement de qualité."@fr ,
+        "An indirect associated measurement exists: the ratio of °Brix (ISO 2173) to titratable acidity (ISO 750). It covers only two components (sweet and sour), composition rather than perception; no source read links it to the component perceived as the strongest (not verified). No close method is known (search of 2026-10-20). The CIEL grid score (from 0 to 4) is outside this heading: it is a quality judgement."@en ;
+    ppp:measurementCaveat "Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen."@fr ,
+        "The regions of this entry remain perceptual: they describe what an observer sees, hears, smells or feels by touch under the declared conditions. An associated measurement can inform an observation, but it does not set the boundaries of the regions and does not replace examination."@en ;
+    ppp:associatedMeasure <https://w3id.org/ppp/flavourDominance/mesure/rapport_brix_acidite> ;
+    ppp:notRetainedMeasure <https://w3id.org/ppp/flavourDominance/mesure/non-retenue-1> ,
+        <https://w3id.org/ppp/flavourDominance/mesure/non-retenue-2> ,
+        <https://w3id.org/ppp/flavourDominance/mesure/non-retenue-3> ;
+    ppp:hasScale <https://w3id.org/ppp/flavourDominance/echelle> ;
+    skos:narrower <https://w3id.org/ppp/flavourDominance/sweet> ,
+        <https://w3id.org/ppp/flavourDominance/sour> ,
+        <https://w3id.org/ppp/flavourDominance/bitter> ,
+        <https://w3id.org/ppp/flavourDominance/salty> ,
+        <https://w3id.org/ppp/flavourDominance/umami> ,
+        <https://w3id.org/ppp/flavourDominance/astringent> ,
+        <https://w3id.org/ppp/flavourDominance/pungent> ,
+        <https://w3id.org/ppp/flavourDominance/cooling> ,
+        <https://w3id.org/ppp/flavourDominance/aroma> ,
+        <https://w3id.org/ppp/flavourDominance/noneDominant> .
+
+<https://w3id.org/ppp/flavourDominance/mesure/rapport_brix_acidite>
+    a ppp:AssociatedMeasure ;
+    rdfs:label "rapport °Brix / acidité titrable"@fr ,
+        "°Brix / titratable acidity ratio"@en ;
+    ppp:quantity "le rapport entre le °Brix (teneur en matières dissoutes, lue au réfractomètre) et l’acidité titrable"@fr ,
+        "the ratio of °Brix (dissolved solids, read with a refractometer) to titratable acidity"@en ;
+    ppp:unitOrScale "un rapport sans unité"@fr ,
+        "a dimensionless ratio"@en ;
+    ppp:gap "deux composantes seulement (sucré et acide), sur la composition et non sur la perception ; les interactions entre saveurs changent la force perçue de chacune ; ni amer, ni astringence, ni chaleur, ni fraîcheur (sensation de froid en bouche), ni arôme ; aucune source lue ne relie ce rapport à la composante perçue comme la plus forte (non vérifié) ; les limites des deux normes s’ajoutent (ISO 2173 : résultat approché quand d’autres substances sont dissoutes ; ISO 750 : sans valeur avec du dioxyde de soufre, méthode à indicateur non applicable aux vins)"@fr ,
+        "only two components (sweet and sour), composition rather than perception; interactions between tastes change the perceived strength of each; neither bitterness, nor astringency, nor heat, nor coolness (a cold sensation in the mouth), nor aroma; no source read links this ratio to the component perceived as the strongest (not verified); the limits of the two standards add up (ISO 2173: approximate result when other substances are dissolved; ISO 750: no value with sulphur dioxide, indicator method not applicable to wines)"@en ;
+    ppp:measurementConditions "celles d’ISO 2173 et d’ISO 750"@fr ,
+        "those of ISO 2173 and ISO 750"@en ;
+    ppp:proximity <https://w3id.org/ppp/mesure/proximite/indirecte> ;
+    dct:bibliographicCitation "ISO 2173:2003. Fruit and vegetable products — Determination of soluble solids — Refractometric method. ISO." ,
+        "ISO 750:1998. Fruit and vegetable products — Determination of titratable acidity. ISO." .
+
+<https://w3id.org/ppp/flavourDominance/mesure/non-retenue-1>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "gLMS et estimation de grandeur"@fr ,
+        "gLMS and magnitude estimation"@en ;
+    ppp:reason "jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord"@fr ,
+        "panel judgements without a physical reference; to be taken up in the agreement-test protocol"@en ;
+    dct:bibliographicCitation "Green, B. G., Shaffer, G. S. & Gilmore, M. M. (1993). Derivation and evaluation of a semantic scale of oral sensation magnitude with apparent ratio properties. Chemical Senses, 18(6), 683–702." ,
+        "Green, B. G., Dalton, P., Cowart, B., Shaffer, G., Rankin, K. & Higgins, J. (1996). Evaluating the ‘Labeled Magnitude Scale’ for measuring sensations of taste and smell. Chemical Senses, 21(3), 323–334." .
+
+<https://w3id.org/ppp/flavourDominance/mesure/non-retenue-2>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "échelles de panel et notes sur une échelle de complexité, d’intensité ou d’équilibre, dont le questionnaire de complexité de Medel et al. (2009)"@fr ,
+        "panel scales and scores on a scale of complexity, intensity or balance, including Medel et al.’s (2009) complexity questionnaire"@en ;
+    ppp:reason "jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord"@fr ,
+        "panel judgements without a physical reference; to be taken up in the agreement-test protocol"@en ;
+    dct:bibliographicCitation "Medel, M., Viala, D., Meillon, S., Urbano, C. & Schlich, P. (2009). A questionnaire for assessing the perceived complexity of wine: Application to the study of the effect of expertise on perception of wine complexity. Communication orale, 8th Pangborn Sensory Science Symposium, Florence." .
+
+<https://w3id.org/ppp/flavourDominance/mesure/non-retenue-3>
+    a ppp:NotRetainedMeasure ;
+    rdfs:label "méthode temps-intensité (ASTM E1909-24) et TDS"@fr ,
+        "time-intensity method (ASTM E1909-24) and TDS"@en ;
+    ppp:reason "jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord"@fr ,
+        "panel judgements without a physical reference; to be taken up in the agreement-test protocol"@en ;
+    dct:bibliographicCitation "ASTM E1909-24. Standard Guide for Time-Intensity Evaluation of Sensory Attributes. ASTM International." ,
+        "Pineau, N., Schlich, P., Cordelle, S. et al. (2009). Temporal Dominance of Sensations: Construction of the TDS curves and comparison with time–intensity. Food Quality and Preference, 20(6), 450–455." .
+
+<https://w3id.org/ppp/flavourDominance/echelle>
+    a skos:Collection ;
+    skos:prefLabel "échelle de « composante dominante »"@fr ,
+        "scale of “dominant component”"@en ;
+    skos:member <https://w3id.org/ppp/flavourDominance/sweet> ,
+        <https://w3id.org/ppp/flavourDominance/sour> ,
+        <https://w3id.org/ppp/flavourDominance/bitter> ,
+        <https://w3id.org/ppp/flavourDominance/salty> ,
+        <https://w3id.org/ppp/flavourDominance/umami> ,
+        <https://w3id.org/ppp/flavourDominance/astringent> ,
+        <https://w3id.org/ppp/flavourDominance/pungent> ,
+        <https://w3id.org/ppp/flavourDominance/cooling> ,
+        <https://w3id.org/ppp/flavourDominance/aroma> ,
+        <https://w3id.org/ppp/flavourDominance/noneDominant> ;
+    skos:scopeNote "Échelle nominale, sans ordre linéaire."@fr ,
+        "Nominal scale, with no linear order."@en .
+
+<https://w3id.org/ppp/flavourDominance/sweet>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "sweet" ;
+    skos:prefLabel "composante dominante : le sucré"@fr ,
+        "dominant component: sweetness"@en ;
+    skos:hiddenLabel "le sucré"@fr ,
+        "sweetness"@en ;
+    skos:example "une solution de saccharose à 5,76 g/l dans l’eau neutre (ISO 3972, tableau 3), goûtée seule, vers 20 °C"@fr ,
+        "a solution of sucrose at 5.76 g/l in neutral water (ISO 3972, table 3), tasted alone, at about 20 °C"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/sour>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "sour" ;
+    skos:prefLabel "composante dominante : l’acide"@fr ,
+        "dominant component: sourness"@en ;
+    skos:hiddenLabel "l’acide"@fr ,
+        "sourness"@en ;
+    skos:example "une solution d’acide citrique à 0,28 g/l dans l’eau neutre (ISO 3972, tableau 3), goûtée seule, vers 20 °C"@fr ,
+        "a solution of citric acid at 0.28 g/l in neutral water (ISO 3972, table 3), tasted alone, at about 20 °C"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/bitter>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "bitter" ;
+    skos:prefLabel "composante dominante : l’amer"@fr ,
+        "dominant component: bitterness"@en ;
+    skos:hiddenLabel "l’amer"@fr ,
+        "bitterness"@en ;
+    skos:example "une solution de caféine à 0,195 g/l dans l’eau neutre (ISO 3972, tableau 3), goûtée seule, vers 20 °C"@fr ,
+        "a solution of caffeine at 0.195 g/l in neutral water (ISO 3972, table 3), tasted alone, at about 20 °C"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/salty>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "salty" ;
+    skos:prefLabel "composante dominante : le salé"@fr ,
+        "dominant component: saltiness"@en ;
+    skos:hiddenLabel "le salé"@fr ,
+        "saltiness"@en ;
+    skos:example "une solution de chlorure de sodium à 1,19 g/l dans l’eau neutre (ISO 3972, tableau 3), goûtée seule, vers 20 °C"@fr ,
+        "a solution of sodium chloride at 1.19 g/l in neutral water (ISO 3972, table 3), tasted alone, at about 20 °C"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/umami>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "umami" ;
+    skos:prefLabel "composante dominante : l’umami"@fr ,
+        "dominant component: umami"@en ;
+    skos:hiddenLabel "l’umami"@fr ,
+        "umami"@en ;
+    skos:example "une solution de glutamate monosodique à 0,29 g/l dans l’eau neutre (ISO 3972, tableau 3), goûtée seule, vers 20 °C"@fr ,
+        "a solution of monosodium glutamate at 0.29 g/l in neutral water (ISO 3972, table 3), tasted alone, at about 20 °C"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/astringent>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "astringent" ;
+    skos:prefLabel "composante dominante : l’astringence"@fr ,
+        "dominant component: astringency"@en ;
+    skos:hiddenLabel "l’astringence"@fr ,
+        "astringency"@en ;
+    skos:example "une solution d’alun (dodécahydraté de qualité alimentaire) à 1 g/l dans l’eau neutre, goûtée seule, vers 20 °C (Lee et Lawless, 1991)"@fr ,
+        "a solution of alum (food-grade dodecahydrate) at 1 g/l in neutral water, tasted alone, at about 20 °C (Lee and Lawless, 1991)"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/pungent>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "pungent" ;
+    skos:prefLabel "composante dominante : le piquant ou la chaleur"@fr ,
+        "dominant component: pungency or heat"@en ;
+    skos:hiddenLabel "le piquant ou la chaleur"@fr ,
+        "pungency or heat"@en ;
+    skos:example "aucun repère public sûr (pas de capsaïcine pure)"@fr ,
+        "no safe public reference point (no pure capsaicin)"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/cooling>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "cooling" ;
+    skos:prefLabel "composante dominante : la fraîcheur (sensation de froid en bouche)"@fr ,
+        "dominant component: coolness (a cold sensation in the mouth)"@en ;
+    skos:hiddenLabel "la fraîcheur (sensation de froid en bouche)"@fr ,
+        "coolness (a cold sensation in the mouth)"@en ;
+    skos:example "aucun repère calé ; aucune source lue ; à trouver avant l’épreuve ; la fraîcheur de la menthe reste quand on pince le nez, ce qui la sépare de l’arôme (conséquence tirée du canal du trijumeau, non testée ici)"@fr ,
+        "no calibrated reference point; no source read; to be found before the test; the coolness of mint remains when the nose is pinched, which sets it apart from aroma (a consequence drawn from the trigeminal channel, not tested here)"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/aroma>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "aroma" ;
+    skos:prefLabel "composante dominante : l’arôme en bouche"@fr ,
+        "dominant component: aroma in the mouth"@en ;
+    skos:hiddenLabel "l’arôme en bouche"@fr ,
+        "aroma in the mouth"@en ;
+    skos:example "ce qui disparaît quand on pince le nez ; ce qui reste nez pincé, comme la fraîcheur de la menthe, n’est pas l’arôme"@fr ,
+        "what disappears when the nose is pinched; what remains with the nose pinched, like the coolness of mint, is not aroma"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
+
+<https://w3id.org/ppp/flavourDominance/noneDominant>
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/ppp/> ;
+    skos:notation "noneDominant" ;
+    skos:prefLabel "composante dominante : aucune dominante perçue"@fr ,
+        "dominant component: no dominant component perceived"@en ;
+    skos:hiddenLabel "aucune dominante perçue"@fr ,
+        "no dominant component perceived"@en ;
+    skos:example "aucune composante ne l’emporte sur les autres ; candidat à caler, en texte seulement : un mélange de saccharose à 51,03 g/l et d’acide citrique à 0,839 g/l dans l’eau neutre, vers 20 °C (cran 5 de deux échelles d’un jury de l’Université du Minnesota ; épisode « à réaliser » 14) ; deux solutions de force égale séparément ne disent rien de leur mélange, où l’une peut l’emporter ; aucune source lue ne teste cette dominante ; aucun repère n’est calé par une dégustation"@fr ,
+        "no component prevails over the others; candidate to be calibrated, in text only: a mixture of sucrose at 51.03 g/l and citric acid at 0.839 g/l in neutral water, at about 20 °C (step 5 of two scales from a University of Minnesota panel; “to be carried out” episode 14); two solutions of equal strength separately say nothing about their mixture, in which one may prevail; no source read tests this dominance; no reference point is calibrated by tasting"@en ;
+    ppp:regionOf ppp:flavourDominance ;
+    skos:broader ppp:flavourDominance .
 
 ppp:hardnessToTouch
     a skos:Concept ;
@@ -4977,9 +5209,10 @@ ppp:translucency
     a skos:Collection ;
     skos:prefLabel "Goût (en bouche)"@fr ,
         "Taste (in the mouth)"@en ;
-    skos:scopeNote "Ce qu’on perçoit en bouche, et non ce qu’on aime. On y range les saveurs, ce qui brûle ou pique, ce qui assèche la bouche, la résistance de la bouchée et l’épaisseur de la gorgée. On y range aussi, pour tout ce qu’on a en bouche à la fois, le nombre de composantes qu’on distingue, leur force, celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en préparation : deux fiches y sont publiées, l’amer et l’astringence."@fr ,
-        "What you perceive in the mouth, not what you like. It covers tastes, what burns or tingles, what dries the mouth, how the mouthful resists and how thick the sip is. It also covers, for everything in the mouth at once, how many components you can tell apart, how strong they are, which one prevails and how long something of it remains. A photo says nothing about taste: the product is described, along with the conditions in which it was tasted. This family is in preparation: two entries are published so far, bitterness and astringency."@en ,
+    skos:scopeNote "Ce qu’on perçoit en bouche, et non ce qu’on aime. On y range les saveurs, ce qui brûle ou pique, ce qui assèche la bouche, la résistance de la bouchée et l’épaisseur de la gorgée. On y range aussi, pour tout ce qu’on a en bouche à la fois, le nombre de composantes qu’on distingue, leur force, celle qui l’emporte et le temps pendant lequel il en reste quelque chose. Une photo ne dit rien du goût : on décrit le produit et les conditions dans lesquelles on l’a goûté. Cette famille est en préparation : trois fiches y sont publiées, l’amer, l’astringence et la composante dominante."@fr ,
+        "What you perceive in the mouth, not what you like. It covers tastes, what burns or tingles, what dries the mouth, how the mouthful resists and how thick the sip is. It also covers, for everything in the mouth at once, how many components you can tell apart, how strong they are, which one prevails and how long something of it remains. A photo says nothing about taste: the product is described, along with the conditions in which it was tasted. This family is in preparation: three entries are published so far, bitterness, astringency and the dominant component."@en ,
         "Famille de lecture : aide à s’orienter, pas une hiérarchie."@fr ,
         "Reading family: a guide for orientation, not a hierarchy."@en ;
     skos:member ppp:bitterness ,
-        ppp:astringency .
+        ppp:astringency ,
+        ppp:flavourDominance .

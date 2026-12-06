@@ -223,7 +223,7 @@ relecture_explicative:
     apres: Un écart entre deux termes, pas une qualité d’un seul porteur (la clarté d’une zone n’est pas un contraste de clarté). Quand la qualité comparée a son propre contraste (clarté, teinte, texture,
       taille), c’est la fiche de ce contraste qui donne les régions et les épreuves ; ce type-ci sert surtout aux qualités qui n’en ont pas, comme la brillance, et à montrer qu’un même couple de zones a plusieurs
       contrastes.
-    raison: 'lot 14 : une assertion du contraste général sur une qualité qui a son contraste spécialisé double celle du spécialisé ; le critère dit lequel donne les régions et les épreuves ; choix de relecture
+    raison: 'une assertion du contraste général sur une qualité qui a son contraste spécialisé double celle du spécialisé ; le critère dit lequel donne les régions et les épreuves ; choix de relecture
       (2026-11-15) ; option gardée : type générique qui renvoie aux contrastes spécialisés (relations specializes déclarées par chacun) ; rien n’est fusionné ni retiré'
 episodes_a_realiser:
 - id: ppp-a:ep-perceptualContrast-01

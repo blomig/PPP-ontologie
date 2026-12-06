@@ -1083,7 +1083,7 @@ objets:
       date_verification: "2026-10-15"
       mention_requise: "aucune exigée (domaine public) ; mention d’usage proposée : « Vincent van Gogh, Tournesols, 1888, National Gallery, Londres (reproduction, Wikimedia Commons, domaine public) »"
       usage: image_reproduite
-      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre dont l’auteur est mort en 1890 ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites, lot 4)"
+      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre dont l’auteur est mort en 1890 ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites)"
   - id: app:vermeer-laitiere
     description: "Johannes Vermeer, La Laitière (une femme verse du lait ; tablier bleu), huile sur toile, vers 1660, Rijksmuseum, Amsterdam ; tableau"
     page_objet: https://www.rijksmuseum.nl/en/collection/SK-A-2344   # série 51 bis : page ouverte le 2026-10-15 (redirigée vers la notice « The Milkmaid ») ; inventaire SK-A-2344
@@ -1101,7 +1101,7 @@ objets:
       date_verification: "2026-10-15"
       mention_requise: "aucune exigée (domaine public) ; mention d’usage proposée : « Johannes Vermeer, La Laitière, vers 1660, Rijksmuseum, Amsterdam (reproduction, Wikimedia Commons, domaine public) »"
       usage: image_reproduite
-      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre du XVIIe siècle ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites, lot 4)"
+      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre du XVIIe siècle ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites)"
   - id: app:whistler-symphony-in-white-1
     description: "James McNeill Whistler, Symphonie en blanc no 1, La Fille en blanc (une femme en robe blanche devant un rideau blanc), huile sur toile, 1862, National Gallery of Art, Washington (NGA 12198) ; tableau"
     page_objet: https://www.nga.gov/collection/art-object-page.12198.html   # série 51 bis : non vérifiée (page anti-robot) ; inventaire 1943.6.2
@@ -1137,7 +1137,7 @@ objets:
       date_verification: "2026-10-15"
       mention_requise: "aucune exigée (domaine public) ; mention d’usage proposée : « Pieter Bruegel l’Ancien, Les Proverbes flamands, 1559, Gemäldegalerie, Berlin (reproduction, Wikimedia Commons, domaine public) »"
       usage: image_reproduite
-      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre du XVIe siècle ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites, lot 4)"
+      motif_usage: "domaine public (balise PD-Art|PD-old-100-expired, API Commons 2026-10-15) : reproduction fidèle d’une œuvre du XVIe siècle ; réellement libre, reproduite avec un crédit d’usage complet (toutes les images Commons sont reproduites)"
   - id: app:commons-ryoanji-7753
     description: "le jardin sec du Ryōan-ji (Kyoto) : gravier ratissé et rochers (description de la page Commons : « The raked gravel and rock garden at Ryoan-ji temple »), photo antérieure au 2026-04-12"
     page_objet: null   # lot 4 : seule la photo est documentée (photo citée comme objet)
@@ -1822,98 +1822,98 @@ episodes:
   - id: ppp-e:pilote-37
     target: app:commons-brastad-fog-trees
     observedUnder: {presentation: screen, lumiere: diffuse, distance: far, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : une route bordée d’arbres, de nuit, sur plusieurs dizaines de mètres, vue à hauteur d’homme ; lumière des réverbères diffusée par le brouillard"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : une route bordée d’arbres, de nuit, sur plusieurs dizaines de mètres, vue à hauteur d’homme ; lumière des réverbères diffusée par le brouillard"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-38
     target: app:commons-adams-tetons-snake-river
     observedUnder: {presentation: screen, lumiere: directional, distance: far, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un paysage de montagne vu de haut, à plusieurs kilomètres ; soleil perçant entre les nuages, ombres marquées"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un paysage de montagne vu de haut, à plusieurs kilomètres ; soleil perçant entre les nuages, ombres marquées"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-39
     target: app:commons-grey-concrete-wall
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un morceau de mur vu de face, cadré au grain près (quelques dizaines de centimètres) ; petites ombres douces ; image retouchée (texture raccordable)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un morceau de mur vu de face, cadré au grain près (quelques dizaines de centimètres) ; petites ombres douces ; image retouchée (texture raccordable)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-40
     target: app:commons-empty-wooden-chessboard
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un échiquier vu de trois quarts, en plongée, qu’on tiendrait à bout de bras ; ombres faibles, fond d’un blanc parfaitement uni, ajouté au détourage (image retouchée)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un échiquier vu de trois quarts, en plongée, qu’on tiendrait à bout de bras ; ombres faibles, fond d’un blanc parfaitement uni, ajouté au détourage (image retouchée)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-41
     target: app:commons-nhm-ornithoptera-paradisea
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un spécimen vu à la verticale, cadre d’environ 17 cm (échelle en millimètres visible) ; éclairage de prise de vue de collection, sans ombre portée"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un spécimen vu à la verticale, cadre d’environ 17 cm (échelle en millimètres visible) ; éclairage de prise de vue de collection, sans ombre portée"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-42
     target: app:commons-taj-mahal-front
     observedUnder: {presentation: screen, lumiere: directional, distance: far, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un monument vu presque dans l’axe, à plusieurs centaines de mètres ; soleil bas (d’après la description Commons)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un monument vu presque dans l’axe, à plusieurs centaines de mètres ; soleil bas (d’après la description Commons)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-43
     target: app:commons-aresquiers-driftwood
     observedUnder: {presentation: screen, lumiere: directional, distance: room, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 1, 2026-10-14 ; spec §9.7 H, règle 7) : un tronc de quelques mètres vu de biais, couché sur la plage ; soleil rasant, ombres longues"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un tronc de quelques mètres vu de biais, couché sur la plage ; soleil rasant, ombres longues"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-44
     target: app:commons-engraved-sherry-glass
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : le haut d’un verre, cadre d’une dizaine de centimètres, vu un peu d’au-dessus ; lumière douce, sans reflet vif"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : le haut d’un verre, cadre d’une dizaine de centimètres, vu un peu d’au-dessus ; lumière douce, sans reflet vif"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-45
     target: app:commons-line-of-lanterns
     observedUnder: {presentation: screen, lumiere: backlit, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : des lanternes vues de biais, à un ou deux mètres, de nuit ; la lumière vient de l’intérieur, derrière le papier"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : des lanternes vues de biais, à un ou deux mètres, de nuit ; la lumière vient de l’intérieur, derrière le papier"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-46
     target: app:commons-weatherworn-planks
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : un dessus de table vu de biais, cadre d’une cinquantaine de centimètres ; lumière de jour sans ombre marquée ; image composée de quatre photos"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un dessus de table vu de biais, cadre d’une cinquantaine de centimètres ; lumière de jour sans ombre marquée ; image composée de quatre photos"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-47
     target: app:commons-school-rulers
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : des règles vues de dessus, cadre d’une trentaine de centimètres ; lumière douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : des règles vues de dessus, cadre d’une trentaine de centimètres ; lumière douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-48
     target: app:commons-egg-white-background
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : un œuf vu de côté, en gros plan ; un reflet doux sur le dessus ; fond détouré"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un œuf vu de côté, en gros plan ; un reflet doux sur le dessus ; fond détouré"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-49
     target: app:commons-stonehenge-trilithon
     observedUnder: {presentation: screen, lumiere: diffuse, distance: far, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : un monument de plusieurs mètres de haut, vu depuis le sol, de face, à une dizaine de mètres ou plus ; ciel couvert"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un monument de plusieurs mètres de haut, vu depuis le sol, de face, à une dizaine de mètres ou plus ; ciel couvert"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-50
     target: app:commons-bracken-frond
     observedUnder: {presentation: screen, lumiere: directional, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : une fronde vue de dessus, cadre d’une cinquantaine de centimètres ; ombres portées douces, décalées sur la gauche"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : une fronde vue de dessus, cadre d’une cinquantaine de centimètres ; ombres portées douces, décalées sur la gauche"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
@@ -1927,56 +1927,56 @@ episodes:
   - id: ppp-e:pilote-52
     target: app:commons-white-paint-wall
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2, 2026-10-14 ; spec §9.7 H, règle 7) : un pan de mur vu de face, cadre d’une trentaine de centimètres ; lumière douce ; le mur s’assombrit de gauche à droite, et plus encore dans le coin en bas à droite ; seul le tiers gauche est égal"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un pan de mur vu de face, cadre d’une trentaine de centimètres ; lumière douce ; le mur s’assombrit de gauche à droite, et plus encore dans le coin en bas à droite ; seul le tiers gauche est égal"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-53
     target: app:commons-quercus-robur-leaf
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 2 bis, 2026-10-14 ; spec §9.7 H, règle 7) : une feuille scannée à plat, cadre d’une quinzaine de centimètres (échelle de la page : 1 unité = 1 mm) ; lumière égale du scanner, sans ombre"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : une feuille scannée à plat, cadre d’une quinzaine de centimètres (échelle de la page : 1 unité = 1 mm) ; lumière égale du scanner, sans ombre"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-54
     target: app:commons-azulejo-geometry
     observedUnder: {presentation: screen, lumiere: diffuse, distance: room, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : un pan de mur carrelé vu de face, cadre d’environ 1 m sur 1,4 m (sept carreaux de 14 cm environ en largeur, une soixantaine en tout) ; lumière douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un pan de mur carrelé vu de face, cadre d’environ 1 m sur 1,4 m (sept carreaux de 14 cm environ en largeur, une soixantaine en tout) ; lumière douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-55
     target: app:commons-freehand-circle
     observedUnder: {presentation: screen, lumiere: unknown, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : dessin, sans prise de vue : l’objet est l’image elle-même ; distance et angle sont ceux de l’écran, à portée de main, vu de face (règle 7) ; lumière sans objet"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : dessin, sans prise de vue : l’objet est l’image elle-même ; distance et angle sont ceux de l’écran, à portée de main, vu de face (règle 7) ; lumière sans objet"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-56
     target: app:commons-museo-egizio-stool
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : un tabouret de 55,5 × 27,5 × 49 cm (fiche du musée), de la tombe de Kha (TT8), à Deir el-Medina, vu de trois quarts, un peu d’au-dessus, sur fond neutre ; lumière de studio douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un tabouret de 55,5 × 27,5 × 49 cm (fiche du musée), de la tombe de Kha (TT8), à Deir el-Medina, vu de trois quarts, un peu d’au-dessus, sur fond neutre ; lumière de studio douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-57
     target: app:commons-parliament-st-sash-windows
     observedUnder: {presentation: screen, lumiere: diffuse, distance: far, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : une façade vue de face, du sol, depuis la rue, à une dizaine de mètres ; la partie #fenetre-etage est la fenêtre du milieu du premier étage (six carreaux sur six) ; ciel couvert, sans ombre marquée"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : une façade vue de face, du sol, depuis la rue, à une dizaine de mètres ; la partie #fenetre-etage est la fenêtre du milieu du premier étage (six carreaux sur six) ; ciel couvert, sans ombre marquée"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-58
     target: app:commons-romanesco-broccoli
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : un chou d’une quinzaine de centimètres, vu de près, de côté, à hauteur du chou ; lumière douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un chou d’une quinzaine de centimètres, vu de près, de côté, à hauteur du chou ; lumière douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
   - id: ppp-e:pilote-59
     target: app:commons-amber-small-piece
     observedUnder: {presentation: screen, lumiere: directional, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 3, 2026-10-14 ; spec §9.7 H, règle 7) : un morceau de moins d’un centimètre (8,6 mm de long, page Commons), vu en macro et de biais ; une lumière forte venant d’un côté, qui traverse l’ambre, fond noir"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-14 ; spec §9.7 H, règle 7) : un morceau de moins d’un centimètre (8,6 mm de long, page Commons), vu en macro et de biais ; une lumière forte venant d’un côté, qui traverse l’ambre, fond noir"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-14"
@@ -1984,77 +1984,77 @@ episodes:
   - id: ppp-e:pilote-60
     target: app:vangogh-tournesols-ng-1888
     observedUnder: {presentation: screen, lumiere: unknown, distance: unknown, angle: unknown, duree: exam}
-    note_distance: "reproduction d’un tableau (lot 4, 2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
+    note_distance: "reproduction d’un tableau (2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-61
     target: app:vermeer-laitiere
     observedUnder: {presentation: screen, lumiere: unknown, distance: unknown, angle: unknown, duree: exam}
-    note_distance: "reproduction d’un tableau (lot 4, 2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
+    note_distance: "reproduction d’un tableau (2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-62
     target: app:whistler-symphony-in-white-1
     observedUnder: {presentation: screen, lumiere: unknown, distance: unknown, angle: unknown, duree: exam}
-    note_distance: "reproduction d’un tableau (lot 4, 2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
+    note_distance: "reproduction d’un tableau (2026-10-15) : lumière, distance et angle de la prise de vue inconnus"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-63
     target: app:bruegel-proverbes-flamands
     observedUnder: {presentation: screen, lumiere: unknown, distance: room, angle: frontal, duree: exam}
-    note_distance: "reproduction d’un tableau (lot 4, 2026-10-15) : un panneau d’environ 1,2 m de haut sur 1,6 m de large vu de face en entier (117,2 × 163,8 cm, Gemäldegalerie, inv. 1720) ; distance estimée d’après le cadrage (le panneau entier, comme vu à quelques pas) ; lumière inconnue"
+    note_distance: "reproduction d’un tableau (2026-10-15) : un panneau d’environ 1,2 m de haut sur 1,6 m de large vu de face en entier (117,2 × 163,8 cm, Gemäldegalerie, inv. 1720) ; distance estimée d’après le cadrage (le panneau entier, comme vu à quelques pas) ; lumière inconnue"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-64
     target: app:commons-ryoanji-7753
     observedUnder: {presentation: screen, lumiere: diffuse, distance: room, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : le jardin vu de biais depuis la véranda, à quelques mètres ; lumière douce, sans ombre marquée"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : le jardin vu de biais depuis la véranda, à quelques mètres ; lumière douce, sans ombre marquée"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-65
     target: app:commons-taj-mahal-south-face
     observedUnder: {presentation: screen, lumiere: directional, distance: far, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : le monument vu de face dans l’axe du jardin, à environ deux cents mètres ; soleil, ombres marquées dans les arcs"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : le monument vu de face dans l’axe du jardin, à environ deux cents mètres ; soleil, ombres marquées dans les arcs"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-66
     target: app:monet-pont-japonais-nga
     observedUnder: {presentation: screen, lumiere: unknown, distance: room, angle: frontal, duree: exam}
-    note_distance: "reproduction d’un tableau (lot 4, 2026-10-15) : une toile d’environ 0,8 m de haut sur 1 m de large vue de face en entier ; distance estimée d’après le cadrage ; lumière inconnue"
+    note_distance: "reproduction d’un tableau (2026-10-15) : une toile d’environ 0,8 m de haut sur 1 m de large vue de face en entier ; distance estimée d’après le cadrage ; lumière inconnue"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-67
     target: app:commons-brick-wall-stuttgart
     observedUnder: {presentation: screen, lumiere: diffuse, distance: room, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : un pan de mur vu de face ; distance de prise de vue d’environ 1,7 m (donnée EXIF de la page : 1,68 m) ; lumière douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : un pan de mur vu de face ; distance de prise de vue d’environ 1,7 m (donnée EXIF de la page : 1,68 m) ; lumière douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-68
     target: app:commons-via-appia-antica
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : le dallage vu de haut et de biais, les dalles du premier plan à moins d’un mètre ; lumière égale, sans ombre dure"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : le dallage vu de haut et de biais, les dalles du premier plan à moins d’un mètre ; lumière égale, sans ombre dure"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-69
     target: app:commons-glass-bowl-met
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : un bol posé, vu de près et un peu d’au-dessus, sur fond neutre ; lumière de studio douce"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : un bol posé, vu de près et un peu d’au-dessus, sur fond neutre ; lumière de studio douce"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
   - id: ppp-e:pilote-70
     target: app:commons-rodin-thinker
     observedUnder: {presentation: screen, lumiere: directional, distance: room, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 4, 2026-10-15) : la statue vue de trois quarts, à quelques mètres ; distance estimée d’après le cadrage ; soleil, reflets sur le bronze"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-15) : la statue vue de trois quarts, à quelques mètres ; distance estimée d’après le cadrage ; soleil, reflets sur le bronze"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-15"
@@ -2098,56 +2098,56 @@ episodes:
   - id: ppp-e:pilote-77
     target: app:palazzo-medici-riccardi-bossage
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : inSitu, near puis room (condition critique : distance), lumière rasante, de biais"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : inSitu, near puis room (condition critique : distance), lumière rasante, de biais"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-78
     target: app:commons-ecorce-chene-vorel
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : inSitu, near, lumière du jour"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : inSitu, near, lumière du jour"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-79
     target: app:commons-carreau-delft-puits
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : inSitu, near (< 1 m), lumière rasante, angle oblique (conditions critiques : angle, distance)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : inSitu, near (< 1 m), lumière rasante, angle oblique (conditions critiques : angle, distance)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-80
     target: app:commons-graine-courge-main
     observedUnder: {presentation: screen, lumiere: directional, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : inHand, contact (une graine posée sur le bout du doigt) (conditions critiques : présentation, distance)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : inHand, contact (une graine posée sur le bout du doigt) (conditions critiques : présentation, distance)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-81
     target: app:commons-grains-riz-main
     observedUnder: {presentation: screen, lumiere: directional, distance: near, angle: oblique, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : inHand, contact (un grain posé sur le bout du doigt) (conditions critiques : présentation, distance)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : inHand, contact (un grain posé sur le bout du doigt) (conditions critiques : présentation, distance)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-82
     target: app:carroll-alice-page-15
     observedUnder: {presentation: screen, lumiere: unknown, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : printedImage ou objet, near puis room (condition critique : distance)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : printedImage ou objet, near puis room (condition critique : distance)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-83
     target: app:darwin-origin-wellcome-l0004501
     observedUnder: {presentation: screen, lumiere: unknown, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : printedImage ou objet, near puis room"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : printedImage ou objet, near puis room"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"
   - id: ppp-e:pilote-84
     target: app:commons-cafe-torrefie-bol
     observedUnder: {presentation: screen, lumiere: diffuse, distance: near, angle: frontal, duree: exam}
-    note_distance: "lumière, angle et distance estimés sur l’image (lot 5 ter, 2026-10-19) ; condition recommandée : tableTop, near, lumière du jour diffuse ; comparer à un nuancier gris (condition critique : présentation)"
+    note_distance: "lumière, angle et distance estimés sur l’image (2026-10-19) ; condition recommandée : tableTop, near, lumière du jour diffuse ; comparer à un nuancier gris (condition critique : présentation)"
     usesModality: [vision]
     observer: l’équipe (un seul observateur ; aucun accord déclaré)
     date: "2026-10-19"

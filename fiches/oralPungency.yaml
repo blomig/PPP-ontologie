@@ -136,7 +136,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'la capsaïcine active un canal qui répond aussi à la chaleur douloureuse : le piquant est une sensation du trijumeau'
   ne_reprend_pas: la biologie moléculaire du récepteur
 - id: viana2011
@@ -145,7 +145,7 @@ references:
   role: fonde
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: le trijumeau sert au toucher, à la douleur et à des sensations chimiques en bouche, qu’on dit « goût » sans être des saveurs
   ne_reprend_pas: le détail des récepteurs
 - id: green1996chem
@@ -154,7 +154,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: métadonnées Crossref ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: métadonnées Crossref ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'rien que le titre : le piquant comme composante de la flaveur'
   ne_reprend_pas: le contenu (non lu)
 - id: bartoshuk1994
@@ -163,7 +163,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: les supergoûteurs perçoivent plus de brûlure
   ne_reprend_pas: les données anatomiques et les effets du sexe
 - id: bartoshuk2000
@@ -172,7 +172,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: comparer les intensités vécues par deux personnes est un problème de méthode
   ne_reprend_pas: les méthodes proposées
 - id: prescott2000
@@ -181,7 +181,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: l’éthanol irrite la bouche, avec une désensibilisation quand on répète les prises (facette `avant`)
   ne_reprend_pas: les comparaisons entre goûteurs et non-goûteurs du PROP
 - id: trevisani2002
@@ -190,7 +190,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: 'l’éthanol active le même récepteur que la capsaïcine (TRPV1) : la chaleur de l’alcool est à éprouver comme piquant'
   ne_reprend_pas: les données chez l’animal
 - id: nolden_hayes2015
@@ -200,7 +200,7 @@ references:
   role: alimente
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-20'
-  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (PubMed) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: à fort degré (32 et 48 %), l’éthanol est surtout brûlant
   ne_reprend_pas: le lien avec la fréquence de consommation
 - id: green1993lms
@@ -209,7 +209,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: résumé (OpenAlex) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la LMS, éprouvée sur l’irritation chimique, reste un jugement de jury (non retenue comme mesure)
   ne_reprend_pas: les étiquettes et leurs positions
 - id: iso7543_2
@@ -218,7 +218,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (domaine, principe, calcul) ; confirmée en 2026 (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits : aperçu public (domaine, principe, calcul) ; confirmée en 2026 (statut repris de la bibliographie par type, groupe Goût)'
   reprend: la teneur en capsaïcinoïdes, mesure associée indirecte ; la mise en garde sur la substance de référence
   ne_reprend_pas: toute borne de région
 - id: asta_21_3
@@ -227,7 +227,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: extrait d’index (pages de l’ASTA) ; texte non lu (statut repris de docs/bibliographie-par-type.md#groupe-gout)
+  verifie_sur: extrait d’index (pages de l’ASTA) ; texte non lu (statut repris de la bibliographie par type, groupe Goût)
   reprend: la conversion en unités Scoville, mesure associée indirecte
   ne_reprend_pas: toute borne de région
 - id: iso3513
@@ -236,7 +236,7 @@ references:
   role: contraste
   statut_verification: vérifiée sur résumé ou source secondaire
   verifie_le: '2026-10-19'
-  verifie_sur: 'extraits : aperçu public (domaine, définition 3.1, principe, réactifs, préparation des dilutions) ; confirmée en 2024 (statut repris de docs/bibliographie-par-type.md#groupe-gout)'
+  verifie_sur: 'extraits : aperçu public (domaine, définition 3.1, principe, réactifs, préparation des dilutions) ; confirmée en 2024 (statut repris de la bibliographie par type, groupe Goût)'
   reprend: l’indice de Scoville, seuil de dilution par jury, mesure associée indirecte
   ne_reprend_pas: toute borne de région
 etat_de_l_art: 'Le piquant n’est pas une saveur : il passe par le nerf trijumeau, qui sert aussi au toucher et à la douleur (Viana, 2011 [[viana2011]]) ; la capsaïcine active un canal qui répond aussi à
@@ -244,7 +244,7 @@ etat_de_l_art: 'Le piquant n’est pas une saveur : il passe par le nerf trijume
   (Bartoshuk et al., 1994 [[bartoshuk1994]] ; Bartoshuk, 2000 [[bartoshuk2000]]). L’éthanol active le même récepteur (Trevisani et al., 2002 [[trevisani2002]]), irrite la bouche avec une désensibilisation
   quand on répète (Prescott et Swain-Campbell, 2000 [[prescott2000]]) et devient surtout brûlant à fort degré (Nolden et Hayes, 2015 [[nolden_hayes2015]]). Les mesures connues portent sur un extrait de
   piment : ISO 7543-2:1993 [[iso7543_2]], ASTA 21.3 [[asta_21_3]] et ISO 3513:1995 [[iso3513]] ; la LMS, éprouvée sur l’irritation chimique, reste un jugement de jury (Green et al., 1993 [[green1993lms]]).
-  Aucune source lue ne teste l’accord entre observateurs sur des crans de piquant ; aucun repère public sûr n’est connu. Détail : docs/bibliographie-par-type.md#groupe-gout.'
+  Aucune source lue ne teste l’accord entre observateurs sur des crans de piquant ; aucun repère public sûr n’est connu. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -283,6 +283,7 @@ manques:
 - 'repère de région : aucun repère public sûr (la capsaïcine pure n’est pas proposée) ; à trouver avant E1'
 - 'chaleur de l’alcool jugée comme piquant : à éprouver'
 - 'repères « à caler » (X17, 2026-11-02) : tous ; aucun repère public sûr ; l’eau seule ne compte pas comme repère calé ; X17 non satisfait'
+- 'une série de solutions de capsaïcine à faible dose existe dans la littérature ; elle n’est pas retenue (choix de relecture (2026-12-06)) : la capsaïcine est une substance de laboratoire, classée « mortelle en cas d’ingestion » (H300) à l’état pur d’après la fiche de sécurité de l’EDQM (référence 201700119, version 3.0, révisée le 2026-03-19, relue le 2026-12-06 : toxicité aiguë par voie orale, catégorie 2 ; DL50 orale 47,2 mg/kg chez la souris, n° RTECS RA8530000 ; la mention d’une DL50 chez le rat a été retirée de cette version), et non un produit alimentaire ; le repère de région reste à trouver'
 bloque_par: []
 a_relire:
 - label_fr
@@ -316,6 +317,7 @@ remarque:
 - '2026-11-02 (choix de relecture, suivant la décision de l’éditeur du projet (2026-11-02) : « B : les repères de région (solutions ISO 3972, alun 1 g/l) ») : aucun repère calé : aucun repère public sûr
   ; l’eau seule ne compte pas comme repère calé ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
+- '2026-12-06 (choix de relecture) : capsaïcine non retenue comme repère (substance de laboratoire, pas de dose ni de protocole dans la fiche) : une ligne ajoutée aux manques ; fiche toujours à relire'
 relecture_explicative:
   date: null
   champs: []
