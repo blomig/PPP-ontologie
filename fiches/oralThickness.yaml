@@ -24,9 +24,7 @@ contre_exemple: 'Ce n’est pas l’onctueux, un mélange d’épaisseur, de lis
 grandeur_physique_homonyme: 'viscosité (en pascals-seconde) : une grandeur de rhéologie, qui relève de la rubrique « mesure » ; aucune région ne s’en déduit.'
 mesure:
   etat: methodes
-  synthese: 'Une mesure associée proche existe : la viscosité au rhéomètre, à une vitesse de cisaillement choisie pour la perception de l’épaisseur. Aucune vitesse unique ne vaut pour tous les aliments,
-    et la mesure ne saisit ni la salive, ni la chaleur de la bouche, ni le passage en couche mince. L’échelle standard de viscosité du profil de texture sert de repère de région, pas de mesure (recherche
-    du 2026-10-19).'
+  synthese: 'Une mesure associée proche existe : la viscosité au rhéomètre, à une vitesse de cisaillement choisie pour la perception de l’épaisseur. Aucune vitesse unique ne vaut pour tous les aliments, et la mesure ne saisit ni la salive, ni la chaleur de la bouche, ni le passage en couche mince. L’échelle standard de viscosité du profil de texture sert de repère de région, pas de mesure (recherche du 2026-10-19). Pour les boissons, l’essai d’écoulement de l’IDDSI donne une mesure indirecte, par niveaux de 0 à 3 ; aucune source lue ne la relie à l’épaisseur perçue, et une même viscosité à 50 s⁻¹ ne désigne pas un même niveau (recherche du 2026-12-07).'
   regions_indispensables: 'Les régions de cette fiche restent perceptives : elles décrivent ce qu’un observateur voit, entend, sent ou touche dans les conditions déclarées. Une mesure associée peut éclairer
     une observation, mais elle ne définit pas les bornes des régions et ne remplace pas l’examen.'
   methodes:
@@ -39,11 +37,25 @@ mesure:
     - shama_sherman1973
     - kokini1977
     - stokes2013
+    - ong2018
+    - hanson2019
     proximite: proche
-    ecart: proche quand la vitesse est choisie pour la perception de l’épaisseur (Wood, 1968, par source secondaire) ; aucune vitesse unique ne vaut pour tous les aliments (de 0,1 à 1 000 s⁻¹ selon l’aliment)
-      ; la mesure ne saisit ni la salive, ni la chaleur de la bouche, ni le passage en couche mince, ni les particules
+    ecart: proche quand la vitesse est choisie pour la perception de l’épaisseur (Wood, 1968, par source secondaire) ; aucune vitesse unique ne vaut pour tous les aliments (de 0,1 à 1 000 s⁻¹ selon l’aliment) ; la mesure ne saisit ni la salive, ni la chaleur de la bouche, ni le passage en couche mince, ni les particules ; à viscosité égale à 50 s⁻¹, un jury entraîné distingue encore l’épaisseur de gommes différentes (Ong et al., 2018), et, pour un même niveau de l’IDDSI, la viscosité à 50 s⁻¹ varie jusqu’à près de trois fois d’un liquide à l’autre (Hanson et al., 2019)
     conditions: température de l’échantillon et vitesse de cisaillement à déclarer
-    statut_lecture: 'résumés (Shama et Sherman, 1973 ; Kokini et al., 1977 ; Stokes et al., 2013) ; Wood (1968) : source secondaire ; van Vliet (2002) : extraits, à relire sur le texte'
+    statut_lecture: 'résumés (Shama et Sherman, 1973 ; Kokini et al., 1977 ; Stokes et al., 2013) ; Wood (1968) : source secondaire ; van Vliet (2002) : extraits, à relire sur le texte ; Ong et al. (2018) : résumé ; Hanson et al. (2019) : texte intégral lu en partie'
+  - id: essai_ecoulement_iddsi
+    nom: essai d’écoulement de l’IDDSI (seringue de 10 ml, 10 secondes)
+    grandeur: le volume de liquide qui reste dans la seringue après 10 secondes d’écoulement
+    unite_ou_echelle: 'millilitres restants (de 0 à 10) ; niveaux 0 à 3 de l’IDDSI : moins de 1 ml, 1 à 4 ml, 4 à 8 ml, plus de 8 ml'
+    references:
+    - iddsi2026
+    - cichero2017
+    - hanson2019
+    - nakao_kato2025
+    proximite: indirecte
+    ecart: mesure d’un écoulement sous son propre poids, pas de la sensation en bouche ; la vitesse de cisaillement change d’un liquide à l’autre (elle atteint 7 400 s⁻¹ à la sortie de la seringue pour la gomme du niveau 1, d’après une simulation), et aucune viscosité à une vitesse unique ne prédit le résultat (Hanson et al., 2019) ; les niveaux ont été fixés pour la sécurité de la déglutition, et aucune source lue ne les relie à l’épaisseur perçue par des observateurs en bonne santé ; ne vaut que pour les boissons des niveaux 0 à 3 (le niveau 4 se juge à la fourchette et à la cuillère) ; ne saisit ni la salive ni la chaleur de la bouche
+    conditions: seringue de 10 ml à embout lisse dont l’échelle de 10 ml mesure 61,5 mm (à vérifier avant l’essai) ; température de l’échantillon à déclarer
+    statut_lecture: 'document officiel de l’IDDSI (version 2.2, avril 2026) : définitions et essais des niveaux 0 à 4 des boissons lus le 2026-12-07 ; Hanson et al. (2019) : texte intégral lu en partie ; Cichero et al. (2017) : notice ; Nakao-Kato et al. (2025) : résumé'
   non_retenues:
   - nom: échelle standard de viscosité du profil de texture
     references:
@@ -100,27 +112,27 @@ espace_valeurs:
     label_fr: fluide comme l’eau
     label_en: thin as water
     rang: 1
-    repere: de l’eau, à la température déclarée
+    repere: 'de l’eau, à la température déclarée (niveau 0 de l’IDDSI, « coule comme l’eau » : moins de 1 ml restant dans la seringue de 10 ml après 10 s à l’essai d’écoulement)'
     exemplaires: []
   - cle: slightlyThick
     label_fr: un peu épais
     label_en: slightly thick
     rang: 2
-    repere: 'un lait entier, un jus de fruit avec pulpe ; candidat de second rang, à caler en texte seulement (aucun n’est goûté) : une solution de saccharose à 50 g/l dans l’eau neutre, vers 20 °C (rubrique « thickness » d’un lexique du café : 2,0 sur 15, au niveau de « à peine détectable » ; solution très sucrée ; une réponse « pas distinguée de l’eau » est admise ; épisode « à réaliser » 09)'
+    repere: 'un lait entier, un jus de fruit avec pulpe (non mesurés : aucune source lue ne les place sur l’échelle de l’IDDSI) ; candidat mesuré, à caler en texte seulement (rien n’est goûté ni préparé) : une boisson qui laisse 1 à 4 ml à l’essai d’écoulement de l’IDDSI (niveau 1, « un peu plus épais que l’eau »), préparation et épaississant à fixer ; candidat de second rang, à caler en texte seulement (aucun n’est goûté) : une solution de saccharose à 50 g/l dans l’eau neutre, vers 20 °C (rubrique « thickness » d’un lexique du café : 2,0 sur 15, au niveau de « à peine détectable » ; solution très sucrée ; une réponse « pas distinguée de l’eau » est admise)'
     exemplaires: []
   - cle: thick
     label_fr: épais
     label_en: thick
     rang: 3
-    repere: une crème anglaise, un yaourt à boire
+    repere: 'une crème anglaise, un yaourt à boire (non mesurés) ; candidat mesuré, à caler en texte seulement (rien n’est goûté ni préparé) : une boisson qui laisse plus de 8 ml à l’essai d’écoulement de l’IDDSI (niveau 3, « modérément épais » : se boit à la tasse, tombe en paquets entre les dents d’une fourchette) ; le niveau 2 (4 à 8 ml) est à placer à l’épreuve entre « un peu épais » et « épais »'
     exemplaires: []
   - cle: veryThick
     label_fr: très épais
     label_en: very thick
     rang: 4
-    repere: 'un miel, à la température déclarée'
+    repere: 'un miel, à la température déclarée (non mesuré ; le niveau 4 de l’IDDSI, « extrêmement épais », ne se verse pas et ne se boit pas à la tasse : un miel, qui se verse lentement, n’y correspond pas clairement ; lecture de la fiche, à éprouver)'
     exemplaires: []
-note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de viscosité (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]), dont les aliments de référence n’ont pas été lus. Les repères sont des produits courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19) ; ils se goûtent à la même température. Frontière avec la dureté en bouche (choix de relecture (2026-12-06)) : un seul geste porte les repères d’un type. L’épaisseur garde les liquides, qu’on fait passer entre la langue et le palais ; la purée, qui était aussi repère de la dureté en bouche, sort de cette liste ; la dureté en bouche garde le semi-solide, par le premier point de l’échelle de Szczesniak [[szczesniak1986]], où la dureté s’applique aux semi-solides (entre la langue et le palais) et la viscosité aux liquides qu’on aspire d’une cuillère (tableau 3). Candidat de second rang : la solution de saccharose à 50 g/l, notée 2,0 sur 15 à la rubrique « thickness » d’un lexique du café [[wcr_lexicon2017]] (« % » lu comme grammes pour 100 ml : interprétation), au niveau de « à peine détectable », par un jury entraîné dans le contexte du café ; elle est très sucrée, et juger nez pincé n’ôte pas le sucré. Critère écrit avant toute séance : elle ne serait retenue que si les deux tiers au moins des observateurs la jugent « un peu épaisse » ou plus, et moins du tiers « pas distinguée de l’eau » ; sinon, aucun repère de ce type n’est pris. Le cran « très épais » n’a pas de second produit ; l’échelle de viscosité de 1963, dont les références sont des liquides, est à lire avant l’épreuve d’accord E1. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
+note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de viscosité (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]), dont les aliments de référence n’ont pas été lus. Les repères sont des produits courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19) ; ils se goûtent à la même température. Frontière avec la dureté en bouche (choix de relecture (2026-12-06)) : un seul geste porte les repères d’un type. L’épaisseur garde les liquides, qu’on fait passer entre la langue et le palais ; la purée, qui était aussi repère de la dureté en bouche, sort de cette liste ; la dureté en bouche garde le semi-solide, par le premier point de l’échelle de Szczesniak [[szczesniak1986]], où la dureté s’applique aux semi-solides (entre la langue et le palais) et la viscosité aux liquides qu’on aspire d’une cuillère (tableau 3). Candidat de second rang : la solution de saccharose à 50 g/l, notée 2,0 sur 15 à la rubrique « thickness » d’un lexique du café [[wcr_lexicon2017]] (« % » lu comme grammes pour 100 ml : interprétation), au niveau de « à peine détectable », par un jury entraîné dans le contexte du café ; elle est très sucrée, et juger nez pincé n’ôte pas le sucré. Critère écrit avant toute séance : elle ne serait retenue que si les deux tiers au moins des observateurs la jugent « un peu épaisse » ou plus, et moins du tiers « pas distinguée de l’eau » ; sinon, aucun repère de ce type n’est pris. Le cran « très épais » n’a pas de second produit ; l’échelle de viscosité de 1963, dont les références sont des liquides, est à lire avant l’épreuve d’accord E1. Correspondance avec les niveaux de l’IDDSI [[iddsi2026]] (choix de relecture (2026-12-07)), en texte seulement : pour les boissons, l’IDDSI décrit les niveaux 0 (coule comme l’eau), 1 (un peu plus épais que l’eau), 2 (se boit, coule d’une cuillère plus lentement qu’une boisson fluide), 3 (se boit à la tasse, tombe en paquets entre les dents d’une fourchette) et 4 (ne se boit plus à la tasse, ne se verse pas) [[iddsi2026]] [[cichero2017]]. Ces niveaux ont été fixés pour la sécurité de la déglutition, non pour l’épaisseur perçue : aucune source lue ne les relie à ce que des observateurs en bonne santé jugent épais ; la correspondance proposée (« fluide comme l’eau » au niveau 0, « un peu épais » au niveau 1 ou 2, « épais » au niveau 3, « très épais » au-delà des boissons) est une lecture de la fiche, à éprouver à E1. Un niveau se vérifie à l’essai d’écoulement (seringue de 10 ml, 10 s : moins de 1 ml, 1 à 4 ml, 4 à 8 ml et plus de 8 ml restants pour les niveaux 0 à 3 ; l’essai ne sert pas au niveau 4). Une même viscosité à 50 s⁻¹ ne désigne pas un même niveau : pour trois familles de liquides de laboratoire (glycérol, amidon, gomme), elle va de 0,030 à 0,087 Pa·s au niveau 1, de 0,089 à 0,200 Pa·s au niveau 2 et de 0,280 à 0,404 Pa·s au niveau 3 [[hanson2019]] ; sur 49 boissons épaissies, les coupures de viscosité entre les niveaux 0 et 1, 1 et 2, 2 et 3 sont de 72, 112 et 303 mPa·s [[nakao_kato2025]] (viscosimètre de type E, vitesse de cisaillement non donnée dans le résumé). À viscosité égale à 50 s⁻¹, un jury entraîné distingue encore l’épaisseur de gommes différentes [[ong2018]] : la fiche demande donc (consigne de la fiche, tirée de ce résultat) qu’un candidat soit préparé avec un seul épaississant et un seul lot, et mesuré à l’essai d’écoulement avant la séance. Critère écrit avant toute séance : un candidat ne serait retenu pour un cran que si les deux tiers au moins des observateurs le rangent à ce cran et non au cran voisin ; sinon, aucun repère mesuré n’est pris pour ce cran. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
 identite: 'La résistance de la portion entre la langue et le palais, à la première mise en bouche ; pas l’onctueux (un terme composite, en réserve, qui n’entrerait que décomposé), pas le lisse ni la glisse (des pistes notées), pas la dureté au premier coup de dent (dureté en bouche), pas l’astringence (un état de la bouche), pas le collant (en lot suivant). Pour un semi-solide (purée, crème), les deux gestes se recouvrent : Szczesniak (1986) classe sa dureté comme une compression entre la langue et le palais, comme l’épaisseur d’un liquide qu’on fait passer entre la langue et le palais. La frontière est donc un choix de relecture (2026-12-06), à éprouver à l’épreuve d’accord E1 : les liquides vont à l’épaisseur, le premier point du tableau 5 de Szczesniak à la dureté ; aucun repère n’est partagé entre les deux types.'
 relations: []
 ontoClean:
@@ -268,12 +280,52 @@ references:
   verifie_sur: 'texte lu le 2026-12-06 sur le fichier public de l’association (copie de travail) en partie : tableaux 3 (définitions des paramètres mécaniques) et 5 (échelle standard originale de dureté, reprise de Szczesniak, Brandt et Friedman, 1963), relus sur l’image de la page, et la discussion, où l’autrice dit avoir évité les produits naturels comme les pommes, la viande ou les bananes, trop variables, comme points d’ancrage ; le reste du texte n’est pas lu ; pages de l’article (86–96) d’après une notice secondaire ; statut « vérifiée sur la source » pour ces points seulement'
   reprend: 'le tableau 3 : la dureté pour les solides et les semi-solides (entre la langue et le palais), la viscosité pour les liquides aspirés d’une cuillère ; sert à la frontière avec la dureté en bouche'
   ne_reprend_pas: 'l’échelle de dureté de la source (elle va à la fiche de la dureté en bouche) ; la révision de Muñoz (1986), non lue'
-etat_de_l_art: 'Kokini et al. (1977) [[kokini1977]] réduisent dix attributs des liquides à trois, dont l’épaisseur, liée à la force visqueuse entre la langue et le palais ; ISO 11036:2020 [[iso11036]] définit
-  la viscosité par la force pour tirer un liquide d’une cuillère sur la langue. Le stimulus de la viscosité jugée en bouche va de 0,1 à 1 000 s⁻¹ selon l’aliment (Shama et Sherman, 1973 [[shama_sherman1973]])
-  ; Wood (1968), connu par van Vliet (2002) [[van_vliet2002]], associe l’épaisseur perçue à une vitesse de cisaillement choisie. L’épaisseur perçue baisse quand le produit est plus chaud (Engelen et al.,
-  2003 [[engelen2003]]), et la rhéologie ne saisit ni la salive ni le passage en couche mince (Stokes et al., 2013 [[stokes2013]]). L’onctuosité est un attribut complexe, distinct (Kilcast et Clegg, 2002
-  [[kilcast_clegg2002]]). Une échelle standard de viscosité, faite d’aliments de référence, existe (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]) ; la TPA est déconseillée pour
-  les liquides (Nishinari et al., 2013 [[nishinari2013]]). Aucune source lue ne teste l’accord entre observateurs non entraînés sur des crans d’épaisseur. Détail : bibliographie par type, groupe Goût.'
+- citation: 'IDDSI (2026). The IDDSI Framework: Complete Detailed Definitions, version 2.2 (avril 2026). International Dysphagia Diet Standardisation Initiative. Licence CC BY-SA 4.0.'
+  doi_ou_url: https://irp.cdn-website.com/fb094fe2/files/uploaded/V2-2DetailedDefinitionsEnglishApr2026.pdf
+  id: iddsi2026
+  ne_reprend_pas: les aliments des niveaux 5 à 7 ; les justifications physiologiques (sécurité de la déglutition) comme preuve d’une épaisseur perçue ; les produits épaississants
+  reprend: 'les niveaux 0 à 4 des boissons et l’essai d’écoulement (seringue de 10 ml, 10 secondes) pour les niveaux 0 à 3 : moins de 1 ml, 1 à 4 ml, 4 à 8 ml, plus de 8 ml restants ; comme candidats de correspondance avec les crans, en texte seulement'
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-07'
+  verifie_sur: 'document PDF de 26 pages téléchargé le 2026-12-07 depuis le site officiel de l’IDDSI ; lus : l’introduction, les définitions et les essais des boissons aux niveaux 0 à 3 et du niveau 4 (extrêmement épais), dont les seuils de l’essai d’écoulement (moins de 1 ml, 1 à 4 ml, 4 à 8 ml, plus de 8 ml restant dans la seringue de 10 ml après 10 secondes) ; le reste du document (aliments des niveaux 5 à 7) n’est pas lu ; statut « vérifiée sur la source » pour ces passages seulement'
+- citation: 'Cichero, J. A. Y., Lam, P., Steele, C. M., Hanson, B., Chen, J., Dantas, R. O., Duivestein, J., Kayashita, J., Lecko, C., Murray, J., Pillay, M., Riquelme, L. & Stanschus, S. (2017). Development of international terminology and definitions for texture-modified foods and thickened fluids used in dysphagia management: The IDDSI Framework. Dysphagia, 32(2), 293–314.'
+  doi_ou_url: https://doi.org/10.1007/s00455-016-9758-y
+  id: cichero2017
+  ne_reprend_pas: le contenu de l’article, non lu
+  reprend: l’IDDSI est un cadre de huit niveaux (0 à 7), numérotés, nommés et colorés, pour les aliments à texture modifiée et les liquides épaissis de la dysphagie (d’après l’introduction du document de définitions de l’IDDSI)
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-07'
+  verifie_sur: notice PubMed relue le 2026-12-07 (auteurs, titre, revue, pages) ; l’IDDSI renvoie à cet article dans l’introduction de son document de définitions, lu le même jour ; texte de l’article non lu
+- citation: Hanson, B., Jamshidi, R., Redfearn, A., Begley, R. & Steele, C. M. (2019). Experimental and computational investigation of the IDDSI flow test of liquids used in dysphagia management. Annals of Biomedical Engineering, 47(11), 2296–2307.
+  doi_ou_url: https://doi.org/10.1007/s10439-019-02308-y
+  id: hanson2019
+  ne_reprend_pas: le modèle de calcul ; les conséquences cliniques
+  reprend: 'trois familles de liquides (glycérol, amidon, gomme) préparées pour les niveaux 1, 2 et 3 de l’IDDSI ont, à 50 s⁻¹, des viscosités apparentes différentes pour un même niveau (au niveau 1 : 0,030, 0,087 et 0,063 Pa·s ; au niveau 2 : 0,089, 0,200 et 0,149 Pa·s ; au niveau 3 : 0,327, 0,404 et 0,280 Pa·s) ; aucune mesure en cisaillement simple ne prédit le résultat de l’essai d’écoulement, dont la vitesse de cisaillement maximale à la sortie atteint 7 400 s⁻¹ pour la gomme du niveau 1'
+  role: alimente
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-07'
+  verifie_sur: 'résumé (PubMed) et texte intégral (PubMed Central) lus le 2026-12-07, ce dernier en partie : introduction, méthodes, tableaux 1 et 2 (propriétés des liquides, vitesses de cisaillement simulées) et discussion ; le reste n’est pas lu ; liquides de laboratoire (glycérol, amidon, gomme xanthane dans l’eau), non des boissons du commerce ; statut « vérifiée sur la source » pour ces passages seulement'
+- citation: Nakao-Kato, M., Takahashi, A. & Magara, J. (2025). Characterization of beverage viscosity based on the International Dysphagia Diet Standardisation Initiative and its correspondence to the Japanese Dysphagia Diet 2021. Nutrients, 17(6), 1051.
+  doi_ou_url: https://doi.org/10.3390/nu17061051
+  id: nakao_kato2025
+  ne_reprend_pas: la correspondance avec le régime japonais ; les effets de la composition des boissons
+  reprend: sur 49 boissons épaissies (viscosimètre de type E, essai d’écoulement de l’IDDSI), les coupures de viscosité entre les niveaux 0 et 1, 1 et 2, 2 et 3 sont de 72,0, 112,0 et 303,0 mPa·s
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-07'
+  verifie_sur: résumé (PubMed) relu le 2026-12-07 ; texte non lu ; la vitesse de cisaillement du viscosimètre n’est pas donnée dans le résumé
+- citation: Ong, J. J., Steele, C. M. & Duizer, L. M. (2018). Challenges to assumptions regarding oral shear rate during oral processing and swallowing based on sensory testing with thickened liquids. Food Hydrocolloids, 84, 173–180.
+  doi_ou_url: https://doi.org/10.1016/j.foodhyd.2018.05.043
+  id: ong2018
+  ne_reprend_pas: les résultats sur la glisse ; la proposition d’explication par des méthodes d’évaluation différentes selon la viscosité
+  reprend: 'des liquides épaissis à la gomme xanthane, à la gomme guar et à la carboxyméthylcellulose, égalisés à 50 s⁻¹, restent distingués par un jury entraîné (estimation de grandeur) pour l’épaisseur perçue et la facilité de déglutition : la vitesse de 50 s⁻¹ ne conviendrait ni à la bouche ni à la gorge, et aucune vitesse unique ne se dégage des données'
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-07'
+  verifie_sur: résumé (PubMed) relu le 2026-12-07 ; texte non lu ; un erratum (Food Hydrocolloids, 87, 977–978, 2019) existe, non lu
+etat_de_l_art: 'Kokini et al. (1977) [[kokini1977]] réduisent dix attributs des liquides à trois, dont l’épaisseur, liée à la force visqueuse entre la langue et le palais ; ISO 11036:2020 [[iso11036]] définit la viscosité par la force pour tirer un liquide d’une cuillère sur la langue. Le stimulus de la viscosité jugée en bouche va de 0,1 à 1 000 s⁻¹ selon l’aliment (Shama et Sherman, 1973 [[shama_sherman1973]]) ; Wood (1968), connu par van Vliet (2002) [[van_vliet2002]], associe l’épaisseur perçue à une vitesse de cisaillement choisie. L’épaisseur perçue baisse quand le produit est plus chaud (Engelen et al., 2003 [[engelen2003]]), et la rhéologie ne saisit ni la salive ni le passage en couche mince (Stokes et al., 2013 [[stokes2013]]). L’onctuosité est un attribut complexe, distinct (Kilcast et Clegg, 2002 [[kilcast_clegg2002]]). Une échelle standard de viscosité, faite d’aliments de référence, existe (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]) ; la TPA est déconseillée pour les liquides (Nishinari et al., 2013 [[nishinari2013]]). Pour les boissons de la dysphagie, l’IDDSI [[iddsi2026]] décrit des niveaux de 0 à 4 et un essai d’écoulement (seringue de 10 ml, 10 s : moins de 1 ml restant au niveau 0, 1 à 4 ml au niveau 1, 4 à 8 ml au niveau 2, plus de 8 ml au niveau 3) [[iddsi2026]] [[cichero2017]] ; aucune viscosité mesurée à une seule vitesse de cisaillement ne prédit le résultat de l’essai, dont le cisaillement va, d’après une simulation, jusqu’à 7 400 s⁻¹ à la sortie de la seringue pour la gomme du niveau 1 [[hanson2019]] ; sur 49 boissons épaissies, les coupures de viscosité entre les niveaux sont de 72, 112 et 303 mPa·s [[nakao_kato2025]]. À viscosité égale à 50 s⁻¹, un jury entraîné distingue encore l’épaisseur de gommes différentes, et 50 s⁻¹ ne convient ni à la bouche ni à la gorge [[ong2018]]. Ces travaux portent sur la sécurité de la déglutition ou sur la mesure, non sur l’accord d’observateurs sur des crans d’épaisseur perçue. Aucune source lue ne teste l’accord entre observateurs non entraînés sur des crans d’épaisseur.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -298,7 +350,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-10-20) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-12-07) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire ; correspondance avec les niveaux de l’IDDSI écrite en texte seulement le 2026-12-07 (rien n’est goûté, préparé ni mesuré) ; aucun repère calé'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -311,15 +363,18 @@ manques:
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2)'
 - quatre crans et repères provisoires (choix de relecture (2026-10-20)), à caler avant E1 sur les échelles standard du profil de texture (aliments non lus) ; passage sur Wood (1968) à relire sur le texte de van Vliet (2002)
 - 'repères « à caler » (X17, 2026-11-02) : tous ; repères alimentaires, hors de la décision (qui ne vise que des solutions) ; X17 non satisfait'
-- 'repère « très épais » sans second produit : « une purée lisse » est retirée (frontière avec la dureté en bouche, choix de relecture (2026-12-06)) ; l’échelle de viscosité de 1963, dont les références sont des liquides, n’est pas lue ; la solution de saccharose à 50 g/l est un candidat de second rang pour « un peu épais », en texte seulement (épisode « à réaliser » 09, non réalisé, qui n’est pas un exemplaire)'
+- 'repère « très épais » sans second produit : « une purée lisse » est retirée (frontière avec la dureté en bouche, choix de relecture (2026-12-06)) ; l’échelle de viscosité de 1963, dont les références sont des liquides, n’est pas lue ; la solution de saccharose à 50 g/l est un candidat de second rang pour « un peu épais », en texte seulement, jamais goûté, qui n’est pas un exemplaire'
+- 'correspondance avec les niveaux de l’IDDSI : lecture de la fiche, sans source qui relie ces niveaux (fixés pour la sécurité de la déglutition) à l’épaisseur perçue par des observateurs en bonne santé ; le niveau 2 est à placer entre « un peu épais » et « épais » ; le niveau 4 (« ne se verse pas ») n’est pas un liquide qu’on boit : le repère du cran « très épais » (un miel) n’y correspond pas clairement (choix de relecture (2026-12-07))'
+- 'aucune dose d’épaississant ni protocole de préparation écrits pour les candidats mesurés : à fixer, puis à mesurer à l’essai d’écoulement de l’IDDSI avant toute séance ; produits courants (lait entier, jus de fruit avec pulpe, crème anglaise, yaourt à boire, miel) jamais mesurés (choix de relecture (2026-12-07))'
+- 'sources de la correspondance : texte intégral de Hanson et al. (2019) lu en partie ; Ong et al. (2018), Nakao-Kato et al. (2025) : résumé ; Cichero et al. (2017) : notice seulement ; le passage de Wood (1968) reste de seconde main, par van Vliet (2002) (choix de relecture (2026-12-07))'
 episodes_a_realiser:
 - id: ppp-a:ep-oralThickness-09
   realisation: a_realiser
   region_attendue: slightlyThick
   objet: 'solution de saccharose à 50 g/l dans l’eau neutre, vers 20 °C'
   objet_en: 'sucrose solution at 50 g/l in neutral water, at about 20 °C'
-  preparation: 'saccharose de qualité alimentaire ; lot de 1 l, pesé au centième de gramme ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
-  preparation_en: 'food-grade sucrose; batch of 1 l, weighed to the hundredth of a gram; neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
+  preparation: 'saccharose de qualité alimentaire ; lot de 1 l : 50 g de saccharose pesés au centième de gramme (masse de 5 g ou plus) ; lecture admise à 1 % près de la cible (tolérance choisie par la fiche, non fournie par la norme ; choix de relecture (2026-12-07)) ; eau neutre, plate, sans goût ni odeur, de dureté connue de préférence (ISO 3972, 5.1), vers 20 °C (7.2 d) ; préparée le jour même'
+  preparation_en: 'food-grade sucrose; batch of 1 l: 50 g of sucrose weighed to the hundredth of a gram (mass of 5 g or more); reading accepted within 1 % of the target (tolerance chosen by the sheet, not given by the standard; review choice (2026-12-07)); neutral still water, tasteless and odourless, preferably of known hardness (ISO 3972, 5.1), at about 20 °C (7.2 d); prepared the same day'
   consigne: 'Prenez la gorgée, nez pincé, et faites-la passer entre la langue et le palais ; jugez pendant cette première mise en bouche, avant de recracher. Quelle résistance oppose-t-elle ? Aucune, un peu, nettement, ou beaucoup ? Ne jugez pas le sucré. Vous pouvez répondre « pas distinguée de l’eau ».'
   consigne_en: 'Take the sip, nose clipped, and pass it between the tongue and the palate; judge during this first contact, before spitting. What resistance does it offer? None, a little, distinctly, or a lot? Do not judge the sweetness. You may answer “not told apart from water”.'
   conditions:
@@ -383,6 +438,10 @@ remarque:
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
 - '2026-12-06 (choix de relecture) : « une purée lisse » retirée du repère « très épais » (un geste, un seul porteur de repère) ; phrase de frontière avec la dureté en bouche dans identite et note_echelle ; solution de saccharose à 50 g/l candidate de second rang pour « un peu épais », en texte seulement, avec critère écrit avant toute séance ; manques, références (lexique du café, Szczesniak 1986) et un épisode « à réaliser » (09) ajoutés ; aucun bloc de préparation ; fiche toujours à relire'
 - '2026-12-06 (choix de relecture, série 154 bis) : phrase de frontière avec la dureté réécrite (les gestes se recouvrent chez Szczesniak ; la frontière est un choix de relecture à éprouver à E1)'
+- '2026-12-07 (choix de relecture) : correspondance avec les niveaux de l’IDDSI écrite en texte seulement (repères « fluide comme l’eau », « un peu épais », « épais », « très épais » ; essai d’écoulement ajouté aux méthodes de mesure, indirecte ; limites de la viscosité à 50 s⁻¹ ajoutées à la méthode de viscosité) ; cinq références ajoutées (IDDSI, Cichero et al., Hanson et al., Nakao-Kato et al., Ong et al.) ; « Détail : bibliographie par type » retiré de l’état de l’art ; aucun bloc de préparation, aucun épisode, aucun repère calé ; traduction anglaise mise à jour ; fiche non publiée ; à relire'
+- '2026-12-07 (choix de relecture, série 155 bis) : note_echelle : « un seul épaississant, un seul lot, mesuré à l’essai d’écoulement » est dit comme consigne de la fiche, tirée du résultat d’Ong et al., et non comme un résultat de cette étude ; traduction anglaise mise à jour ; fiche non publiée ; à relire'
+- '2026-12-07 (choix de relecture, série 156) : dans les repères (et les manques correspondants), le numéro d’épisode et « à réaliser » sont retirés ; le candidat est gardé, avec la mention « en texte seulement, jamais goûtés » ; les blocs d’épisodes à réaliser ne sont pas touchés'
+- '2026-12-09 (choix de relecture, série 157) : épisode à réaliser 09 : pesée au centième de gramme (masse de 5 g ou plus), tolérance de 1 % de la cible présentée comme un choix déclaré ; aucun repère touché, rien n’est goûté'
 relecture_explicative:
   date: null
   champs: []

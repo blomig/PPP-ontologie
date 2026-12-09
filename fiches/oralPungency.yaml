@@ -318,6 +318,7 @@ remarque:
   ; l’eau seule ne compte pas comme repère calé ; à relire'
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
 - '2026-12-06 (choix de relecture) : capsaïcine non retenue comme repère (substance de laboratoire, pas de dose ni de protocole dans la fiche) : une ligne ajoutée aux manques ; fiche toujours à relire'
+- '2026-12-06 (choix de relecture, deuxième passe) : manques : la classification de la capsaïcine est rattachée à sa source (fiche de sécurité de l’EDQM, relue le 2026-12-06) ; aucun repère calé, aucune référence ajoutée ; fiche toujours à relire'
 relecture_explicative:
   date: null
   champs: []
