@@ -206,6 +206,7 @@ a_relire: []
 remarque:
 - '2026-10-12 (demande de la relecture explicative pour la publication bilingue) : label_en des régions weak, marked, strong : slight, evident, maximal (moderate inchangé ; clés inchangées), comme les labels
   FR faible, modéré, évident, maximal ; à relire ; validé le 2026-10-12 ; labels propres (labels_regions_propres) inchangés'
+- '2026-12-10 (choix de relecture, série 162 ter) : note_labels_regions (FR et EN) : « , champ `labels_regions_propres` » / “, field `labels_regions_propres`” supprimé, parce que le site public et l’export affichaient ce nom de champ ; empreinte EN mise à jour'
 relecture_explicative:
   date: '2026-10-12'
   champs:
@@ -511,7 +512,7 @@ manques:
   (2026-11-15)) : cette région se montre sur une image, ou en parcourant du regard ; autre option, non faite : le dire dans le repère'
 bloque_par: []
 note_labels_regions: 'Labels propres au contraste d’échelle (T34 : l’éditeur du projet a retenu l’option B le 2026-10-11, des labels propres ; les labels eux-mêmes sont une proposition de l’équipe, à valider)
-  : « tailles voisines / nettement différentes / très différentes / sans commune mesure », champ `labels_regions_propres`. « Sans commune mesure » remplace « démesurées », qui peut porter un jugement (l’excès).
+  : « tailles voisines / nettement différentes / très différentes / sans commune mesure ». « Sans commune mesure » remplace « démesurées », qui peut porter un jugement (l’excès).
   Label anglais de `strong` : *vastly different sizes*, de même forme que les trois autres (*similar sizes*, *clearly different sizes*, *very different sizes*) ; *no common measure* est un calque, peu idiomatique
   comme label, et ferait croire que les deux tailles ne se comparent pas, alors que le type les compare. Les régions restent celles de tous les contrastes (mêmes clés, mêmes rangs, labels généraux « faible
   / modéré / évident / maximal ») : seul l’affichage change. Raison : la taille perçue n’a pas de bout d’échelle (on peut toujours trouver plus grand ou plus petit), alors que la clarté va du noir au blanc

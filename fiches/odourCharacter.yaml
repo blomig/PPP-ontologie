@@ -709,13 +709,14 @@ episodes_a_realiser:
   texte_fr: 'Une feuille de tomate froissée : rappelle l’herbe, la feuille (prédiction, à éprouver).'
   texte_en: 'A crushed tomato leaf: green (prediction, to be tested).'
 manques:
-- 'exemplaires : treize épisodes proposés « à réaliser » (episodes_a_realiser), sur des objets décrits (X17), à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, l’assertion entre dans
-  fiches/exemplaires.yaml ; aucun épisode pour « autre »'
+- 'exemplaires : treize épisodes proposés « à réaliser », sur des objets décrits (X17), à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, l’assertion est inscrite au registre des exemplaires ; aucun épisode pour « autre »'
 - 'épisodes sans doute de leur auteur : « fruits » (banane, fraise), « agrumes », « herbe, feuille » (herbe coupée, feuille de tomate), « épices » et « terre » ; « bois », « fleurs », « grillé, fumé »,
   « résine » et « cuir » n’ont que des épisodes marqués `doute: oui`'
 - 'repères de région : références olfactives à choisir (étalons, coffret), comme repères, pas comme exemplaires'
 bloque_par: []
 a_relire: []
+remarque:
+- '2026-12-10 (choix de relecture, série 162 ter) : manques[0] : la parenthèse « (episodes_a_realiser) » est supprimée, et « l’assertion entre dans fiches/exemplaires.yaml » devient « l’assertion est inscrite au registre des exemplaires », parce que le site public affiche ces textes avec le nom de champ interne et le chemin de fichier'
 relecture_explicative:
   date: '2026-11-14'
   champs:

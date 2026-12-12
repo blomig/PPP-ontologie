@@ -200,7 +200,7 @@ remplace_par: []
 source_de_la_fiche: proposée le 2026-10-10 après la décision de l’éditeur du projet d’intégrer les dimensions de Tamura, Mori et Yamawaki 1978 ; stock v0.2 « orientation », sans identifiant
 manques:
 - 'régions sans exemplaire : `partlyOriented`'
-- '`nonOriented` : ppp-a:pilote-0502 (Shap Wells) retirée en 2.3.2, remplacée par ppp-a:pilote-0503 (échantillon bouchardé)'
+- '`nonOriented` : l’assertion sur l’objet Shap Wells retirée en 2.3.2, remplacée par celle sur l’échantillon bouchardé'
 # 2026-11-11 : épisode proposé « à réaliser » au toucher (spec X17 ; décision de l’éditeur du projet du 2026-11-02 pour le principe ; détail et codage des facettes : choix de relecture (2026-11-11)) ;
 # ni épreuve faite ni accord entre observateurs ; ni observateur, ni date, ni résultat. Repris de la proposition d’épisodes (épisode au toucher seulement ; les candidats en vue relèvent de fiches/exemplaires.yaml).
 episodes_a_realiser:
@@ -240,6 +240,8 @@ episodes_a_realiser:
     subject”, irrelevant here: it is rewritten for touch alone (review choice (2026-11-11))'
 bloque_par: []
 a_relire: []
+remarque:
+- '2026-12-10 (choix de relecture, série 162 bis) : manques[1] : « `nonOriented` : ppp-a:pilote-0502 (Shap Wells) retirée en 2.3.2, remplacée par ppp-a:pilote-0503 (échantillon bouchardé) » devient « `nonOriented` : l’assertion sur l’objet Shap Wells retirée en 2.3.2, remplacée par celle sur l’échantillon bouchardé », parce que le site public affiche les manques et y retire les identifiants d’assertion, ce qui laissait « : (Shap Wells) … remplacée par (échantillon bouchardé) »'
 relecture_explicative:
   date: '2026-10-10'
   champs:

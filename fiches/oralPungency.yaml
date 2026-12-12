@@ -280,7 +280,7 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
 manques:
 - 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire dans le premier cycle pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2)'
-- 'repère de région : aucun repère public sûr (la capsaïcine pure n’est pas proposée) ; à trouver avant E1'
+- 'repère de région : aucun repère public sûr (la capsaïcine pure n’est pas proposée) ; à trouver avant l’épreuve d’accord'
 - 'chaleur de l’alcool jugée comme piquant : à éprouver'
 - 'repères « à caler » (X17, 2026-11-02) : tous ; aucun repère public sûr ; l’eau seule ne compte pas comme repère calé ; X17 non satisfait'
 - 'une série de solutions de capsaïcine à faible dose existe dans la littérature ; elle n’est pas retenue (choix de relecture (2026-12-06)) : la capsaïcine est une substance de laboratoire, classée « mortelle en cas d’ingestion » (H300) à l’état pur d’après la fiche de sécurité de l’EDQM (référence 201700119, version 3.0, révisée le 2026-03-19, relue le 2026-12-06 : toxicité aiguë par voie orale, catégorie 2 ; DL50 orale 47,2 mg/kg chez la souris, n° RTECS RA8530000 ; la mention d’une DL50 chez le rat a été retirée de cette version), et non un produit alimentaire ; le repère de région reste à trouver'
@@ -319,6 +319,7 @@ remarque:
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN'
 - '2026-12-06 (choix de relecture) : capsaïcine non retenue comme repère (substance de laboratoire, pas de dose ni de protocole dans la fiche) : une ligne ajoutée aux manques ; fiche toujours à relire'
 - '2026-12-06 (choix de relecture, deuxième passe) : manques : la classification de la capsaïcine est rattachée à sa source (fiche de sécurité de l’EDQM, relue le 2026-12-06) ; aucun repère calé, aucune référence ajoutée ; fiche toujours à relire'
+- '2026-12-10 (choix de relecture, série 162 bis) : manques[2] : « aucun repère public sûr … ; à trouver avant E1 » devient « … ; à trouver avant l’épreuve d’accord » ; manques en FR seulement'
 relecture_explicative:
   date: null
   champs: []

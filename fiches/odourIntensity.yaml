@@ -428,11 +428,12 @@ episodes_a_realiser:
   texte_fr: 'Une chute de cuir neuf : odeur forte (prédiction, à éprouver ; variante).'
   texte_en: 'A piece of new leather: strong odour (prediction, to be tested; variant).'
 manques:
-- 'exemplaires : cinq épisodes proposés « à réaliser » (episodes_a_realiser), sur des objets décrits (X17), à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, l’assertion entre dans
-  fiches/exemplaires.yaml'
+- 'exemplaires : cinq épisodes proposés « à réaliser », sur des objets décrits (X17), à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, l’assertion est inscrite au registre des exemplaires'
 - 'épisodes sans doute de leur auteur : seulement « forte » (savonnette parfumée) ; « aucune odeur », « à peine perceptible » et « nette » n’ont que des épisodes marqués `doute: oui`'
 bloque_par: []
 a_relire: []
+remarque:
+- '2026-12-10 (choix de relecture, série 162 ter) : manques[0] : la parenthèse « (episodes_a_realiser) » est supprimée, et « l’assertion entre dans fiches/exemplaires.yaml » devient « l’assertion est inscrite au registre des exemplaires », parce que le site public affiche ces textes avec le nom de champ interne et le chemin de fichier'
 relecture_explicative:
   date: '2026-11-12'
   champs:

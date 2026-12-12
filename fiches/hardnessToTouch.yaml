@@ -113,7 +113,7 @@ espace_valeurs:
     exemplaires: []
 note_echelle: 'quatre crans tirés des cinq exemples du ticket 4, rangés par leur proposant du plus mou au plus dur : le ballon gonflé est rangé avec la mousse à raser (le doigt s’enfonce profondément),
   le chapeau de champignon seul au cran « cède un peu », la pile de papier à « cède à peine », la pierre à « ne cède pas ». La proposition « Toucher » (§2.2) avait trois crans (« cède beaucoup », « cède
-  un peu », « ne cède pas ») ; le ticket en distingue un de plus entre « un peu » et « pas du tout ». Position de travail : quatre crans, E1 à une région près ; si l’épreuve ne distingue pas « cède à peine
+  un peu », « ne cède pas ») ; le ticket en distingue un de plus entre « un peu » et « pas du tout ». Position de travail : quatre crans, épreuve d’accord à une région près ; si l’épreuve ne distingue pas « cède à peine
   » de ses voisins, revenir à trois (spec §9.7 C, accord exact). Repères du cran « cède beaucoup » : la mousse à raser reste comme repère, mais elle se déforme sans revenir, et l’examen risque la condition
   NA (ce qui ne garde pas de forme) ; le ballon gonflé reste au cran « cède beaucoup », avec un doute vers « cède un peu » selon le gonflage. Repères précisés (choix de relecture (2026-11-02)) : l’éponge
   du cran « cède beaucoup » est une éponge synthétique (mousse) sèche, car une éponge de cellulose se raidit en séchant (Rey et Vandamme, 2013) [[rey_vandamme2013]] ; au cran « cède un peu », une balle
@@ -419,7 +419,7 @@ episodes_a_realiser:
   texte_fr: 'Un galet : ne cède pas (prédiction, à éprouver).'
   texte_en: 'A pebble: does not yield (prediction, to be tested).'
 manques:
-- 'exemplaires : six épisodes proposés « à réaliser » (episodes_a_realiser), à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, chaque objet est mesuré et photographié (photo d’identification, X17 (g)), et l’assertion entre dans fiches/exemplaires.yaml'
+- 'exemplaires : six épisodes proposés « à réaliser », à réaliser par plusieurs observateurs, chacun seul ; à la réalisation, chaque objet est mesuré et photographié (photo d’identification demandée pour la publication), et l’assertion est inscrite au registre des exemplaires'
 - 'épisodes sans doute de leur auteur : « cède beaucoup » (éponge synthétique sèche) et « ne cède pas » (galet), régions non voisines ; « cède un peu » et « cède à peine » n’ont que des épisodes marqués `doute: oui`'
 bloque_par: []
 a_relire: []
@@ -432,6 +432,9 @@ remarque:
 - '2026-11-02, correctif (choix de relecture) : épisodes réalignés sur la version révisée de la proposition d’épisodes (hors dépôt) : cinq champs explicites par épisode (objet, preparation, consigne, conditions,
   region_attendue), éponge synthétique sans doute, balle de mousse en exemplaire principal (02) et champignon en second (03), gomme et bouchon à « cède à peine », étalonnage à environ 1 kg refait une fois
   à mi-épreuve ; à relire'
+- '2026-12-10 (choix de relecture, série 162) : note_echelle : « Position de travail : quatre crans, E1 à une région près » devient « … quatre crans, épreuve d’accord à une région près » (EN « four steps, E1 within one region » devient « four steps, agreement test within one region »), parce que l’export retire le code d’épisode ; traduction anglaise mise à jour'
+- '2026-12-10 (choix de relecture, série 162 bis) : manques[0] : « (photo d’identification, X17 (g)) » devient « (photo d’identification demandée pour la publication) », parce que le site public affiche les manques et y retire le code interne, ce qui laissait « (photo d’identification, (g)) »'
+- '2026-12-10 (choix de relecture, série 162 ter) : manques[0] : la parenthèse « (episodes_a_realiser) » est supprimée, et « l’assertion entre dans fiches/exemplaires.yaml » devient « l’assertion est inscrite au registre des exemplaires », parce que le site public affiche ces textes avec le nom de champ interne et le chemin de fichier'
 relecture_explicative:
   date: '2026-11-11'
   champs:

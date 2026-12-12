@@ -18,11 +18,9 @@ base_dependance:
   facteurs_non_perceptuels: []
 facettes:
 - gout
-définition: 'La force qu’il faut, au premier coup de dent (ou, pour un semi-solide, à la première pression de la langue contre le palais), pour enfoncer la bouchée : de la bouchée qui cède sans effort à
-  celle qui demande beaucoup de force. Un toucher en bouche, jugé au moment `firstBite`.'
-question_attentionnelle: Quelle force faut-il, au premier coup de dent (ou de langue), pour enfoncer la bouchée ? Très peu, peu, une force nette, ou beaucoup ?
-contre_exemple: 'Ce n’est pas la mâche : un steak peut céder vite au premier coup de dent et demander longtemps à mâcher. La croûte et la mie d’un même pain sont deux bouchées à juger à part. Ce n’est pas
-  la dureté au toucher : on ne presse pas la bouchée du doigt, on la mord. « Cette carotte crue demande beaucoup de force, et c’est un défaut » se dit comme « …et c’est une qualité ».'
+définition: 'La force qu’il faut, au premier coup de dent, entre les molaires pour un solide (ou, pour un semi-solide, à la première pression de la langue contre le palais), pour enfoncer la bouchée : de la bouchée qui cède sans effort à celle qui demande beaucoup de force. Un toucher en bouche, jugé au moment `firstBite`.'
+question_attentionnelle: 'Quelle force faut-il, au premier coup de dent entre les molaires (ou de langue), pour enfoncer la bouchée ? Très peu, peu, une force nette, ou beaucoup ?'
+contre_exemple: 'Ce n’est pas la mâche : un steak peut céder vite au premier coup de dent et demander longtemps à mâcher. La croûte et la mie d’un même pain sont deux bouchées à juger à part. Ce n’est pas la dureté au toucher : on ne presse pas la bouchée du doigt, on la mord. « Cette carotte crue demande beaucoup de force, et c’est un défaut » se dit comme « …et c’est une qualité ». Ce n’est pas non plus la coupe aux incisives : on juge la bouchée posée entre les molaires (choix de relecture (2026-12-12)).'
 grandeur_physique_homonyme: 'dureté des minéralogistes (résistance à la rayure) ou des métaux (empreinte laissée) : d’autres grandeurs. La dureté de la TPA (force maximale de la première compression, en
   newtons) relève de la rubrique « mesure » : aucune région ne s’en déduit.'
 mesure:
@@ -43,12 +41,13 @@ mesure:
     - rosenthal2010
     - peleg2019
     - stokes2013
+    - nishinari2013
     proximite: proche
     ecart: 'l’écart commun de la TPA : pas de salive, pas de température de bouche, pas de vraie mastication (deux compressions verticales, sans langue ni mouvement latéral), une valeur qui dépend de la
       taille de l’échantillon, de la vitesse et du taux d’écrasement, et seulement le début de la bouchée. La corrélation avec le jury n’est pas parfaite : 0,76, ou 0,96 après passage au logarithme, sur
-      21 aliments. Sans procédure normalisée lue, la valeur ne se compare qu’à réglage égal. Les définitions détaillées des paramètres (Bourne, 1978, métadonnées) sont à vérifier sur le texte'
+      21 aliments. Sans procédure normalisée lue, la valeur ne se compare qu’à réglage égal. La dureté de la TPA est la force maximale du premier cycle de compression (légende de la figure 1 de Nishinari et al., 2013, d’après Friedman et al., 1963) ; les définitions détaillées de Bourne (1978, métadonnées) restent à vérifier sur le texte'
     conditions: taille de l’échantillon, vitesse et taux d’écrasement à déclarer
-    statut_lecture: 'résumés (Friedman et al., 1963 ; Meullenet et al., 1998 ; Rosenthal, 2010 ; Peleg, 2019 ; Stokes et al., 2013) ; Bourne (1978) : métadonnées, sans DOI'
+    statut_lecture: 'résumés (Friedman et al., 1963 ; Meullenet et al., 1998 ; Rosenthal, 2010 ; Peleg, 2019 ; Stokes et al., 2013) ; Bourne (1978) : métadonnées, sans DOI ; Nishinari et al. (2013) : texte lu le 2026-12-12'
   non_retenues:
   - nom: échelle standard de dureté du profil de texture
     references:
@@ -73,6 +72,16 @@ mesure:
     - lenfant2009
     raison: jugements d’un jury sans référence physique ; à reprendre dans le protocole de l’épreuve d’accord (E1)
     statut_lecture: extrait d’index (page de l’ASTM) ; résumés (Pineau et al., 2009 ; Lenfant et al., 2009)
+  - nom: classes de dureté des aliments pour les personnes qui avalent difficilement (Agence de la consommation du Japon)
+    references:
+    - nishinari2013
+    raison: 'classement réglementaire par une contrainte instrumentale (N/m²) mesurée dans un godet, à vitesse et écartement fixés, pour la sécurité de la déglutition et non pour décrire ce qu’on perçoit ; trois classes dont les plages se recouvrent'
+    statut_lecture: 'cité d’après l’annexe de Nishinari et al. (2013), texte lu le 2026-12-12 ; texte de l’Agence non lu'
+  - nom: niveaux d’aliments de l’IDDSI (5 à 7)
+    references:
+    - iddsi2026
+    raison: 'non lus ; cadre de sécurité de la déglutition ; la question de licence ouverte pour l’épaisseur en bouche vaudrait aussi ici (choix de relecture (2026-12-12))'
+    statut_lecture: non lus (seules les boissons, niveaux 0 à 4, sont lues pour l’épaisseur en bouche)
 modalites:
 - bouche
 mode_de_presentation: échantillon
@@ -80,12 +89,7 @@ conditions_critiques:
 - moment
 conditions_fixees:
   moment: firstBite
-note_conditions: 'règle 12 (spec §9.7 H) : `moment` est critique pour les types de texture ; la définition fixe `firstBite` (la première bouchée, ou la première pression) : une assertion faite à une autre
-  phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse ; l’observation reste en note d’épisode. `unknown` est accepté, mais exclu de E1 (choix de relecture
-  (2026-10-20)). Juger la dureté puis une autre texture d’une même bouchée donne deux épisodes. `nez` n’est pas critique ; `temperature_bouchee` et `avant` sont à éprouver. Le nombre de coups de dent et
-  la taille de la bouchée vont dans l’épisode, sans facette ; la salive est une note d’épisode ; la dentition relève de l’état de l’observateur (note facultative), chacun mâchant à sa façon (Brown et al.,
-  1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7
-  H, règle 13).'
+note_conditions: 'règle 12 (spec §9.7 H) : `moment` est critique pour les types de texture ; la définition fixe `firstBite` (la première bouchée, ou la première pression) : une assertion faite à une autre phase que celle que fixe la définition est invalide pour ce type, et le contrôle du site la refuse ; l’observation reste en note d’épisode. `unknown` est accepté, mais exclu de l’épreuve d’accord (choix de relecture (2026-10-20)). Juger la dureté puis une autre texture d’une même bouchée donne deux épisodes. `nez` n’est pas critique ; `temperature_bouchee` et `avant` sont à éprouver. Le nombre de coups de dent et la taille de la bouchée vont dans l’épisode, sans facette ; la salive est une note d’épisode ; la dentition relève de l’état de l’observateur (note facultative), chacun mâchant à sa façon (Brown et al., 1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). Portion, température, rinçage, nez, délai de jugement, ordre et intervalle des prises : protocole commun d’observation en bouche (spec §9.7 H, règle 13). Geste fixé (choix de relecture (2026-12-12)) : pour un solide, la bouchée est posée entre les molaires et mordue une fois ; la coupe aux incisives n’est pas ce geste, bien que les incisives discriminent deux duretés quand deux échantillons sont mordus en même temps, l’un à droite et l’autre à gauche (Dan et al., 2005 [[dan2005]], résumé). La consigne lue aux observateurs reprend mot pour mot la définition, parce que deux définitions différentes de la dureté font mordre différemment et changent la variabilité entre personnes (Dan et al., 2008 [[dan2008]], résumé).'
 ancrage:
   dimension: temps
   dimension_en: time
@@ -110,29 +114,32 @@ espace_valeurs:
     label_fr: très peu de force
     label_en: very little force
     rang: 1
-    repere: 'à caler, en texte seulement (aucun n’est goûté) : un fromage frais à tartiner, vers 7 à 13 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 1 de l’échelle de dureté de Szczesniak, 1986)'
+    repere: 'à caler (candidats en texte seulement, jamais goûtés) : un fromage frais à tartiner, vers 7 à 13 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 1 de l’échelle de dureté de Szczesniak, 1986)'
     exemplaires: []
   - cle: littleForce
     label_fr: peu de force
     label_en: little force
     rang: 2
-    repere: 'à caler, en texte seulement (aucun n’est goûté) : une saucisse de Francfort du commerce, déjà cuite, de grande taille, non réchauffée, sans peau, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 3) ; contrôle : un blanc d’œuf dur cuit 5 min, à température ambiante, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 2)'
+    repere: 'à caler (candidats en texte seulement, jamais goûtés) : une saucisse de Francfort du commerce, déjà cuite, de grande taille, non réchauffée, sans peau, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 3) ; contrôle : un blanc d’œuf dur cuit 5 min, à température ambiante, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 2)'
     exemplaires: []
   - cle: clearForce
     label_fr: une force nette
     label_en: noticeable force
     rang: 3
-    repere: 'à caler, en texte seulement (aucun n’est goûté) : un fromage fondu jaune en tranche, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 4) ; contrôle : une très grosse olive verte farcie, vers 10 à 18 °C, entière (point 5)'
+    repere: 'à caler (candidats en texte seulement, jamais goûtés) : un fromage fondu jaune en tranche, vers 10 à 18 °C, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)) (point 4) ; contrôle : une très grosse olive verte farcie, vers 10 à 18 °C, entière (point 5)'
     exemplaires: []
   - cle: muchForce
     label_fr: beaucoup de force
     label_en: a lot of force
     rang: 4
-    repere: 'à caler, en texte seulement (aucun n’est goûté) : une carotte crue fraîche, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)), à température ambiante (point 7) ; contrôle : une cacahuète entière, à température ambiante (point 6)'
+    repere: 'à caler (candidats en texte seulement, jamais goûtés) : une carotte crue fraîche, en morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée ; choix de relecture (2026-12-06)), à température ambiante (point 7) ; contrôle : une cacahuète entière, à température ambiante (point 6)'
     exemplaires: []
-note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant E1 sur les échelles standard du profil de texture, ici l’échelle standard de dureté [[szczesniak_brandt_friedman1963]] [[munoz1986]], dont les aliments de référence sont lus dans le tableau 5 de la version de 1986 [[szczesniak1986]] (le texte de 1963 n’est pas lu). Les repères sont des aliments courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19). Un aliment naturel varie d’un lot à l’autre : le repère est goûté le jour de l’épreuve. Repères réécrits sur le tableau 5 de cette échelle (choix de relecture (2026-12-06)), à caler, en texte seulement : les neuf points (1 fromage frais à tartiner, 2 blanc d’œuf dur, 3 saucisse de Francfort de grande taille, 4 fromage fondu jaune, 5 olive farcie très grosse, 6 cacahuète, 7 carotte crue fraîche, 8 et 9 des sucreries dures) sont regroupés en quatre crans (1 ; 2 et 3 ; 4 et 5 ; 6 et 7), avec un principal par cran, choisi pour la reproductibilité (un produit transformé quand il y en a un), et l’autre point en contrôle ; les points 8 et 9 sont écartés (ils engagent les dents et les appareils dentaires). Ce regroupement est un choix de la fiche, que la source ne fait pas : il est douteux. « Saucisse non réchauffée » traduit « uncooked » de la source, lu comme un produit de charcuterie cuit servi sans être réchauffé (interprétation) : ce n’est pas une viande crue. La source dit avoir évité les produits naturels, « comme les pommes, la viande ou les bananes », trop variables pour servir de points d’ancrage : la banane mûre et la pomme crue sont retirées, comme la mie de pain frais, le fromage à pâte pressée, l’amande, le bonbon dur, le flan et la purée, qui ne sont pas sur l’échelle ; elle garde pourtant des produits naturels (la carotte, le blanc d’œuf, la cacahuète). Allergènes à déclarer avant toute séance : lait (fromages, selon la saucisse), œuf, arachide, et selon la saucisse ou l’olive farcie, soja, gluten, fruits à coque. Critères écrits avant toute séance : un candidat serait retenu pour un cran si les deux tiers au moins des observateurs le jugent à ce cran exactement (et non à un cran voisin) ; si le principal ne remplit pas la condition et que le contrôle la remplit, le contrôle le remplace ; sinon, aucun repère n’est fixé pour ce cran. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h).'
-identite: 'La force pour enfoncer la bouchée au premier coup de dent ; pas la mâche ni la cohésion (des paramètres secondaires ou à revoir), pas le croustillant (en lot suivant : une rupture sonore), pas l’épaisseur d’un liquide (épaisseur en bouche), pas l’astringence (un état de la bouche). Rapprochement avec la dureté au toucher (`ppp:hardnessToTouch`, famille Toucher), sans relation : l’instrument diffère (les dents et la mâchoire, pas le bout du doigt), l’aliment est détruit pendant qu’on le juge, et le son passe par les os ; un test de transfert (Q13, option c) pourra revoir cette séparation. Pour un semi-solide (purée, crème), les deux gestes se recouvrent : Szczesniak (1986) classe sa dureté comme une compression entre la langue et le palais, comme l’épaisseur d’un liquide qu’on fait passer entre la langue et le palais. La frontière est donc un choix de relecture (2026-12-06), à éprouver à l’épreuve d’accord E1 : les liquides vont à l’épaisseur, le premier point du tableau 5 de Szczesniak à la dureté ; aucun repère n’est partagé entre les deux types.'
-relations: []
+note_echelle: 'quatre régions, écrites avec la fiche (la proposition « Goût », 2.7, les laissait à écrire). Les quatre crans et leurs repères sont des choix de relecture provisoires (2026-10-20), à caler avant l’épreuve d’accord sur les échelles standard du profil de texture, ici l’échelle standard de dureté [[szczesniak_brandt_friedman1963]] [[munoz1986]], dont les aliments de référence sont lus dans le tableau 5 de la version de 1986 [[szczesniak1986]] (le texte de 1963 n’est pas lu). Les repères sont des aliments courants, sans marque, et non des exemplaires (décision 5 de l’éditeur du projet, 2026-10-19). Un aliment naturel varie d’un lot à l’autre : le repère est goûté le jour de l’épreuve. Repères réécrits sur le tableau 5 de cette échelle (choix de relecture (2026-12-06)), à caler, en texte seulement : les neuf points (1 fromage frais à tartiner, 2 blanc d’œuf dur, 3 saucisse de Francfort de grande taille, 4 fromage fondu jaune, 5 olive farcie très grosse, 6 cacahuète, 7 carotte crue fraîche, 8 et 9 des sucreries dures) sont regroupés en quatre crans (1 ; 2 et 3 ; 4 et 5 ; 6 et 7), avec un principal par cran, choisi pour la reproductibilité (un produit transformé quand il y en a un), et l’autre point en contrôle ; les points 8 et 9 sont écartés (ils engagent les dents et les appareils dentaires). Ce regroupement est un choix de la fiche, que la source ne fait pas : il est douteux. « Saucisse non réchauffée » traduit « uncooked » de la source, lu comme un produit de charcuterie cuit servi sans être réchauffé (interprétation) : ce n’est pas une viande crue. La source dit avoir évité les produits naturels, « comme les pommes, la viande ou les bananes », trop variables pour servir de points d’ancrage : la banane mûre et la pomme crue sont retirées, comme la mie de pain frais, le fromage à pâte pressée, l’amande, le bonbon dur, le flan et la purée, qui ne sont pas sur l’échelle ; elle garde pourtant des produits naturels (la carotte, le blanc d’œuf, la cacahuète). Allergènes à déclarer avant toute séance : lait (fromages, selon la saucisse), œuf, arachide, et selon la saucisse ou l’olive farcie, soja, gluten, fruits à coque. Critères écrits avant toute séance : un candidat serait retenu pour un cran si les deux tiers au moins des observateurs le jugent à ce cran exactement (et non à un cran voisin) ; si le principal ne remplit pas la condition et que le contrôle la remplit, le contrôle le remplace ; sinon, aucun repère n’est fixé pour ce cran. Une séance de calage suit le protocole commun d’observation en bouche (spec §9.7 H, règle 13, point h). Échelles existantes (rédaction du 2026-12-12, à relire ; rien n’est goûté ni mordu). (1) L’échelle standard de dureté du profil de texture [[szczesniak_brandt_friedman1963]], lue dans sa version de 1986 [[szczesniak1986]] : neuf aliments de référence, de taille et de température de service données, rangés de 1 à 9 ; une échelle ordinale à ancres, sans unité, d’où viennent les candidats de cette fiche. (2) Les échelles révisées de Muñoz (1986 [[munoz1986]], résumé) : de nouveaux produits de référence, choisis pour mieux illustrer les intensités et pour remplacer ceux qui n’étaient plus disponibles ; d’après le résumé, elles réduisent la variabilité entre membres du jury ; les échelles elles-mêmes ne sont pas lues. La formation d’un jury de profil de texture est décrite par Civille et Szczesniak (1973 [[civille_szczesniak1973]], résumé). (3) ISO 11036:2020 [[iso11036]], la norme du profil de texture, dont l’annexe A (échelles de produits de référence) n’est pas lue. (4) Mesures instrumentales, hors des régions : la dureté de la TPA, force maximale du premier cycle de compression (légende de la figure 1 de Nishinari et al., 2013 [[nishinari2013]], d’après Friedman et al., 1963 [[friedman1963]]), en newtons en général (une force), qui dépend de la vitesse, de la température et du taux de compression ; et, citées d’après l’annexe de Nishinari et al. (2013), les trois classes de l’Agence de la consommation du Japon pour les aliments destinés aux personnes qui avalent difficilement (depuis 2009 : dureté exprimée en N/m², c’est-à-dire une contrainte et non une force, mesurée dans un godet de 40 mm de diamètre, à 10 mm/s et 5 mm d’écartement), dont les plages se recouvrent et qui servent la sécurité de la déglutition, non la description. (5) Les niveaux d’aliments de l’IDDSI (niveaux 5 à 7 [[iddsi2026]] ; document publié sous licence CC BY-SA 4.0) ne sont pas lus ; la question de licence ouverte pour l’épaisseur en bouche vaudrait aussi ici. Nature de l’échelle : les quatre crans de la fiche sont ordinaux, comme l’échelle standard ; une force instrumentale est une valeur à rapport, mais elle n’est pas la grandeur jugée et n’en fixe aucune borne.'
+identite: 'La force pour enfoncer la bouchée au premier coup de dent ; pas la mâche ni la cohésion (des paramètres secondaires ou à revoir), pas le croustillant (en lot suivant : une rupture sonore), pas l’épaisseur d’un liquide (épaisseur en bouche), pas l’astringence (un état de la bouche). Rapprochement avec la dureté au toucher (`ppp:hardnessToTouch`, famille Toucher), sans relation : l’instrument diffère (les dents et la mâchoire, pas le bout du doigt), l’aliment est détruit pendant qu’on le juge, et le son passe par les os ; un test de transfert (Q13, option c) pourra revoir cette séparation. Pour un semi-solide (purée, crème), les deux gestes se recouvrent : Szczesniak (1986) classe sa dureté comme une compression entre la langue et le palais, comme l’épaisseur d’un liquide qu’on fait passer entre la langue et le palais. La frontière est donc un choix de relecture (2026-12-06), à éprouver à l’épreuve d’accord E1 : les liquides vont à l’épaisseur, le premier point du tableau 5 de Szczesniak à la dureté ; aucun repère n’est partagé entre les deux types. Mesure et perception (choix de relecture (2026-12-12)) : la dureté de la TPA est une force mesurée sous conditions, pas une constante du matériau (Nishinari et al., 2013 ; Peleg, 2019) ; le type est la force perçue, jugée par l’observateur. Nishinari et al. (2013) refusent d’appeler « dureté » la force instrumentale mesurée sur un gel élastique ou sur un liquide comprimés sans rupture, parce qu’elle dépend de la vitesse et de l’écartement : c’est une raison de plus de ne tirer aucune région de la TPA ; pour la perception, un gel élastique qu’on mord reste dans le type, un liquide va à l’épaisseur en bouche. Avec la dureté au toucher, le principe est voisin (une pression exploratoire : Dan et al., 2007, décrivent la première morsure de jugement comme une procédure exploratoire haptique), mais l’effecteur, le porteur et le geste diffèrent : les deux types restent séparés, sans relation, comme le dit aussi la fiche de la dureté au toucher.'
+relations:
+- type: confusableWith
+  cible: ppp:oralThickness
+  note: 'pour un semi-solide, la première pression de la langue contre le palais sert aux deux types ; on juge ici la force pour enfoncer la bouchée, pas sa résistance quand on la fait passer entre la langue et le palais ; les liquides vont à l’épaisseur (frontière : choix de relecture (2026-12-06) ; relation ajoutée, choix de relecture (2026-12-12))'
 ontoClean:
   rigidite: +R
   identite_propre: +I
@@ -306,13 +313,61 @@ references:
   verifie_sur: 'texte lu le 2026-12-06 sur le fichier public de l’association (copie de travail) en partie : tableaux 3 (définitions des paramètres mécaniques) et 5 (échelle standard originale de dureté, reprise de Szczesniak, Brandt et Friedman, 1963), relus sur l’image de la page, et la discussion, où l’autrice dit avoir évité les produits naturels comme les pommes, la viande ou les bananes, trop variables, comme points d’ancrage ; le reste du texte n’est pas lu ; pages de l’article (86–96) d’après une notice secondaire ; statut « vérifiée sur la source » pour ces points seulement'
   reprend: 'le tableau 5 : l’échelle de dureté en neuf points (aliments, tailles et températures de service) ; le tableau 3 : la dureté comme force pour comprimer la nourriture entre les molaires (solides) ou entre la langue et le palais (semi-solides) ; la phrase sur les produits naturels trop variables'
   ne_reprend_pas: 'le détail de l’échelle de viscosité ; la révision de Muñoz (1986), non lue ; tout aliment comme repère calé'
-etat_de_l_art: 'Le profil de texture de Brandt et al. (1963) [[brandt1963]] décrit les caractéristiques dans leur ordre d’apparition, de la première bouchée à la mastication complète. La dureté y est une
-  caractéristique mécanique primaire (Szczesniak, 1963 [[szczesniak1963]]), avec une échelle standard faite d’aliments de référence (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]]
-  ; Muñoz, 1986 [[munoz1986]]). ISO 11036:2020 [[iso11036]] la définit comme la force pour une déformation donnée, sous les molaires pour un solide, entre la langue et le palais pour un semi-solide. La
-  texture est un suivi dynamique de la bouchée (Hutchings et Lillford, 1988 [[hutchings1988]]), et chacun mâche à sa façon (Brown et al., 1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). L’instrument
-  (Friedman et al., 1963 [[friedman1963]]) suit le jury pour la dureté sur 21 aliments, mais pas pour la cohésion (Meullenet et al., 1998 [[meullenet1998]]) ; sa valeur dépend du réglage (Rosenthal, 2010
-  [[rosenthal2010]] ; Peleg, 2019 [[peleg2019]]) et ne saisit ni la salive ni la mastication réelle (Stokes et al., 2013 [[stokes2013]]). Le son de la rupture passe par les os (Duizer, 2001 [[duizer2001]]).
-  Aucune source lue ne teste l’accord entre observateurs sur des crans de dureté en bouche sans jury entraîné. Détail : bibliographie par type, groupe Goût.'
+- id: dan2007
+  citation: Dan, H., Okamoto, M., Wada, Y., Dan, I. & Kohyama, K. (2007). First bite for hardness judgment as haptic exploratory procedure. Physiology & Behavior, 92(4), 601–610.
+  doi_ou_url: https://doi.org/10.1016/j.physbeh.2007.05.006
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-12'
+  verifie_sur: 'notice et résumé PubMed (PMID 17555776) et métadonnées Crossref et OpenAlex relus le 2026-12-12 ; texte non lu'
+  reprend: 'définition donnée aux sujets : la force pour pénétrer l’échantillon avec les molaires ; pendant la morsure de jugement, le premier pic (rupture initiale) s’allonge et le second se raccourcit ; le jugement suit la force du premier pic ; la première morsure comme procédure exploratoire haptique'
+  ne_reprend_pas: les valeurs de force et de durée ; les échantillons comme repères
+- id: dan2008
+  citation: Dan, H., Hayakawa, F. & Kohyama, K. (2008). Modulation of biting procedures induced by the sensory evaluation of cheese hardness with different definitions. Appetite, 50(1), 158–166.
+  doi_ou_url: https://doi.org/10.1016/j.appet.2007.06.009
+  role: alimente
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-12'
+  verifie_sur: 'notice et résumé PubMed (PMID 17659813) et métadonnées OpenAlex relus le 2026-12-12 ; texte non lu ; les deux définitions comparées ne sont pas lues'
+  reprend: deux définitions différentes de la dureté induisent deux façons de mordre et changent la variabilité entre sujets et la correspondance entre la morsure et le jugement
+  ne_reprend_pas: les deux définitions elles-mêmes (non lues)
+- id: dan2005
+  citation: Dan, H., Azuma, T., Hayakawa, F. & Kohyama, K. (2005). Measurement of bite force variables related to human discrimination of left–right hardness differences of silicone rubber samples placed between the incisors. Archives of Oral Biology, 50(5), 517–526.
+  doi_ou_url: https://doi.org/10.1016/j.archoralbio.2004.11.001
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-12'
+  verifie_sur: 'notice et résumé PubMed (PMID 15777533) relus le 2026-12-12 ; texte non lu'
+  reprend: les sujets discriminent, en une seule morsure aux incisives, la dureté de deux échantillons de caoutchouc de silicone placés à droite et à gauche
+  ne_reprend_pas: la coupe aux incisives comme geste de ce type ; les mesures de pression
+- id: nishinari2013
+  citation: Nishinari, K., Kohyama, K., Kumagai, H., Funami, T. & Bourne, M. C. (2013). Parameters of texture profile analysis. Food Science and Technology Research, 19(3), 519–521.
+  doi_ou_url: https://doi.org/10.3136/fstr.19.519
+  role: contraste
+  statut_verification: vérifiée sur la source
+  verifie_le: '2026-12-12'
+  verifie_sur: 'texte intégral (trois pages, PDF en accès libre de J-STAGE) lu le 2026-12-12, annexe comprise'
+  reprend: 'la dureté de la TPA est la force maximale du premier cycle de compression (légende de la figure 1, d’après Friedman et al., 1963) ; les paramètres ne sont pas des constantes du matériau et dépendent de la vitesse, de la température et du taux de compression ; la force mesurée sur un gel élastique ou un liquide comprimé sans rupture ne devrait pas être appelée dureté ; annexe : les trois classes de l’Agence de la consommation du Japon pour les aliments des personnes qui avalent difficilement (dureté en N/m², godet de 40 mm, 10 mm/s, écartement de 5 mm)'
+  ne_reprend_pas: les valeurs des classes comme bornes de région ; le tableau sur la gomme xanthane
+- id: civille_szczesniak1973
+  citation: Civille, G. V. & Szczesniak, A. S. (1973). Guidelines to training a texture profile panel. Journal of Texture Studies, 4(2), 204–223.
+  doi_ou_url: https://doi.org/10.1111/j.1745-4603.1973.tb00665.x
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-12'
+  verifie_sur: 'résumé bref (OpenAlex) et métadonnées Crossref relus le 2026-12-12 ; texte non lu ; détail des échelles non lu'
+  reprend: un jury de profil de texture est sélectionné, formé et entretenu pour décrire et quantifier la texture
+  ne_reprend_pas: les consignes de formation ; les échelles
+- id: iddsi2026
+  citation: 'IDDSI (2026). The IDDSI Framework: Complete Detailed Definitions, version 2.2 (avril 2026). International Dysphagia Diet Standardisation Initiative. Licence CC BY-SA 4.0.'
+  doi_ou_url: https://irp.cdn-website.com/fb094fe2/files/uploaded/V2-2DetailedDefinitionsEnglishApr2026.pdf
+  role: contraste
+  statut_verification: vérifiée sur résumé ou source secondaire
+  verifie_le: '2026-12-12'
+  verifie_sur: 'document lu le 2026-12-07 pour l’épaisseur en bouche (boissons, niveaux 0 à 4 seulement) ; les aliments des niveaux 5 à 7 ne sont pas lus ; statut « résumé ou source secondaire » pour ce type'
+  reprend: l’existence de niveaux d’aliments (5 à 7) dans un cadre de sécurité de la déglutition, non lus
+  ne_reprend_pas: tout le contenu des niveaux d’aliments (non lu)
+etat_de_l_art: 'Le profil de texture de Brandt et al. (1963) [[brandt1963]] décrit les caractéristiques dans leur ordre d’apparition, de la première bouchée à la mastication complète. La dureté y est une caractéristique mécanique primaire (Szczesniak, 1963 [[szczesniak1963]]), avec une échelle standard faite d’aliments de référence (Szczesniak, Brandt et Friedman, 1963 [[szczesniak_brandt_friedman1963]] ; Muñoz, 1986 [[munoz1986]]). ISO 11036:2020 [[iso11036]] la définit comme la force pour une déformation donnée, sous les molaires pour un solide, entre la langue et le palais pour un semi-solide. La texture est un suivi dynamique de la bouchée (Hutchings et Lillford, 1988 [[hutchings1988]]), et chacun mâche à sa façon (Brown et al., 1994 [[brown1994]] ; Kohyama et al., 2002 [[kohyama2002]]). L’instrument (Friedman et al., 1963 [[friedman1963]]) suit le jury pour la dureté sur 21 aliments, mais pas pour la cohésion (Meullenet et al., 1998 [[meullenet1998]]) ; sa valeur dépend du réglage (Rosenthal, 2010 [[rosenthal2010]] ; Peleg, 2019 [[peleg2019]]) et ne saisit ni la salive ni la mastication réelle (Stokes et al., 2013 [[stokes2013]]). Le son de la rupture passe par les os (Duizer, 2001 [[duizer2001]]). La première morsure n’est pas un simple écrasement : quand on leur demande de comparer deux fromages pour « la force nécessaire pour pénétrer l’échantillon avec les molaires », les sujets allongent le premier pic de la courbe de force de morsure (la rupture initiale) et raccourcissent le second ; l’échantillon au premier pic le plus fort est jugé le plus dur, et les auteurs y voient une procédure exploratoire haptique, propre à la bouche (Dan et al., 2007 [[dan2007]], résumé). Deux définitions différentes de la dureté induisent deux façons de mordre et changent la variabilité entre sujets (Dan et al., 2008 [[dan2008]], résumé). Les incisives suffisent aussi à discriminer deux duretés en une seule morsure (Dan et al., 2005 [[dan2005]], résumé, échantillons de caoutchouc de silicone). Les paramètres de la TPA ne sont pas des constantes du matériau : ils dépendent de la vitesse, de la température et du taux de compression, et induisent en erreur quand on les applique aux liquides (Nishinari et al., 2013 [[nishinari2013]], texte lu). Aucune source lue ne teste l’accord entre observateurs sur des crans de dureté en bouche sans jury entraîné. Détail : bibliographie par type, groupe Goût.'
 etat_de_l_art_renvoi: docs/bibliographie-par-type.md#groupe-gout
 axiomes:
 - conceptuel: Toute qualité particulière de ce type inhère à exactement un porteur.
@@ -337,7 +392,7 @@ enonces_testables:
   epreuve: null
 cq_couvertes: CQ1, CQ2
 statut: candidat
-statut_note: 'en préparation (2026-10-20) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire'
+statut_note: 'en préparation (2026-12-12) : fiche créée le 2026-10-20, sans exemplaire ni épreuve d’accord ; tous les champs rédigés sont à relire ; état de l’art, échelles existantes (échelle standard de dureté, échelles révisées, profil de texture d’ISO 11036, TPA, classes japonaises pour les aliments des personnes qui avalent difficilement, niveaux de l’IDDSI non lus), geste de la première morsure entre les molaires et distinctions avec la dureté au toucher et l’épaisseur en bouche rédigés sur papier le 2026-12-12 ; rien n’est goûté'
 statut_epistemique: non éprouvé
 introduit_en: '2.8'
 modifie_en: []
@@ -348,8 +403,9 @@ source_de_la_fiche: 'création du type : décision de l’éditeur du projet (20
 manques:
 - 'exemplaires : aucun. Décision 5 de l’éditeur du projet (2026-10-19) : pas d’exemplaire dans le premier cycle pour le goût, des repères de région à la place. Si des exemples sont cherchés plus tard, ce seront des objets publics seulement (produits identifiés, sans marque citée), jamais des objets privés'
 - 'épreuve d’accord E1 à faire : portions du même lot, au même moment, repères de région goûtés avant de juger (proposition « Goût », section 6, point 2)'
-- 'quatre crans provisoires (choix de relecture (2026-10-20)), à caler avant E1 ; repères alimentaires réécrits sur le tableau 5 de Szczesniak (1986) (choix de relecture (2026-12-06)), en texte seulement, aucun goûté ; regroupement des neuf points en quatre crans douteux (choix de la fiche, non sourcé) ; échelle originale de 1963 et révision de Muñoz (1986) non lues ; la source définit la dureté par la compression entre les molaires, la fiche par le premier coup de dent : écart douteux ; allergènes à déclarer'
-- définitions détaillées des paramètres de la TPA (Bourne, 1978) à vérifier sur le texte
+- 'quatre crans provisoires (choix de relecture (2026-10-20)), à caler avant l’épreuve d’accord ; repères alimentaires réécrits sur le tableau 5 de Szczesniak (1986) (choix de relecture (2026-12-06)), en texte seulement, aucun goûté ; regroupement des neuf points en quatre crans douteux (choix de la fiche, non sourcé) ; échelle originale de 1963 et révision de Muñoz (1986) non lues ; geste fixé entre les molaires, comme dans la source (choix de relecture (2026-12-12)), à éprouver à l’épreuve d’accord ; allergènes à déclarer'
+- 'définitions détaillées des paramètres de la TPA (Bourne, 1978) à vérifier sur le texte ; pages citées « 62-67 & 72 » par Nishinari et al. (2013) et « 62–66, 72 » dans la bibliographie par type : à vérifier'
+- 'textes non lus (choix de relecture (2026-12-12)) : Szczesniak, Brandt et Friedman (1963), Muñoz (1986), Civille et Szczesniak (1973), annexe A d’ISO 11036:2020, aliments des niveaux 5 à 7 de l’IDDSI ; Dan et al. (2005, 2007, 2008) lus sur résumé seulement ; aucune source lue ne mesure l’accord entre observateurs non entraînés sur des crans de dureté en bouche'
 - 'repères « à caler » (X17, 2026-11-02) : tous ; repères alimentaires, hors de la décision (qui ne vise que des solutions) ; X17 non satisfait'
 - 'aucune fiche de préparation n’est décidée pour des aliments : la décision du 2026-11-02 ne vise que des solutions ; ni bloc de préparation ni épisode ne sont ajoutés (choix de relecture (2026-12-06))'
 bloque_par: []
@@ -394,6 +450,10 @@ remarque:
 - '2026-11-27 (choix de relecture) : renvoi au protocole commun d’observation en bouche (spec §9.7 H, règle 13) ajouté à note_conditions, FR et EN ; numéro de série retiré de note_conditions'
 - '2026-12-06 (choix de relecture) : repères des quatre crans réécrits sur le tableau 5 de Szczesniak (1986), sans marque, avec taille et température, en texte seulement (banane mûre, pomme crue, mie de pain, fromage à pâte pressée, amande, bonbon dur, flan et purée retirés) ; « saucisse non réchauffée » et non « crue » ; allergènes à déclarer ; phrase de frontière avec l’épaisseur dans identite ; note_echelle, manques, références mis à jour ; aucun bloc de préparation ; fiche toujours à relire'
 - '2026-12-06 (choix de relecture, série 154 bis) : phrase de frontière avec l’épaisseur réécrite (les gestes se recouvrent chez Szczesniak ; la frontière est un choix de relecture à éprouver à E1) ; morceaux d’environ 1,3 cm (½ pouce dans la source, forme non donnée) ; saucisse de Francfort du commerce, déjà cuite ; Szczesniak (1986) nommé en clair dans ne_reprend_pas'
+- '2026-12-10 (choix de relecture, série 162) : note_conditions : « exclu de E1 » devient « exclu de l’épreuve d’accord » (EN « excluded from E1 » devient « excluded from the agreement test ») ; note_echelle : « à caler avant E1 sur » devient « à caler avant l’épreuve d’accord sur » (EN « to be calibrated before E1 on » devient « to be calibrated before the agreement test on »), parce que l’export retire le code d’épisode ; traduction anglaise mise à jour'
+- '2026-12-10 (choix de relecture, série 162 bis) : manques[2] : « quatre crans provisoires …, à caler avant E1 ; » devient « …, à caler avant l’épreuve d’accord ; » ; manques en FR seulement'
+- '2026-12-12 (choix de relecture (2026-12-12), série 163) : fiche avancée sur papier : définition et question attentionnelle précisées (premier coup de dent entre les molaires pour un solide) ; contre-exemple (coupe aux incisives) ; note_conditions (geste fixé, consigne lue mot pour mot : Dan et al., 2005 et 2008) ; note_echelle (échelles existantes) ; identite (mesure et perception, dureté au toucher) ; relation confusableWith vers l’épaisseur en bouche ; mesure (Nishinari et al., 2013, texte lu ; classes japonaises et niveaux de l’IDDSI non retenus) ; six références ajoutées ; repères au format « candidats en texte seulement, jamais goûtés » ; manques et statut_note mis à jour ; traduction anglaise mise à jour ; rien n’est goûté, aucun bloc de préparation, aucun exemplaire'
+- '2026-12-12 (choix de relecture (2026-12-12), série 163 bis) : note_echelle : la dureté de la TPA est en newtons en général, les classes japonaises l’expriment en N/m² (contrainte) ; licence CC BY-SA 4.0 de l’IDDSI mentionnée ; note_conditions : Dan et al. (2005) comparaient deux échantillons mordus en même temps, à droite et à gauche des incisives ; traduction anglaise et empreintes mises à jour'
 relecture_explicative:
   date: null
   champs: []
